@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "Galbase-928",
+  "title": "Galbase genomic variation in chickens and junglefowl",
+  "taxon": "Gallus gallus",
+  "url": "studies/Galbase-928.html",
+  "origin": "curated",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s12864-022-08598-2",
+      "relation": "curated"
+    }
+  ]
+}

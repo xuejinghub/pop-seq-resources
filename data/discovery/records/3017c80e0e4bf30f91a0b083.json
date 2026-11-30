@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJEB9450",
+  "title": "Copy-number variation in wild house mice",
+  "taxon": "Mus musculus",
+  "url": "studies/PRJEB9450.html",
+  "origin": "curated",
+  "runs": 27,
+  "biosamples": 27,
+  "biosamples_tsv": "3017c80e0e4bf30f91a0b083-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/sdata.2016.75",
+      "relation": "curated"
+    }
+  ],
+  "manifest": "3017c80e0e4bf30f91a0b083-runs.tsv"
+}

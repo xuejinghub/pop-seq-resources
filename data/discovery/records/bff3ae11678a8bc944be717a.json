@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJEB82216",
+  "title": "De novo mutation in four stickleback families",
+  "taxon": "Gasterosteus aculeatus",
+  "url": "studies/PRJEB82216.html",
+  "origin": "curated",
+  "runs": 96,
+  "biosamples": 48,
+  "biosamples_tsv": "bff3ae11678a8bc944be717a-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41437-025-00767-9",
+      "relation": "curated"
+    }
+  ],
+  "manifest": "bff3ae11678a8bc944be717a-runs.tsv"
+}

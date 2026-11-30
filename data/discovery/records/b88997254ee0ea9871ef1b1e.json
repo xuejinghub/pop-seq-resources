@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJEB39599",
+  "title": "Whole-genome sequencing of wild nine-spined sticklebacks",
+  "taxon": "Pungitius pungitius · P. tymensis",
+  "url": "studies/PRJEB39599.html",
+  "origin": "curated",
+  "runs": 870,
+  "biosamples": 870,
+  "biosamples_tsv": "b88997254ee0ea9871ef1b1e-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/mec.16651",
+      "relation": "curated"
+    }
+  ],
+  "manifest": "b88997254ee0ea9871ef1b1e-runs.tsv"
+}

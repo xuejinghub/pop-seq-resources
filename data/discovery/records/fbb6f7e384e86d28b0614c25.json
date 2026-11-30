@@ -1,0 +1,52 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41597-022-01129-4",
+  "doi": "10.1038/s41597-022-01129-4",
+  "pmid": "35165296",
+  "pmcid": "PMC8844291",
+  "title": "Whole genome sequences of 234 indigenous African chickens from Ethiopia.",
+  "authors": "Gheyas A, Vallejo-Trujillo A, Kebede A, Dessie T, Hanotte O, Smith J.",
+  "journal": "Scientific data",
+  "published": "2022-02-14",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/35165296",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "sample_fact_rows": 236,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8844291/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "8f23585c9137e0cf08dfe4dcda1f091cba55937d6524df0d4a7798df90d3d707"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB39275",
+      "relation": "curated",
+      "source": "https://doi.org/10.1038/s41597-022-01129-4",
+      "locator": "v0 catalogue"
+    },
+    {
+      "project": "PRJEB3927513",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8844291/fullTextXML",
+      "locator": "body/p[17]"
+    },
+    {
+      "project": "PRJEB3927513",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8844291/fullTextXML",
+      "locator": "body/p[9]"
+    },
+    {
+      "project": "PRJEB4649421",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8844291/fullTextXML",
+      "locator": "body/p[17]"
+    }
+  ],
+  "versions": [],
+  "manifest": "fbb6f7e384e86d28b0614c25-samples.tsv"
+}

@@ -1,0 +1,148 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s13059-025-03804-2",
+  "doi": "10.1186/s13059-025-03804-2",
+  "pmid": "40999484",
+  "pmcid": "PMC12465969",
+  "title": "Determinants of de novo mutations in extended pedigrees of 43 dog breeds",
+  "authors": "Shao-Jie Zhang, Jilong Ma, Meritxell Riera, Søren Besenbacher, Julia E Niskanen, Noora Salokorpi, Sruthi Hundi, Marjo K Hytönen, Tong Zhou, Gui-Mei Li, Elaine A Ostrander, Mikkel Heide Schierup, Hannes Lohi, Guo-Dong Wang",
+  "journal": "Genome Biology",
+  "published": "2025-09-25",
+  "kind": "publication",
+  "url": "https://doi.org/10.1186/s13059-025-03804-2",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "sample_fact_rows": 2443,
+  "evidence_documents": [
+    {
+      "source": "https://static-content.springer.com/esm/art%3A10.1186%2Fs13059-025-03804-2/MediaObjects/13059_2025_3804_MOESM2_ESM.xlsx",
+      "kind": "supplement: 13059_2025_3804_MOESM2_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "c35310430cf7820791ec6195226604fef7faf3f2e85cff048c15ad19656b88da"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12465969/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "b810a27e6feff28dde05fdf4093ee319efcb2bebdb35ffe49d534e9c74015ddb"
+    }
+  ],
+  "projects": [
+    {
+      "project": "CRA001113",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12465969/fullTextXML",
+      "locator": "body/p[67]"
+    },
+    {
+      "project": "CRA001113",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12465969/fullTextXML",
+      "locator": "body/p[80]"
+    },
+    {
+      "project": "CRA002653",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12465969/fullTextXML",
+      "locator": "body/p[67]"
+    },
+    {
+      "project": "CRA002653",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12465969/fullTextXML",
+      "locator": "body/p[80]"
+    },
+    {
+      "project": "CRA002654",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12465969/fullTextXML",
+      "locator": "body/p[67]"
+    },
+    {
+      "project": "CRA002654",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12465969/fullTextXML",
+      "locator": "body/p[80]"
+    },
+    {
+      "project": "CRA002655",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12465969/fullTextXML",
+      "locator": "body/p[67]"
+    },
+    {
+      "project": "CRA002655",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12465969/fullTextXML",
+      "locator": "body/p[80]"
+    },
+    {
+      "project": "CRA002915",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12465969/fullTextXML",
+      "locator": "body/p[67]"
+    },
+    {
+      "project": "CRA002915",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12465969/fullTextXML",
+      "locator": "body/p[80]"
+    },
+    {
+      "project": "CRA004356",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12465969/fullTextXML",
+      "locator": "body/p[67]"
+    },
+    {
+      "project": "CRA004356",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12465969/fullTextXML",
+      "locator": "body/p[80]"
+    },
+    {
+      "project": "GVM000097",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12465969/fullTextXML",
+      "locator": "body/p[67]"
+    },
+    {
+      "project": "GVM000097",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12465969/fullTextXML",
+      "locator": "body/p[80]"
+    },
+    {
+      "project": "GVM001075",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12465969/fullTextXML",
+      "locator": "body/p[67]"
+    },
+    {
+      "project": "GVM001075",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12465969/fullTextXML",
+      "locator": "body/p[80]"
+    },
+    {
+      "project": "GVM001075",
+      "relation": "curated",
+      "source": "https://doi.org/10.1186/s13059-025-03804-2",
+      "locator": "v0 catalogue"
+    },
+    {
+      "project": "PRJNA1079355",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12465969/fullTextXML",
+      "locator": "body/p[67]"
+    },
+    {
+      "project": "PRJNA1079355",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12465969/fullTextXML",
+      "locator": "body/p[80]"
+    }
+  ],
+  "versions": [],
+  "manifest": "9e4dfce40fac266d6b85cb9a-samples.tsv"
+}

@@ -1,0 +1,2 @@
+# A trailing tab represents an empty final metadata column.
+data/discovery/records/*.tsv whitespace=-blank-at-eol

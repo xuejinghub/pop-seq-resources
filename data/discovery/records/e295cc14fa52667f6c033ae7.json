@@ -1,0 +1,44 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/sdata.2016.75",
+  "doi": "10.1038/sdata.2016.75",
+  "pmid": "27622383",
+  "pmcid": "PMC5020872",
+  "title": "Genomic resources for wild populations of the house mouse, Mus musculus and its close relative Mus spretus.",
+  "authors": "Harr B, Karakoc E, Neme R, Teschke M, Pfeifle C, Pezer Ž, Babiker H, Linnenbrink M, Montero I, Scavetta R, Abai MR, Molins MP, Schlegel M, Ulrich RG, Altmüller J, Franitza M, Büntge A, Künzel S, Tautz D.",
+  "journal": "Scientific data",
+  "published": "2016-09-13",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/27622383",
+  "license": null,
+  "fulltext": "pending metadata",
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJEB11742",
+      "relation": "curated",
+      "source": "https://doi.org/10.1038/sdata.2016.75",
+      "locator": "v0 catalogue"
+    },
+    {
+      "project": "PRJEB11742",
+      "relation": "curated",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5020872/#s3",
+      "locator": "v0 catalogue"
+    },
+    {
+      "project": "PRJEB2176",
+      "relation": "curated",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5020872/#s3",
+      "locator": "v0 catalogue"
+    },
+    {
+      "project": "PRJEB9450",
+      "relation": "curated",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5020872/#s3",
+      "locator": "v0 catalogue"
+    }
+  ],
+  "versions": []
+}

@@ -1,0 +1,20 @@
+{
+  "type": "project",
+  "id": "PRJEB39275",
+  "title": "Resequencing of Ethiopian indigenous chickens",
+  "taxon": "Gallus gallus",
+  "url": "studies/PRJEB39275.html",
+  "origin": "curated",
+  "runs": 273,
+  "biosamples": 234,
+  "biosamples_tsv": "56423e5f2d4efdf93b440924-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41597-022-01129-4",
+      "relation": "curated"
+    }
+  ],
+  "files_tsv": "56423e5f2d4efdf93b440924-files.tsv",
+  "manifest": "56423e5f2d4efdf93b440924-runs.tsv"
+}

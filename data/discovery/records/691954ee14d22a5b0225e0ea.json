@@ -1,0 +1,21 @@
+{
+  "type": "project",
+  "id": "PRJEB47918",
+  "title": "Catalog of whole-genome variation in horses",
+  "taxon": "Equus caballus",
+  "url": "studies/PRJEB47918.html",
+  "origin": "curated",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41598-024-57872-8",
+      "relation": "curated"
+    },
+    {
+      "paper": "doi:10.3389/fgene.2021.758366",
+      "relation": "curated"
+    }
+  ]
+}

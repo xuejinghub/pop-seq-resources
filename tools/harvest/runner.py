@@ -1,0 +1,177 @@
+"""Schedule bounded date windows, commit complete pages, and retry enrichment separately."""
+
+import datetime as dt
+import json
+import re
+from urllib.error import HTTPError
+
+from .sources import SOURCES
+from .store import key
+from .ingest import ingest, process
+
+PUBLIC = (
+    "papers",
+    "projects",
+    "samples",
+    "sample_relations",
+    "documents",
+    "runs",
+    "files",
+    "observations",
+    "deposits",
+    "deposit_files",
+    "links",
+    "versions",
+)
+
+
+def events(db, day):
+    # One event per entity and day. An inserted row stays "added" when enriched.
+    for t in PUBLIC:
+        for event, name in [("INSERT", "added"), ("UPDATE", "updated")]:
+            db.db.execute(f"""CREATE TEMP TRIGGER capture_{t}_{event} AFTER {event} ON {t} BEGIN
+            INSERT INTO events(id,day,entity,record,action)
+            SELECT '{day}/{t}/'||new.id,'{day}','{t}',new.id,'{name}'
+            WHERE NOT EXISTS(SELECT 1 FROM events WHERE id='{day}/{t}/'||new.id); END""")
+
+
+def add_window(db, mode, source, a, b):
+    start, end = a.isoformat(), b.isoformat()
+    uid = key(mode, source, start, end)
+    if not db.get("windows", uid):
+        db.put(
+            "windows",
+            id=uid,
+            source=source,
+            mode=mode,
+            start=start,
+            end=end,
+            cursor="",
+            done=0,
+        )
+
+
+def schedule(db, mode, start, end, cfg, sources):
+    if start > end:
+        raise ValueError("Invalid date range")
+    for s in sources:
+        row = db.get("settings", "last_scheduled/" + s)
+        since = (
+            dt.date.fromisoformat(row["value"]) + dt.timedelta(days=1)
+            if mode == "daily" and row
+            else start
+        )
+        while since <= end:
+            if mode == "daily":
+                until = since
+                begin = since - dt.timedelta(days=cfg["overlap_days"] - 1)
+            else:
+                until = min(end, since + dt.timedelta(days=6))
+                begin = since
+            add_window(db, mode, s, begin, until)
+            since = until + dt.timedelta(days=1)
+        if mode == "daily" and (not row or row["value"] < end.isoformat()):
+            db.put("settings", id="last_scheduled/" + s, value=end.isoformat())
+
+
+def safe_error(e):
+    if isinstance(e, HTTPError):
+        return "HTTP " + str(e.code)
+    return (
+        re.sub(r"https?://\S+", "[endpoint]", str(e)).split("\n")[0][:170]
+        or type(e).__name__
+    )
+
+
+def crawl(db, mode, client, cfg, sources, budget):
+    summary = []
+    for source in sources:
+        pages = seen = 0
+        error = ""
+        while pages < budget:
+            row = db.db.execute(
+                "SELECT * FROM windows WHERE done=0 AND mode=? AND source=? ORDER BY start,end LIMIT 1",
+                (mode, source),
+            ).fetchone()
+            if row is None:
+                break
+            try:
+                records, nxt = SOURCES[source](
+                    client, row["start"], row["end"], row["cursor"], mode, cfg
+                )
+                if nxt and nxt == row["cursor"]:
+                    raise ValueError("Source did not advance its cursor")
+                with db.db:
+                    for record in records:
+                        ingest(db, record, cfg)
+                    db.put("windows", id=row["id"], cursor=nxt, done=int(not nxt))
+                seen += len(records)
+                pages += 1
+                db.save()
+            except Exception as e:
+                error = safe_error(e)
+                break
+        pending = db.db.execute(
+            "SELECT COUNT(*) FROM windows WHERE source=? AND mode=? AND done=0",
+            (source, mode),
+        ).fetchone()[0]
+        summary.append(
+            {
+                "mode": mode,
+                "source": source,
+                "pages": pages,
+                "inspected": seen,
+                "pending_windows": pending,
+                "error": error,
+            }
+        )
+    return summary
+
+
+def enrich(db, client, cfg, n, day, preferred=None):
+    result = []
+    # New child tasks can run in the same invocation. Avoid running a broken task
+    # more than once before its retry date.
+    for _ in range(n):
+        sql = "SELECT * FROM tasks WHERE next_try<=?"
+        params = [day]
+        if preferred:
+            sql += " AND (target=? OR json_extract(payload,'$.paper')=? OR json_extract(payload,'$.doi')=? OR json_extract(payload,'$.accession') IN (SELECT project FROM links WHERE paper=?) OR target IN (SELECT project FROM links WHERE paper=?))"
+            params += [
+                preferred,
+                preferred,
+                preferred.removeprefix("doi:"),
+                preferred,
+                preferred,
+            ]
+        sql += " ORDER BY attempts, CASE kind WHEN 'lookup' THEN 2 WHEN 'archive' THEN 3 ELSE 1 END, rowid LIMIT 1"
+        task = db.db.execute(sql, params).fetchone()
+        if task is None:
+            break
+        try:
+            with db.db:
+                done = process(db, task, client, cfg)
+                if done:
+                    payload = json.loads(task["payload"])
+                    if task["kind"] == "archive":
+                        payload["offset"] = 0
+                    db.put("completed", id=task["id"], signature=key(payload), day=day)
+                    db.db.execute("DELETE FROM tasks WHERE id=?", (task["id"],))
+            result.append((task["kind"], ""))
+            db.save()
+        except Exception as e:
+            attempts = task["attempts"] + 1
+            err = safe_error(e)
+            db.put(
+                "tasks",
+                id=task["id"],
+                attempts=attempts,
+                next_try=(
+                    dt.date.fromisoformat(day)
+                    + dt.timedelta(days=min(14, 2 ** min(attempts - 1, 4)))
+                ).isoformat(),
+                error=err,
+            )
+            db.db.commit()
+            result.append((task["kind"], err))
+    return result

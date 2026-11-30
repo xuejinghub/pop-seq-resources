@@ -1,0 +1,18 @@
+{
+  "type": "project",
+  "id": "PRJEB66288",
+  "title": "Whole-genome resequencing of yellow peach moths in China",
+  "taxon": "Conogethes punctiferalis",
+  "url": "studies/PRJEB66288.html",
+  "origin": "curated",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41597-023-02730-x",
+      "relation": "curated"
+    }
+  ],
+  "files_tsv": "bee8f82a46d21474b655e200-files.tsv"
+}
