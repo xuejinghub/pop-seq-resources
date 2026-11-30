@@ -1,0 +1,26 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12864-022-08598-2",
+  "doi": "10.1186/s12864-022-08598-2",
+  "pmid": "35549894",
+  "pmcid": "PMC9097087",
+  "title": "Galbase: a comprehensive repository for integrating chicken multi-omics data.",
+  "authors": "Fu W, Wang R, Xu N, Wang J, Li R, Asadollahpour Nanaei H, Nie Q, Zhao X, Han J, Yang N, Jiang Y.",
+  "journal": "BMC genomics",
+  "published": "2022-05-12",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/35549894",
+  "license": null,
+  "fulltext": "pending metadata",
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Galbase-928",
+      "relation": "curated",
+      "source": "https://doi.org/10.1186/s12864-022-08598-2",
+      "locator": "v0 catalogue"
+    }
+  ],
+  "versions": []
+}

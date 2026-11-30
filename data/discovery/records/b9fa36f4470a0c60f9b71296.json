@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "PRJEB42783",
+  "title": "1000 Bull Genomes Run 8 public variants",
+  "taxon": "Bos taurus and related taxa",
+  "url": "studies/PRJEB42783.html",
+  "origin": "curated",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41598-022-09427-y",
+      "relation": "curated"
+    }
+  ]
+}

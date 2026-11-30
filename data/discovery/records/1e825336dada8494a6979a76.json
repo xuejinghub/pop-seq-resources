@@ -1,0 +1,18 @@
+{
+  "type": "project",
+  "id": "PRJEB59912",
+  "title": "AmelHap honey bee haplotype map",
+  "taxon": "Apis mellifera",
+  "url": "studies/PRJEB59912.html",
+  "origin": "curated",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41597-023-02097-z",
+      "relation": "curated"
+    }
+  ],
+  "files_tsv": "1e825336dada8494a6979a76-files.tsv"
+}

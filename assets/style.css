@@ -79,3 +79,12 @@ body.enhanced #filters:not(.shown){display:none}body.enhanced .filter-toggle{dis
 .pagehead{padding:22px 0}.pagehead h1{font-size:34px}.credit-card{grid-template-columns:1fr;gap:12px}.foot{flex-wrap:wrap;gap:9px 15px}.foot .brand{font-size:21px}
 }
 @media(max-width:395px){.frame{padding-inline:14px}.top .brand{font-size:23px}.utilities{gap:6px}.download{padding:6px}.img-caption small{font-size:8px}.stats div{padding:0 7px}.facts div{grid-template-columns:110px 1fr}}
+
+.registry-list #registry-query,.registry-list select{padding:.45rem .7rem;border:1px solid #afbfca;border-radius:4px;background:white;font:inherit;max-width:100%}
+.registry-list label,.registry-list select{display:inline-block;margin:0 .5rem .5rem 0}
+.registry-list #registry-count{font-size:13px;color:var(--muted)}
+.registry-list th:nth-child(1){width:18%}.registry-list th:nth-child(2){width:48%}.registry-list th:nth-child(3){width:19%}.registry-list th:last-child{width:15%}
+.registry-detail article{min-width:0;overflow-wrap:anywhere}.registry-detail table th{width:21%}.registry-detail table th:last-child{width:37%}
+.registry-list tbody a,.registry-detail article td a{color:var(--blue)}.registry-detail .file-link{display:inline-block;margin-right:5px}
+@media(max-width:950px){.top nav{min-width:0;flex-wrap:wrap;column-gap:12px;row-gap:0}}
+@media(max-width:740px){.top nav{justify-content:flex-start}.top nav a{white-space:normal}.registry-list th{overflow-wrap:anywhere}.registry-list th,.registry-list td,.registry-detail table th,.registry-detail table td{padding-inline:5px}}

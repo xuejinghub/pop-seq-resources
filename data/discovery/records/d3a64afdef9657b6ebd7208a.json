@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJEB11742",
+  "title": "Genomic resources for wild house mice and Mus spretus",
+  "taxon": "Mus musculus · M. spretus",
+  "url": "studies/PRJEB11742.html",
+  "origin": "curated",
+  "runs": 24,
+  "biosamples": 24,
+  "biosamples_tsv": "d3a64afdef9657b6ebd7208a-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/sdata.2016.75",
+      "relation": "curated"
+    }
+  ],
+  "manifest": "d3a64afdef9657b6ebd7208a-runs.tsv"
+}

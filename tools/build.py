@@ -15,7 +15,7 @@ GROUPS = {
 }
 FIELDS = ['id','common','taxon','group','title','count','unit','design','vcf','reference','depth','sources']
 NAV = [('index.html','Directory','资源目录'),('population.html','Populations','群体数据'),
-       ('pedigree.html','Pedigrees','家系数据'),('lab.html','The lab','课题组')]
+       ('pedigree.html','Pedigrees','家系数据'),('lab.html','The lab','课题组'),('discoveries.html','Literature &amp; sequencing','文献与测序')]
 def e(value):
     return escape(str(value), quote=True)
 def load(name):
@@ -29,7 +29,8 @@ def mark():
     return '<span class="brand-mark" aria-hidden="true"><b></b><b></b><b></b><b></b></span>'
 
 class Edition:
-    def __init__(self, lang, records, photos):
+    def __init__(self, lang, records, photos, root=ROOT):
+        self.root = root
         self.lang = lang
         self.en = lang == 'en'
         self.prefix = '' if self.en else 'zh/'
@@ -85,7 +86,7 @@ class Edition:
 <a class="skip" href="#main">{t('Skip to content','跳至正文')}</a>
 <header><div class="frame top">{brand}<nav aria-label="{t('Main navigation','主导航')}">{nav}</nav><div class="utilities">{languages}<a class="download" href="{asset(self.tsv)}" download><span aria-hidden="true">↓</span> {t('Download TSV','下载目录')}</a></div></div></header>
 <main id="main">{body}</main><footer><div class="frame foot">{brand}<span>{t('Cai Li Lab · Sun Yat-sen University','中山大学 · 李彩课题组')}</span><a href="{link('credits.html')}">{t('Photography','图片来源')}</a><a href="https://caililab.org/">{t('Lab website','课题组官网')} ↗</a></div></footer></body></html>'''
-        write(ROOT/physical,html)
+        write(self.root/physical,html)
 
     def hero(self):
         t=self.t
@@ -223,3 +224,8 @@ if __name__=='__main__':
     photos=load('photos.json')
     for lang in ('en','zh'):
         Edition(lang,records,photos).build()
+
+    if (ROOT/'data/registry/manifest.json').exists():
+        from harvest.store import Store
+        from harvest.publish import render
+        render(Store(ROOT/'data/registry'),ROOT)

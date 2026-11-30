@@ -1,0 +1,179 @@
+name: PopSeq metadata agent
+on:
+  schedule:
+    - cron: '23 1 * * *' # 09:23 Asia/Shanghai; processes closed UTC days
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Operation
+        type: choice
+        options: [daily, history, article, enrich]
+        default: daily
+      email_report:
+        description: Send the administrator a report after this manual run
+        type: boolean
+        default: false
+      start:
+        description: First publication/deposit date for history (YYYY-MM-DD)
+        type: string
+      end:
+        description: Last date inclusive (default yesterday UTC)
+        type: string
+      doi:
+        description: DOI for single-article ingestion
+        type: string
+      pages:
+        description: Maximum pages per source per mode
+        type: number
+        default: 12
+      jobs:
+        description: Maximum enrichment tasks
+        type: number
+        default: 40
+permissions: {}
+concurrency:
+  group: popseq-registry-writer
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    permissions:
+      contents: write
+      pages: write
+    outputs:
+      state: ${{ steps.scan.outputs.state }}
+      commit: ${{ steps.publish.outputs.commit }}
+      pages_mode: ${{ steps.publish.outputs.pages_mode }}
+      day: ${{ steps.scan.outputs.day }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check repository schema and collector
+        run: python -m unittest discover -s tests
+      - id: scan
+        env:
+          MODE: ${{ inputs.mode || 'daily' }}
+          START: ${{ inputs.start }}
+          END: ${{ inputs.end }}
+          DOI: ${{ inputs.doi }}
+          PAGES: ${{ inputs.pages || '12' }}
+          JOBS: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.jobs) || '40' }}
+          POPSEQ_EXTRACTOR_URL: ${{ vars.POPSEQ_EXTRACTOR_URL }}
+          POPSEQ_EXTRACTOR_TOKEN: ${{ secrets.POPSEQ_EXTRACTOR_TOKEN }}
+        shell: bash
+        run: |
+          day=$(date -u +%F)
+          echo "day=$day" >> "$GITHUB_OUTPUT"
+          args=("$MODE" --jobs "$JOBS")
+          case "$MODE" in
+            history|daily)
+              args+=(--pages "$PAGES")
+              if [[ -n "$END" ]]; then args+=(--end "$END"); fi
+              if [[ "$MODE" = history ]]; then args+=(--start "$START"); fi ;;
+            article) args+=(--doi "$DOI") ;;
+            enrich) ;;
+            *) exit 1 ;;
+          esac
+          code=0
+          python tools/metadata_agent.py "${args[@]}" || code=$?
+          echo "state=$code" >> "$GITHUB_OUTPUT"
+          if [[ "$code" != 0 && "$code" != 2 ]]; then exit "$code"; fi
+          if [[ "$code" = 2 ]]; then echo "::warning::Some sources require retry. See the daily report."; fi
+          cat "data/reports/$day.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit completed pages and retry state
+        id: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data/registry data/discovery data/reports discoveries.html zh/discoveries.html records zh/records
+          if ! git diff --cached --quiet; then
+            git commit -m "Update PopSeq metadata and daily report"
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          mode=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type)
+          echo "pages_mode=$mode" >> "$GITHUB_OUTPUT"
+          if [[ "$mode" = legacy ]]; then gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" >/dev/null; fi
+      - name: Export queryable database
+        run: python tools/metadata_agent.py sqlite tmp/popseq.sqlite
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: popseq-metadata-and-report
+          path: |
+            data/reports/*.md
+            data/reports/*.json
+            tmp/popseq.sqlite
+          retention-days: 14
+  deploy:
+    needs: collect
+    if: needs.collect.outputs.pages_mode == 'workflow'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.site.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.collect.outputs.commit }}
+      - run: |
+          mkdir public
+          cp -r assets data records studies zh *.html public/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - uses: actions/deploy-pages@v4
+        id: site
+  notify:
+    needs: [collect, deploy]
+    if: always() && github.ref_name == github.event.repository.default_branch && (github.event_name == 'schedule' || inputs.email_report)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Send daily report or failure notice
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_PORT: ${{ vars.SMTP_PORT || '587' }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          ADMIN_EMAIL: ${{ secrets.ADMIN_EMAIL }}
+          DAY: ${{ needs.collect.outputs.day }}
+          COLLECT_RESULT: ${{ needs.collect.result }}
+          DEPLOY_RESULT: ${{ needs.deploy.result }}
+          SCAN_CODE: ${{ needs.collect.outputs.state }}
+        shell: bash
+        run: |
+          day=${DAY:-$(date -u +%F)}
+          if [[ "$COLLECT_RESULT" != success || "$DEPLOY_RESULT" == failure ]]; then
+            mkdir -p data/reports
+            printf '采集或发布失败。任务日志 %s/%s/actions/runs/%s\n' "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID" >> "data/reports/$day.md"
+            if [[ ! -f "data/reports/$day.json" ]]; then echo '{"status":"failed"}' > "data/reports/$day.json"; fi
+          fi
+          if [[ "$COLLECT_RESULT" = success && "$DEPLOY_RESULT" != failure ]]; then
+            python tools/metadata_agent.py email --date "$day" --record-delivery
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -- "data/reports/$day.delivered.json"
+            if ! git diff --cached --quiet; then
+              git commit -m "Record SMTP acceptance for $day"
+              git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+            fi
+          else
+            python tools/metadata_agent.py email --date "$day"
+          fi
+          if [[ "$COLLECT_RESULT" != success || "$DEPLOY_RESULT" == failure || "$SCAN_CODE" != 0 ]]; then exit 1; fi

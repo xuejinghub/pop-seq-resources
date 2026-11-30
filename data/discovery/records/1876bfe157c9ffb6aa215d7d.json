@@ -1,0 +1,20 @@
+{
+  "type": "project",
+  "id": "PRJNA942350",
+  "title": "Genetic diversity of indigenous Chinese chickens",
+  "taxon": "Gallus gallus",
+  "url": "studies/PRJNA942350.html",
+  "origin": "curated",
+  "runs": 209,
+  "biosamples": 209,
+  "biosamples_tsv": "1876bfe157c9ffb6aa215d7d-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41597-024-02995-w",
+      "relation": "curated"
+    }
+  ],
+  "files_tsv": "1876bfe157c9ffb6aa215d7d-files.tsv",
+  "manifest": "1876bfe157c9ffb6aa215d7d-runs.tsv"
+}

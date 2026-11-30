@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJEB2176",
+  "title": "Genomic diversity of wild-derived mice",
+  "taxon": "Mus musculus · M. famulus",
+  "url": "studies/PRJEB2176.html",
+  "origin": "curated",
+  "runs": 178,
+  "biosamples": 33,
+  "biosamples_tsv": "8aadc13eed0225711d60909b-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/sdata.2016.75",
+      "relation": "curated"
+    }
+  ],
+  "manifest": "8aadc13eed0225711d60909b-runs.tsv"
+}

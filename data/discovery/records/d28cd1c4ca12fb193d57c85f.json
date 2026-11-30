@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "GVM000479",
+  "title": "Phased reference panel for multiple pig breeds",
+  "taxon": "Sus scrofa",
+  "url": "studies/GVM000479.html",
+  "origin": "curated",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41467-023-40434-3",
+      "relation": "curated"
+    }
+  ]
+}

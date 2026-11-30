@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA1172395",
+  "title": "Sequencing a long-term Swiss barn owl pedigree",
+  "taxon": "Tyto alba",
+  "url": "studies/PRJNA1172395.html",
+  "origin": "curated",
+  "runs": 326,
+  "biosamples": 326,
+  "biosamples_tsv": "f8610d1b3c573142bb3106dd-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/genetics/iyae190",
+      "relation": "curated"
+    }
+  ],
+  "manifest": "f8610d1b3c573142bb3106dd-runs.tsv"
+}

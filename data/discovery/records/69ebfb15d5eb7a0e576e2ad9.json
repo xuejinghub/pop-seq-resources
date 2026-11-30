@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "1001G-v3.1",
+  "title": "1001 Genomes global Arabidopsis variation panel",
+  "taxon": "Arabidopsis thaliana",
+  "url": "studies/1001G-v3.1.html",
+  "origin": "curated",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "pmcid:PMC4949382",
+      "relation": "curated"
+    }
+  ]
+}

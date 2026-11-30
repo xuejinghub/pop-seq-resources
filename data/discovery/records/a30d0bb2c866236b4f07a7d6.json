@@ -1,0 +1,18 @@
+{
+  "type": "project",
+  "id": "PRJEB62420",
+  "title": "Dog10K phase 1 canid variation panel",
+  "taxon": "Canis spp.",
+  "url": "studies/PRJEB62420.html",
+  "origin": "curated",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "pmcid:PMC10426128",
+      "relation": "curated"
+    }
+  ],
+  "files_tsv": "a30d0bb2c866236b4f07a7d6-files.tsv"
+}

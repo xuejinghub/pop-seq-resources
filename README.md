@@ -19,3 +19,7 @@ python3 tools/build.py
 ```
 
 Lab quotations appear in the original English in both editions and link directly to the official lab pages.
+
+## Metadata registry and daily collection
+
+The repository also contains a normalized, Git-versioned [metadata registry](data/registry/manifest.json). The [literature and sequencing pages](discoveries.html) expose discovered papers, preprints, study records, sample evidence and run/file manifests. Records have stable URLs and machine-readable JSON. See the [collector and email setup guide](tools/harvest/README.md) for backfills, scheduling, supported repositories, full-text licences and the optional extraction API.

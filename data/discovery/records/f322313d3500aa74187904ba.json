@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA851025",
+  "title": "Taxonomic assessment of wild house mice from Pakistan",
+  "taxon": "Mus musculus castaneus",
+  "url": "studies/PRJNA851025.html",
+  "origin": "curated",
+  "runs": 14,
+  "biosamples": 14,
+  "biosamples_tsv": "f322313d3500aa74187904ba-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41598-022-25420-x",
+      "relation": "curated"
+    }
+  ],
+  "manifest": "f322313d3500aa74187904ba-runs.tsv"
+}

@@ -1,0 +1,475 @@
+{
+  "date_utc": "2026-11-30",
+  "changes": [
+    {
+      "entity": "deposits",
+      "action": "added",
+      "n": 2
+    },
+    {
+      "entity": "documents",
+      "action": "added",
+      "n": 3
+    },
+    {
+      "entity": "links",
+      "action": "added",
+      "n": 21
+    },
+    {
+      "entity": "observations",
+      "action": "added",
+      "n": 2679
+    },
+    {
+      "entity": "papers",
+      "action": "added",
+      "n": 13
+    },
+    {
+      "entity": "papers",
+      "action": "updated",
+      "n": 21
+    },
+    {
+      "entity": "projects",
+      "action": "added",
+      "n": 10
+    },
+    {
+      "entity": "runs",
+      "action": "added",
+      "n": 5
+    },
+    {
+      "entity": "runs",
+      "action": "updated",
+      "n": 96
+    },
+    {
+      "entity": "samples",
+      "action": "added",
+      "n": 5
+    },
+    {
+      "entity": "versions",
+      "action": "added",
+      "n": 1
+    }
+  ],
+  "sources": [
+    {
+      "mode": "history",
+      "source": "europepmc",
+      "pages": 1,
+      "inspected": 3,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "history",
+      "source": "ena_runs",
+      "pages": 1,
+      "inspected": 137,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "history",
+      "source": "ena_variants",
+      "pages": 1,
+      "inspected": 1,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "history",
+      "source": "biorxiv",
+      "pages": 2,
+      "inspected": 60,
+      "pending_windows": 1,
+      "error": ""
+    },
+    {
+      "mode": "history",
+      "source": "datacite",
+      "pages": 1,
+      "inspected": 3,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "history",
+      "source": "sra",
+      "pages": 2,
+      "inspected": 80,
+      "pending_windows": 1,
+      "error": ""
+    },
+    {
+      "mode": "history",
+      "source": "crossref",
+      "pages": 1,
+      "inspected": 74,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "daily",
+      "source": "europepmc",
+      "pages": 0,
+      "inspected": 0,
+      "pending_windows": 1,
+      "error": "The read operation timed out"
+    },
+    {
+      "mode": "daily",
+      "source": "ena_runs",
+      "pages": 1,
+      "inspected": 0,
+      "pending_windows": 1,
+      "error": ""
+    },
+    {
+      "mode": "daily",
+      "source": "ena_variants",
+      "pages": 1,
+      "inspected": 2,
+      "pending_windows": 1,
+      "error": ""
+    },
+    {
+      "mode": "daily",
+      "source": "biorxiv",
+      "pages": 1,
+      "inspected": 30,
+      "pending_windows": 1,
+      "error": ""
+    },
+    {
+      "mode": "daily",
+      "source": "datacite",
+      "pages": 1,
+      "inspected": 100,
+      "pending_windows": 1,
+      "error": ""
+    },
+    {
+      "mode": "daily",
+      "source": "sra",
+      "pages": 1,
+      "inspected": 40,
+      "pending_windows": 1,
+      "error": ""
+    },
+    {
+      "mode": "daily",
+      "source": "crossref",
+      "pages": 1,
+      "inspected": 98,
+      "pending_windows": 1,
+      "error": ""
+    },
+    {
+      "mode": "daily",
+      "source": "pubmed",
+      "pages": 1,
+      "inspected": 50,
+      "pending_windows": 1,
+      "error": ""
+    },
+    {
+      "mode": "daily",
+      "source": "medrxiv",
+      "pages": 1,
+      "inspected": 30,
+      "pending_windows": 1,
+      "error": ""
+    },
+    {
+      "mode": "history",
+      "source": "pubmed",
+      "pages": 0,
+      "inspected": 0,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "history",
+      "source": "medrxiv",
+      "pages": 0,
+      "inspected": 0,
+      "pending_windows": 0,
+      "error": ""
+    }
+  ],
+  "papers": [
+    {
+      "id": "doi:10.1016/j.animal.2026.102032",
+      "title": "Temporal changes in genetic diversity and effective population size in a local cattle breed using pedigree and genomic information",
+      "url": "https://doi.org/10.1016/j.animal.2026.102032",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1038/nature12228",
+      "title": "Great ape genetic diversity and population history.",
+      "url": "https://europepmc.org/article/MED/23823723",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1038/s41437-025-00767-9",
+      "title": "Rate of de novo mutations in the three-spined stickleback.",
+      "url": "https://europepmc.org/article/MED/40506496",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1038/s41467-022-33366-x",
+      "title": "High-resolution silkworm pan-genome provides genetic insights into artificial selection and ecological adaptation.",
+      "url": "https://europepmc.org/article/MED/36153338",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1038/s41467-023-40434-3",
+      "title": "Accurate haplotype construction and detection of selection signatures enabled by high quality pig genome sequences.",
+      "url": "https://europepmc.org/article/MED/37612277",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1038/s41597-022-01129-4",
+      "title": "Whole genome sequences of 234 indigenous African chickens from Ethiopia.",
+      "url": "https://europepmc.org/article/MED/35165296",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41597-023-02097-z",
+      "title": "AmelHap: Leveraging drone whole-genome sequence data to create a honey bee HapMap.",
+      "url": "https://europepmc.org/article/MED/37037860",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1038/s41597-023-02730-x",
+      "title": "Chromosome genome assembly and whole genome sequencing of 110 individuals of Conogethes punctiferalis (Guenée).",
+      "url": "https://europepmc.org/article/MED/37973925",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1038/s41597-024-02995-w",
+      "title": "Whole-genome variants dataset of 209 local chickens from China.",
+      "url": "https://europepmc.org/article/MED/38316816",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1038/s41598-022-09427-y",
+      "title": "Recovery of mitogenomes from whole genome sequences to infer maternal diversity in 1883 modern taurine and indicine cattle.",
+      "url": "https://europepmc.org/article/MED/35379858",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1038/s41598-022-25420-x",
+      "title": "Taxonomic assessment of two wild house mouse subspecies using whole-genome sequencing.",
+      "url": "https://europepmc.org/article/MED/36460842",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1038/s41598-024-57872-8",
+      "title": "Predicted genetic burden and frequency of phenotype-associated variants in the horse.",
+      "url": "https://europepmc.org/article/MED/38600096",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1038/sdata.2016.75",
+      "title": "Genomic resources for wild populations of the house mouse, Mus musculus and its close relative Mus spretus.",
+      "url": "https://europepmc.org/article/MED/27622383",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1093/genetics/iyae190",
+      "title": "The recombination landscape of the barn owl, from families to populations.",
+      "url": "https://europepmc.org/article/MED/39545468",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1093/jme/tjag187",
+      "title": "Molecular genetics of Aedes aegypti: historical advances and oversights.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43097721/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1093/molbev/msag017",
+      "title": "Germline de novo mutation rate of the highly heterozygous amphioxus genome.",
+      "url": "https://europepmc.org/article/MED/41530943",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1101/2025.03.28.645512",
+      "title": "Genomics and reproductive biology of <i>Leptopilina n. sp.</i> Buffington, Lue, Davis & Tracey sp. nov. (Hymenoptera: Figitidae): An asexual parasitoid of Caribbean <i>Drosophila</i>",
+      "url": "https://europepmc.org/article/PPR/PPR996492",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1101/gr.276015.121",
+      "title": "Long-read sequencing of 111 rice genomes reveals significantly larger pan-genomes.",
+      "url": "https://europepmc.org/article/MED/35396275",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1111/1755-0998.13368",
+      "title": "Construction of a chromosome-level genome and variation map for the Pacific oyster Crassostrea gigas.",
+      "url": "https://europepmc.org/article/MED/33655634",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1111/age.13293",
+      "title": "Genome-wide re-sequencing data reveals the genetic diversity and population structure of Wenchang chicken in China.",
+      "url": "https://europepmc.org/article/MED/36639920",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1111/mec.16651",
+      "title": "Complex population history affects admixture analyses in nine-spined sticklebacks.",
+      "url": "https://europepmc.org/article/MED/35962788",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1186/s12711-016-0204-2",
+      "title": "A decade of pig genome sequencing: a window on pig domestication and evolution.",
+      "url": "https://europepmc.org/article/MED/27025270",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1186/s12864-020-06933-z",
+      "title": "Population analysis of the Korean native duck using whole-genome sequencing data.",
+      "url": "https://europepmc.org/article/MED/32787779",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1186/s12864-022-08598-2",
+      "title": "Galbase: a comprehensive repository for integrating chicken multi-omics data.",
+      "url": "https://europepmc.org/article/MED/35549894",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1186/s12917-026-05889-8",
+      "title": "Genome-wide diversity of Chinese Sinan and Xiangxi beef cattle populations based on whole-genome resequencing.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104474/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1186/s13059-020-1938-2",
+      "title": "Nanopore sequencing-based genome assembly and evolutionary genomics of circum-basmati rice.",
+      "url": "https://europepmc.org/article/MED/32019604",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1186/s13059-025-03804-2",
+      "title": "Determinants of de novo mutations in extended pedigrees of 43 dog breeds",
+      "url": "https://doi.org/10.1186/s13059-025-03804-2",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1534/g3.119.400871",
+      "title": "<i>De novo</i> Genome Assembly of the <i>indica</i> Rice Variety IR64 Using Linked-Read Sequencing and Nanopore Sequencing.",
+      "url": "https://europepmc.org/article/MED/32184372",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.3389/fgene.2021.758366",
+      "title": "Genetic Variation and the Distribution of Variant Types in the Horse.",
+      "url": "https://europepmc.org/article/MED/34925451",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.3390/ani16223629",
+      "title": "Large-Scale Resequencing Identifies Novel Genetic Loci Associated with Weaning-to-Estrus Interval in Primiparous Sows.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43087593/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.3390/ani16223680",
+      "title": "Genome-Wide Analysis in Equine Genomics: Population Genomics, Genetic Variation, and Functional Traits.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43087644/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.3390/biology15222137",
+      "title": "Whole-Genome Resequencing Reveals Population Structure and Differentiated Genomic Regions in Five Large-Bodied Indigenous Pig Breeds from Yunnan.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43088777/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.3390/genes17111422",
+      "title": "Genomic Diversity and Genome-Wide Association Analysis of Growth Traits in a Chongming White Goat Conservation Population.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43089418/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.3390/vetsci13111242",
+      "title": "A Pilot Whole-Genome Sequencing Study of Candidate Genes for Myxomatous Mitral Valve Disease in Maltese Dogs.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43094028/",
+      "fulltext": "pending metadata"
+    }
+  ],
+  "queue": [
+    {
+      "kind": "archive",
+      "n": 8
+    },
+    {
+      "kind": "fulltext",
+      "n": 28
+    },
+    {
+      "kind": "lookup",
+      "n": 3
+    },
+    {
+      "kind": "lookup_id",
+      "n": 2
+    },
+    {
+      "kind": "ngdc",
+      "n": 8
+    },
+    {
+      "kind": "pdf",
+      "n": 1
+    },
+    {
+      "kind": "repository",
+      "n": 2
+    },
+    {
+      "kind": "study_refs",
+      "n": 1
+    }
+  ],
+  "retry_examples": [
+    {
+      "kind": "ngdc",
+      "target": "CRA004356",
+      "attempts": 1,
+      "next_try": "2026-12-01",
+      "error": "Public file links unavailable at NGDC landing page"
+    }
+  ],
+  "totals": {
+    "papers": 36,
+    "identifiers": 40,
+    "versions": 1,
+    "projects": 68,
+    "samples": 5756,
+    "documents": 3,
+    "sample_relations": 0,
+    "runs": 7145,
+    "links": 47,
+    "files": 515,
+    "observations": 2679,
+    "deposits": 5,
+    "deposit_files": 0,
+    "events": 2856,
+    "completed": 1,
+    "tasks": 53,
+    "windows": 16,
+    "settings": 10
+  }
+}

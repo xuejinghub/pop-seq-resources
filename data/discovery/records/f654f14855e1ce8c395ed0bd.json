@@ -1,0 +1,18 @@
+{
+  "type": "project",
+  "id": "PRJEB55239",
+  "title": "Genetic diversity and population structure of Wenchang chickens",
+  "taxon": "Gallus gallus",
+  "url": "studies/PRJEB55239.html",
+  "origin": "curated",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/age.13293",
+      "relation": "curated"
+    }
+  ],
+  "files_tsv": "f654f14855e1ce8c395ed0bd-files.tsv"
+}

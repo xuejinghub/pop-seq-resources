@@ -1,0 +1,22 @@
+{
+  "type": "project",
+  "id": "GVM001075",
+  "title": "Extended pedigrees across 43 dog breeds",
+  "taxon": "Canis lupus familiaris",
+  "url": "studies/GVM001075.html",
+  "origin": "curated",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s13059-025-03804-2",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1186/s13059-025-03804-2",
+      "relation": "curated"
+    }
+  ],
+  "files_tsv": "86d540faa5291cca49685026-files.tsv"
+}
