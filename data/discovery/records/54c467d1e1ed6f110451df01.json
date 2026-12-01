@@ -1,0 +1,27 @@
+{
+  "type": "project",
+  "id": "PRJNA487154",
+  "title": "The genome evolution and domestication of tropical fruit mango",
+  "taxon": "Mangifera spp.",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA487154",
+  "origin": "reviewed cohort",
+  "runs": 61,
+  "biosamples": 53,
+  "biosamples_tsv": "54c467d1e1ed6f110451df01-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s13059-020-01959-8",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1186/s13059-020-01959-8",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1186/s13059-020-01959-8",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "54c467d1e1ed6f110451df01-runs.tsv"
+}

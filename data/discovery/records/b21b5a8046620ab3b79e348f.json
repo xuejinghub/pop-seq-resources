@@ -1,0 +1,27 @@
+{
+  "type": "project",
+  "id": "PRJNA588178",
+  "title": "The germline mutational process in rhesus macaque and its implications for phylogenetic dating",
+  "taxon": "Macaca mulatta",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA588178",
+  "origin": "reviewed cohort",
+  "runs": 67,
+  "biosamples": 33,
+  "biosamples_tsv": "b21b5a8046620ab3b79e348f-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/gigascience/giab029",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1093/gigascience/giab029",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1093/gigascience/giab029",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "b21b5a8046620ab3b79e348f-runs.tsv"
+}

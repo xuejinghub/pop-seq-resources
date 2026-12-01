@@ -1,0 +1,59 @@
+{
+  "type": "paper",
+  "id": "doi:10.7554/elife.66873",
+  "doi": "10.7554/elife.66873",
+  "pmid": "35801689",
+  "pmcid": "PMC9388097",
+  "title": "Genome-wide association study in quinoa reveals selection pattern typical for crops with a short breeding history.",
+  "authors": "Patiranage DSR, Rey E, Emrani N, Wellman G, Schmid K, Schmöckel SM, Tester M, Jung C, Jung C.",
+  "journal": "eLife",
+  "published": "2022-07-08",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/35801689",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[20]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA673789",
+      "taxon": "Chenopodium quinoa",
+      "count": 310,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA673789",
+      "unit": "accessions",
+      "depth": "~7× equivalent haploid coverage"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9388097.1/PMC9388097.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "bf096bbda91eaca077d55a3962ff0c5c5bb7fda4ae0cf55aad052e81df9c28ed"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA673789",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.7554/elife.66873",
+      "locator": "Abstract, sequencing methods and Data availability: 310 accessions; this panel contributes to a later expanded quinoa dataset. Article: https://doi.org/10.7554/elife.66873 The current ENA snapshot for this specific project lists 296 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    },
+    {
+      "project": "PRJNA673789",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9388097.1/PMC9388097.1.xml",
+      "locator": "body/p[92]"
+    },
+    {
+      "project": "PRJNA673789",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9388097.1/PMC9388097.1.xml",
+      "locator": "sec[20]"
+    }
+  ],
+  "versions": []
+}

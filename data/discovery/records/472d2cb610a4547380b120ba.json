@@ -1,0 +1,25 @@
+{
+  "type": "project",
+  "id": "PRJCA014017",
+  "title": "Populus cathayana genome and population resequencing provide insights into its evolution and adaptation",
+  "taxon": "Populus cathayana",
+  "url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA014017",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/hr/uhad255",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1093/hr/uhad255",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1093/hr/uhad255",
+      "relation": "mentioned in full text"
+    }
+  ]
+}

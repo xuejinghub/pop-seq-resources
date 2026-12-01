@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJEB80121",
+  "title": "Beyond population size: Whole-genome data reveal bottleneck legacies in the peninsular Italian wolf",
+  "taxon": "Canis lupus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB80121",
+  "origin": "reviewed cohort",
+  "runs": 13,
+  "biosamples": 13,
+  "biosamples_tsv": "4a0010fa018809efc40f4f4d-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/jhered/esae041",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1093/jhered/esae041",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "4a0010fa018809efc40f4f4d-runs.tsv"
+}

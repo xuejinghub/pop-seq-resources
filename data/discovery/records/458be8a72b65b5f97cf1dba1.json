@@ -1,0 +1,72 @@
+{
+  "type": "paper",
+  "id": "doi:10.1073/pnas.2222041120",
+  "doi": "10.1073/pnas.2222041120",
+  "pmid": "37276420",
+  "pmcid": "PMC10268302",
+  "title": "Adaptive and maladaptive introgression in grapevine domestication.",
+  "authors": "Xiao H, Liu Z, Wang N, Long Q, Cao S, Huang G, Liu W, Peng Y, Riaz S, Walker AM, Gaut BS, Zhou Y.",
+  "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+  "published": "2023-06-05",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/37276420",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[14]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA910315",
+      "taxon": "Vitis spp.",
+      "count": 40,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA910315",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 3,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10268302.1/PMC10268302.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "fe4ff367353949952895a3e5c0712445a66657bd83d237136e1ab34362e9fbf6"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJCA016655",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10268302.1/PMC10268302.1.xml",
+      "locator": "body/p[43]"
+    },
+    {
+      "project": "PRJCA016655",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10268302.1/PMC10268302.1.xml",
+      "locator": "sec[14]"
+    },
+    {
+      "project": "PRJNA910315",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1073/pnas.2222041120",
+      "locator": "Methods explicitly reports 40 newly sequenced accessions and additional published sequence data; Data availability cites NCBI and NGDC. Article: https://doi.org/10.1073/pnas.2222041120"
+    },
+    {
+      "project": "PRJNA910315",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10268302.1/PMC10268302.1.xml",
+      "locator": "body/p[43]"
+    },
+    {
+      "project": "PRJNA910315",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10268302.1/PMC10268302.1.xml",
+      "locator": "sec[14]"
+    }
+  ],
+  "versions": [],
+  "manifest": "458be8a72b65b5f97cf1dba1-samples.tsv"
+}

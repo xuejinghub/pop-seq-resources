@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.17121",
+  "doi": "10.1111/mec.17121",
+  "pmid": "37668092",
+  "pmcid": "PMC13084982",
+  "title": "Rapid genetic adaptation to a novel ecosystem despite a large founder event.",
+  "authors": "Sparks MM, Schraidt CE, Yin X, Seeb LW, Christie MR.",
+  "journal": "Molecular ecology",
+  "published": "2023-09-05",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/37668092",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "Dryad-0vt4b8h2w",
+      "taxon": "Oncorhynchus gorbuscha",
+      "count": 134,
+      "archive_url": "https://doi.org/10.5061/dryad.0vt4b8h2w",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Dryad-0vt4b8h2w",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.17121",
+      "locator": "Five sample groups and 134 resequenced fish; this deposit is explicitly the genome-wide SNP VCF. Source: author-deposited Dryad dataset 10.5061/dryad.0vt4b8h2w and its linked paper."
+    }
+  ],
+  "versions": []
+}

@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA772549",
+  "title": "Conservation Genomics of Two Threatened Subspecies of Northern Giraffe: The West African and the Kordofan Giraffe",
+  "taxon": "Giraffa camelopardalis peralta; G. c. antiquorum",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA772549",
+  "origin": "reviewed cohort",
+  "runs": 10,
+  "biosamples": 10,
+  "biosamples_tsv": "9e6bbf0f38b62e9bc9f42786-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3390/genes13020221",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.3390/genes13020221",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "9e6bbf0f38b62e9bc9f42786-runs.tsv"
+}

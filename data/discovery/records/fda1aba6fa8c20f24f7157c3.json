@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA641325",
+  "title": "Tracing Eastern Wolf Origins From Whole-Genome Data in Context of Extensive Hybridization",
+  "taxon": "Canis lupus; Canis latrans",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA641325",
+  "origin": "reviewed cohort",
+  "runs": 25,
+  "biosamples": 25,
+  "biosamples_tsv": "fda1aba6fa8c20f24f7157c3-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/molbev/msad055",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "fda1aba6fa8c20f24f7157c3-runs.tsv"
+}

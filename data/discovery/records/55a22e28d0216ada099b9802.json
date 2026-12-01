@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA1285574",
+  "title": "Continent-wide view of genomic diversity and divergence in the wolves of Asia",
+  "taxon": "Canis lupus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1285574",
+  "origin": "reviewed cohort",
+  "runs": 21,
+  "biosamples": 21,
+  "biosamples_tsv": "55a22e28d0216ada099b9802-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s42003-025-09379-9",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1038/s42003-025-09379-9",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "55a22e28d0216ada099b9802-runs.tsv"
+}

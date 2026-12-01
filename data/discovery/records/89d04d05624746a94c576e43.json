@@ -1,0 +1,66 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s13059-021-02524-7",
+  "doi": "10.1186/s13059-021-02524-7",
+  "pmid": "34784936",
+  "pmcid": "PMC8594203",
+  "title": "Resequencing of 388 cassava accessions identifies valuable loci and selection for variation in heterozygosity.",
+  "authors": "Hu W, Ji C, Liang Z, Ye J, Ou W, Ding Z, Zhou G, Tie W, Yan Y, Yang J, Ma L, Yang X, Wei Y, Jin Z, Xie J, Peng M, Wang W, Guo A, Xu B, Guo J, Chen S, Wang M, Zhou Y, Li X, Li R, Xiao X, Wan Z, An F, Zhang J, Leng Q, Li Y, Shi H, Ming R, Li K.",
+  "journal": "Genome biology",
+  "published": "2021-11-16",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/34784936",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA578024",
+      "taxon": "Manihot esculenta",
+      "count": 388,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA578024",
+      "unit": "accessions",
+      "depth": "9.45× average for the analyzed panel"
+    }
+  ],
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8594203.1/PMC8594203.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "8a38acbf6f124e2f74819a4aead19e40f881e60c9f7d49a3c79d6334ff5bda96"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA578024",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s13059-021-02524-7",
+      "locator": "Study title and Results, Supplementary Table S1. This count is the combined study panel; the read archive may cover a subset. Article: https://doi.org/10.1186/s13059-021-02524-7 The current ENA snapshot for this specific project lists 338 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    },
+    {
+      "project": "PRJNA578024",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8594203.1/PMC8594203.1.xml",
+      "locator": "body/p[33]"
+    },
+    {
+      "project": "PRJNA578024",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8594203.1/PMC8594203.1.xml",
+      "locator": "body/p[40]"
+    },
+    {
+      "project": "PRJNA578024",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8594203.1/PMC8594203.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "89d04d05624746a94c576e43-samples.tsv"
+}

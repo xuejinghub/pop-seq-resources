@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA1444514",
+  "title": "Phenotypic crypticity despite strong phylogenetic divergence: diversification dynamics in a species complex of Arabian Pristurus geckos",
+  "taxon": "Pristurus rupestris species complex; Pristurus flavipunctatus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1444514",
+  "origin": "reviewed cohort",
+  "runs": 30,
+  "biosamples": 29,
+  "biosamples_tsv": "9d13dfff93e7d3e73cd5ee1b-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/evolut/qpag062",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "9d13dfff93e7d3e73cd5ee1b-runs.tsv"
+}

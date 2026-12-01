@@ -1,0 +1,78 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s13059-021-02467-z",
+  "doi": "10.1186/s13059-021-02467-z",
+  "pmid": "34479604",
+  "pmcid": "PMC8414701",
+  "title": "Introgression among North American wild grapes (Vitis) fuels biotic and abiotic adaptation.",
+  "authors": "Morales-Cruz A, Aguirre-Liguori JA, Zhou Y, Minio A, Riaz S, Walker AM, Cantu D, Gaut BS.",
+  "journal": "Genome biology",
+  "published": "2021-09-03",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/34479604",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA731597",
+      "taxon": "Vitis spp.",
+      "count": 130,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA731597",
+      "unit": "accessions",
+      "depth": "~25× mean for the resequencing set"
+    }
+  ],
+  "sample_fact_rows": 10,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8414701.1/PMC8414701.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ef0995ab32311644b0d0aaf9a85d5a56df6d3350481565f7208072540f06ae45"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA593045",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8414701.1/PMC8414701.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJNA705722",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8414701.1/PMC8414701.1.xml",
+      "locator": "body/p[47]"
+    },
+    {
+      "project": "PRJNA705722",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8414701.1/PMC8414701.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJNA731597",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s13059-021-02467-z",
+      "locator": "Data availability explicitly attributes 130 wild-grape accessions to this project; other listed projects are long-read or RNA-seq data. Article: https://doi.org/10.1186/s13059-021-02467-z"
+    },
+    {
+      "project": "PRJNA731597",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8414701.1/PMC8414701.1.xml",
+      "locator": "body/p[52]"
+    },
+    {
+      "project": "PRJNA731597",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8414701.1/PMC8414701.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "35153e97ad5fcf28b858d5f7-samples.tsv"
+}

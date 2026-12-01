@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA1130556",
+  "title": "Detection of the Candidate Genes of Economically Important Traits in Dorper Sheep Through Whole-Genome Resequencing",
+  "taxon": "Ovis aries",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1130556",
+  "origin": "reviewed cohort",
+  "runs": 20,
+  "biosamples": 20,
+  "biosamples_tsv": "fcc3bd5e02541605810f8afd-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3390/vetsci12090887",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.3390/vetsci12090887",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "fcc3bd5e02541605810f8afd-runs.tsv"
+}

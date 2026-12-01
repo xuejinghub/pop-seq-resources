@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "PRJEB104880",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB104880",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/hr/uhag213",
+      "relation": "data availability statement"
+    }
+  ]
+}

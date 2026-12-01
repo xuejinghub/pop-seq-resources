@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/1755-0998.13669",
+  "doi": "10.1111/1755-0998.13669",
+  "pmid": "35723950",
+  "pmcid": "PMC10084155",
+  "title": "Chromosome-scale genomes reveal genomic consequences of inbreeding in the South China tiger: A comparative study with the Amur tiger.",
+  "authors": "Zhang L, Lan T, Lin C, Fu W, Yuan Y, Lin K, Li H, Sahu SK, Liu Z, Chen D, Liu Q, Wang A, Wang X, Ma Y, Li S, Zhu Y, Wang X, Ren X, Lu H, Huang Y, Yu J, Liu B, Wang Q, Zhang S, Xu X, Yang H, Liu D, Liu H, Xu Y.",
+  "journal": "Molecular ecology resources",
+  "published": "2022-07-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/35723950",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "CNP0001906",
+      "taxon": "Panthera tigris",
+      "count": 28,
+      "archive_url": "https://db.cngb.org/search/project/CNP0001906/",
+      "unit": "individuals",
+      "depth": "20.34× mean; range 15.75–25.32×"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "CNP0001906",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/1755-0998.13669",
+      "locator": "Results/Table S12; the resequencing cohort comprises 15 South China and 13 Amur tigers. CNP0001654 instead holds the two assemblies. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10084155/"
+    }
+  ],
+  "versions": []
+}

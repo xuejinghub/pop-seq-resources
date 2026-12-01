@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA435647",
+  "title": "Diversity and Genome Analysis of Australian and Global Oilseed Brassica napus L. Germplasm Using Transcriptomics and Whole Genome Re-sequencing",
+  "taxon": "Brassica napus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA435647",
+  "origin": "reviewed cohort",
+  "runs": 151,
+  "biosamples": 148,
+  "biosamples_tsv": "3818773f900cde54735d0128-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3389/fpls.2018.00508",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.3389/fpls.2018.00508",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "3818773f900cde54735d0128-runs.tsv"
+}

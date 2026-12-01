@@ -1,0 +1,25 @@
+{
+  "type": "project",
+  "id": "CRA001592",
+  "title": "Genetic architecture, demographic history, and genomic differentiation of Populus davidiana revealed by whole‐genome resequencing",
+  "taxon": "Populus davidiana",
+  "url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA001592",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/eva.13046",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1111/eva.13046",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1111/eva.13046",
+      "relation": "mentioned in full text"
+    }
+  ]
+}

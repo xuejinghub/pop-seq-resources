@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12864-026-12966-7",
+  "doi": "10.1186/s12864-026-12966-7",
+  "pmid": "42226115",
+  "pmcid": "PMC13439785",
+  "title": "Whole-genome resequencing revealed genetic diversity and the haplotype containing MC1R associated with black coat color in Liangshan sheep.",
+  "authors": "Sun X, Guo J, Li J, Luo J, Gong Y, Wu G, Zhang M, Xu F, Xu Y, Wei C, Li L, Li R, Emu Q, Zhang H.",
+  "journal": "BMC genomics",
+  "published": "2026-06-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/42226115",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1301055",
+      "taxon": "Ovis aries",
+      "count": 80,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1301055",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA1301055",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s12864-026-12966-7",
+      "locator": "Abstract distinguishes the 80 newly sequenced sheep from the 115-animal analysis. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13439785/"
+    }
+  ],
+  "versions": []
+}

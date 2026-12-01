@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.17538",
+  "doi": "10.1111/mec.17538",
+  "pmid": "39497337",
+  "pmcid": "PMC11589691",
+  "title": "Whole-Genome Resequencing Reveals Polygenic Signatures of Directional and Balancing Selection on Alternative Migratory Life Histories.",
+  "authors": "Moran PA, Colgan TJ, Phillips KP, Coughlan J, McGinnity P, Reed TE.",
+  "journal": "Molecular ecology",
+  "published": "2024-11-04",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/39497337",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[29]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJEB72781",
+      "taxon": "Salmo trutta",
+      "count": 194,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB72781",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 6,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11589691.1/PMC11589691.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "111fc1ea72b096e5001b93f666ab097a3108c25e96782702161f7b99a38db50b"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB72781",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.17538",
+      "locator": "Whole genomes sequenced from 194 trout in five Irish river population pairs; Data availability identifies PRJEB72781 as the raw sequencing archive. Source: author-deposited Dryad dataset 10.5061/dryad.44j0zpcpz and its linked paper."
+    },
+    {
+      "project": "PRJEB72781",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11589691.1/PMC11589691.1.xml",
+      "locator": "body/p[10]"
+    },
+    {
+      "project": "PRJEB72781",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11589691.1/PMC11589691.1.xml",
+      "locator": "sec[29]"
+    }
+  ],
+  "versions": [],
+  "manifest": "8e40ae533fb7895b46b21162-samples.tsv"
+}

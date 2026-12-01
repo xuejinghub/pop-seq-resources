@@ -1,0 +1,27 @@
+{
+  "type": "project",
+  "id": "PRJNA865525",
+  "title": "The chromosome-scale genome and population genomics reveal the adaptative evolution of Populus pruinosa to desertification environment",
+  "taxon": "Populus pruinosa",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA865525",
+  "origin": "reviewed cohort",
+  "runs": 156,
+  "biosamples": 156,
+  "biosamples_tsv": "b00e2b5b1890be0a418da30f-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/hr/uhae034",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1093/hr/uhae034",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1093/hr/uhae034",
+      "relation": "mentioned in full text"
+    }
+  ],
+  "manifest": "b00e2b5b1890be0a418da30f-runs.tsv"
+}

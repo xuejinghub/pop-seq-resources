@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s42003-023-04514-w",
+  "doi": "10.1038/s42003-023-04514-w",
+  "pmid": "36746982",
+  "pmcid": "PMC9902616",
+  "title": "Range-wide whole-genome resequencing of the brown bear reveals drivers of intraspecies divergence.",
+  "authors": "de Jong MJ, Niamir A, Wolf M, Kitchener AC, Lecomte N, Seryodkin IV, Fain SR, Hagen SB, Saarma U, Janke A.",
+  "journal": "Communications biology",
+  "published": "2023-02-06",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/36746982",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[4]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA913591",
+      "taxon": "Ursus arctos",
+      "count": 95,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA913591",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 10,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9902616.1/PMC9902616.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "1fedf1b790bb27b2f44e33d176d391fd9a13bdf8da2854ee34cbb2ffa842611e"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA913591",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s42003-023-04514-w",
+      "locator": "Abstract: 95 newly sequenced animals in a range-wide 128-brown-bear analysis. Data availability lists the primary sequencing archive. Dryad carries processed and thinned VCFs for the wider analysis. Repository-to-paper link: https://doi.org/10.5061/dryad.qbzkh18n6; paper: https://pmc.ncbi.nlm.nih.gov/articles/PMC9902616/. Archive snapshot: 96 genomic WGS BioSamples in this BioProject; the displayed count refers to the specified publication cohort."
+    },
+    {
+      "project": "PRJNA913591",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9902616.1/PMC9902616.1.xml",
+      "locator": "notes[4]"
+    }
+  ],
+  "versions": [],
+  "manifest": "4dd6c4f293f137ca7c8d75b8-samples.tsv"
+}

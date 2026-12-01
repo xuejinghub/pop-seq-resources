@@ -1,0 +1,59 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/hr/uhad214",
+  "doi": "10.1093/hr/uhad214",
+  "pmid": "38077494",
+  "pmcid": "PMC10709546",
+  "title": "The haplotype-resolved autotetraploid genome assembly provides insights into the genomic evolution and fruit divergence in wax apple (<i>Syzygium samarangense</i> (Blume) Merr. and Perry).",
+  "authors": "Wei X, Chen M, Zhang X, Wang Y, Li L, Xu L, Wang H, Jiang M, Wang C, Zeng L, Xu J.",
+  "journal": "Horticulture research",
+  "published": "2023-10-25",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/38077494",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[23]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "CRA010157",
+      "taxon": "Syzygium samarangense",
+      "count": 35,
+      "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA010157",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10709546.1/PMC10709546.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "15af037bfc6dba609b34e125c4228cc526c2ca337bdafc13eeb54dcd53c33369"
+    }
+  ],
+  "projects": [
+    {
+      "project": "CRA010157",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/hr/uhad214",
+      "locator": "Abstract and Data availability: 28 landraces plus seven cultivated accessions; excludes assembly-library count. Article: https://doi.org/10.1093/hr/uhad214"
+    },
+    {
+      "project": "CRA010157",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10709546.1/PMC10709546.1.xml",
+      "locator": "sec[23]"
+    },
+    {
+      "project": "PRJCA011822",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10709546.1/PMC10709546.1.xml",
+      "locator": "sec[23]"
+    }
+  ],
+  "versions": []
+}

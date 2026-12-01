@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA1137408",
+  "title": "Whole Genome Analysis Reveals Evolutionary History and Introgression Events in Bale Monkeys",
+  "taxon": "Chlorocebus djamdjamensis",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1137408",
+  "origin": "reviewed cohort",
+  "runs": 2,
+  "biosamples": 2,
+  "biosamples_tsv": "9955dec6904c83e8dcf2f398-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3390/genes15111359",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.3390/genes15111359",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "9955dec6904c83e8dcf2f398-runs.tsv"
+}

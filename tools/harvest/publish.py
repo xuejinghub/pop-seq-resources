@@ -478,6 +478,15 @@ def render(db, root):
             <p>{t("Sequencing and design terms in titles or abstracts", "题名或摘要匹配测序和研究设计词")} <b>{hit:,}</b> · {t("Title-only control", "相同词仅检索题名")} <b>{ctrl:,}</b></p>
             <p>{t("Screening hits require confirmation of species, cohort size and a public archive.", "初筛命中须进一步核实物种、队列规模与公共归档，才能进入数据集目录。")}</p>
             <div class="screening-links"><a href="{prefix}data/search/candidates.tsv">{t("Candidate PMIDs", "候选 PMID")} ↓</a><a href="{prefix}data/search/search.json">{t("Queries and counts", "检索式与计数")} ↓</a><a href="{prefix}data/search/screened.tsv">{t("Study review and release status", "论文核对与收录状态")} ↓</a></div></section>"""
+        deposit_search = root / "data/search/deposit-search.json"
+        if deposit_search.is_file():
+            repo_search = json.loads(deposit_search.read_bytes())
+            total = repo_search["unique_deposit_dois"]
+            linked = repo_search["with_relation_candidates"]
+            body += f"""<section class="frame cohort-panel"><h2>{t("Repository-first discovery", "从数据仓储反查论文")}</h2>
+            <p>DataCite · {t("Distinct dataset DOIs", "去重数据集 DOI")} <b>{total:,}</b> · {t("With a related DOI to check", "有可核查的关联 DOI")} <b>{linked:,}</b></p>
+            <p>{t("These counts describe deposits. Article and file evidence for the cohorts admitted in this release is available below.", "这里统计的是数据归档。下方的新增队列清单列出论文、样本数口径及实际数据入口。")}</p>
+            <div class="screening-links"><a href="{prefix}data/search/deposit-search.json">{t("Repository queries", "仓储检索式")} ↓</a><a href="{prefix}data/search/expanded-cohorts.tsv">{t("Added cohorts and evidence", "新增队列与证据")} ↓</a></div></section>"""
         body += f'''<section class="frame catalog registry-list"><div class="catalog-heading"><h2>{t("Metadata registry", "元数据库")}</h2><a href="{prefix}data/datasets/articles.tsv">{t("Article evidence audit", "逐篇核对清单")} ↓</a><a href="{prefix}data/datasets/incomplete.tsv">{t("Incomplete cohorts", "待补全队列")} ↓</a><a href="{prefix}data/discovery/index.json">JSON ↓</a></div>
         <label>{t("Search", "搜索")} <input type="search" id="registry-query"></label>
         <select id="registry-type" aria-label="{t("Record type", "记录类型")}"><option value="">{t("All records", "全部记录")}</option>{"".join(f'<option value="{k}">{v}</option>' for k, v in labels.items())}</select>

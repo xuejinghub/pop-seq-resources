@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.3390/genes15111359",
+  "doi": "10.3390/genes15111359",
+  "pmid": "39596559",
+  "pmcid": "PMC11593718",
+  "title": "Whole Genome Analysis Reveals Evolutionary History and Introgression Events in Bale Monkeys.",
+  "authors": "Seshadri L, Atickem A, Zinner D, Roos C, Zhang L.",
+  "journal": "Genes",
+  "published": "2024-10-23",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/39596559",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[4]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA1137408",
+      "taxon": "Chlorocebus djamdjamensis",
+      "count": 2,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1137408",
+      "unit": "individuals",
+      "depth": "10.5× (CF) and 11.8× (FF) nuclear coverage"
+    }
+  ],
+  "sample_fact_rows": 3,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11593718.1/PMC11593718.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "e50e7cd7e8ac5c034e18adeaeae58e3c2d2fde7e274268af65e7225c19657841"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1137408",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3390/genes15111359",
+      "locator": "Results. One animal from each habitat; published nuclear depths, excluding mitochondrial coverage. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11593718/"
+    },
+    {
+      "project": "PRJNA1137408",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11593718.1/PMC11593718.1.xml",
+      "locator": "notes[4]"
+    }
+  ],
+  "versions": [],
+  "manifest": "0db74ac211a52ad60349f9f9-samples.tsv"
+}

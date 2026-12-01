@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJEB77610",
+  "title": "Whole genomes of Amazonian uakari monkeys reveal complex connectivity and fast differentiation driven by high environmental dynamism",
+  "taxon": "Cacajao spp.",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB77610",
+  "origin": "reviewed cohort",
+  "runs": 25,
+  "biosamples": 25,
+  "biosamples_tsv": "da50593da4e90c1d6ebf29b2-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s42003-024-06901-3",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "da50593da4e90c1d6ebf29b2-runs.tsv"
+}

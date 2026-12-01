@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/gbe/evac170",
+  "doi": "10.1093/gbe/evac170",
+  "pmid": "36510772",
+  "pmcid": "PMC9792962",
+  "title": "Dual Domestication, Diversity, and Differential Introgression in Old World Cotton Diploids.",
+  "authors": "Grover CE, Arick MA, Thrash A, Sharbrough J, Hu G, Yuan D, Snodgrass S, Miller ER, Ramaraj T, Peterson DG, Udall JA, Wendel JF.",
+  "journal": "Genome biology and evolution",
+  "published": "2022-12-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/36510772",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA539957",
+      "taxon": "Gossypium spp.",
+      "count": 104,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA539957",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA539957",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/gbe/evac170",
+      "locator": "WGS in the authors’ linked SRA project; archive count includes several comparator species. Count is the number of distinct genomic WGS BioSamples in the linked archive. Article: https://doi.org/10.1093/gbe/evac170"
+    }
+  ],
+  "versions": []
+}

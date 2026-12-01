@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.70239",
+  "doi": "10.1111/mec.70239",
+  "pmid": "41532447",
+  "pmcid": "PMC12801185",
+  "title": "Comparative Population Genomics of Relictual Caribbean Island Gossypium hirsutum.",
+  "authors": "Ning W, Hu G, Yuan D, Arick MA, Hsu CY, Magbanua ZV, Pechanova O, Peterson DG, Dong Y, Udall JA, Grover CE, Wendel JF.",
+  "journal": "Molecular ecology",
+  "published": "2026-01-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/41532447",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[30]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1226603",
+      "taxon": "Gossypium hirsutum",
+      "count": 43,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1226603",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 28,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12801185.1/PMC12801185.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "2197c2e4072468b5166ba3b8742529bebb5f00a21f3168446b54507106486dce"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1226603",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.70239",
+      "locator": "Explicitly identified as the Puerto Rican sequence project; Guadeloupe PRJNA603025 is a separate island set. Count is the number of distinct genomic WGS BioSamples in the linked archive. Article: https://doi.org/10.1111/mec.70239"
+    },
+    {
+      "project": "PRJNA1226603",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12801185.1/PMC12801185.1.xml",
+      "locator": "sec[30]"
+    },
+    {
+      "project": "PRJNA603025",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12801185.1/PMC12801185.1.xml",
+      "locator": "sec[30]"
+    }
+  ],
+  "versions": [],
+  "manifest": "8bd39a3130f4f03e357c4c15-samples.tsv"
+}

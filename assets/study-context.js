@@ -18,14 +18,3 @@ for (const view of document.querySelectorAll('.ped-view')) {
   }
   select.addEventListener('change',render); render();
 }
-
-for (const select of document.querySelectorAll('.geo-picker select')) {
-  const map = select.closest('.geo-source').querySelector('.sampling-map');
-  select.addEventListener('change', () => {
-    const choice = select.selectedOptions[0];
-    for (const mark of map.querySelectorAll('[data-place], [data-region]')) {
-      const matches = mark.dataset.place === choice.value || mark.dataset.region === choice.dataset.code;
-      mark.classList.toggle('geo-muted', Boolean(choice.value) && !matches);
-    }
-  });
-}

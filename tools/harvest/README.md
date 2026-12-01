@@ -86,4 +86,10 @@ SQLite 导出同时包含已发布快照的 `dataset_directory` 和 `dataset_art
 
 ## 采样地与系谱
 
-研究详情中的地理模块按 BioSample 或作者样本表去重，同一材料的多个 Run 只计一次。坐标来自 ENA 的 lat/lon 或样本表同一行的经纬度。仅有国家时着色，多义地点以原标签和数量展示；不同来源分别计数。国家底图源自 [Natural Earth 1:110m Admin 0](https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/)，为公共领域数据。带实际亲本 ID 的样本表按亲本组展示，可切换查看子代；研究设计图的依据保存在 `data/pedigree-designs.json`。家系规模、论文分析样本以及归档中的样本范围可能不同。采样地及可核实的亲子边可从详情页下载 TSV。
+采样地点与已发布的经纬度可在研究详情页下载 TSV。同一来源的多个 Run 按 BioSample 去重，作者补充表单独计数。带实际亲本 ID 的样本表按亲本组展示，可切换查看子代；研究设计图的依据保存在 `data/pedigree-designs.json`。家系规模、论文分析样本以及归档中的样本范围可能不同。采样地及可核实的亲子边可从详情页下载 TSV。
+
+## 仓储反向检索
+
+从仓库根目录运行 `python tools/search_deposits.py --end-year 2026 --cache tmp/repository-search --output data/search`。查询分别覆盖哺乳类、鸟类、鱼类与两栖爬行类、无脊椎和植物。DataCite 同时检索数据集题名及描述，按游标读完各组，并对照总数核实完整性。按数据 DOI 去重。平台返回的引用、补充或描述关系是反查论文的线索，仍需核对论文及仓储文件目录才能收录。PubMed 统计的单位是文献 PMID，DataCite 统计的单位是数据 DOI。
+
+网页提供本轮查询与去重计数（`data/search/deposit-search.json`），及按队列列出的新增结果（`data/search/expanded-cohorts.tsv`）。后者记录 DOI、物种、样本口径、原始入口、首要发现途径与证据定位。工作目录的缓存保留完整候选索引，方便更换类群或继续评审。常规采集还会沿 DOI 的补充材料、论文描述和正式发表关系排队回查。新核实队列的科学属名会用于后续文献摘要识别和已确认测序项目的分类。

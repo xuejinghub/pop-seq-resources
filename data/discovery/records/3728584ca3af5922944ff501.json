@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA531206",
+  "title": "Admixture Increases Genetic Diversity and Adaptive Potential in Australasian Killer Whales",
+  "taxon": "Globicephala melas; Orcinus orca",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA531206",
+  "origin": "reviewed cohort",
+  "runs": 260,
+  "biosamples": 120,
+  "biosamples_tsv": "3728584ca3af5922944ff501-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/mec.17689",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1111/mec.17689",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "3728584ca3af5922944ff501-runs.tsv"
+}

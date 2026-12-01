@@ -1,0 +1,66 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fvets.2026.1936482",
+  "doi": "10.3389/fvets.2026.1936482",
+  "pmid": "42840686",
+  "pmcid": "PMC13640945",
+  "title": "Whole-genome resequencing of the Kazakh coarse-wool fat-tailed sheep identifies functional variants in disease-associated genes.",
+  "authors": "Smagulov D, Orkara S, Pokharel K, Sandybayev N, Khamzina S, Ibragimov P, Khamzina A.",
+  "journal": "Frontiers in veterinary science",
+  "published": "2026-09-22",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/42840686",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[22]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1494197",
+      "taxon": "Ovis aries",
+      "count": 20,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1494197",
+      "unit": "BioSamples",
+      "depth": "14.6× mean; 11.9–21.2× per genome"
+    }
+  ],
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13640945.1/PMC13640945.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "d1033c99d686947703abea9f0f29c8ffe17cf38c987ae898661d459c2fc8b013"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB3139",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13640945.1/PMC13640945.1.xml",
+      "locator": "body/p[17]"
+    },
+    {
+      "project": "PRJNA1494197",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3389/fvets.2026.1936482",
+      "locator": "Sequencing results and Supplementary file 2; raw SRA deposit. The numeric directory count is the deduplicated public GENOMIC/WGS BioSample count for this project. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13640945/"
+    },
+    {
+      "project": "PRJNA1494197",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13640945.1/PMC13640945.1.xml",
+      "locator": "sec[22]"
+    },
+    {
+      "project": "PRJNA624020",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13640945.1/PMC13640945.1.xml",
+      "locator": "body/p[17]"
+    }
+  ],
+  "versions": [],
+  "manifest": "9a69104d3adce2d7c2d60a8e-samples.tsv"
+}

@@ -1,0 +1,3 @@
+﻿source	table	locality	latitude	longitude	count
+https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA1444514&result=read_run&fields=run_accession,study_accession,secondary_study_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,location,lat,lon&format=tsv&limit=0	ENA · BioSample	Oman			27
+https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA1444514&result=read_run&fields=run_accession,study_accession,secondary_study_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,location,lat,lon&format=tsv&limit=0	ENA · BioSample	Yemen			2

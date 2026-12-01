@@ -1,0 +1,77 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41467-017-00336-7",
+  "doi": "10.1038/s41467-017-00336-7",
+  "pmid": "28811498",
+  "pmcid": "PMC5557836",
+  "title": "Genome re-sequencing reveals the history of apple and supports a two-stage model for fruit enlargement.",
+  "authors": "Duan N, Bai Y, Sun H, Wang N, Ma Y, Li M, Wang X, Jiao C, Legall N, Mao L, Wan S, Wang K, He T, Feng S, Zhang Z, Mao Z, Shen X, Chen X, Jiang Y, Wu S, Yin C, Ge S, Yang L, Jiang S, Xu H, Liu J, Wang D, Qu C, Wang Y, Zuo W, Xiang L, Liu C, Zhang D, Gao Y, Xu Y, Xu K, Chao T, Fazio G, Shu H, Zhong GY, Cheng L, Fei Z, Chen X.",
+  "journal": "Nature communications",
+  "published": "2017-08-15",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/28811498",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[20]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA322175",
+      "taxon": "Malus spp.",
+      "count": 117,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA322175",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5557836.1/PMC5557836.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "16aede6adb9b34731acbc651f457236e7c66c206dcf3c5fe443dd7d447159f9b"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA322175",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41467-017-00336-7",
+      "locator": "Abstract and Data availability: genomic reads SRP075497; SRP102350 contains transcriptome data. Some of these samples also appear in larger reanalyses. Article: https://doi.org/10.1038/s41467-017-00336-7"
+    },
+    {
+      "project": "SRP016889",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5557836.1/PMC5557836.1.xml",
+      "locator": "body/p[27]"
+    },
+    {
+      "project": "SRP075497",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5557836.1/PMC5557836.1.xml",
+      "locator": "body/p[37]"
+    },
+    {
+      "project": "SRP075497",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5557836.1/PMC5557836.1.xml",
+      "locator": "sec[20]"
+    },
+    {
+      "project": "SRP102350",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5557836.1/PMC5557836.1.xml",
+      "locator": "body/p[37]"
+    },
+    {
+      "project": "SRP102350",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5557836.1/PMC5557836.1.xml",
+      "locator": "sec[20]"
+    }
+  ],
+  "versions": []
+}

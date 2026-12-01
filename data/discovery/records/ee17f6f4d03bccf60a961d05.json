@@ -1,0 +1,25 @@
+{
+  "type": "project",
+  "id": "PRJNA1224223",
+  "title": "Genome resequencing and custom genotyping elucidates the origin and dissemination history of an emblematic grapevine cultivar, ‘Tempranillo Tinto’",
+  "taxon": "Vitis vinifera",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1224223",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/hr/uhaf237",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1093/hr/uhaf237",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1093/hr/uhaf237",
+      "relation": "reviewed cohort"
+    }
+  ]
+}

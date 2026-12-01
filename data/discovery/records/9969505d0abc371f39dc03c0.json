@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1002/tpg2.70308",
+  "doi": "10.1002/tpg2.70308",
+  "pmid": "42803307",
+  "pmcid": "PMC13617962",
+  "title": "Genomic characterization of a MAGIC population containing introgressions from four tetraploid Gossypium species.",
+  "authors": "Pinnika G, Li P, McCarty JC, Jenkins JN, Fang DD.",
+  "journal": "The plant genome",
+  "published": "2026-12-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/42803307",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "pedigree",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA1524532",
+      "taxon": "Gossypium hirsutum with wild tetraploid cotton introgressions",
+      "count": 37,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1524532",
+      "unit": "strains",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA1524532",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1002/tpg2.70308",
+      "locator": "Raw reads of 37 parental lines specifically deposited here; the 797 recombinant inbred lines studied are not included in the archive count. Article: https://doi.org/10.1002/tpg2.70308"
+    }
+  ],
+  "versions": []
+}

@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA1301055",
+  "title": "Whole-genome resequencing revealed genetic diversity and the haplotype containing MC1R associated with black coat color in Liangshan sheep",
+  "taxon": "Ovis aries",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1301055",
+  "origin": "reviewed cohort",
+  "runs": 80,
+  "biosamples": 80,
+  "biosamples_tsv": "0305071b9fcf010be26f806e-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s12864-026-12966-7",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "0305071b9fcf010be26f806e-runs.tsv"
+}

@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/molbev/msae116",
+  "doi": "10.1093/molbev/msae116",
+  "pmid": "38865496",
+  "pmcid": "PMC11221657",
+  "title": "Ancient and Recent Hybridization in the Oreochromis Cichlid Fishes.",
+  "authors": "Ciezarek AG, Mehta TK, Man A, Ford AGP, Kavembe GD, Kasozi N, Ngatunga BP, Shechonge AH, Tamatamah R, Nyingi DW, Cnaani A, Ndiwa TC, Di Palma F, Turner GF, Genner MJ, Haerty W.",
+  "journal": "Molecular biology and evolution",
+  "published": "2024-07-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/38865496",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "access conditions reported",
+  "availability_location": "sec[23]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJEB77041",
+      "taxon": "Oreochromis spp. (23 species)",
+      "count": 575,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB77041",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 12,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11221657.1/PMC11221657.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ca2d7d718982ee81168bc725d74545701215c88fc08d10294f71bf73f3e66dc9"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB77041",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/molbev/msae116",
+      "locator": "Paper-wide cohort across 23 species; Data availability in the published article names ENA PRJEB77041 for the newly generated raw reads. The archived reads and the larger analysed collection may differ. Source: author-deposited Dryad dataset 10.5061/dryad.p2ngf1w0c and its linked paper."
+    },
+    {
+      "project": "PRJEB77041",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11221657.1/PMC11221657.1.xml",
+      "locator": "sec[23]"
+    }
+  ],
+  "versions": [],
+  "manifest": "990e6196c659028fe0791161-samples.tsv"
+}

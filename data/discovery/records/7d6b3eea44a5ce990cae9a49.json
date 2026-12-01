@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41598-021-87445-y",
+  "doi": "10.1038/s41598-021-87445-y",
+  "pmid": "33833358",
+  "pmcid": "PMC8032709",
+  "title": "Whole genome resequencing and custom genotyping unveil clonal lineages in 'Malbec' grapevines (Vitis vinifera L.).",
+  "authors": "Calderón L, Mauri N, Muñoz C, Carbonell-Bejerano P, Bree L, Bergamin D, Sola C, Gomez-Talquenca S, Royo C, Ibáñez J, Martínez-Zapater JM, Lijavetzky D.",
+  "journal": "Scientific reports",
+  "published": "2021-04-08",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/33833358",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[2]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA663442",
+      "taxon": "Vitis vinifera",
+      "count": 4,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA663442",
+      "unit": "samples",
+      "depth": "~30× mean read depth"
+    }
+  ],
+  "sample_fact_rows": 7,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8032709.1/PMC8032709.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "98892970d7e8c2cbd86d6235e1f5baef61643a8dd17fd8078e1f016d72ce29b4"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA663442",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41598-021-87445-y",
+      "locator": "Availability states that four Malbec clones were resequenced; subsequent marker genotyping covered additional clones. Article: https://doi.org/10.1038/s41598-021-87445-y"
+    },
+    {
+      "project": "PRJNA663442",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8032709.1/PMC8032709.1.xml",
+      "locator": "notes[2]"
+    }
+  ],
+  "versions": [],
+  "manifest": "7d6b3eea44a5ce990cae9a49-samples.tsv"
+}

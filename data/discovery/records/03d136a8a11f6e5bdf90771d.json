@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJEB24914",
+  "title": "Insights into Platypus Population Structure and History from Whole-Genome Sequencing",
+  "taxon": "Ornithorhynchus anatinus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB24914",
+  "origin": "reviewed cohort",
+  "runs": 58,
+  "biosamples": 58,
+  "biosamples_tsv": "03d136a8a11f6e5bdf90771d-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/molbev/msy041",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "03d136a8a11f6e5bdf90771d-runs.tsv"
+}

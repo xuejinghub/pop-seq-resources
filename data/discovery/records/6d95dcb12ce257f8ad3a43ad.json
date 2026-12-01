@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA683923",
+  "title": "Ancestry-inclusive dog genomics challenges popular breed stereotypes",
+  "taxon": "Canis lupus familiaris",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA683923",
+  "origin": "reviewed cohort",
+  "runs": 93,
+  "biosamples": 93,
+  "biosamples_tsv": "6d95dcb12ce257f8ad3a43ad-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1126/science.abk0639",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "6d95dcb12ce257f8ad3a43ad-runs.tsv"
+}

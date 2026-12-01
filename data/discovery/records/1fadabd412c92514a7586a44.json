@@ -1,0 +1,72 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41598-022-09828-z",
+  "doi": "10.1038/s41598-022-09828-z",
+  "pmid": "35430616",
+  "pmcid": "PMC9013353",
+  "title": "Genomic evaluation of hybridization in historic and modern North American Bison (Bison bison).",
+  "authors": "Stroupe S, Forgacs D, Harris A, Derr JN, Davis BW.",
+  "journal": "Scientific reports",
+  "published": "2022-04-16",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/35430616",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[10]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA658430",
+      "taxon": "Bison bison",
+      "count": 41,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA658430",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 35,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9013353.1/PMC9013353.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "f0ef0417b22a7c904dd32728fc20de097d0bf2c14fad3df0cad8c313aaead518"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA658430",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41598-022-09828-z",
+      "locator": "One of the two bison WGS projects deposited for this modern/historical analysis. Count pertains only to this archive. The numeric directory count is the deduplicated public GENOMIC/WGS BioSample count for this project. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9013353/"
+    },
+    {
+      "project": "PRJNA658430",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9013353.1/PMC9013353.1.xml",
+      "locator": "body/p[41]"
+    },
+    {
+      "project": "PRJNA658430",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9013353.1/PMC9013353.1.xml",
+      "locator": "sec[10]"
+    },
+    {
+      "project": "PRJNA824118",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9013353.1/PMC9013353.1.xml",
+      "locator": "body/p[41]"
+    },
+    {
+      "project": "PRJNA824118",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9013353.1/PMC9013353.1.xml",
+      "locator": "sec[10]"
+    }
+  ],
+  "versions": [],
+  "manifest": "1fadabd412c92514a7586a44-samples.tsv"
+}

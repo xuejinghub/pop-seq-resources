@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12870-026-08473-2",
+  "doi": "10.1186/s12870-026-08473-2",
+  "pmid": "41965514",
+  "pmcid": "PMC13078035",
+  "title": "A breeding strategy for high-oleic acid content and high-yield peanut using Tag SNPs and genomic selection.",
+  "authors": "Guo M, Miao J, Li Y, Yin J, Wang P, Luo F, Li S, Hu J, Liu W, Zhang T, Ren L, Deng L.",
+  "journal": "BMC plant biology",
+  "published": "2026-04-11",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/41965514",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA974180",
+      "taxon": "Arachis hypogaea",
+      "count": 169,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA974180",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13078035.1/PMC13078035.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "926b3341afe1a46bdf8a0d455fcddd7f313222808ea0d805ec1d0c4ddced4e75"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA974180",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s12870-026-08473-2",
+      "locator": "Data availability explicitly gives 169 resequenced germplasm accessions and their SRA project. Article: https://doi.org/10.1186/s12870-026-08473-2 The current ENA snapshot for this specific project lists 199 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    },
+    {
+      "project": "PRJNA974180",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13078035.1/PMC13078035.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "95237f719990ae5a4ebc9b54-samples.tsv"
+}

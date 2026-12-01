@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12864-025-11541-w",
+  "doi": "10.1186/s12864-025-11541-w",
+  "pmid": "40217144",
+  "pmcid": "PMC11987376",
+  "title": "Population genomics of sika deer reveals recent speciation and genetic selective signatures during evolution and domestication.",
+  "authors": "Liu H, Zhu B, Wang T, Dong Y, Ju Y, Li Y, Su W, Zhang R, Dong S, Wang H, Zhou Y, Zhu Y, Wang L, Zhang Z, Zhao P, Zhang S, Guo R, A E, Zhang Y, Liu X, Tamate HB, Liang Q, Ma, Xing X.",
+  "journal": "BMC genomics",
+  "published": "2025-04-11",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/40217144",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "CRA018955",
+      "taxon": "Cervus nippon",
+      "count": 152,
+      "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA018955",
+      "unit": "individuals",
+      "depth": "26.7× mean sequencing depth"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "CRA018955",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s12864-025-11541-w",
+      "locator": "Results and Supplementary Tables S2–S3: 152 individuals. Original WGS reads deposited in GSA. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11987376/"
+    }
+  ],
+  "versions": []
+}

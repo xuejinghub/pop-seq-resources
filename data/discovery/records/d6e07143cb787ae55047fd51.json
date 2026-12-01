@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA715782",
+  "title": "Population-scale peach genome analyses unravel selection patterns and biochemical basis underlying fruit flavor",
+  "taxon": "Prunus persica and wild Prunus relatives",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA715782",
+  "origin": "reviewed cohort",
+  "runs": 379,
+  "biosamples": 379,
+  "biosamples_tsv": "d6e07143cb787ae55047fd51-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41467-021-23879-2",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1038/s41467-021-23879-2",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "d6e07143cb787ae55047fd51-runs.tsv"
+}

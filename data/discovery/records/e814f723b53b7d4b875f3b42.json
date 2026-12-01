@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.17650",
+  "doi": "10.1111/mec.17650",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Seascape genomics of red abalone: limited range-wide population structure and evidence for local adaptation",
+  "authors": null,
+  "journal": null,
+  "published": null,
+  "kind": "publication",
+  "url": "https://doi.org/10.1111/mec.17650",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [
+    {
+      "id": "Dryad-z612jm6m8",
+      "taxon": "Haliotis rufescens",
+      "count": 236,
+      "archive_url": "https://doi.org/10.5061/dryad.z612jm6m8",
+      "unit": "VCF samples",
+      "depth": "~10× for the 264 originally sequenced samples"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Dryad-z612jm6m8",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.17650",
+      "locator": "Dryad Methods and file list: 264 sequenced at ~10×; filtered, relatedness-screened VCF retains 236 individuals. Raw reads: PRJNA867688."
+    }
+  ],
+  "versions": []
+}

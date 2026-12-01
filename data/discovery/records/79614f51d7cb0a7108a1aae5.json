@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/molbev/msad055",
+  "doi": "10.1093/molbev/msad055",
+  "pmid": "37046402",
+  "pmcid": "PMC10098045",
+  "title": "Tracing Eastern Wolf Origins From Whole-Genome Data in Context of Extensive Hybridization.",
+  "authors": "Vilaça ST, Donaldson ME, Benazzo A, Wheeldon TJ, Vizzari MT, Bertorelle G, Patterson BR, Kyle CJ.",
+  "journal": "Molecular biology and evolution",
+  "published": "2023-04-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/37046402",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [
+    {
+      "id": "PRJNA641325",
+      "taxon": "Canis lupus; Canis latrans",
+      "count": 25,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA641325",
+      "unit": "individuals",
+      "depth": "18.2× mean (14.8–21.1×)"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA641325",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/molbev/msad055",
+      "locator": "Results and data availability: 25 newly sequenced Canadian canids. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10098045/"
+    }
+  ],
+  "versions": []
+}

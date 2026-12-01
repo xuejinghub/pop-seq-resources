@@ -89,6 +89,27 @@ def reviews(root):
         return {r["id"]: r for r in csv.DictReader(f, delimiter="\t")}
 
 
+def genus_groups(records):
+    """A genus reviewed in two conflicting groups cannot classify a new project."""
+    assigned = defaultdict(set)
+    for group, genera in GROUP_GENERA.items():
+        for genus in genera.split():
+            assigned[genus].add(group)
+    for row in records:
+        group = row.get("group")
+        if not group or group == "多个类群":
+            continue
+        for genus in re.findall(
+            r"(?:^|[;/·]\s*)([A-Z][a-z]{2,}) (?=[a-z])", row.get("taxon", "")
+        ):
+            assigned[genus].add(group)
+    return {
+        name: next(iter(groups))
+        for name, groups in assigned.items()
+        if len(groups) == 1
+    }
+
+
 def register_reviews(db, root):
     from hashlib import sha256
     from .ingest import archive_jobs
@@ -183,6 +204,7 @@ def new_record(v):
         "BioSamples": "归档 BioSample",
         "samples": "样本",
         "genomes": "基因组",
+        "genotypes": "基因型材料",
         "VCF samples": "VCF 样本",
     }
     src = [["数据归档", v["archive"]], ["论文", "https://doi.org/" + v["doi"]]]
@@ -249,6 +271,7 @@ def render_directory(db, root):
             records.append(new_record(item))
         occupied.add(item["id"])
         occupied.update(item.get("other_projects", "").split())
+    taxonomy = genus_groups(records)
     # New archives enter the directory only after a full census and a paper link.
     for project, c in sorted(counts.items()):
         if project in occupied or c["samples"] < 2:
@@ -256,10 +279,7 @@ def render_directory(db, root):
         taxa = json.loads(c["taxa"])
         if len(taxa) != 1:
             continue
-        group = next(
-            (k for k, v in GROUP_GENERA.items() if taxa[0].split()[0] in v.split()),
-            None,
-        )
+        group = taxonomy.get(taxa[0].split()[0])
         for pid in sorted(associated[project]):
             p = papers[pid]
             if (
@@ -555,7 +575,8 @@ def render_directory(db, root):
             articles=r["paper_dois"],
             evidence=r["locator"],
             archive_species_counts=r.get("species_counts", {}),
-            geography=bool(r["context"]["geography"]),
+            geography=False,
+            sampling_metadata=bool(r["context"]["geography"]),
             pedigree_view="sample links"
             if r["context"]["pedigree"]
             else "study design"

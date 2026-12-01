@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA976321",
+  "title": "Genomic analysis of the rhesus macaque (Macaca mulatta) and the cynomolgus macaque (Macaca fascicularis) uncover polygenic signatures of reinforcement speciation",
+  "taxon": "Macaca fascicularis",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA976321",
+  "origin": "reviewed cohort",
+  "runs": 9,
+  "biosamples": 9,
+  "biosamples_tsv": "7ad7e8aa641d4e88c02b04fb-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1002/ece3.10571",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1002/ece3.10571",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "7ad7e8aa641d4e88c02b04fb-runs.tsv"
+}

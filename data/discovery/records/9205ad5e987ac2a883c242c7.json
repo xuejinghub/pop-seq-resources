@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/eva.13302",
+  "doi": "10.1111/eva.13302",
+  "pmid": "34815746",
+  "pmcid": "PMC8591332",
+  "title": "Bottleneck-associated changes in the genomic landscape of genetic diversity in wild lynx populations.",
+  "authors": "Lucena-Perez M, Kleinman-Ruiz D, Marmesat E, Saveljev AP, Schmidt K, Godoy JA.",
+  "journal": "Evolutionary applications",
+  "published": "2021-10-08",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/34815746",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[21]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJEB44874",
+      "taxon": "Lynx pardinus; Lynx lynx",
+      "count": 60,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB44874",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8591332.1/PMC8591332.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "fc827b2ed3cf2e48fd48b7fe0444e8d8a875eba0b8371f32e06c57c985a333a3"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB44874",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/eva.13302",
+      "locator": "Methods and Table S1: 60 Iberian and Eurasian lynx in the combined analysis; not all genomes were newly deposited. Shared input with earlier lynx work. Archive snapshot: 48 distinct WGS BioSamples. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8591332/"
+    },
+    {
+      "project": "PRJEB44874",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8591332.1/PMC8591332.1.xml",
+      "locator": "sec[21]"
+    }
+  ],
+  "versions": [],
+  "manifest": "9205ad5e987ac2a883c242c7-samples.tsv"
+}

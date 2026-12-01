@@ -1,0 +1,21 @@
+{
+  "type": "project",
+  "id": "PRJCA042468",
+  "title": "Comparative population genomics reveals evolutionary potential and conservation priorities in three Procapra species",
+  "taxon": "Procapra gutturosa; P. przewalskii; P. picticaudata",
+  "url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA042468",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/molbev/msag258",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1093/molbev/msag258",
+      "relation": "data availability statement"
+    }
+  ]
+}

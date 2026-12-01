@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1016/j.cub.2024.06.076",
+  "doi": "10.1016/j.cub.2024.06.076",
+  "pmid": "39047735",
+  "pmcid": null,
+  "title": "Genome analysis reveals three distinct lineages of the cosmopolitan white shark.",
+  "authors": "Wagner I, Smolina I, Koop MEL, Bal T, Lizano AM, Choo LQ, Hofreiter M, Gennari E, de Sabata E, Shivji MS, Noble LR, Jones CS, Hoarau G.",
+  "journal": "Current biology : CB",
+  "published": "2024-07-23",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/39047735",
+  "license": null,
+  "fulltext": "open JATS unavailable",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA1133980",
+      "taxon": "Carcharodon carcharias",
+      "count": 17,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1133980",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA1133980",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1016/j.cub.2024.06.076",
+      "locator": "The SRA project linked by PubMed 39047735 includes both WGS and targeted capture. Exactly 17 distinct WGS BioSamples match the paper; exclude 89 target-capture specimens. The Dryad TGC SNP VCF is not a WGS VCF. Source: author-deposited Dryad dataset 10.5061/dryad.8pk0p2nwh and its linked paper."
+    }
+  ],
+  "versions": []
+}

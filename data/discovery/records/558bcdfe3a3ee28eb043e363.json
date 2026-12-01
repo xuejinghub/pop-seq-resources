@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/molbev/msac008",
+  "doi": "10.1093/molbev/msac008",
+  "pmid": "35022759",
+  "pmcid": "PMC8826634",
+  "title": "Demographic History and Natural Selection Shape Patterns of Deleterious Mutation Load and Barriers to Introgression across Populus Genome.",
+  "authors": "Liu S, Zhang L, Sang Y, Lai Q, Zhang X, Jia C, Long Z, Wu J, Ma T, Mao K, Street NR, Ingvarsson PK, Liu J, Wang J.",
+  "journal": "Molecular biology and evolution",
+  "published": "2022-02-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/35022759",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJCA006056",
+      "taxon": "Populus spp.",
+      "count": 227,
+      "archive_url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA006056",
+      "unit": "individuals",
+      "depth": "32.2× mean across 227 resequenced trees"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJCA006056",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/molbev/msac008",
+      "locator": "Results: 227 trees from seven diagnostic and five ambiguous species; accession for new reads and author VCF repository. Article: https://doi.org/10.1093/molbev/msac008"
+    }
+  ],
+  "versions": []
+}

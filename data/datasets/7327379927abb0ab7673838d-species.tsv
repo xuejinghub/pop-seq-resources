@@ -1,0 +1,3 @@
+﻿species	biosamples	source
+Canis lupus	113	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJEB39198&result=read_run&fields=study_accession,secondary_study_accession,run_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,lat,lon&format=tsv&limit=0
+Canis lupus x Canis lupus familiaris	3	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJEB39198&result=read_run&fields=study_accession,secondary_study_accession,run_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,lat,lon&format=tsv&limit=0

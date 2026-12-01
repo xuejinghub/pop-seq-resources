@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41467-023-40052-z",
+  "doi": "10.1038/s41467-023-40052-z",
+  "pmid": "37699896",
+  "pmcid": "PMC10497599",
+  "title": "The genomic footprint of whaling and isolation in fin whale populations.",
+  "authors": "Nigenda-Morales SF, Lin M, Nuñez-Valencia PG, Kyriazis CC, Beichman AC, Robinson JA, Ragsdale AP, Urbán R J, Archer FI, Viloria-Gómora L, Pérez-Álvarez MJ, Poulin E, Lohmueller KE, Moreno-Estrada A, Wayne RK.",
+  "journal": "Nature communications",
+  "published": "2023-09-12",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/37699896",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA938516",
+      "taxon": "Balaenoptera physalus",
+      "count": 50,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA938516",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 21,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10497599.1/PMC10497599.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "acefad445d833a9e302f060163126cecde2f8886ee2858338f50d39501742ffa"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA938516",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41467-023-40052-z",
+      "locator": "Data availability and Table S1 identify 50 newly sequenced fin whales, SAMN33439338–SAMN33439387. Comparative mysticete reads are separate. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10497599/"
+    },
+    {
+      "project": "PRJNA938516",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10497599.1/PMC10497599.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "278a50ed6d932d83e6ee169b-samples.tsv"
+}

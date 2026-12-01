@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s42003-024-06901-3",
+  "doi": "10.1038/s42003-024-06901-3",
+  "pmid": "39379612",
+  "pmcid": "PMC11461705",
+  "title": "Whole genomes of Amazonian uakari monkeys reveal complex connectivity and fast differentiation driven by high environmental dynamism.",
+  "authors": "Hermosilla-Albala N, Silva FE, Cuadros-Espinoza S, Fontsere C, Valenzuela-Seba A, Pawar H, Gut M, Kelley JL, Ruibal-Puertas S, Alentorn-Moron P, Faella A, Lizano E, Farias I, Hrbek T, Valsecchi J, Gut IG, Rogers J, Farh KK, Kuderna LFK, Marques-Bonet T, Boubli JP.",
+  "journal": "Communications biology",
+  "published": "2024-10-08",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/39379612",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJEB77610",
+      "taxon": "Cacajao spp.",
+      "count": 48,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB77610",
+      "unit": "individuals",
+      "depth": "31× mean for 48 newly generated genomes (14–43×)"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJEB77610",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s42003-024-06901-3",
+      "locator": "Results and Supplementary Data 1; the paper names two ENA projects, so the linked archive alone does not exhaust the panel. Archive snapshot: 25 distinct WGS BioSamples. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11461705/"
+    }
+  ],
+  "versions": []
+}

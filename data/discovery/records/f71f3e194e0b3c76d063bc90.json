@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.15718",
+  "doi": "10.1111/mec.15718",
+  "pmid": "33135269",
+  "pmcid": null,
+  "title": "The interplay of colour and bioacoustic traits in the differentiation of a Southeast Asian songbird complex.",
+  "authors": "Gwee CY, Lee QL, Mahood SP, Hung Le Manh, Tizard R, Eiamampai K, Round PD, Rheindt FE.",
+  "journal": "Molecular ecology",
+  "published": "2020-11-20",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/33135269",
+  "license": null,
+  "fulltext": "open JATS unavailable",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA669821",
+      "taxon": "Napothera crispifrons complex",
+      "count": 15,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA669821",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA669821",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.15718",
+      "locator": "Archive README specifies raw FASTQ for 15 individuals in PRJNA669821 and a deposited VCF and PLINK calls for the taxonomic analysis. Source: author-deposited Dryad dataset 10.5061/dryad.q573n5th0 and its linked paper."
+    }
+  ],
+  "versions": []
+}

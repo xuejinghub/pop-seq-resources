@@ -1,0 +1,66 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fpls.2020.603819",
+  "doi": "10.3389/fpls.2020.603819",
+  "pmid": "33329675",
+  "pmcid": "PMC7732639",
+  "title": "Revealing Distinctions in Genetic Diversity and Adaptive Evolution Between Two Varieties of <i>Camellia sinensis</i> by Whole-Genome Resequencing.",
+  "authors": "An Y, Mi X, Zhao S, Guo R, Xia X, Liu S, Wei C.",
+  "journal": "Frontiers in plant science",
+  "published": "2020-11-24",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/33329675",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[15]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA597714",
+      "taxon": "Camellia spp.",
+      "count": 79,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA597714",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 7,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7732639.1/PMC7732639.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "770a121c1e0270ec4c12518872c5de6a9462bc3fec8cbd0fe309fdc71ce5f4d5"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA52233",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7732639.1/PMC7732639.1.xml",
+      "locator": "body/p[9]"
+    },
+    {
+      "project": "PRJNA597714",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3389/fpls.2020.603819",
+      "locator": "WGS samples of the cited tea project; count covers all genomic BioSamples under the accession. Count is the number of distinct genomic WGS BioSamples in the linked archive. Article: https://doi.org/10.3389/fpls.2020.603819"
+    },
+    {
+      "project": "PRJNA597714",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7732639.1/PMC7732639.1.xml",
+      "locator": "body/p[36]"
+    },
+    {
+      "project": "PRJNA597714",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7732639.1/PMC7732639.1.xml",
+      "locator": "sec[15]"
+    }
+  ],
+  "versions": [],
+  "manifest": "e90f27c142435c6422d8ac00-samples.tsv"
+}

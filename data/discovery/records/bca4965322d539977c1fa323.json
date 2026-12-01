@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA822671",
+  "title": "Comparative genomics uncovers the evolutionary history, demography, and molecular adaptations of South American canids",
+  "taxon": "Atelocynus microtis; Cerdocyon thous; Chrysocyon brachyurus; Lycalopex fulvipes; Lycalopex griseus; Lycalopex gymnocercus; Lycalopex sechurae; Lycalopex vetulus; Speothos venaticus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA822671",
+  "origin": "reviewed cohort",
+  "runs": 27,
+  "biosamples": 18,
+  "biosamples_tsv": "bca4965322d539977c1fa323-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1073/pnas.2205986119",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1073/pnas.2205986119",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "bca4965322d539977c1fa323-runs.tsv"
+}

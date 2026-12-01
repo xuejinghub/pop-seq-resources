@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA575817",
+  "title": "Characterization of heterosis and genomic prediction‐based establishment of heterotic patterns for developing better hybrids in pigeonpea",
+  "taxon": "Cajanus cajan",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA575817",
+  "origin": "reviewed cohort",
+  "runs": 104,
+  "biosamples": 104,
+  "biosamples_tsv": "9d926d2a8b858451821e041a-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1002/tpg2.20125",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1002/tpg2.20125",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "9d926d2a8b858451821e041a-runs.tsv"
+}

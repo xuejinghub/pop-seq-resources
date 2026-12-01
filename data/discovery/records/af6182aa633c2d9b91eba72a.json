@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.17619",
+  "doi": "10.1111/mec.17619",
+  "pmid": "39688592",
+  "pmcid": "PMC11701878",
+  "title": "Ocean-Wide Conservation Genomics of Blue Whales Suggest New Northern Hemisphere Subspecies.",
+  "authors": "Wolf M, de Jong MJ, Janke A.",
+  "journal": "Molecular ecology",
+  "published": "2024-12-17",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/39688592",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[25]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA955240",
+      "taxon": "Balaenoptera musculus",
+      "count": 32,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA955240",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 4,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11701878.1/PMC11701878.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ef306ea43f0e5c6f4fc627ca9738bcb62cce9181baf72612e46383bcc0928aca"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA955240",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.17619",
+      "locator": "Genomic differentiation analysis: 32 blue whales across three oceans plus three sei-whale comparisons (excluded here). Data accessibility distinguishes blue whale raw reads from sei whale deposit. Dryad lists nuclear marker VCF files. Repository-to-paper link: https://doi.org/10.5061/dryad.47d7wm3jz; paper: https://pmc.ncbi.nlm.nih.gov/articles/PMC11701878/. Archive snapshot: 20 genomic WGS BioSamples in this BioProject; the displayed count refers to the specified publication cohort."
+    },
+    {
+      "project": "PRJNA955240",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11701878.1/PMC11701878.1.xml",
+      "locator": "sec[25]"
+    },
+    {
+      "project": "PRJNA957797",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11701878.1/PMC11701878.1.xml",
+      "locator": "sec[25]"
+    }
+  ],
+  "versions": [],
+  "manifest": "af6182aa633c2d9b91eba72a-samples.tsv"
+}

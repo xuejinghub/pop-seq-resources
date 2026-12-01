@@ -1,0 +1,66 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.14054",
+  "doi": "10.1111/mec.14054",
+  "pmid": "28220980",
+  "pmcid": "PMC5485014",
+  "title": "The fire ant social chromosome supergene variant Sb shows low diversity but high divergence from SB.",
+  "authors": "Pracana R, Priyam A, Levantis I, Nichols RA, Wurm Y.",
+  "journal": "Molecular ecology",
+  "published": "2017-04-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/28220980",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[25]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "Dryad-js509",
+      "taxon": "Solenopsis invicta",
+      "count": 16,
+      "archive_url": "https://doi.org/10.5061/dryad.js509",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 5,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5485014.1/PMC5485014.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "6bfdd4b96daf30d060ea91698b128625a7b28942ad6caec95de98fee143ba853"
+    }
+  ],
+  "projects": [
+    {
+      "project": "Dryad-js509",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.14054",
+      "locator": "Released social-chromosome genotype matrix has eight Gp-9B and eight Gp-9b haploid male samples; VCF and sequencing run references are described in Dryad. Source: author-deposited Dryad dataset 10.5061/dryad.js509 and its linked paper."
+    },
+    {
+      "project": "SRP017317",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5485014.1/PMC5485014.1.xml",
+      "locator": "body/p[40]"
+    },
+    {
+      "project": "SRP017317",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5485014.1/PMC5485014.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "SRP017317",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5485014.1/PMC5485014.1.xml",
+      "locator": "sec[25]"
+    }
+  ],
+  "versions": [],
+  "manifest": "f2fa328d7bc2bb680ec137a6-samples.tsv"
+}

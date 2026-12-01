@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/ddi.13628",
+  "doi": "10.1111/ddi.13628",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Forecasting climate change response in an alpine specialist songbird reveals the importance of considering novel climate",
+  "authors": null,
+  "journal": null,
+  "published": null,
+  "kind": "publication",
+  "url": "https://doi.org/10.1111/ddi.13628",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [
+    {
+      "id": "Dryad-stqjq2c4r",
+      "taxon": "Leucosticte australis",
+      "count": 116,
+      "archive_url": "https://doi.org/10.5061/dryad.stqjq2c4r",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Dryad-stqjq2c4r",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/ddi.13628",
+      "locator": "Methods describe 116 sampled individuals at 11 breeding sites. Dryad provides filtered whole-genome SNP VCFs and locus subsets; filtered sample counts may differ. Source: author-deposited Dryad dataset 10.5061/dryad.stqjq2c4r and its linked paper."
+    }
+  ],
+  "versions": []
+}

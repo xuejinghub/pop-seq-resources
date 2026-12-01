@@ -118,7 +118,6 @@ class Edition:
         storage=r.get('archive_url','')
         repository=f'<a class="archive-link" href="{e(storage)}">{e(urlsplit(storage).hostname or storage)} ↗</a>' if storage else ''
         ctx=r.get('context',{}); badges=[]
-        if ctx.get('geography'): badges.append(('geography','sampling',t('Sampling distribution','采样分布')))
         if ctx.get('pedigree') or ctx.get('design'): badges.append(('pedigree','pedigree',t('Pedigree structure','家系结构')))
         extra=' '.join(f'<a class="study-context-link" href="{url}#{anchor}">{text}</a>' for _,anchor,text in badges)
         depth=e(v['depth']) if v['depth'] else t('Depth not established','深度待核实')
@@ -142,7 +141,6 @@ class Edition:
         avail=option('type','',t('All records','全部数据'),len(items))+option('type','vcf',t('Public VCF','有公开 VCF'),vcf)+option('type','reads',t('Sequence data only','仅收录测序入口'),len(items)-vcf)
         contexts=[r.get('context',{}) for r in items]
         visual=option('view','',t('All datasets','全部数据集'),len(items))
-        visual+=option('view','geography',t('Sampling distribution','有采样分布'),sum(bool(c.get('geography')) for c in contexts))
         visual+=option('view','pedigree',t('Pedigree structure','有家系图'),sum(bool(c.get('pedigree') or c.get('design')) for c in contexts))
         heading=t('Dataset directory','资源目录') if home else t('Datasets','资源清单')
         opening=self.hero() if home else self.pagehead(title,subtitle)

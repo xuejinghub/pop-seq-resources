@@ -1,0 +1,53 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fgene.2022.841198",
+  "doi": "10.3389/fgene.2022.841198",
+  "pmid": "35664340",
+  "pmcid": "PMC9157640",
+  "title": "Identifying Quantitative Trait Loci for Thousand Grain Weight in Eggplant by Genome Re-Sequencing Analysis.",
+  "authors": "Qian Z, Ji Y, Li R, Lanteri S, Chen H, Li L, Jia Z, Cui Y.",
+  "journal": "Frontiers in genetics",
+  "published": "2022-05-18",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/35664340",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[16]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "CRA004017",
+      "taxon": "Solanum melongena",
+      "count": 100,
+      "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA004017",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9157640.1/PMC9157640.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ea3371d605add12dbb89e11d39dbef670a05c067a29a017c1b57759a57dc8c20"
+    }
+  ],
+  "projects": [
+    {
+      "project": "CRA004017",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3389/fgene.2022.841198",
+      "locator": "Methods: whole-genome resequencing of 100 F2 individuals to build the linkage map; excludes other phenotyped individuals. Article: https://doi.org/10.3389/fgene.2022.841198"
+    },
+    {
+      "project": "CRA004017",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9157640.1/PMC9157640.1.xml",
+      "locator": "sec[16]"
+    }
+  ],
+  "versions": []
+}

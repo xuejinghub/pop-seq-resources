@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA1178355",
+  "title": "Genome‐wide association studies reveal genetic diversity and regulatory loci underlying dwarfing traits in banana",
+  "taxon": "Musa spp.",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1178355",
+  "origin": "reviewed cohort",
+  "runs": 300,
+  "biosamples": 300,
+  "biosamples_tsv": "ee831d319df22f5378849bb1-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/jipb.70002",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "ee831d319df22f5378849bb1-runs.tsv"
+}

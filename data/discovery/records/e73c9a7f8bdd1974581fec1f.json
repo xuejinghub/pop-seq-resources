@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA1120371",
+  "title": "Deep resequencing unveils novel SNPs, InDels, and large structural variants for the clonal fingerprinting of sweet orange [Citrus sinensis (L.) Osbeck]",
+  "taxon": "Citrus sinensis",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1120371",
+  "origin": "reviewed cohort",
+  "runs": 34,
+  "biosamples": 34,
+  "biosamples_tsv": "e73c9a7f8bdd1974581fec1f-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1002/tpg2.20544",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "e73c9a7f8bdd1974581fec1f-runs.tsv"
+}

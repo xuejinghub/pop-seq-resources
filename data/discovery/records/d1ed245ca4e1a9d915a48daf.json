@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA393611",
+  "title": "Whole-genome resequencing of 472 Vitis accessions for grapevine diversity and demographic history analyses",
+  "taxon": "Vitis spp. (48 species)",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA393611",
+  "origin": "reviewed cohort",
+  "runs": 476,
+  "biosamples": 476,
+  "biosamples_tsv": "d1ed245ca4e1a9d915a48daf-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41467-019-09135-8",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1038/s41467-019-09135-8",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "d1ed245ca4e1a9d915a48daf-runs.tsv"
+}

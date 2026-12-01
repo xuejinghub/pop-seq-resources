@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fpls.2025.1644621",
+  "doi": "10.3389/fpls.2025.1644621",
+  "pmid": "40904870",
+  "pmcid": "PMC12401921",
+  "title": "Whole-genome sequencing and phenotyping of neglected and underutilized vegetable melons from the Salento diversity centre (Southern Italy).",
+  "authors": "Guerriero M, Arcieri F, Delvento C, Giudice G, Cannarella MS, Mimiola G, Cavallo G, Ricciardi L, Lotti C, Pavan S.",
+  "journal": "Frontiers in plant science",
+  "published": "2025-08-19",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/40904870",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[16]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA1260727",
+      "taxon": "Cucumis melo",
+      "count": 15,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1260727",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 3,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12401921.1/PMC12401921.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "a4d43ffac33d6505c42a328ed4ea6bbcd477d3a2b816b3020ee13b8b58083aac"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1260727",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3389/fpls.2025.1644621",
+      "locator": "SRA accession from Data availability. Individual biological plants may be represented by multiple accessions or pooling. Count is the number of distinct genomic WGS BioSamples in the linked archive. Article: https://doi.org/10.3389/fpls.2025.1644621"
+    },
+    {
+      "project": "PRJNA1260727",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12401921.1/PMC12401921.1.xml",
+      "locator": "sec[16]"
+    }
+  ],
+  "versions": [],
+  "manifest": "139a59d12df1c14ad0e3dec9-samples.tsv"
+}

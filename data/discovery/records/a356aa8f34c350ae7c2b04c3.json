@@ -1,0 +1,66 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/jhered/esac038",
+  "doi": "10.1093/jhered/esac038",
+  "pmid": "35932226",
+  "pmcid": "PMC9584812",
+  "title": "Extensive genome introgression between domestic ferret and European polecat during population recovery in Great Britain.",
+  "authors": "Etherington GJ, Ciezarek A, Shaw R, Michaux J, Croose E, Haerty W, Di Palma F.",
+  "journal": "The Journal of heredity",
+  "published": "2022-10-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/35932226",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[36]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJEB48359",
+      "taxon": "Mustela spp. and domestic ferrets",
+      "count": 45,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB48359",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 26,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9584812.1/PMC9584812.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "abc8c1b968866ae223a2322f541fee968da2f04b2e18fda100f9644f0da54fae"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB48359",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/jhered/esac038",
+      "locator": "Data accessibility: population-sequencing ENA archive. Reference/other ferret genomes were also reused in analyses. The numeric directory count is the deduplicated public GENOMIC/WGS BioSample count for this project. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9584812/"
+    },
+    {
+      "project": "PRJEB48359",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9584812.1/PMC9584812.1.xml",
+      "locator": "sec[36]"
+    },
+    {
+      "project": "PRJNA25445",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9584812.1/PMC9584812.1.xml",
+      "locator": "body/p[7]"
+    },
+    {
+      "project": "PRJNA254451",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9584812.1/PMC9584812.1.xml",
+      "locator": "sec[36]"
+    }
+  ],
+  "versions": [],
+  "manifest": "a356aa8f34c350ae7c2b04c3-samples.tsv"
+}

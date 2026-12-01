@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1002/ece3.8580",
+  "doi": "10.1002/ece3.8580",
+  "pmid": "35222958",
+  "pmcid": "PMC8844128",
+  "title": "Admixture in Africanized honey bees (<i>Apis mellifera</i>) from Panamá to San Diego, California (U.S.A.).",
+  "authors": "Zárate D, Lima TG, Poole JD, Calfee E, Burton RS, Kohn JR.",
+  "journal": "Ecology and evolution",
+  "published": "2022-02-14",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/35222958",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "statement located",
+  "availability_location": "sec[20]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "Dryad-xwdbrv1ff",
+      "taxon": "Apis mellifera",
+      "count": 60,
+      "archive_url": "https://doi.org/10.5061/dryad.xwdbrv1ff",
+      "unit": "individuals",
+      "depth": "Mean genomic coverage per individual 29 ± 1.2×"
+    }
+  ],
+  "sample_fact_rows": 3,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8844128.1/PMC8844128.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "80a38ca500c1b616c6fcbdd406cab0e14e37ac6b72032b2578f37a5948609e26"
+    }
+  ],
+  "projects": [
+    {
+      "project": "Dryad-xwdbrv1ff",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1002/ece3.8580",
+      "locator": "60 individually indexed bees were sequenced in three lanes. Dryad file list includes paired raw FASTQs for the Central American and US material. Source: author-deposited Dryad dataset 10.5061/dryad.xwdbrv1ff and its linked paper."
+    },
+    {
+      "project": "PRJNA236426",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8844128.1/PMC8844128.1.xml",
+      "locator": "body/p[9]"
+    },
+    {
+      "project": "SRP029219",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8844128.1/PMC8844128.1.xml",
+      "locator": "body/p[9]"
+    }
+  ],
+  "versions": [],
+  "manifest": "1293bef241e7cdafd0f0db49-samples.tsv"
+}

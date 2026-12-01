@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.3390/vetsci12090887",
+  "doi": "10.3390/vetsci12090887",
+  "pmid": "41012812",
+  "pmcid": "PMC12474449",
+  "title": "Detection of the Candidate Genes of Economically Important Traits in Dorper Sheep Through Whole-Genome Resequencing.",
+  "authors": "Wang Z, Liu Z, Sun H, Bai C, Pi T, Ma H, Zhao Z, Yan S.",
+  "journal": "Veterinary sciences",
+  "published": "2025-09-14",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/41012812",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[4]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1130556",
+      "taxon": "Ovis aries",
+      "count": 20,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1130556",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 3,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12474449.1/PMC12474449.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ecaeac8231d2e911340420ae8dfb2ab67cf7311d7bdff650579bc21d9a07c92a"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1130556",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3390/vetsci12090887",
+      "locator": "Methods: 20 newly sampled purebred Dorper sheep. Seventy-three previously published genomes represent additional comparator breeds. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12474449/"
+    },
+    {
+      "project": "PRJNA1130556",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12474449.1/PMC12474449.1.xml",
+      "locator": "notes[4]"
+    }
+  ],
+  "versions": [],
+  "manifest": "0fe26cb9bb8a89a543261319-samples.tsv"
+}

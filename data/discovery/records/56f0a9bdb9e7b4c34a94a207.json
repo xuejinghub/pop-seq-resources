@@ -1,0 +1,72 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/hr/uhad255",
+  "doi": "10.1093/hr/uhad255",
+  "pmid": "38274646",
+  "pmcid": "PMC10809908",
+  "title": "<i>Populus cathayana</i> genome and population resequencing provide insights into its evolution and adaptation.",
+  "authors": "Xiang X, Zhou X, Zi H, Wei H, Cao D, Zhang Y, Zhang L, Hu J.",
+  "journal": "Horticulture research",
+  "published": "2023-12-11",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/38274646",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[25]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJCA014017",
+      "taxon": "Populus cathayana",
+      "count": 438,
+      "archive_url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA014017",
+      "unit": "individuals",
+      "depth": "32.3× mean mapped depth"
+    }
+  ],
+  "sample_fact_rows": 9,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10809908.1/PMC10809908.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "023cf4657acee52dd7c0d275a2759a79cfdf013fedc821b314e70e1bfca0f86c"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJCA014016",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10809908.1/PMC10809908.1.xml",
+      "locator": "body/p[46]"
+    },
+    {
+      "project": "PRJCA014016",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10809908.1/PMC10809908.1.xml",
+      "locator": "sec[25]"
+    },
+    {
+      "project": "PRJCA014017",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/hr/uhad255",
+      "locator": "Abstract and Supplementary Data Table S17. PRJCA014017 contains resequencing for the population; PRJCA014016 contains the reference work. Article: https://doi.org/10.1093/hr/uhad255"
+    },
+    {
+      "project": "PRJCA014017",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10809908.1/PMC10809908.1.xml",
+      "locator": "body/p[46]"
+    },
+    {
+      "project": "PRJCA014017",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10809908.1/PMC10809908.1.xml",
+      "locator": "sec[25]"
+    }
+  ],
+  "versions": [],
+  "manifest": "56f0a9bdb9e7b4c34a94a207-samples.tsv"
+}

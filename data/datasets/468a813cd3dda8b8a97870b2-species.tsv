@@ -1,0 +1,3 @@
+﻿species	biosamples	source
+Ursus americanus	195	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA867575&result=read_run&fields=study_accession,secondary_study_accession,run_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,lat,lon&format=tsv&limit=0
+Ursus arctos	8	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA867575&result=read_run&fields=study_accession,secondary_study_accession,run_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,lat,lon&format=tsv&limit=0

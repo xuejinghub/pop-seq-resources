@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA1427129",
+  "title": "Population-resourced species-specific InDel markers for identifying putative interspecific hybrids between Populus euphratica and Populus pruinosa",
+  "taxon": "Populus euphratica",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1427129",
+  "origin": "reviewed cohort",
+  "runs": 499,
+  "biosamples": 499,
+  "biosamples_tsv": "8e454a51e6003b7c95cc314a-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s12863-026-01486-8",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "8e454a51e6003b7c95cc314a-runs.tsv"
+}

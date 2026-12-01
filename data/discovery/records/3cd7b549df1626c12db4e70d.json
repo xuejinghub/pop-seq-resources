@@ -1,0 +1,78 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12864-022-08896-9",
+  "doi": "10.1186/s12864-022-08896-9",
+  "pmid": "36138352",
+  "pmcid": "PMC9503231",
+  "title": "Population genomics reveals moderate genetic differentiation between populations of endangered Forest Musk Deer located in Shaanxi and Sichuan.",
+  "authors": "Liu G, Zhang BF, Chang J, Hu XL, Li C, Xu TT, Liu SQ, Hu DF.",
+  "journal": "BMC genomics",
+  "published": "2022-09-23",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/36138352",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA765065",
+      "taxon": "Moschus berezovskii",
+      "count": 11,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA765065",
+      "unit": "BioSamples",
+      "depth": "25× mean (16–30×)"
+    }
+  ],
+  "sample_fact_rows": 8,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9503231.1/PMC9503231.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "d10252a0b7d2a07b7c872a85205f3f7b4538c8776deb124423e8e51e32f5dc5c"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA438286",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9503231.1/PMC9503231.1.xml",
+      "locator": "body/p[22]"
+    },
+    {
+      "project": "PRJNA574937",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9503231.1/PMC9503231.1.xml",
+      "locator": "body/p[28]"
+    },
+    {
+      "project": "PRJNA765065",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s12864-022-08896-9",
+      "locator": "Resequencing and variant discovery results; sample accessions in the supplement. The numeric directory count is the deduplicated public GENOMIC/WGS BioSample count for this project. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9503231/"
+    },
+    {
+      "project": "PRJNA765065",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9503231.1/PMC9503231.1.xml",
+      "locator": "body/p[31]"
+    },
+    {
+      "project": "PRJNA765065",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9503231.1/PMC9503231.1.xml",
+      "locator": "body/p[32]"
+    },
+    {
+      "project": "PRJNA765065",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9503231.1/PMC9503231.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "3cd7b549df1626c12db4e70d-samples.tsv"
+}

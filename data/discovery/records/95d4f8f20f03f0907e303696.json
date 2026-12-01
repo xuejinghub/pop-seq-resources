@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.70448",
+  "doi": "10.1111/mec.70448",
+  "pmid": "42360183",
+  "pmcid": "PMC13308388",
+  "title": "Introgression and Divergence in a Young Species Group.",
+  "authors": "Satokangas I, Martin SH, Seifert B, Puukko T, Schultz R, Helanterä H, Kulmuni J.",
+  "journal": "Molecular ecology",
+  "published": "2026-06-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/42360183",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[33]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "Dryad-95x69p91c",
+      "taxon": "Formica aquilonia; F. polyctena; F. rufa; F. lugubris; F. pratensis",
+      "count": 93,
+      "archive_url": "https://doi.org/10.5061/dryad.95x69p91c",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 6,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13308388.1/PMC13308388.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "d00785b4c1a5e3e150fd6a3b806caca845ebde97c92408e2b46d7c828633bcb1"
+    }
+  ],
+  "projects": [
+    {
+      "project": "Dryad-95x69p91c",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.70448",
+      "locator": "Five species in the F. rufa group, 93 IDs in the filtered panel; an additional outgroup VCF has a different scope. Source: author-deposited Dryad dataset 10.5061/dryad.95x69p91c and its linked paper."
+    },
+    {
+      "project": "PRJEB112102",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13308388.1/PMC13308388.1.xml",
+      "locator": "sec[33]"
+    }
+  ],
+  "versions": [],
+  "manifest": "95d4f8f20f03f0907e303696-samples.tsv"
+}

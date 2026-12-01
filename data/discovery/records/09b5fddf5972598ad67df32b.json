@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1371/journal.pbio.3000391",
+  "doi": "10.1371/journal.pbio.3000391",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Widespread selection and gene flow shape the genomic landscape during a radiation of monkeyflowers",
+  "authors": null,
+  "journal": null,
+  "published": null,
+  "kind": "publication",
+  "url": "https://doi.org/10.1371/journal.pbio.3000391",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [
+    {
+      "id": "Dryad-18j0j5q",
+      "taxon": "Mimulus aurantiacus complex; Mimulus clevelandii",
+      "count": 37,
+      "archive_url": "https://doi.org/10.5061/dryad.18j0j5q",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Dryad-18j0j5q",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1371/journal.pbio.3000391",
+      "locator": "Study results; S3 Table; Dryad readme: all_9_taxa_G1_vars.vcf.gz contains all 37 sequenced individuals, with a separate all-sites VCF."
+    }
+  ],
+  "versions": []
+}

@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.13827",
+  "doi": "10.1111/mec.13827",
+  "pmid": "27569902",
+  "pmcid": null,
+  "title": "Region-wide and ecotype-specific differences in demographic histories of threespine stickleback populations, estimated from whole genome sequences.",
+  "authors": "Liu S, Hansen MM, Jacobsen MW.",
+  "journal": "Molecular ecology",
+  "published": "2016-09-14",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/27569902",
+  "license": null,
+  "fulltext": "open JATS unavailable",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "Dryad-46fb1",
+      "taxon": "Gasterosteus aculeatus",
+      "count": 81,
+      "archive_url": "https://doi.org/10.5061/dryad.46fb1",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Dryad-46fb1",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.13827",
+      "locator": "81 WGS fish from Pacific North America, Greenland and northern Europe; deposited VCF is a random 1% subset of the nuclear SNPs, not the complete genome-wide calls. Mitochondrial alignments have a separate scope. Source: author-deposited Dryad dataset 10.5061/dryad.46fb1 and its linked paper."
+    }
+  ],
+  "versions": []
+}

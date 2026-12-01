@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.16858",
+  "doi": "10.1111/mec.16858",
+  "pmid": "36680370",
+  "pmcid": null,
+  "title": "Genomic diversity and differentiation between island and mainland populations of white-tailed eagles (Haliaeetus albicilla).",
+  "authors": "Hansen CCR, Láruson ÁJ, Rasmussen JA, Ballesteros JAC, Sinding MS, Hallgrimsson GT, von Schmalensee M, Stefansson RA, Skarphédinsson KH, Labansen AL, Leivits M, Sonne C, Dietz R, Skelmose K, Boertmann D, Eulaers I, Martin MD, Helgason AS, Gilbert MTP, Pálsson S.",
+  "journal": "Molecular ecology",
+  "published": "2023-02-02",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/36680370",
+  "license": null,
+  "fulltext": "open JATS unavailable",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "Dryad-fqz612jt8",
+      "taxon": "Haliaeetus albicilla",
+      "count": 92,
+      "archive_url": "https://doi.org/10.5061/dryad.fqz612jt8",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Dryad-fqz612jt8",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.16858",
+      "locator": "WGS from 92 historical and contemporary birds in six countries; the deposited 92-individual autosomal VCF and TableS1.csv are identified by the submitters. Source: author-deposited Dryad dataset 10.5061/dryad.fqz612jt8 and its linked paper."
+    }
+  ],
+  "versions": []
+}

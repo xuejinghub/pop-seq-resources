@@ -1,0 +1,3 @@
+﻿species	biosamples	source
+Globicephala melas	1	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA531206&result=read_run&fields=study_accession,secondary_study_accession,run_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,lat,lon&format=tsv&limit=0
+Orcinus orca	119	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA531206&result=read_run&fields=study_accession,secondary_study_accession,run_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,lat,lon&format=tsv&limit=0

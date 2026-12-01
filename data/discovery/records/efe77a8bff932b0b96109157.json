@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/ornithology/ukae030",
+  "doi": "10.1093/ornithology/ukae030",
+  "pmid": null,
+  "pmcid": null,
+  "title": "The Great Rift Valley is a more pronounced biogeographic barrier than the Blue Nile Valley for six Ethiopian Highland passerines in the eastern Afromontane biodiversity hotspot",
+  "authors": null,
+  "journal": null,
+  "published": null,
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/ornithology/ukae030",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [
+    {
+      "id": "Dryad-z34tmpgp2",
+      "taxon": "Cossypha semirufa; Crithagra tristriata; Melaenornis chocolatinus; Sylvia galinieri; Turdus abyssinicus; Zosterops poliogastrus",
+      "count": 46,
+      "archive_url": "https://www.ncbi.nlm.nih.gov/sra/?term=PRJNA948542%20OR%20PRJNA605410",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Dryad-z34tmpgp2",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/ornithology/ukae030",
+      "locator": "The author links both BioProjects to the raw FASTQ. The two complete ENA manifests contain 16 and 30 distinct WGS BioSamples respectively, with zero shared BioSample accessions. The displayed count is the union, not an estimate of independent individuals. Source: author-deposited Dryad dataset 10.5061/dryad.z34tmpgp2 and its linked paper."
+    }
+  ],
+  "versions": []
+}

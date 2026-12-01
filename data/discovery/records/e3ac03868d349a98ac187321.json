@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/eva.70124",
+  "doi": "10.1111/eva.70124",
+  "pmid": "40585861",
+  "pmcid": "PMC12204849",
+  "title": "Going New Places: Successful Adaptation and Genomic Integrity of Grain Amaranth in India.",
+  "authors": "Singh A, Stetter MG.",
+  "journal": "Evolutionary applications",
+  "published": "2025-06-27",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/40585861",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[20]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJEB76492",
+      "taxon": "Amaranthus spp.",
+      "count": 190,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB76492",
+      "unit": "accessions",
+      "depth": "4.3× mean for 190 new accessions"
+    }
+  ],
+  "sample_fact_rows": 5,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12204849.1/PMC12204849.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "053bae5f3ec8e18dc3d173e7f09c555e63eeb62afd9ce5169fcbf29593c68461"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB30531",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12204849.1/PMC12204849.1.xml",
+      "locator": "body/p[27]"
+    },
+    {
+      "project": "PRJEB76492",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/eva.70124",
+      "locator": "Population sequencing results: newly sequenced accessions, distinguished from the combined panel of more than 300 accessions. Article: https://doi.org/10.1111/eva.70124"
+    },
+    {
+      "project": "PRJEB76492",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12204849.1/PMC12204849.1.xml",
+      "locator": "sec[20]"
+    }
+  ],
+  "versions": [],
+  "manifest": "e3ac03868d349a98ac187321-samples.tsv"
+}

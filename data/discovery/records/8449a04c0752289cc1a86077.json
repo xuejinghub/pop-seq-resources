@@ -1,0 +1,25 @@
+{
+  "type": "project",
+  "id": "PRJEB18671",
+  "title": "Resequencing of Common Bean Identifies Regions of Inter–Gene Pool Introgression and Provides Comprehensive Resources for Molecular Breeding",
+  "taxon": "Phaseolus vulgaris",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB18671",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3835/plantgenome2017.08.0068",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.3835/plantgenome2017.08.0068",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.3835/plantgenome2017.08.0068",
+      "relation": "mentioned in full text"
+    }
+  ]
+}

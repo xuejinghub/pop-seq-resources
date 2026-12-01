@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.15310",
+  "doi": "10.1111/mec.15310",
+  "pmid": "31733084",
+  "pmcid": null,
+  "title": "Demographic history has shaped the strongly differentiated corkwing wrasse populations in Northern Europe.",
+  "authors": "Mattingsdal M, Jorde PE, Knutsen H, Jentoft S, Stenseth NC, Sodeland M, Robalo JI, Hansen MM, André C, Blanco Gonzalez E.",
+  "journal": "Molecular ecology",
+  "published": "2019-12-04",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/31733084",
+  "license": null,
+  "fulltext": "open JATS unavailable",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "Dryad-r4xgxd2f4",
+      "taxon": "Symphodus melops",
+      "count": 65,
+      "archive_url": "https://doi.org/10.5061/dryad.r4xgxd2f4",
+      "unit": "samples",
+      "depth": "Approximately 9.16× mean per sample library"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Dryad-r4xgxd2f4",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.15310",
+      "locator": "The deposit describes 65 WGS sample libraries and the filtered northern European SNP dataset. Source: author-deposited Dryad dataset 10.5061/dryad.r4xgxd2f4 and its linked paper."
+    }
+  ],
+  "versions": []
+}

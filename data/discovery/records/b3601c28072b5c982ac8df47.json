@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA388029",
+  "title": "Comparative population genomics identified genomic regions and candidate genes associated with fruit domestication traits in peach",
+  "taxon": "Prunus spp. (peach and relatives)",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA388029",
+  "origin": "reviewed cohort",
+  "runs": 489,
+  "biosamples": 489,
+  "biosamples_tsv": "b3601c28072b5c982ac8df47-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/pbi.13112",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "b3601c28072b5c982ac8df47-runs.tsv"
+}

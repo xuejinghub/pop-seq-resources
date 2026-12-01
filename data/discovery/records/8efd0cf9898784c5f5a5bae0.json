@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fpls.2022.815643",
+  "doi": "10.3389/fpls.2022.815643",
+  "pmid": "35371113",
+  "pmcid": "PMC8965654",
+  "title": "Quantitative Trait Locus Mapping and Identification of Candidate Genes for Resistance to Fusarium Wilt Race 7 Using a Resequencing-Based High Density Genetic Bin Map in a Recombinant Inbred Line Population of &lt;i&gt;Gossypium barbadense&lt;/i&gt;.",
+  "authors": "Han W, Zhao J, Deng X, Gu A, Li D, Wang Y, Lu X, Zu Q, Chen Q, Chen Q, Zhang J, Qu Y.",
+  "journal": "Frontiers in plant science",
+  "published": "2022-03-10",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/35371113",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[20]",
+  "design_hint": "pedigree",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA798892",
+      "taxon": "Gossypium barbadense",
+      "count": 110,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA798892",
+      "unit": "strains",
+      "depth": "7× mean for RILs; parents sequenced at 13× and 16×"
+    }
+  ],
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8965654.1/PMC8965654.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "4709894a383d8eec11c876a1effa0bb4b7dd2fd1d86a736fa8af8b1970fc13e3"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA798892",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3389/fpls.2022.815643",
+      "locator": "Host cotton whole-genome resequencing, Supplementary Table 4. Count excludes the two parents and numbers of plants in phenotyping trials. Article: https://doi.org/10.3389/fpls.2022.815643"
+    },
+    {
+      "project": "PRJNA798892",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8965654.1/PMC8965654.1.xml",
+      "locator": "body/p[49]"
+    },
+    {
+      "project": "PRJNA798892",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8965654.1/PMC8965654.1.xml",
+      "locator": "sec[20]"
+    }
+  ],
+  "versions": [],
+  "manifest": "8efd0cf9898784c5f5a5bae0-samples.tsv"
+}

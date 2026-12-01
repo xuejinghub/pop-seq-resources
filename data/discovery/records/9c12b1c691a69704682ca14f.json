@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA1174391",
+  "title": "Resequencing and phenotyping of the first highly inbred eggplant multiparent population reveal SmLBD13 as a key gene associated with root morphology",
+  "taxon": "Solanum melongena and wild founder ancestry",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1174391",
+  "origin": "reviewed cohort",
+  "runs": 12,
+  "biosamples": 12,
+  "biosamples_tsv": "9c12b1c691a69704682ca14f-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/hr/uhaf167",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1093/hr/uhaf167",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "9c12b1c691a69704682ca14f-runs.tsv"
+}

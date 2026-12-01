@@ -1,0 +1,78 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/hr/uhad208",
+  "doi": "10.1093/hr/uhad208",
+  "pmid": "38046855",
+  "pmcid": "PMC10689055",
+  "title": "Genome resequencing reveals the evolutionary history of garlic reproduction traits.",
+  "authors": "Wang H, Shemesh-Mayer E, Zhang J, Gao S, Zeng Z, Yang Z, Zhang X, Jia H, Wang Y, Song J, Zhang X, Yang W, He Q, Sherman A, Li L, Kamenetsky R, Liu T.",
+  "journal": "Horticulture research",
+  "published": "2023-10-17",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/38046855",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[24]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJCA006629",
+      "taxon": "Allium sativum",
+      "count": 134,
+      "archive_url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA006629",
+      "unit": "accessions",
+      "depth": "9.37× mean alignment depth"
+    }
+  ],
+  "sample_fact_rows": 3,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10689055.1/PMC10689055.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "2042262c25809db60ab95c22cbfeae2675c1a792ffe1bb3545a1bef3f4c9e1e7"
+    }
+  ],
+  "projects": [
+    {
+      "project": "CRA009173",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10689055.1/PMC10689055.1.xml",
+      "locator": "sec[24]"
+    },
+    {
+      "project": "PRJCA006629",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/hr/uhad208",
+      "locator": "Abstract and Supplementary Data Table S1: 134 diverse accessions. Availability names two population variation projects; separate CRA009173 scRNA-seq excluded. Article: https://doi.org/10.1093/hr/uhad208"
+    },
+    {
+      "project": "PRJCA006629",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10689055.1/PMC10689055.1.xml",
+      "locator": "sec[24]"
+    },
+    {
+      "project": "PRJCA012274",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10689055.1/PMC10689055.1.xml",
+      "locator": "sec[24]"
+    },
+    {
+      "project": "PRJNA264944",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10689055.1/PMC10689055.1.xml",
+      "locator": "body/p[37]"
+    },
+    {
+      "project": "PRJNA606385",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10689055.1/PMC10689055.1.xml",
+      "locator": "body/p[5]"
+    }
+  ],
+  "versions": [],
+  "manifest": "3ce7a0ab9d7d3e243248b508-samples.tsv"
+}

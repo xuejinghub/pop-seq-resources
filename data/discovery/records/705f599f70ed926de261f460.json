@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA1083490",
+  "title": "Variable parallelism in the genomic basis of age at maturity across spatial scales in Atlantic Salmon",
+  "taxon": "Salmo salar",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1083490",
+  "origin": "reviewed cohort",
+  "runs": 582,
+  "biosamples": 582,
+  "biosamples_tsv": "705f599f70ed926de261f460-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1002/ece3.11068",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1002/ece3.11068",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "705f599f70ed926de261f460-runs.tsv"
+}

@@ -1,0 +1,66 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/gigascience/giab029",
+  "doi": "10.1093/gigascience/giab029",
+  "pmid": "33954793",
+  "pmcid": "PMC8099771",
+  "title": "The germline mutational process in rhesus macaque and its implications for phylogenetic dating",
+  "authors": "Lucie A Bergeron, Søren Besenbacher, Jaco Bakker, Jiao Zheng, Panyi Li, George Pacheco, Mikkel-Holger S Sinding, Maria Kamilari, M Thomas P Gilbert, Mikkel H Schierup, Guojie Zhang",
+  "journal": "GigaScience",
+  "published": "2021-05-05",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/gigascience/giab029",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[20]",
+  "design_hint": "pedigree",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA588178",
+      "taxon": "Macaca mulatta",
+      "count": 33,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA588178",
+      "unit": "individuals",
+      "depth": "76× mean mapped depth per individual (64–86×)"
+    }
+  ],
+  "sample_fact_rows": 18,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8099771.1/PMC8099771.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "abc5a01d127ee1336f4f85ef806e62b3759dc6bd3533ce9ecf4a50374305634e"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA588178",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/gigascience/giab029",
+      "locator": "Materials, pedigree design and Table 1: 33 animals from two unrelated families yield 19 trios; PRJNA588178 is the whole-genome deposit. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8099771/"
+    },
+    {
+      "project": "PRJNA588178",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8099771.1/PMC8099771.1.xml",
+      "locator": "body/p[28]"
+    },
+    {
+      "project": "PRJNA588178",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8099771.1/PMC8099771.1.xml",
+      "locator": "body/p[46]"
+    },
+    {
+      "project": "PRJNA588178",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8099771.1/PMC8099771.1.xml",
+      "locator": "sec[20]"
+    }
+  ],
+  "versions": [],
+  "manifest": "21dbb362bc18a3abc1b87cd4-samples.tsv"
+}

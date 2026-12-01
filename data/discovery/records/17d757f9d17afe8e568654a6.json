@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA565104",
+  "title": "A comprehensive genome variation map of melon identifies multiple domestication events and loci influencing agronomic traits",
+  "taxon": "Cucumis melo",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA565104",
+  "origin": "reviewed cohort",
+  "runs": 1184,
+  "biosamples": 1184,
+  "biosamples_tsv": "17d757f9d17afe8e568654a6-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41588-019-0522-8",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "17d757f9d17afe8e568654a6-runs.tsv"
+}

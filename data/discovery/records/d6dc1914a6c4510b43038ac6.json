@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41467-024-46124-y",
+  "doi": "10.1038/s41467-024-46124-y",
+  "pmid": "38396028",
+  "pmcid": "PMC10891106",
+  "title": "Japanese wolves are most closely related to dogs and share DNA with East Eurasian dogs.",
+  "authors": "Gojobori J, Arakawa N, Xiaokaiti X, Matsumoto Y, Matsumura S, Hongo H, Ishiguro N, Terai Y.",
+  "journal": "Nature communications",
+  "published": "2024-02-23",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/38396028",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJDB12777",
+      "taxon": "Canis lupus hodophilax; Canis lupus familiaris",
+      "count": 20,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJDB12777",
+      "unit": "individuals",
+      "depth": "7.5–100× for nine wolves; 24–53× for eleven dogs"
+    }
+  ],
+  "sample_fact_rows": 18,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10891106.1/PMC10891106.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "f3ff11711d811bdc67928acef4e05cef041d716b9e4680df2a0ac432df986911"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJDB12777",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41467-024-46124-y",
+      "locator": "Results and Supplementary Data 2. Newly sequenced subset, separate from the British Museum comparative wolf. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10891106/"
+    },
+    {
+      "project": "PRJDB12777",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10891106.1/PMC10891106.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "d6dc1914a6c4510b43038ac6-samples.tsv"
+}

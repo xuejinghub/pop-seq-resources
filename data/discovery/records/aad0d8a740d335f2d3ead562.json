@@ -1,0 +1,48 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/gbe/evaa005",
+  "doi": "10.1093/gbe/evaa005",
+  "pmid": "31958121",
+  "pmcid": "PMC7046165",
+  "title": "Demography and Natural Selection Have Shaped Genetic Variation in the Widely Distributed Conifer Norway Spruce (Picea abies).",
+  "authors": "Wang X, Bernhardsson C, Ingvarsson PK.",
+  "journal": "Genome biology and evolution",
+  "published": "2020-02-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/31958121",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "",
+  "availability_location": "",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJEB34927",
+      "taxon": "Picea abies",
+      "count": 35,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB34927",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 11,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7046165.1/PMC7046165.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "378c13a3ea9b58ae89fc153c3b5ce3153632554c436ced09d5e1062149aedad8"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB34927",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/gbe/evaa005",
+      "locator": "Population sampling and Data deposition; range-wide resequencing cohort. Article: https://doi.org/10.1093/gbe/evaa005"
+    }
+  ],
+  "versions": [],
+  "manifest": "aad0d8a740d335f2d3ead562-samples.tsv"
+}

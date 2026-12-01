@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41588-019-0522-8",
+  "doi": "10.1038/s41588-019-0522-8",
+  "pmid": "31676864",
+  "pmcid": null,
+  "title": "A comprehensive genome variation map of melon identifies multiple domestication events and loci influencing agronomic traits.",
+  "authors": "Zhao G, Lian Q, Zhang Z, Fu Q, He Y, Ma S, Ruggieri V, Monforte AJ, Wang P, Julca I, Wang H, Liu J, Xu Y, Wang R, Ji J, Xu Z, Kong W, Zhong Y, Shang J, Pereira L, Argyris J, Zhang J, Mayobre C, Pujol M, Oren E, Ou D, Wang J, Sun D, Zhao S, Zhu Y, Li N, Katzir N, Gur A, Dogimont C, Schaefer H, Fan W, Bendahmane A, Fei Z, Pitrat M, Gabaldón T, Lin T, Garcia-Mas J, Xu Y, Huang S.",
+  "journal": "Nature genetics",
+  "published": "2019-11-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/31676864",
+  "license": null,
+  "fulltext": "open JATS unavailable",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA565104",
+      "taxon": "Cucumis melo",
+      "count": 1175,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA565104",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA565104",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41588-019-0522-8",
+      "locator": "Author abstract and Data availability; study-wide melon cohort, also described by PRJNA565104. Article: https://doi.org/10.1038/s41588-019-0522-8 The current ENA snapshot for this specific project lists 1184 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    }
+  ],
+  "versions": []
+}

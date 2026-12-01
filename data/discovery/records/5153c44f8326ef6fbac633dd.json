@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1101/gr.277414.122",
+  "doi": "10.1101/gr.277414.122",
+  "pmid": "37308293",
+  "pmcid": "PMC10317125",
+  "title": "The fine-scale recombination rate variation and associations with genomic features in a butterfly.",
+  "authors": "Palahí I Torres A, Höök L, Näsvall K, Shipilina D, Wiklund C, Vila R, Pruisscher P, Backström N.",
+  "journal": "Genome research",
+  "published": "2023-05-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/37308293",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "Dryad-qrfj6q5m7",
+      "taxon": "Leptidea sinapis",
+      "count": 84,
+      "archive_url": "https://doi.org/10.5061/dryad.qrfj6q5m7",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Dryad-qrfj6q5m7",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1101/gr.277414.122",
+      "locator": "84 Swedish individuals selected for whole-genome resequencing; chromosome-specific variant calls and downstream recombination estimates are deposited. Source: author-deposited Dryad dataset 10.5061/dryad.qrfj6q5m7 and its linked paper."
+    }
+  ],
+  "versions": []
+}

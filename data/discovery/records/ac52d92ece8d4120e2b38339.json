@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJEB110820",
+  "title": "Over‐Representation of Sperm‐Associated Deleterious Mutations Across Wild and Ex Situ Cheetah (Acinonyx jubatus) Populations",
+  "taxon": "Acinonyx jubatus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB110820",
+  "origin": "reviewed cohort",
+  "runs": 32,
+  "biosamples": 32,
+  "biosamples_tsv": "ac52d92ece8d4120e2b38339-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/mec.70513",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1111/mec.70513",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "ac52d92ece8d4120e2b38339-runs.tsv"
+}

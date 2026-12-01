@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/hr/uhaf087",
+  "doi": "10.1093/hr/uhaf087",
+  "pmid": "40843222",
+  "pmcid": "PMC12365598",
+  "title": "Integrating whole-genome resequencing and machine learning to refine QTL analysis for fruit quality traits in peach.",
+  "authors": "Fan J, Wu J, Arús P, Li Y, Cao K, Wang L.",
+  "journal": "Horticulture research",
+  "published": "2025-05-23",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/40843222",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[26]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1167467",
+      "taxon": "Prunus persica",
+      "count": 237,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1167467",
+      "unit": "individuals",
+      "depth": "~20× average for the two parents and 235 progeny"
+    }
+  ],
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12365598.1/PMC12365598.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "accbfacb432e230d64b3db6dd414e9854317489f212eeefbd564116c95c8932e"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1167467",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/hr/uhaf087",
+      "locator": "Methods and Data availability: two parents plus 235 sequenced progeny. Author deposit also available at 10.6084/m9.figshare.27309288.v1. Article: https://doi.org/10.1093/hr/uhaf087"
+    },
+    {
+      "project": "PRJNA1167467",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12365598.1/PMC12365598.1.xml",
+      "locator": "sec[26]"
+    }
+  ],
+  "versions": [],
+  "manifest": "c957d9d0f934eeb3f7bc8f67-samples.tsv"
+}

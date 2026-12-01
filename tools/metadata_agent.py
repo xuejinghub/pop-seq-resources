@@ -372,6 +372,11 @@ def main():
         print("SMTP accepted report")
         return 0
     cfg = json.loads((ROOT / "tools/harvest/config.json").read_text())
+    from harvest.directory import genus_groups, reviews
+
+    cfg["taxon_terms"] = sorted(
+        set(cfg["taxon_terms"]) | set(genus_groups(reviews(ROOT).values()))
+    )
     runtime = ROOT / "tmp/metadata-agent"
     runtime.mkdir(parents=True, exist_ok=True)
     with (runtime / "writer.lock").open("a") as lock:

@@ -1,0 +1,21 @@
+{
+  "type": "project",
+  "id": "CRA004017",
+  "title": "Identifying Quantitative Trait Loci for Thousand Grain Weight in Eggplant by Genome Re-Sequencing Analysis",
+  "taxon": "Solanum melongena",
+  "url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA004017",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3389/fgene.2022.841198",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.3389/fgene.2022.841198",
+      "relation": "data availability statement"
+    }
+  ]
+}

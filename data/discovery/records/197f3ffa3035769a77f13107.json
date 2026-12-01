@@ -1,0 +1,27 @@
+{
+  "type": "project",
+  "id": "PRJNA673789",
+  "title": "Genome-wide association study in quinoa reveals selection pattern typical for crops with a short breeding history",
+  "taxon": "Chenopodium quinoa",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA673789",
+  "origin": "reviewed cohort",
+  "runs": 296,
+  "biosamples": 296,
+  "biosamples_tsv": "197f3ffa3035769a77f13107-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.7554/elife.66873",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.7554/elife.66873",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.7554/elife.66873",
+      "relation": "mentioned in full text"
+    }
+  ],
+  "manifest": "197f3ffa3035769a77f13107-runs.tsv"
+}

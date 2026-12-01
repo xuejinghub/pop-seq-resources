@@ -1,0 +1,78 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/molbev/msy041",
+  "doi": "10.1093/molbev/msy041",
+  "pmid": "29688544",
+  "pmcid": "PMC5913675",
+  "title": "Insights into Platypus Population Structure and History from Whole-Genome Sequencing.",
+  "authors": "Martin HC, Batty EM, Hussin J, Westall P, Daish T, Kolomyjec S, Piazza P, Bowden R, Hawkins M, Grant T, Moritz C, Grutzner F, Gongora J, Donnelly P.",
+  "journal": "Molecular biology and evolution",
+  "published": "2018-05-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/29688544",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[21]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJEB24914",
+      "taxon": "Ornithorhynchus anatinus",
+      "count": 57,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB24914",
+      "unit": "individuals",
+      "depth": "12–21× for 57 animals, including one technical duplicate"
+    }
+  ],
+  "sample_fact_rows": 13,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5913675.1/PMC5913675.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "334ed4da1119d0717f64bbcaf25e16a590dc9fe14a3ed4b1cac2b5e31d2b464a"
+    }
+  ],
+  "projects": [
+    {
+      "project": "ERP106780",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5913675.1/PMC5913675.1.xml",
+      "locator": "body/p[69]"
+    },
+    {
+      "project": "ERP106780",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5913675.1/PMC5913675.1.xml",
+      "locator": "sec[21]"
+    },
+    {
+      "project": "PRJEB24914",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/molbev/msy041",
+      "locator": "Methods: 57 samples with one resequenced twice. Population short reads are in ERP106780; PRJNA433451 is the separate reference project. Archive snapshot: 58 distinct WGS BioSamples. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC5913675/"
+    },
+    {
+      "project": "PRJNA433451",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5913675.1/PMC5913675.1.xml",
+      "locator": "body/p[55]"
+    },
+    {
+      "project": "PRJNA433451",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5913675.1/PMC5913675.1.xml",
+      "locator": "body/p[69]"
+    },
+    {
+      "project": "PRJNA433451",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5913675.1/PMC5913675.1.xml",
+      "locator": "sec[21]"
+    }
+  ],
+  "versions": [],
+  "manifest": "c928080f5090207fc9b49126-samples.tsv"
+}

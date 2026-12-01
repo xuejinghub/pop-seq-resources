@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/eva.13046",
+  "doi": "10.1111/eva.13046",
+  "pmid": "33294010",
+  "pmcid": "PMC7691461",
+  "title": "Genetic architecture, demographic history, and genomic differentiation of <i>Populus davidiana</i> revealed by whole-genome resequencing.",
+  "authors": "Hou Z, Li A, Zhang J.",
+  "journal": "Evolutionary applications",
+  "published": "2020-07-15",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/33294010",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[28]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "CRA001592",
+      "taxon": "Populus davidiana",
+      "count": 75,
+      "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA001592",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 6,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7691461.1/PMC7691461.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "2b932604e43c3e47cc4bb722dd0fd961d8238afdcae0467ceca05dfe0c861db1"
+    }
+  ],
+  "projects": [
+    {
+      "project": "CRA001592",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/eva.13046",
+      "locator": "Abstract and GSA access statement: 75 individual trees spanning three regional groups. Article: https://doi.org/10.1111/eva.13046"
+    },
+    {
+      "project": "CRA001592",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7691461.1/PMC7691461.1.xml",
+      "locator": "body/p[7]"
+    },
+    {
+      "project": "CRA001592",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7691461.1/PMC7691461.1.xml",
+      "locator": "sec[28]"
+    }
+  ],
+  "versions": [],
+  "manifest": "e45f0d8af71bf34d62fccc6e-samples.tsv"
+}

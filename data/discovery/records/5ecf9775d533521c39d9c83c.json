@@ -1,0 +1,78 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41477-023-01526-6",
+  "doi": "10.1038/s41477-023-01526-6",
+  "pmid": "37770615",
+  "pmcid": "PMC10581907",
+  "title": "Population genomics identifies genetic signatures of carrot domestication and improvement and uncovers the origin of high-carotenoid orange carrots.",
+  "authors": "Coe K, Bostan H, Rolling W, Turner-Hissong S, Macko-Podgórni A, Senalik D, Liu S, Seth R, Curaba J, Mengist MF, Grzebelus D, Van Deynze A, Dawson J, Ellison S, Simon P, Iorizzo M.",
+  "journal": "Nature plants",
+  "published": "2023-09-28",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/37770615",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA865653",
+      "taxon": "Daucus carota and relatives",
+      "count": 630,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA865653",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 8,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10581907.1/PMC10581907.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "aec9dab0db79ae644c46b2dc544ff74e9d0452aa7c2df30c131d6b358765bb41"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA285926",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10581907.1/PMC10581907.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJNA350691",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10581907.1/PMC10581907.1.xml",
+      "locator": "body/p[65]"
+    },
+    {
+      "project": "PRJNA798760",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10581907.1/PMC10581907.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJNA865166",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10581907.1/PMC10581907.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJNA865653",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41477-023-01526-6",
+      "locator": "Study-wide resequencing cohort. Data availability identifies PRJNA865653 as the resequencing component of umbrella PRJNA285926, with additional previously published reads. Article: https://doi.org/10.1038/s41477-023-01526-6 The current ENA snapshot for this specific project lists 621 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    },
+    {
+      "project": "PRJNA865653",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10581907.1/PMC10581907.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "5ecf9775d533521c39d9c83c-samples.tsv"
+}

@@ -2,6 +2,7 @@
 
 from datetime import date, timedelta
 import re
+from functools import lru_cache
 from .net import address
 from .extract import clean, text, xml
 from .store import doi
@@ -19,6 +20,17 @@ DESIGN = re.compile(
 )
 
 
+@lru_cache(maxsize=32)
+def taxon_pattern(terms):
+    words = sorted({x for x in terms if x}, key=len, reverse=True)
+    return re.compile(
+        r"(?<!\w)(?:" + "|".join(map(re.escape, words)) + r")(?!\w)"
+        if words
+        else r"(?!)",
+        re.I,
+    )
+
+
 def eligible(s, cfg):
     title, _, description = s.partition("\n")
     if re.search(
@@ -30,10 +42,7 @@ def eligible(s, cfg):
     return bool(
         GENOMICS.search(s)
         and DESIGN.search(s)
-        and any(
-            re.search(r"(?<!\w)" + re.escape(term) + r"(?!\w)", s, re.I)
-            for term in cfg["taxon_terms"]
-        )
+        and taxon_pattern(tuple(cfg["taxon_terms"])).search(s)
     )
 
 
@@ -355,7 +364,7 @@ def pubmed(client, start, end, cursor, mode, cfg):
         retstart=offset,
     )
     search = client.json(address(NCBI + "/esearch.fcgi", **params))["esearchresult"]
-    if any(search.get("errorlist",{}).values()):
+    if any(search.get("errorlist", {}).values()):
         raise ValueError("PubMed rejected a search term")
     if int(search["count"]) > 9999:
         raise ValueError("PubMed window exceeds ESearch capacity; narrow the search")

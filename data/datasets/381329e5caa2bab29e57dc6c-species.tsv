@@ -1,0 +1,5 @@
+﻿species	biosamples	source
+Phoca vitulina	1	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA1142506&result=read_run&fields=study_accession,secondary_study_accession,run_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,lat,lon&format=tsv&limit=0
+Pusa caspica	1	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA1142506&result=read_run&fields=study_accession,secondary_study_accession,run_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,lat,lon&format=tsv&limit=0
+Pusa hispida	1	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA1142506&result=read_run&fields=study_accession,secondary_study_accession,run_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,lat,lon&format=tsv&limit=0
+Pusa sibirica	6	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA1142506&result=read_run&fields=study_accession,secondary_study_accession,run_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,lat,lon&format=tsv&limit=0

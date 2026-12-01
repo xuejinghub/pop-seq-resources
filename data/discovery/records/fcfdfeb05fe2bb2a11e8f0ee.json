@@ -1,0 +1,66 @@
+{
+  "type": "paper",
+  "id": "doi:10.1002/advs.202003634",
+  "doi": "10.1002/advs.202003634",
+  "pmid": "34026441",
+  "pmcid": "PMC8132148",
+  "title": "Parallel and Intertwining Threads of Domestication in Allopolyploid Cotton.",
+  "authors": "Yuan D, Grover CE, Hu G, Pan M, Miller ER, Conover JL, Hunt SP, Udall JA, Wendel JF.",
+  "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+  "published": "2021-03-15",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/34026441",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[35]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA414461",
+      "taxon": "Gossypium spp.",
+      "count": 644,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA414461",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 5,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8132148.1/PMC8132148.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "a4435441c131158914aad456c8cb8aee12eebeae784ee5b605d254e0d7c05ae5"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA414461",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1002/advs.202003634",
+      "locator": "The paper refers to the public sequencing-project collection. Count refers to genomic WGS BioSamples and can include related accessions beyond the focal study. Count is the number of distinct genomic WGS BioSamples in the linked archive. Article: https://doi.org/10.1002/advs.202003634"
+    },
+    {
+      "project": "PRJNA414461",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8132148.1/PMC8132148.1.xml",
+      "locator": "body/p[59]"
+    },
+    {
+      "project": "PRJNA414461",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8132148.1/PMC8132148.1.xml",
+      "locator": "sec[35]"
+    },
+    {
+      "project": "PRJNA490626",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8132148.1/PMC8132148.1.xml",
+      "locator": "body/p[66]"
+    }
+  ],
+  "versions": [],
+  "manifest": "fcfdfeb05fe2bb2a11e8f0ee-samples.tsv"
+}

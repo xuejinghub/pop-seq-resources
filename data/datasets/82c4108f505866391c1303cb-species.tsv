@@ -1,0 +1,3 @@
+﻿species	biosamples	source
+Poecile atricapillus	102	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA893818&result=read_run&fields=run_accession,study_accession,secondary_study_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,location,lat,lon&format=tsv&limit=0
+Poecile gambeli	64	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA893818&result=read_run&fields=run_accession,study_accession,secondary_study_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,location,lat,lon&format=tsv&limit=0

@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/hr/uhaf237",
+  "doi": "10.1093/hr/uhaf237",
+  "pmid": "41355940",
+  "pmcid": "PMC12679915",
+  "title": "Genome resequencing and custom genotyping elucidates the origin and dissemination history of an emblematic grapevine cultivar, 'Tempranillo Tinto'.",
+  "authors": "Tello J, Carbonell-Bejerano P, Torres-Pérez R, Ferradás Y, Royo C, Portu J, Cibriáin JF, Oliveros JC, Ibáñez J, Martínez-Zapater JM.",
+  "journal": "Horticulture research",
+  "published": "2025-09-03",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/41355940",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[23]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1224223",
+      "taxon": "Vitis vinifera",
+      "count": 35,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1224223",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12679915.1/PMC12679915.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "7dd536d6f00117b044e47df9a2f7e6f885b0b6dfdce527a08ee7a3b92a07388c"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1224223",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/hr/uhaf237",
+      "locator": "Abstract and Data availability: 35 Tempranillo Tinto vines from seven Iberian wine regions. Article: https://doi.org/10.1093/hr/uhaf237"
+    },
+    {
+      "project": "PRJNA1224223",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12679915.1/PMC12679915.1.xml",
+      "locator": "body/p[32]"
+    },
+    {
+      "project": "PRJNA1224223",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12679915.1/PMC12679915.1.xml",
+      "locator": "sec[23]"
+    }
+  ],
+  "versions": [],
+  "manifest": "5e5938e955390672229d6692-samples.tsv"
+}

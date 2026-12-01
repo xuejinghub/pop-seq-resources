@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.17639",
+  "doi": "10.1111/mec.17639",
+  "pmid": "39791197",
+  "pmcid": "PMC12143369",
+  "title": "Potential Adaptive Introgression From Dogs in Iberian Grey Wolves (Canis lupus).",
+  "authors": "Sarabia C, Salado I, Fernández-Gil A, vonHoldt BM, Hofreiter M, Vilà C, Leonard JA.",
+  "journal": "Molecular ecology",
+  "published": "2025-01-10",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/39791197",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA1148792",
+      "taxon": "Canis lupus signatus",
+      "count": 24,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1148792",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA1148792",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.17639",
+      "locator": "Data availability; the linked project is a subset of the paper-wide analysis of 150 canid genomes. The numeric directory count is the deduplicated public GENOMIC/WGS BioSample count for this project. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12143369/"
+    }
+  ],
+  "versions": []
+}

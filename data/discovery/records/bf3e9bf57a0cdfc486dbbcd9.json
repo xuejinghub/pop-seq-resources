@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/jipb.70002",
+  "doi": "10.1111/jipb.70002",
+  "pmid": "40728107",
+  "pmcid": "PMC12498080",
+  "title": "Genome-wide association studies reveal genetic diversity and regulatory loci underlying dwarfing traits in banana.",
+  "authors": "Li Y, Feng J, Yan L, Wei S, Hu H, Liu J, Xie Y, Cai B, Li K, Zhao Y, Chen Y, Cheng Q, Cao M, Wang Y, Wei Y, Li W, Wang W, Xie J, Han Z.",
+  "journal": "Journal of integrative plant biology",
+  "published": "2025-07-29",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/40728107",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1178355",
+      "taxon": "Musa spp.",
+      "count": 300,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1178355",
+      "unit": "accessions",
+      "depth": "20.98× average sequencing depth across accessions"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA1178355",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/jipb.70002",
+      "locator": "Results, Table S1 and Data availability: 300 resequenced Musa accessions. Article: https://doi.org/10.1111/jipb.70002"
+    }
+  ],
+  "versions": []
+}

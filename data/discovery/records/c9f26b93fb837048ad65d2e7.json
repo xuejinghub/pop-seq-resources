@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1126/science.abk0639",
+  "doi": "10.1126/science.abk0639",
+  "pmid": "35482869",
+  "pmcid": "PMC9675396",
+  "title": "Ancestry-inclusive dog genomics challenges popular breed stereotypes.",
+  "authors": "Morrill K, Hekman J, Li X, McClure J, Logan B, Goodman L, Gao M, Dong Y, Alonso M, Carmichael E, Snyder-Mackler N, Alonso J, Noh HJ, Johnson J, Koltookian M, Lieu C, Megquier K, Swofford R, Turner-Maier J, White ME, Weng Z, Colubri A, Genereux DP, Lord KA, Karlsson EK.",
+  "journal": "Science (New York, N.Y.)",
+  "published": "2022-04-29",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/35482869",
+  "license": null,
+  "fulltext": "rights unconfirmed",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA675863",
+      "taxon": "Canis lupus familiaris",
+      "count": 1715,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA675863",
+      "unit": "individuals",
+      "depth": "0.6× mean (SD 0.3×) across 1,715 low-pass dogs"
+    },
+    {
+      "id": "PRJNA683923",
+      "taxon": "Canis lupus familiaris",
+      "count": 27,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA683923",
+      "unit": "individuals",
+      "depth": "46× mean (30–67×) for the 27 high-depth pet dogs"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA675863",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1126/science.abk0639",
+      "locator": "Results and Data and materials availability: low-pass WGS arm. Another 440 dogs genotyped on arrays contributed to the combined 2,155-dog set. VCF link is the broader Canid Variants release. Repository-to-paper link: https://doi.org/10.5061/dryad.g4f4qrfr0; paper: https://pmc.ncbi.nlm.nih.gov/articles/PMC9675396/. Archive snapshot: 3313 genomic WGS BioSamples in this BioProject; the displayed count refers to the specified publication cohort."
+    },
+    {
+      "project": "PRJNA683923",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1126/science.abk0639",
+      "locator": "Methods and Data and materials availability identify a separate high-depth sequencing arm and a separate BioProject. VCF link covers the broader Canid Variants release. Repository-to-paper link: https://doi.org/10.5061/dryad.g4f4qrfr0; paper: https://pmc.ncbi.nlm.nih.gov/articles/PMC9675396/. Archive snapshot: 93 genomic WGS BioSamples in this BioProject; the displayed count refers to the specified publication cohort."
+    }
+  ],
+  "versions": []
+}

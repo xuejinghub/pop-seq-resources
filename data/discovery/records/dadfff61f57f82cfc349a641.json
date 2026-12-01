@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1101/gr.204255.116",
+  "doi": "10.1101/gr.204255.116",
+  "pmid": "27934697",
+  "pmcid": "PMC5131817",
+  "title": "The population genomics of rhesus macaques (Macaca mulatta) based on whole-genome sequences.",
+  "authors": "Xue C, Raveendran M, Harris RA, Fawcett GL, Liu X, White S, Dahdouli M, Rio Deiros D, Below JE, Salerno W, Cox L, Fan G, Ferguson B, Horvath J, Johnson Z, Kanthaswamy S, Kubisch HM, Liu D, Platt M, Smith DG, Sun B, Vallender EJ, Wang F, Wiseman RW, Chen R, Muzny DM, Gibbs RA, Yu F, Rogers J.",
+  "journal": "Genome research",
+  "published": "2016-10-17",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/27934697",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA251548",
+      "taxon": "Macaca mulatta",
+      "count": 853,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA251548",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA251548",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1101/gr.204255.116",
+      "locator": "Whole-genome sequence data underlying the rhesus population paper; this frequently reused BioProject has grown beyond the original study cohort. The numeric directory count is the deduplicated public GENOMIC/WGS BioSample count for this project. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC5131817/"
+    }
+  ],
+  "versions": []
+}

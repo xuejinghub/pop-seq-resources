@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.16409",
+  "doi": "10.1111/mec.16409",
+  "pmid": "35202502",
+  "pmcid": "PMC9314028",
+  "title": "Whole-genome sequencing illuminates multifaceted targets of selection to humic substances in Eurasian perch.",
+  "authors": "Ozerov M, Noreikiene K, Kahar S, Huss M, Huusko A, Kõiv T, Sepp M, López ME, Gårdmark A, Gross R, Vasemägi A.",
+  "journal": "Molecular ecology",
+  "published": "2022-03-06",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/35202502",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [
+    {
+      "id": "Dryad-m0cfxpp4t",
+      "taxon": "Perca fluviatilis",
+      "count": 32,
+      "archive_url": "https://doi.org/10.5061/dryad.m0cfxpp4t",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Dryad-m0cfxpp4t",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.16409",
+      "locator": "One fish from each of 16 humic and 16 clear-water lakes. Dryad deposit is the WGS-derived SNP genotypes, with methods and sample count. Source: author-deposited Dryad dataset 10.5061/dryad.m0cfxpp4t and its linked paper."
+    }
+  ],
+  "versions": []
+}

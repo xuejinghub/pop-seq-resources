@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/tpj.70908",
+  "doi": "10.1111/tpj.70908",
+  "pmid": "42130455",
+  "pmcid": "PMC13173320",
+  "title": "Insights into lentil diversity, domestication, and the genetic basis of important agronomic traits through resequencing of 238 Lens accessions.",
+  "authors": "Ma Y, Main D, Coyne CJ, Porter LD, Heineck GC, Burrows M, Warburton ML, Uhdre R, Sari H, Bourland B, Bett K, McGee RJ.",
+  "journal": "The Plant journal : for cell and molecular biology",
+  "published": "2026-05-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/42130455",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[24]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1128027",
+      "taxon": "Lens spp.",
+      "count": 238,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1128027",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13173320.1/PMC13173320.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "067434c5696af2e1e601c468257c2939e6c8518f84352d8c24ea2c864c7c9975"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1128027",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/tpj.70908",
+      "locator": "Abstract: 112 cultivated lentils, 71 landraces and 55 wild accessions. Data availability lists the WGS project. Article: https://doi.org/10.1111/tpj.70908"
+    },
+    {
+      "project": "PRJNA1128027",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13173320.1/PMC13173320.1.xml",
+      "locator": "sec[24]"
+    }
+  ],
+  "versions": [],
+  "manifest": "dd46c028e18104de9067a84c-samples.tsv"
+}

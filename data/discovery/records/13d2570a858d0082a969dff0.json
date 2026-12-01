@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA1068427",
+  "title": "Estimating realized relatedness in free-ranging macaques by inferring identity-by-descent segments",
+  "taxon": "Macaca mulatta",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1068427",
+  "origin": "reviewed cohort",
+  "runs": 102,
+  "biosamples": 102,
+  "biosamples_tsv": "13d2570a858d0082a969dff0-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1073/pnas.2401106122",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "13d2570a858d0082a969dff0-runs.tsv"
+}

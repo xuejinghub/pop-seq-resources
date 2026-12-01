@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA1006708",
+  "title": "Conserved islands of divergence associated with adaptive variation in sockeye salmon are maintained by multiple mechanisms",
+  "taxon": "Oncorhynchus nerka",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1006708",
+  "origin": "reviewed cohort",
+  "runs": 189,
+  "biosamples": 189,
+  "biosamples_tsv": "db756cccbd0e4196adbea6b7-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/mec.17126",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "db756cccbd0e4196adbea6b7-runs.tsv"
+}

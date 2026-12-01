@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJEB44874",
+  "title": "Bottleneck‐associated changes in the genomic landscape of genetic diversity in wild lynx populations",
+  "taxon": "Lynx pardinus; Lynx lynx",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB44874",
+  "origin": "reviewed cohort",
+  "runs": 48,
+  "biosamples": 48,
+  "biosamples_tsv": "3eb110c1074425c9e1e3ac39-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/eva.13302",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1111/eva.13302",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "3eb110c1074425c9e1e3ac39-runs.tsv"
+}

@@ -1,0 +1,59 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/hr/uhac205",
+  "doi": "10.1093/hr/uhac205",
+  "pmid": "36467269",
+  "pmcid": "PMC9715576",
+  "title": "Resequencing worldwide spinach germplasm for identification of field resistance QTLs to downy mildew and assessment of genomic selection methods.",
+  "authors": "Bhattarai G, Shi A, Mou B, Correll JC.",
+  "journal": "Horticulture research",
+  "published": "2022-09-13",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/36467269",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[24]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA860974",
+      "taxon": "Spinacia spp.",
+      "count": 436,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA860974",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9715576.1/PMC9715576.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "715cac709983beb5033d64215825f6f711184b954fa9ea7dc0a3e6f79719cfc5"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA860974",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/hr/uhac205",
+      "locator": "Availability explicitly links the raw spinach germplasm WGS reads to this BioProject; excludes genotyping-only validation. Count is the number of distinct genomic WGS BioSamples in the linked archive. Article: https://doi.org/10.1093/hr/uhac205"
+    },
+    {
+      "project": "PRJNA860974",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9715576.1/PMC9715576.1.xml",
+      "locator": "body/p[60]"
+    },
+    {
+      "project": "PRJNA860974",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9715576.1/PMC9715576.1.xml",
+      "locator": "sec[24]"
+    }
+  ],
+  "versions": []
+}

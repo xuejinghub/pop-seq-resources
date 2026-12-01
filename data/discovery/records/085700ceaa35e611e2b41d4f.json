@@ -1,0 +1,72 @@
+{
+  "type": "paper",
+  "id": "doi:10.1371/journal.pone.0223441",
+  "doi": "10.1371/journal.pone.0223441",
+  "pmid": "31596903",
+  "pmcid": "PMC6785133",
+  "title": "Whole genome resequencing of watermelons to identify single nucleotide polymorphisms related to flesh color and lycopene content.",
+  "authors": "Subburaj S, Lee K, Jeon Y, Tu L, Son G, Choi S, Lim YP, McGregor C, Lee GJ.",
+  "journal": "PloS one",
+  "published": "2019-10-09",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/31596903",
+  "license": "CC0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[1]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA516776",
+      "taxon": "Citrullus lanatus",
+      "count": 24,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA516776",
+      "unit": "strains",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 20,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6785133.1/PMC6785133.1.xml",
+      "kind": "JATS full text",
+      "license": "CC0",
+      "sha256": "7a5657d05f8c0e2cd17ca39ef8737e2dce46769ef7965548582998dd49fe9777"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA338036",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6785133.1/PMC6785133.1.xml",
+      "locator": "body/p[38]"
+    },
+    {
+      "project": "PRJNA516776",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1371/journal.pone.0223441",
+      "locator": "Results: 24 resequenced inbred lines; the separate validation cultivars are excluded. Article: https://doi.org/10.1371/journal.pone.0223441"
+    },
+    {
+      "project": "PRJNA516776",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6785133.1/PMC6785133.1.xml",
+      "locator": "body/p[23]"
+    },
+    {
+      "project": "PRJNA516776",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6785133.1/PMC6785133.1.xml",
+      "locator": "custom-meta[18]"
+    },
+    {
+      "project": "PRJNA516776",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6785133.1/PMC6785133.1.xml",
+      "locator": "notes[1]"
+    }
+  ],
+  "versions": [],
+  "manifest": "085700ceaa35e611e2b41d4f-samples.tsv"
+}

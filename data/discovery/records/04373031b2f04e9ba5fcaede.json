@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/jhered/esaf039",
+  "doi": "10.1093/jhered/esaf039",
+  "pmid": "40570182",
+  "pmcid": "PMC12767200",
+  "title": "Demographic expansion and panmixia in a St. Martin endemic, Anolis pogus, coincides with the decline of a competitor.",
+  "authors": "Yuan ML, Merjenburgh J, van Wagensveld TP, Esposito LA, Bell RC, Myers EA.",
+  "journal": "The Journal of heredity",
+  "published": "2026-01-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/40570182",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA1278788",
+      "taxon": "Anolis pogus",
+      "count": 54,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1278788",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA1278788",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/jhered/esaf039",
+      "locator": "WGS on 54 individuals; the dataset documentation points sequencing reads to PRJNA1278788. The 100 abundance-survey plots are not sequencing samples. Source: author-deposited Dryad dataset 10.5061/dryad.59zw3r2mg and its linked paper."
+    }
+  ],
+  "versions": []
+}

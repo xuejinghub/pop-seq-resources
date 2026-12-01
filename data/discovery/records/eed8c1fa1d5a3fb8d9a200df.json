@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fpls.2023.1131975",
+  "doi": "10.3389/fpls.2023.1131975",
+  "pmid": "36909448",
+  "pmcid": "PMC9995652",
+  "title": "Genetic mapping of QTLs controlling brown seed coat traits by genome resequencing in sesame (<i>Sesamum indicum</i> L.).",
+  "authors": "Wang H, Cui C, Liu Y, Zheng Y, Zhao Y, Chen X, Wang X, Jing B, Mei H, Wang Z.",
+  "journal": "Frontiers in plant science",
+  "published": "2023-02-23",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/36909448",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[20]",
+  "design_hint": "pedigree",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA934094",
+      "taxon": "Sesamum indicum",
+      "count": 317,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA934094",
+      "unit": "BioSamples",
+      "depth": "18.61× mean for parents; 5.16× for RILs"
+    }
+  ],
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9995652.1/PMC9995652.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "54cd6b389d5380a4a3b3c597dd30c1c54450caff5dfd36f82e4d5adc7e07e670"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA934094",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3389/fpls.2023.1131975",
+      "locator": "Methods/Results, sequencing coverage and Supplementary Table 2. Directory count covers the entire WGS archive. Count is the number of distinct genomic WGS BioSamples in the linked archive. Article: https://doi.org/10.3389/fpls.2023.1131975"
+    },
+    {
+      "project": "PRJNA934094",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9995652.1/PMC9995652.1.xml",
+      "locator": "body/p[31]"
+    },
+    {
+      "project": "PRJNA934094",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9995652.1/PMC9995652.1.xml",
+      "locator": "sec[20]"
+    }
+  ],
+  "versions": [],
+  "manifest": "eed8c1fa1d5a3fb8d9a200df-samples.tsv"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA646044",
+  "title": "Population sequencing enhances understanding of tea plant evolution",
+  "taxon": "Camellia spp. (tea accessions)",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA646044",
+  "origin": "reviewed cohort",
+  "runs": 142,
+  "biosamples": 140,
+  "biosamples_tsv": "7b677b2b7c82c87ef90edefd-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41467-020-18228-8",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "7b677b2b7c82c87ef90edefd-runs.tsv"
+}

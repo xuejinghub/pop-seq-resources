@@ -1,0 +1,65 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/hdy.2016.107",
+  "doi": "10.1038/hdy.2016.107",
+  "pmid": "27925618",
+  "pmcid": "PMC5176112",
+  "title": "The comparative landscape of duplications in Heliconius melpomene and Heliconius cydno.",
+  "authors": "Pinharanda A, Martin SH, Barker SL, Davey JW, Jiggins CD.",
+  "journal": "Heredity",
+  "published": "2016-12-07",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/27925618",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "",
+  "availability_location": "",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "Dryad-8jv30",
+      "taxon": "Heliconius melpomene; Heliconius cydno",
+      "count": 34,
+      "archive_url": "https://doi.org/10.5061/dryad.8jv30",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5176112.1/PMC5176112.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "edf404d65ba54c2b0e7e63e7bc32cc32686fa62b92510014f009b8ffcb6e5541"
+    }
+  ],
+  "projects": [
+    {
+      "project": "Dryad-8jv30",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/hdy.2016.107",
+      "locator": "Whole-genome resequencing of 34 butterflies from two species; the author deposit lists heliconius_set.vcf. Individuals may recur in other Heliconius releases. Source: author-deposited Dryad dataset 10.5061/dryad.8jv30 and its linked paper."
+    },
+    {
+      "project": "ERP002440",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5176112.1/PMC5176112.1.xml",
+      "locator": "body/p[8]"
+    },
+    {
+      "project": "ERP009507",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5176112.1/PMC5176112.1.xml",
+      "locator": "body/p[15]"
+    },
+    {
+      "project": "PRJEB6424",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5176112.1/PMC5176112.1.xml",
+      "locator": "body/p[37]"
+    }
+  ],
+  "versions": []
+}

@@ -1,0 +1,84 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/pbi.13112",
+  "doi": "10.1111/pbi.13112",
+  "pmid": "30950186",
+  "pmcid": "PMC6737019",
+  "title": "Comparative population genomics identified genomic regions and candidate genes associated with fruit domestication traits in peach.",
+  "authors": "Cao K, Li Y, Deng CH, Gardiner SE, Zhu G, Fang W, Chen C, Wang X, Wang L.",
+  "journal": "Plant biotechnology journal",
+  "published": "2019-04-16",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/30950186",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[31]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA388029",
+      "taxon": "Prunus spp. (peach and relatives)",
+      "count": 418,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA388029",
+      "unit": "accessions",
+      "depth": "7.33× mean across 418 accessions"
+    }
+  ],
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6737019.1/PMC6737019.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "6d2e142248688bf21c99e898a512213e1a992bf9f640355d1a94eb2bb42d57ab"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA388029",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/pbi.13112",
+      "locator": "Results, Table S1 and data availability; 418 across three raw-read projects. Article: https://doi.org/10.1111/pbi.13112 The current ENA snapshot for this specific project lists 489 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    },
+    {
+      "project": "SRP108113",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6737019.1/PMC6737019.1.xml",
+      "locator": "body/p[63]"
+    },
+    {
+      "project": "SRP108113",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6737019.1/PMC6737019.1.xml",
+      "locator": "sec[31]"
+    },
+    {
+      "project": "SRP168153",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6737019.1/PMC6737019.1.xml",
+      "locator": "body/p[63]"
+    },
+    {
+      "project": "SRP168153",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6737019.1/PMC6737019.1.xml",
+      "locator": "sec[31]"
+    },
+    {
+      "project": "SRP173101",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6737019.1/PMC6737019.1.xml",
+      "locator": "body/p[63]"
+    },
+    {
+      "project": "SRP173101",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6737019.1/PMC6737019.1.xml",
+      "locator": "sec[31]"
+    }
+  ],
+  "versions": [],
+  "manifest": "b00fad7c9b78b0ab98122264-samples.tsv"
+}

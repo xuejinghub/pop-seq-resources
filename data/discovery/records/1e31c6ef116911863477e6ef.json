@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/gbe/evae021",
+  "doi": "10.1093/gbe/evae021",
+  "pmid": "38302110",
+  "pmcid": "PMC10871700",
+  "title": "The Addis Ababa Lions: Whole-Genome Sequencing of a Rare and Precious Population.",
+  "authors": "Barazandeh M, Kriti D, Fickel J, Nislow C.",
+  "journal": "Genome biology and evolution",
+  "published": "2024-02-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/38302110",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[18]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1052129",
+      "taxon": "Panthera leo",
+      "count": 15,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1052129",
+      "unit": "BioSamples",
+      "depth": "30–45× per sequenced animal"
+    }
+  ],
+  "sample_fact_rows": 36,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10871700.1/PMC10871700.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ba3889f8b481ae462f95b8e5d4d74ed473f01366e71a5f360d9832936375588c"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1052129",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/gbe/evae021",
+      "locator": "Results and Supplementary Table S1. The numeric directory count is the deduplicated public GENOMIC/WGS BioSample count for this project. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10871700/"
+    },
+    {
+      "project": "PRJNA1052129",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10871700.1/PMC10871700.1.xml",
+      "locator": "sec[18]"
+    }
+  ],
+  "versions": [],
+  "manifest": "1e31c6ef116911863477e6ef-samples.tsv"
+}

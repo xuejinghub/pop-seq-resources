@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1126/science.aac9927",
+  "doi": "10.1126/science.aac9927",
+  "pmid": "26680190",
+  "pmcid": "PMC4700518",
+  "title": "Genomic islands of speciation separate cichlid ecomorphs in an East African crater lake.",
+  "authors": "Malinsky M, Challis RJ, Tyers AM, Schiffels S, Terai Y, Ngatunga BP, Miska EA, Durbin R, Genner MJ, Turner GF.",
+  "journal": "Science (New York, N.Y.)",
+  "published": "2015-12-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/26680190",
+  "license": null,
+  "fulltext": "rights unconfirmed",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [
+    {
+      "id": "Dryad-770mc",
+      "taxon": "Astatotilapia calliptera complex",
+      "count": 146,
+      "archive_url": "https://doi.org/10.5061/dryad.770mc",
+      "unit": "individuals",
+      "depth": "15× for the HC-labelled littoral and benthic subset"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Dryad-770mc",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1126/science.aac9927",
+      "locator": "Published sample size: 146 whole genomes; Dryad identifies Massoko_Dryad_VCF_final.vcf.gz and flags high-coverage samples by the HC labels. Source: author-deposited Dryad dataset 10.5061/dryad.770mc and its linked paper."
+    }
+  ],
+  "versions": []
+}

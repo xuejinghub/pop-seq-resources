@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41467-020-18228-8",
+  "doi": "10.1038/s41467-020-18228-8",
+  "pmid": "32895382",
+  "pmcid": "PMC7477583",
+  "title": "Population sequencing enhances understanding of tea plant evolution.",
+  "authors": "Wang X, Feng H, Chang Y, Ma C, Wang L, Hao X, Li A, Cheng H, Wang L, Cui P, Jin J, Wang X, Wei K, Ai C, Zhao S, Wu Z, Li Y, Liu B, Wang GD, Chen L, Ruan J, Yang Y.",
+  "journal": "Nature communications",
+  "published": "2020-09-07",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/32895382",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA646044",
+      "taxon": "Camellia spp. (tea accessions)",
+      "count": 139,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA646044",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA646044",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41467-020-18228-8",
+      "locator": "Abstract and Data availability: 139 resequenced tea accessions; the Longjing 43 reference assembly uses a separate accession. Article: https://doi.org/10.1038/s41467-020-18228-8 The current ENA snapshot for this specific project lists 140 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    }
+  ],
+  "versions": []
+}

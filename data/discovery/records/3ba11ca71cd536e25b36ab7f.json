@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJEB76492",
+  "title": "Going New Places: Successful Adaptation and Genomic Integrity of Grain Amaranth in India",
+  "taxon": "Amaranthus spp.",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB76492",
+  "origin": "reviewed cohort",
+  "runs": 190,
+  "biosamples": 190,
+  "biosamples_tsv": "3ba11ca71cd536e25b36ab7f-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/eva.70124",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1111/eva.70124",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "3ba11ca71cd536e25b36ab7f-runs.tsv"
+}

@@ -1,0 +1,42 @@
+{
+  "provider": "DataCite",
+  "retrieved": "2026-12-02",
+  "year_from": 2005,
+  "year_to": 2026,
+  "unique_deposit_dois": 4448,
+  "with_relation_candidates": 2344,
+  "queries": {
+    "mammals": {
+      "query": "types.resourceTypeGeneral:Dataset AND publicationYear:[2005 TO 2026] AND (titles.title:(resequenc* OR \"population genomics\" OR \"whole genome sequencing\" OR \"whole-genome sequences\" OR \"whole genomes\" OR \"genome-wide variation\" OR \"genomic diversity\" OR (pedigree AND genome*) OR (trios AND genome*)) OR descriptions.description:(resequenc* OR \"population genomics\" OR \"whole genome sequencing\" OR \"whole-genome sequences\" OR \"whole genomes\" OR \"genome-wide variation\" OR \"genomic diversity\" OR (pedigree AND genome*) OR (trios AND genome*))) AND (titles.title:(mammal OR mammalian OR ungulate OR ruminant OR primate OR rodent OR carnivore OR marsupial OR cetacean OR bat OR cattle OR sheep OR goat OR pig OR deer OR wolf OR bear OR vole OR mouse OR lemur OR monkey OR macaque OR horse OR buffalo OR antelope OR seal OR whale OR dolphin OR elephant OR carnivora) OR descriptions.description:(mammal OR mammalian OR ungulate OR ruminant OR primate OR rodent OR carnivore OR marsupial OR cetacean OR bat OR cattle OR sheep OR goat OR pig OR deer OR wolf OR bear OR vole OR mouse OR lemur OR monkey OR macaque OR horse OR buffalo OR antelope OR seal OR whale OR dolphin OR elephant OR carnivora))",
+      "pages": 13,
+      "unique_dois": 1226
+    },
+    "birds": {
+      "query": "types.resourceTypeGeneral:Dataset AND publicationYear:[2005 TO 2026] AND (titles.title:(resequenc* OR \"population genomics\" OR \"whole genome sequencing\" OR \"whole-genome sequences\" OR \"whole genomes\" OR \"genome-wide variation\" OR \"genomic diversity\" OR (pedigree AND genome*) OR (trios AND genome*)) OR descriptions.description:(resequenc* OR \"population genomics\" OR \"whole genome sequencing\" OR \"whole-genome sequences\" OR \"whole genomes\" OR \"genome-wide variation\" OR \"genomic diversity\" OR (pedigree AND genome*) OR (trios AND genome*))) AND (titles.title:(avian OR bird OR finch OR passerine OR sparrow OR warbler OR duck OR goose OR penguin OR chicken OR falcon OR eagle OR parrot OR seabird OR pigeon OR songbird OR flycatcher OR swallow OR grouse OR tern OR owl) OR descriptions.description:(avian OR bird OR finch OR passerine OR sparrow OR warbler OR duck OR goose OR penguin OR chicken OR falcon OR eagle OR parrot OR seabird OR pigeon OR songbird OR flycatcher OR swallow OR grouse OR tern OR owl))",
+      "pages": 4,
+      "unique_dois": 396
+    },
+    "fish_herpetofauna": {
+      "query": "types.resourceTypeGeneral:Dataset AND publicationYear:[2005 TO 2026] AND (titles.title:(resequenc* OR \"population genomics\" OR \"whole genome sequencing\" OR \"whole-genome sequences\" OR \"whole genomes\" OR \"genome-wide variation\" OR \"genomic diversity\" OR (pedigree AND genome*) OR (trios AND genome*)) OR descriptions.description:(resequenc* OR \"population genomics\" OR \"whole genome sequencing\" OR \"whole-genome sequences\" OR \"whole genomes\" OR \"genome-wide variation\" OR \"genomic diversity\" OR (pedigree AND genome*) OR (trios AND genome*))) AND (titles.title:(fish OR fishes OR salmon OR trout OR cichlid OR stickleback OR cod OR carp OR char OR shark OR ray OR eel OR bass OR killifish OR guppy OR frog OR toad OR salamander OR reptile OR turtle OR tortoise OR lizard OR gecko OR snake OR crocodile) OR descriptions.description:(fish OR fishes OR salmon OR trout OR cichlid OR stickleback OR cod OR carp OR char OR shark OR ray OR eel OR bass OR killifish OR guppy OR frog OR toad OR salamander OR reptile OR turtle OR tortoise OR lizard OR gecko OR snake OR crocodile))",
+      "pages": 6,
+      "unique_dois": 573
+    },
+    "invertebrates": {
+      "query": "types.resourceTypeGeneral:Dataset AND publicationYear:[2005 TO 2026] AND (titles.title:(resequenc* OR \"population genomics\" OR \"whole genome sequencing\" OR \"whole-genome sequences\" OR \"whole genomes\" OR \"genome-wide variation\" OR \"genomic diversity\" OR (pedigree AND genome*) OR (trios AND genome*)) OR descriptions.description:(resequenc* OR \"population genomics\" OR \"whole genome sequencing\" OR \"whole-genome sequences\" OR \"whole genomes\" OR \"genome-wide variation\" OR \"genomic diversity\" OR (pedigree AND genome*) OR (trios AND genome*))) AND (titles.title:(invertebrate OR insect OR butterfly OR moth OR beetle OR bee OR ant OR fly OR Drosophila OR crustacean OR shrimp OR crab OR oyster OR mussel OR scallop OR snail OR abalone OR coral OR cnidarian OR urchin OR lancelet OR amphioxus OR tunicate OR nematode OR annelid OR earthworm) OR descriptions.description:(invertebrate OR insect OR butterfly OR moth OR beetle OR bee OR ant OR fly OR Drosophila OR crustacean OR shrimp OR crab OR oyster OR mussel OR scallop OR snail OR abalone OR coral OR cnidarian OR urchin OR lancelet OR amphioxus OR tunicate OR nematode OR annelid OR earthworm))",
+      "pages": 7,
+      "unique_dois": 621
+    },
+    "plants": {
+      "query": "types.resourceTypeGeneral:Dataset AND publicationYear:[2005 TO 2026] AND (titles.title:(resequenc* OR \"population genomics\" OR \"whole genome sequencing\" OR \"whole-genome sequences\" OR \"whole genomes\" OR \"genome-wide variation\" OR \"genomic diversity\" OR (pedigree AND genome*) OR (trios AND genome*)) OR descriptions.description:(resequenc* OR \"population genomics\" OR \"whole genome sequencing\" OR \"whole-genome sequences\" OR \"whole genomes\" OR \"genome-wide variation\" OR \"genomic diversity\" OR (pedigree AND genome*) OR (trios AND genome*))) AND (titles.title:(plant OR crop OR cultivar OR landrace OR germplasm OR wildflower OR tree OR forest OR fern OR conifer OR pine OR oak OR poplar OR aspen OR spruce OR birch OR maple OR eucalyptus OR willow OR orchid OR rice OR wheat OR maize OR barley OR millet OR rye OR oat OR sorghum OR soybean OR pea OR lentil OR sunflower OR cotton OR tomato OR potato OR grape OR apple OR peach OR pear OR citrus OR cucumber OR melon OR watermelon OR pumpkin OR strawberry OR cassava OR banana OR palm OR Arabidopsis OR Brassica) OR descriptions.description:(plant OR crop OR cultivar OR landrace OR germplasm OR wildflower OR tree OR forest OR fern OR conifer OR pine OR oak OR poplar OR aspen OR spruce OR birch OR maple OR eucalyptus OR willow OR orchid OR rice OR wheat OR maize OR barley OR millet OR rye OR oat OR sorghum OR soybean OR pea OR lentil OR sunflower OR cotton OR tomato OR potato OR grape OR apple OR peach OR pear OR citrus OR cucumber OR melon OR watermelon OR pumpkin OR strawberry OR cassava OR banana OR palm OR Arabidopsis OR Brassica))",
+      "pages": 22,
+      "unique_dois": 2174
+    }
+  },
+  "relation_types": [
+    "IsCitedBy",
+    "IsDescribedBy",
+    "IsPublishedIn",
+    "IsReferencedBy",
+    "IsSupplementTo"
+  ]
+}

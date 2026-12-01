@@ -1,0 +1,21 @@
+{
+  "type": "project",
+  "id": "PRJCA004986",
+  "title": "Genomic insight into domestication of rubber tree",
+  "taxon": "Hevea brasiliensis",
+  "url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA004986",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41467-023-40304-y",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1038/s41467-023-40304-y",
+      "relation": "data availability statement"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1002/ece3.11068",
+  "doi": "10.1002/ece3.11068",
+  "pmid": "38584771",
+  "pmcid": "PMC10995719",
+  "title": "Variable parallelism in the genomic basis of age at maturity across spatial scales in Atlantic Salmon.",
+  "authors": "Kess T, Lehnert SJ, Bentzen P, Duffy S, Messmer A, Dempson JB, Newport J, Whidden C, Robertson MJ, Chaput G, Breau C, April J, Gillis CA, Kent M, Nugent CM, Bradbury IR.",
+  "journal": "Ecology and evolution",
+  "published": "2024-04-05",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/38584771",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[24]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA1083490",
+      "taxon": "Salmo salar",
+      "count": 582,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1083490",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 3,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10995719.1/PMC10995719.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "b923662340c359bd93ab1129d3f9214a1e2ec5e2f135c351872cb687bbf05c26"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1083490",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1002/ece3.11068",
+      "locator": "Dryad metadata describes 582 WGS individuals with sea age, sex and river of origin and directs raw paired reads to PRJNA1083490; exclude array-only samples. Source: author-deposited Dryad dataset 10.5061/dryad.g1jwstqz3 and its linked paper."
+    },
+    {
+      "project": "PRJNA1083490",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10995719.1/PMC10995719.1.xml",
+      "locator": "sec[24]"
+    }
+  ],
+  "versions": [],
+  "manifest": "f49603b2740ffa3747190a17-samples.tsv"
+}

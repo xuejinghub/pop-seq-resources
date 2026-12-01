@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA740309",
+  "title": "De novo Mutations in Domestic Cat are Consistent with an Effect of Reproductive Longevity on Both the Rate and Spectrum of Mutations",
+  "taxon": "Felis catus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA740309",
+  "origin": "reviewed cohort",
+  "runs": 22,
+  "biosamples": 22,
+  "biosamples_tsv": "07d6c284d8f0113fb9d067de-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/molbev/msac147",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1093/molbev/msac147",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "07d6c284d8f0113fb9d067de-runs.tsv"
+}

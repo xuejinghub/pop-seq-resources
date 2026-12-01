@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.17199",
+  "doi": "10.1111/mec.17199",
+  "pmid": "38018020",
+  "pmcid": null,
+  "title": "Genomics-informed conservation units reveal spatial variation in climate vulnerability in a migratory bird.",
+  "authors": "Miller CV, Bossu CM, Sarraco JF, Toews DPL, Rushing CS, Roberto-Charron A, Tremblay JA, Chandler RB, DeSaix MG, Fiss CJ, Larkin JL, Haché S, Nebel S, Ruegg KC.",
+  "journal": "Molecular ecology",
+  "published": "2023-11-28",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/38018020",
+  "license": null,
+  "fulltext": "open JATS unavailable",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "Dryad-wh70rxwt9",
+      "taxon": "Cardellina canadensis",
+      "count": 181,
+      "archive_url": "https://doi.org/10.5061/dryad.wh70rxwt9",
+      "unit": "individuals",
+      "depth": "2–3× target for the NovaSeq sequencing subset"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Dryad-wh70rxwt9",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.17199",
+      "locator": "Bioinformatic methods explicitly count 181 low-coverage WGS individuals; replicate library sequencing is not counted again. Unfiltered VCF and filtered subsets are described in README. Source: author-deposited Dryad dataset 10.5061/dryad.wh70rxwt9 and its linked paper."
+    }
+  ],
+  "versions": []
+}

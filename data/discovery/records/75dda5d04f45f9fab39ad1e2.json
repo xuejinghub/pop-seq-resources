@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA751981",
+  "title": "The critically endangered vaquita is not doomed to extinction by inbreeding depression",
+  "taxon": "Phocoena sinus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA751981",
+  "origin": "reviewed cohort",
+  "runs": 31,
+  "biosamples": 20,
+  "biosamples_tsv": "75dda5d04f45f9fab39ad1e2-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1126/science.abm1742",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "75dda5d04f45f9fab39ad1e2-runs.tsv"
+}

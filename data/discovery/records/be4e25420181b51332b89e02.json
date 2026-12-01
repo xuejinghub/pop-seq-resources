@@ -1,0 +1,21 @@
+{
+  "type": "project",
+  "id": "PRJNA1328824",
+  "title": "Whole-genome sequencing reveals genetic diversity, population structure, and core collection construction in Korean peach (Prunus persica) germplasm",
+  "taxon": "Prunus persica",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1328824",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3389/fpls.2025.1702527",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.3389/fpls.2025.1702527",
+      "relation": "data availability statement"
+    }
+  ]
+}

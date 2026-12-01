@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "PRJNA1357073",
+  "title": "Genomic prediction in quinoa across contrasting environments using statistical and machine learning models",
+  "taxon": "Chenopodium quinoa",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1357073",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1002/tpg2.70277",
+      "relation": "reviewed cohort"
+    }
+  ]
+}

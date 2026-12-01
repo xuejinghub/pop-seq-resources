@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/gbe/evag243",
+  "doi": "10.1093/gbe/evag243",
+  "pmid": "42814766",
+  "pmcid": "PMC13691607",
+  "title": "Repeated Domestication Shaped the Evolution of Grain Amaranth in Mesoamerica.",
+  "authors": "Sulub-Tun RA, Singh A, Cifuentes-Velásquez R, Stetter MG, Sánchez-Del Pino I.",
+  "journal": "Genome biology and evolution",
+  "published": "2026-10-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/42814766",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJEB104601",
+      "taxon": "Amaranthus cruentus; A. hypochondriacus; A. hybridus",
+      "count": 138,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB104601",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJEB104601",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/gbe/evag243",
+      "locator": "Abstract and Data availability; panel spans grain amaranths and their wild relative. Article: https://doi.org/10.1093/gbe/evag243 The current ENA snapshot for this specific project lists 91 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    }
+  ],
+  "versions": []
+}

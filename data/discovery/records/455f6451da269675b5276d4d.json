@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s42003-025-09379-9",
+  "doi": "10.1038/s42003-025-09379-9",
+  "pmid": "41444823",
+  "pmcid": "PMC12953585",
+  "title": "Continent-wide view of genomic diversity and divergence in the wolves of Asia.",
+  "authors": "Hennelly LM, Parreira BR, Noble A, Scharff-Olsen CH, Aytekin MÇK, Şekercioğlu ÇH, Kosintsev P, Paule L, Hulva P, Stenøien HK, Habib B, Fatima H, Sarwar G, El-Haddad SP, Youssef A, Hailer F, Sun X, Martins NFG, Gilbert MTP, Sacks BN, Sinding MS, Gopalakrishnan S.",
+  "journal": "Communications biology",
+  "published": "2025-12-24",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/41444823",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1285574",
+      "taxon": "Canis lupus",
+      "count": 21,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1285574",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 13,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12953585.1/PMC12953585.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "24d2fb252a9647a3c48b6a906b889387e786036aba667ba9a18f07ca7c3f0e8a"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1285574",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s42003-025-09379-9",
+      "locator": "Data availability; this raw project is a subset of the 98 Eurasian wolf genomes analysed. The numeric directory count is the deduplicated public GENOMIC/WGS BioSample count for this project. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12953585/"
+    },
+    {
+      "project": "PRJNA1285574",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12953585.1/PMC12953585.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "455f6451da269675b5276d4d-samples.tsv"
+}

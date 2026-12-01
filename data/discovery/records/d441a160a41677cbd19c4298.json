@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/hr/uhab059",
+  "doi": "10.1093/hr/uhab059",
+  "pmid": "35043184",
+  "pmcid": "PMC8993681",
+  "title": "Genomic population structure and local adaptation of the wild strawberry &lt;i&gt;Fragaria nilgerrensis&lt;/i&gt;.",
+  "authors": "Hu Y, Feng C, Yang L, Edger PP, Kang M.",
+  "journal": "Horticulture research",
+  "published": "2022-01-19",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/35043184",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[21]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA748880",
+      "taxon": "Fragaria nilgerrensis",
+      "count": 193,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA748880",
+      "unit": "BioSamples",
+      "depth": "~43× average per individual in the published study"
+    }
+  ],
+  "sample_fact_rows": 9,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8993681.1/PMC8993681.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ac2e47e961750e4cd99efe380883f4f4a28fffa5ccb70a2d0519d146dc380905"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA748880",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/hr/uhab059",
+      "locator": "Study supplies a WGS-only raw-read archive; Table 1 and Supplementary Table S1 report sampling and depth. Count is the number of distinct genomic WGS BioSamples in the linked archive. Article: https://doi.org/10.1093/hr/uhab059"
+    },
+    {
+      "project": "PRJNA748880",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8993681.1/PMC8993681.1.xml",
+      "locator": "body/p[43]"
+    },
+    {
+      "project": "PRJNA748880",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8993681.1/PMC8993681.1.xml",
+      "locator": "sec[21]"
+    }
+  ],
+  "versions": [],
+  "manifest": "d441a160a41677cbd19c4298-samples.tsv"
+}

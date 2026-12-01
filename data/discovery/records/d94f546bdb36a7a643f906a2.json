@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJEB34927",
+  "title": "Demography and Natural Selection Have Shaped Genetic Variation in the Widely Distributed Conifer Norway Spruce (Picea abies)",
+  "taxon": "Picea abies",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB34927",
+  "origin": "reviewed cohort",
+  "runs": 35,
+  "biosamples": 35,
+  "biosamples_tsv": "d94f546bdb36a7a643f906a2-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/gbe/evaa005",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "d94f546bdb36a7a643f906a2-runs.tsv"
+}

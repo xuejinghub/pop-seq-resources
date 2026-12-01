@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "CRA027485",
+  "title": null,
+  "taxon": null,
+  "url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA027485",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/molbev/msag258",
+      "relation": "data availability statement"
+    }
+  ]
+}

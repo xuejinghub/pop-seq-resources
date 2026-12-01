@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fpls.2018.00508",
+  "doi": "10.3389/fpls.2018.00508",
+  "pmid": "29725344",
+  "pmcid": "PMC5917405",
+  "title": "Diversity and Genome Analysis of Australian and Global Oilseed <i>Brassica napus</i> L. Germplasm Using Transcriptomics and Whole Genome Re-sequencing.",
+  "authors": "Malmberg MM, Shi F, Spangenberg GC, Daetwyler HD, Cogan NOI.",
+  "journal": "Frontiers in plant science",
+  "published": "2018-04-19",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/29725344",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "",
+  "availability_location": "",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA435647",
+      "taxon": "Brassica napus",
+      "count": 149,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA435647",
+      "unit": "samples",
+      "depth": "10× target per resequenced sample"
+    }
+  ],
+  "sample_fact_rows": 18,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5917405.1/PMC5917405.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "6b64ff8aaa0717680fa48da8433ee93fc6de12b1e88a6ca0b97e37686588287f"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA435647",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3389/fpls.2018.00508",
+      "locator": "Methods: subset of 149 WGS samples; 633 in initial transcript-based screening. Article: https://doi.org/10.3389/fpls.2018.00508 The current ENA snapshot for this specific project lists 148 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    },
+    {
+      "project": "PRJNA435647",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5917405.1/PMC5917405.1.xml",
+      "locator": "body/p[17]"
+    }
+  ],
+  "versions": [],
+  "manifest": "63505f09427ef6d2a017646f-samples.tsv"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA539957",
+  "title": "Dual Domestication, Diversity, and Differential Introgression in Old World Cotton Diploids",
+  "taxon": "Gossypium spp.",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA539957",
+  "origin": "reviewed cohort",
+  "runs": 104,
+  "biosamples": 104,
+  "biosamples_tsv": "3126dabba98c402457bc1e6f-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/gbe/evac170",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "3126dabba98c402457bc1e6f-runs.tsv"
+}

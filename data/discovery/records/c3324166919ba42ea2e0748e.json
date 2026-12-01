@@ -1,0 +1,27 @@
+{
+  "type": "project",
+  "id": "PRJNA485199",
+  "title": "Genome Resequencing, Improvement of Variant Calling, and Population Genomic Analyses Provide Insights into the Seedlessness in the Genus Vitis",
+  "taxon": "Vitis spp. and hybrids",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA485199",
+  "origin": "reviewed cohort",
+  "runs": 27,
+  "biosamples": 27,
+  "biosamples_tsv": "c3324166919ba42ea2e0748e-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1534/g3.120.401521",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1534/g3.120.401521",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1534/g3.120.401521",
+      "relation": "mentioned in full text"
+    }
+  ],
+  "manifest": "c3324166919ba42ea2e0748e-runs.tsv"
+}

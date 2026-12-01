@@ -1,0 +1,27 @@
+{
+  "type": "project",
+  "id": "PRJNA748880",
+  "title": "Genomic population structure and local adaptation of the wild strawberry Fragaria nilgerrensis",
+  "taxon": "Fragaria nilgerrensis",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA748880",
+  "origin": "reviewed cohort",
+  "runs": 193,
+  "biosamples": 193,
+  "biosamples_tsv": "115fa629aae7438f50cad855-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/hr/uhab059",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1093/hr/uhab059",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1093/hr/uhab059",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "115fa629aae7438f50cad855-runs.tsv"
+}

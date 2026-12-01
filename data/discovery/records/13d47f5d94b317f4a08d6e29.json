@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1371/journal.pgen.1008003",
+  "doi": "10.1371/journal.pgen.1008003",
+  "pmid": "31525180",
+  "pmcid": "PMC6762211",
+  "title": "Imputation of canine genotype array data using 365 whole-genome sequences improves power of genome-wide association studies.",
+  "authors": "Hayward JJ, White ME, Boyle M, Shannon LM, Casal ML, Castelhano MG, Center SA, Meyers-Wallen VN, Simpson KW, Sutter NB, Todhunter RJ, Boyko AR.",
+  "journal": "PLoS genetics",
+  "published": "2019-09-16",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/31525180",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[1]",
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [
+    {
+      "id": "Dryad-canid365",
+      "taxon": "Canis lupus; Canis lupus familiaris",
+      "count": 365,
+      "archive_url": "https://doi.org/10.5061/dryad.jk9504s",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 8,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6762211.1/PMC6762211.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "694463e5b58fed28ad3ba8302c1969e5686161a7bd6368c698bec0264967b72f"
+    }
+  ],
+  "projects": [
+    {
+      "project": "Dryad-canid365",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1371/journal.pgen.1008003",
+      "locator": "Abstract and Imputation panel; Dryad file listing confirms chromosome-specific phased VCFs from 365 whole-genome-sequenced dogs and wolves. Independent array-imputed animals are excluded. Repository-to-paper link: https://doi.org/10.5061/dryad.jk9504s; paper: https://pmc.ncbi.nlm.nih.gov/articles/PMC6762211/."
+    },
+    {
+      "project": "PRJNA517114",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6762211.1/PMC6762211.1.xml",
+      "locator": "custom-meta[20]"
+    },
+    {
+      "project": "PRJNA517114",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6762211.1/PMC6762211.1.xml",
+      "locator": "notes[1]"
+    }
+  ],
+  "versions": [],
+  "manifest": "13d47f5d94b317f4a08d6e29-samples.tsv"
+}

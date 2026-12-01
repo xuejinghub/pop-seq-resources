@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA1048427",
+  "title": "Exceedingly low genetic diversity in snow leopards due to persistently small population size",
+  "taxon": "Panthera uncia",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1048427",
+  "origin": "reviewed cohort",
+  "runs": 37,
+  "biosamples": 37,
+  "biosamples_tsv": "b0dc28ef98ee4566c6ff69f6-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1073/pnas.2502584122",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "b0dc28ef98ee4566c6ff69f6-runs.tsv"
+}

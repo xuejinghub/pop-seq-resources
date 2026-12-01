@@ -1,0 +1,27 @@
+{
+  "type": "project",
+  "id": "PRJNA910315",
+  "title": "Adaptive and maladaptive introgression in grapevine domestication",
+  "taxon": "Vitis spp.",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA910315",
+  "origin": "reviewed cohort",
+  "runs": 40,
+  "biosamples": 40,
+  "biosamples_tsv": "1072bb3773ef319d073591df-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1073/pnas.2222041120",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1073/pnas.2222041120",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1073/pnas.2222041120",
+      "relation": "mentioned in full text"
+    }
+  ],
+  "manifest": "1072bb3773ef319d073591df-runs.tsv"
+}

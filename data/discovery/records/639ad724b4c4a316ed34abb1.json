@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/gigascience/giad061",
+  "doi": "10.1093/gigascience/giad061",
+  "pmid": "37524540",
+  "pmcid": "PMC10390318",
+  "title": "Genome resequencing reveals independent domestication and breeding improvement of naked oat.",
+  "authors": "Nan J, Ling Y, An J, Wang T, Chai M, Fu J, Wang G, Yang C, Yang Y, Han B.",
+  "journal": "GigaScience",
+  "published": "2022-12-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/37524540",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[23]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA921897",
+      "taxon": "Avena spp. (hexaploid oat collection)",
+      "count": 189,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA921897",
+      "unit": "accessions",
+      "depth": "3.47× mean for 189 screening accessions; 13.17× for the selected 115"
+    }
+  ],
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10390318.1/PMC10390318.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "0780b4be4200ba7c1f87d7721e5824a3c85838eb35d2de2b510fe18fdf1d026d"
+    }
+  ],
+  "projects": [
+    {
+      "project": "CNP0003840",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10390318.1/PMC10390318.1.xml",
+      "locator": "sec[23]"
+    },
+    {
+      "project": "PRJNA921897",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/gigascience/giad061",
+      "locator": "Methods: 189 accessions selected for low-pass screening; 115 for higher-depth analysis. S1/S2; Data availability. Article: https://doi.org/10.1093/gigascience/giad061"
+    },
+    {
+      "project": "PRJNA921897",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10390318.1/PMC10390318.1.xml",
+      "locator": "sec[23]"
+    }
+  ],
+  "versions": [],
+  "manifest": "639ad724b4c4a316ed34abb1-samples.tsv"
+}
