@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA893818",
+  "title": "Extensive local introgression despite rare contemporary hybridization between two backyard songbirds",
+  "taxon": "Poecile atricapillus; Poecile gambeli",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA893818",
+  "origin": "reviewed cohort",
+  "runs": 166,
+  "biosamples": 166,
+  "biosamples_tsv": "a4448275e847a85e3f797ef4-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/evolut/qpaf198",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "a4448275e847a85e3f797ef4-runs.tsv"
+}

@@ -1,0 +1,53 @@
+{
+  "type": "paper",
+  "id": "doi:10.1002/tpg2.20125",
+  "doi": "10.1002/tpg2.20125",
+  "pmid": "34337867",
+  "pmcid": "PMC12807029",
+  "title": "Characterization of heterosis and genomic prediction-based establishment of heterotic patterns for developing better hybrids in pigeonpea.",
+  "authors": "Saxena RK, Jiang Y, Khan AW, Zhao Y, Kumar Singh V, Bohra A, Sonappa M, Rathore A, Kumar CVS, Saxena K, Reif J, Varshney RK.",
+  "journal": "The plant genome",
+  "published": "2021-08-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/34337867",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[29]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA575817",
+      "taxon": "Cajanus cajan",
+      "count": 396,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA575817",
+      "unit": "strains",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12807029.1/PMC12807029.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "3cfc1a6f8596cb8ef9da9debc75f033308bf0f5070be3e4897c26e49f78ccc42"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA575817",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1002/tpg2.20125",
+      "locator": "Abstract and data statement: 104 hybrid parental lines and 292 germplasm lines; hybrid phenotyping did not add sequenced offspring to this count. Article: https://doi.org/10.1002/tpg2.20125 The current ENA snapshot for this specific project lists 104 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    },
+    {
+      "project": "PRJNA575817",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12807029.1/PMC12807029.1.xml",
+      "locator": "sec[29]"
+    }
+  ],
+  "versions": []
+}

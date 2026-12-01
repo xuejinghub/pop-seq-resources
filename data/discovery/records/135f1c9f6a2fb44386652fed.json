@@ -1,0 +1,72 @@
+{
+  "type": "paper",
+  "id": "doi:10.1371/journal.pgen.1006792",
+  "doi": "10.1371/journal.pgen.1006792",
+  "pmid": "28542163",
+  "pmcid": "PMC5444601",
+  "title": "Two extended haplotype blocks are associated with adaptation to high altitude habitats in East African honey bees.",
+  "authors": "Wallberg A, Schöning C, Webster MT, Hasselmann M.",
+  "journal": "PLoS genetics",
+  "published": "2017-05-25",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/28542163",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[1]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "Dryad-jn630",
+      "taxon": "Apis mellifera",
+      "count": 39,
+      "archive_url": "https://doi.org/10.5061/dryad.jn630",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 5,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5444601.1/PMC5444601.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "7e77c5e012251087ee6fa3717d9ccaf8921d393481dd3a36a218d16e4785023b"
+    }
+  ],
+  "projects": [
+    {
+      "project": "Dryad-jn630",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1371/journal.pgen.1006792",
+      "locator": "Two paired highland/lowland populations were sampled in Kenya. Depositor identifies 39_kenyan_honeybees.vcf.gz for 39 WGS samples. Source: author-deposited Dryad dataset 10.5061/dryad.jn630 and its linked paper."
+    },
+    {
+      "project": "PRJNA236426",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5444601.1/PMC5444601.1.xml",
+      "locator": "body/p[62]"
+    },
+    {
+      "project": "PRJNA237819",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5444601.1/PMC5444601.1.xml",
+      "locator": "body/p[62]"
+    },
+    {
+      "project": "PRJNA357367",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5444601.1/PMC5444601.1.xml",
+      "locator": "custom-meta[18]"
+    },
+    {
+      "project": "PRJNA357367",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5444601.1/PMC5444601.1.xml",
+      "locator": "notes[1]"
+    }
+  ],
+  "versions": [],
+  "manifest": "135f1c9f6a2fb44386652fed-samples.tsv"
+}

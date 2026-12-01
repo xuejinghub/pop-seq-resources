@@ -1,0 +1,2 @@
+﻿source	table	locality	latitude	longitude	count
+https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJEB57293&result=read_run&fields=study_accession,secondary_study_accession,run_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,lat,lon&format=tsv&limit=0	ENA · BioSample	Norway			100

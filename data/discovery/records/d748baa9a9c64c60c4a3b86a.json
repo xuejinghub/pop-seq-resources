@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/evo.13581",
+  "doi": "10.1111/evo.13581",
+  "pmid": "30101975",
+  "pmcid": null,
+  "title": "Bidirectional adaptive introgression between two ecologically divergent sparrow species.",
+  "authors": "Walsh J, Kovach AI, Olsen BJ, Shriver WG, Lovette IJ.",
+  "journal": "Evolution; international journal of organic evolution",
+  "published": "2018-09-11",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/30101975",
+  "license": null,
+  "fulltext": "open JATS unavailable",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "Dryad-gt12rn3",
+      "taxon": "Ammospiza nelsoni; Ammospiza caudacuta",
+      "count": 34,
+      "archive_url": "https://doi.org/10.5061/dryad.gt12rn3",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Dryad-gt12rn3",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/evo.13581",
+      "locator": "Allopatric and sympatric populations. Depositor explicitly labels the raw SNP VCF as the variant data for 34 whole genomes. Distinct analysis, possible overlap with other sparrow releases. Source: author-deposited Dryad dataset 10.5061/dryad.gt12rn3 and its linked paper."
+    }
+  ],
+  "versions": []
+}

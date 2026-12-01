@@ -1,0 +1,21 @@
+{
+  "type": "project",
+  "id": "CRA006452",
+  "title": "Resequencing of 410 Sesame Accessions Identifies SINST1 as the Major Underlying Gene for Lignans Variation",
+  "taxon": "Sesamum indicum",
+  "url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA006452",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3390/ijms24021055",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.3390/ijms24021055",
+      "relation": "reviewed cohort"
+    }
+  ]
+}

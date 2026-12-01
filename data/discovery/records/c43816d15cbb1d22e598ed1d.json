@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.46471/gigabyte.142",
+  "doi": "10.46471/gigabyte.142",
+  "pmid": "39610871",
+  "pmcid": "PMC11602651",
+  "title": "Whole-genome re-sequencing of the Baikal seal and other phocid seals for a glimpse into their genetic diversity, demographic history, and phylogeny.",
+  "authors": "Nebenführ M, Arnason U, Janke A.",
+  "journal": "GigaByte (Hong Kong, China)",
+  "published": "2024-11-20",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/39610871",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[9]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1142506",
+      "taxon": "Pusa sibirica; P. hispida; P. caspica; Phoca vitulina",
+      "count": 9,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1142506",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 27,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11602651.1/PMC11602651.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ba4bfbc52636d35f11bf28c40e857a799b8b2a6029e6fefed3f65219889031fe"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1142506",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.46471/gigabyte.142",
+      "locator": "Data availability; nine newly sequenced pinniped samples, SAMN42945286–SAMN42945294. Other specimens in the paper came from public data. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11602651/"
+    },
+    {
+      "project": "PRJNA1142506",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11602651.1/PMC11602651.1.xml",
+      "locator": "sec[9]"
+    }
+  ],
+  "versions": [],
+  "manifest": "c43816d15cbb1d22e598ed1d-samples.tsv"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJEB47650",
+  "title": "Genome-wide analysis across Indian camel populations reveals genetic distinctiveness of the Kharai camel breed",
+  "taxon": "Camelus dromedarius",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB47650",
+  "origin": "reviewed cohort",
+  "runs": 21,
+  "biosamples": 21,
+  "biosamples_tsv": "4fc16b59be1b6d84e8231dc8-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s12864-026-13134-7",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "4fc16b59be1b6d84e8231dc8-runs.tsv"
+}

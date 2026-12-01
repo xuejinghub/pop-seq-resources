@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fpls.2025.1702527",
+  "doi": "10.3389/fpls.2025.1702527",
+  "pmid": "41281343",
+  "pmcid": "PMC12631232",
+  "title": "Whole-genome sequencing reveals genetic diversity, population structure, and core collection construction in Korean peach (&lt;i&gt;Prunus persica&lt;/i&gt;) germplasm.",
+  "authors": "Bae SH, Jeong N, Kwon JH, Lee JH, Hwang K, Hur YY, Lee SJ.",
+  "journal": "Frontiers in plant science",
+  "published": "2025-11-06",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/41281343",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[15]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1328824",
+      "taxon": "Prunus persica",
+      "count": 445,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1328824",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 3,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12631232.1/PMC12631232.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "f0996c541480384280a6bc19d4e419326eaf61be6fb24a5448504f2227055aeb"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1328824",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3389/fpls.2025.1702527",
+      "locator": "Abstract gives 445 sequenced accessions; Data availability lists the original-read project. Article: https://doi.org/10.3389/fpls.2025.1702527"
+    },
+    {
+      "project": "PRJNA1328824",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12631232.1/PMC12631232.1.xml",
+      "locator": "sec[15]"
+    }
+  ],
+  "versions": [],
+  "manifest": "550a1f8e42220ae3858fb504-samples.tsv"
+}

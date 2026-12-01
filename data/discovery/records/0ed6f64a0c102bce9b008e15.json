@@ -1,0 +1,59 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/hr/uhaf167",
+  "doi": "10.1093/hr/uhaf167",
+  "pmid": "40809110",
+  "pmcid": "PMC12344552",
+  "title": "Resequencing and phenotyping of the first highly inbred eggplant multiparent population reveal &lt;i&gt;SmLBD13&lt;/i&gt; as a key gene associated with root morphology.",
+  "authors": "Arrones A, Baraja-Fonseca V, Solana A, Plazas M, Soler S, Prohens J, Vilanova S, Gramazio P.",
+  "journal": "Horticulture research",
+  "published": "2025-06-26",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/40809110",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[21]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1174391",
+      "taxon": "Solanum melongena and wild founder ancestry",
+      "count": 325,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1174391",
+      "unit": "strains",
+      "depth": "3× low-coverage WGS for 325 MAGIC lines"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12344552.1/PMC12344552.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "a8739346a4007ea1b5a2c8e580a3f6b32387624a973583a7bfbb9fb604c99ec9"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1174391",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/hr/uhaf167",
+      "locator": "Results and Methods: 325 MEGGIC lines; eight founders and phenotyped subset of 212 lines have separate scopes. Study data also cite PRJNA392603. Article: https://doi.org/10.1093/hr/uhaf167 The current ENA snapshot for this specific project lists 12 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    },
+    {
+      "project": "PRJNA1174391",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12344552.1/PMC12344552.1.xml",
+      "locator": "sec[21]"
+    },
+    {
+      "project": "PRJNA392603",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12344552.1/PMC12344552.1.xml",
+      "locator": "sec[21]"
+    }
+  ],
+  "versions": []
+}

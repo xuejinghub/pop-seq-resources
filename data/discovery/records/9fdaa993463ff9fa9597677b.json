@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/g3journal/jkab343",
+  "doi": "10.1093/g3journal/jkab343",
+  "pmid": "34599814",
+  "pmcid": "PMC8664444",
+  "title": "Population genomics of Drosophila suzukii reveal longitudinal population structure and signals of migrations in and out of the continental United States.",
+  "authors": "Lewald KM, Abrieux A, Wilson DA, Lee Y, Conner WR, Andreazza F, Beers EH, Burrack HJ, Daane KM, Diepenbrock L, Drummond FA, Fanning PD, Gaffney MT, Hesler SP, Ioriatti C, Isaacs R, Little BA, Loeb GM, Miller B, Nava DE, Rendon D, Sial AA, Bezerra da Silva CS, Stockton DG, Van Timmeren S, Wallingford A, Walton VM, Wang X, Zhao B, Zalom FG, Chiu JC.",
+  "journal": "G3 (Bethesda, Md.)",
+  "published": "2021-12-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/34599814",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[15]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA705744",
+      "taxon": "Drosophila suzukii",
+      "count": 237,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA705744",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8664444.1/PMC8664444.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "64097f8d93bc46bb8fac3334ce7baffaab3840c62378b2164a9b141b6318920f"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA705744",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/g3journal/jkab343",
+      "locator": "The Dryad abstract reports 237 flies sequenced; the published article (PMC8664444, Data availability) directly links the raw Illumina reads to SRA PRJNA705744. Source: author-deposited Dryad dataset 10.25338/b89p86 and its linked paper."
+    },
+    {
+      "project": "PRJNA705744",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8664444.1/PMC8664444.1.xml",
+      "locator": "body/p[36]"
+    },
+    {
+      "project": "PRJNA705744",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8664444.1/PMC8664444.1.xml",
+      "locator": "sec[15]"
+    }
+  ],
+  "versions": [],
+  "manifest": "9fdaa993463ff9fa9597677b-samples.tsv"
+}

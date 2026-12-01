@@ -1,0 +1,21 @@
+{
+  "type": "project",
+  "id": "PRJCA022316",
+  "title": "Whole-genome resequencing reveals genetic diversity and selection signatures of Tongjiang and five goat breeds",
+  "taxon": "Capra hircus",
+  "url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA022316",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3389/fvets.2025.1559764",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.3389/fvets.2025.1559764",
+      "relation": "data availability statement"
+    }
+  ]
+}

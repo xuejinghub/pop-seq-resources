@@ -1,0 +1,21 @@
+{
+  "type": "project",
+  "id": "CRA001324",
+  "title": "Whole genome resequencing of the Iranian native dogs and wolves to unravel variome during dog domestication",
+  "taxon": "Canis lupus; Canis lupus familiaris",
+  "url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA001324",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s12864-020-6619-8",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1186/s12864-020-6619-8",
+      "relation": "data availability statement"
+    }
+  ]
+}

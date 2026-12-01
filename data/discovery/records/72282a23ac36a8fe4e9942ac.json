@@ -1,0 +1,27 @@
+{
+  "type": "project",
+  "id": "PRJNA597714",
+  "title": "Revealing Distinctions in Genetic Diversity and Adaptive Evolution Between Two Varieties of Camellia sinensis by Whole-Genome Resequencing",
+  "taxon": "Camellia spp.",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA597714",
+  "origin": "reviewed cohort",
+  "runs": 79,
+  "biosamples": 79,
+  "biosamples_tsv": "72282a23ac36a8fe4e9942ac-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3389/fpls.2020.603819",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.3389/fpls.2020.603819",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.3389/fpls.2020.603819",
+      "relation": "mentioned in full text"
+    }
+  ],
+  "manifest": "72282a23ac36a8fe4e9942ac-runs.tsv"
+}

@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1002/ece3.71358",
+  "doi": "10.1002/ece3.71358",
+  "pmid": "40290375",
+  "pmcid": "PMC12032190",
+  "title": "Synteny Enabled Upgrade of the Galapagos Giant Tortoise Genome Improves Inferences of Runs of Homozygosity.",
+  "authors": "Jensen EL, Marchisio C, Ochoa A, Gray R, Parra V, Miller JM, Çilingir FG, Caccone A.",
+  "journal": "Ecology and evolution",
+  "published": "2025-04-25",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/40290375",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[15]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "Dryad-sxksn03f6",
+      "taxon": "Chelonoidis niger species complex",
+      "count": 37,
+      "archive_url": "https://doi.org/10.5061/dryad.sxksn03f6",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 6,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12032190.1/PMC12032190.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "e5fed43598fac232b54741ff202881ff51157fd8271a124b45ab055114bbf0c7"
+    }
+  ],
+  "projects": [
+    {
+      "project": "Dryad-sxksn03f6",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1002/ece3.71358",
+      "locator": "37 individuals from 13 extant lineages reanalysed against two assemblies. VCFs for the same 37 individuals are two mappings, not two independent cohorts. Source: author-deposited Dryad dataset 10.5061/dryad.sxksn03f6 and its linked paper."
+    },
+    {
+      "project": "PRJNA761229",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12032190.1/PMC12032190.1.xml",
+      "locator": "body/p[14]"
+    },
+    {
+      "project": "PRJNA761229",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12032190.1/PMC12032190.1.xml",
+      "locator": "sec[15]"
+    }
+  ],
+  "versions": [],
+  "manifest": "0ab1c000ff924bcc887e82f1-samples.tsv"
+}

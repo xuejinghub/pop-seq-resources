@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12864-020-6619-8",
+  "doi": "10.1186/s12864-020-6619-8",
+  "pmid": "32131720",
+  "pmcid": "PMC7057629",
+  "title": "Whole genome resequencing of the Iranian native dogs and wolves to unravel variome during dog domestication.",
+  "authors": "Amiri Ghanatsaman Z, Wang GD, Asadollahpour Nanaei H, Asadi Fozi M, Peng MS, Esmailizadeh A, Zhang YP.",
+  "journal": "BMC genomics",
+  "published": "2020-03-04",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/32131720",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "CRA001324",
+      "taxon": "Canis lupus; Canis lupus familiaris",
+      "count": 6,
+      "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA001324",
+      "unit": "individuals",
+      "depth": "16× mean sequencing depth across six genomes"
+    }
+  ],
+  "sample_fact_rows": 11,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7057629.1/PMC7057629.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ddab869237f0149c1b08b86eb3fd2cd517b3bbc04bed9dd93788f9f0ddcc651e"
+    }
+  ],
+  "projects": [
+    {
+      "project": "CRA001324",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s12864-020-6619-8",
+      "locator": "Results and GSA data availability: three dogs and three wolves. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC7057629/"
+    },
+    {
+      "project": "CRA001324",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7057629.1/PMC7057629.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "fac8d9a833509cea9db9a283-samples.tsv"
+}

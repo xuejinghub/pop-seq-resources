@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/molbev/msaf031",
+  "doi": "10.1093/molbev/msaf031",
+  "pmid": "39908346",
+  "pmcid": "PMC11879036",
+  "title": "Red Deer Resequencing Reveals the Importance of Sex Chromosomes for Reconstructing Late Quaternary Events.",
+  "authors": "de Jong MJ, Anaya G, Niamir A, Pérez-González J, Broggini C, Del Pozo AM, Nebenfuehr M, de la Peña E, Ruiz-Olmo J, Seoane JM, Vedel G, Barboiron A, Bartoš L, Buzan E, Carden RF, Darchiashvili G, Frantz AC, Gačić D, Gérard A, Gort-Esteve A, Guillaumat E, Hantschmann A, Hemami MR, Höglund J, de Jong JF, Karaiskou N, Kerdikoshvili N, Kern C, Konjevic D, Koubek P, Krojerová-Prokešová J, McDevitt AD, Merker S, Pellerin M, Pfenninger M, Røed KH, Saint-Andrieux C, Sarigol F, Sykut M, Triantafyllidis A, Pemberton J, Saarma U, Iacolina L, Niedziałkowska M, Zachos FE, Carranza J, Janke A.",
+  "journal": "Molecular biology and evolution",
+  "published": "2025-02-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/39908346",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1187868",
+      "taxon": "Cervus elaphus",
+      "count": 144,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1187868",
+      "unit": "individuals",
+      "depth": "At least 10× for the sequenced samples"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA1187868",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/molbev/msaf031",
+      "locator": "Abstract and Methods: 144 whole genomes in the analysis; sample information in the supplement. Archive snapshot: 145 distinct WGS BioSamples. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11879036/"
+    }
+  ],
+  "versions": []
+}

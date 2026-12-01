@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJEB77041",
+  "title": "Ancient and Recent Hybridization in the Oreochromis Cichlid Fishes",
+  "taxon": "Oreochromis spp. (23 species)",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB77041",
+  "origin": "reviewed cohort",
+  "runs": 434,
+  "biosamples": 434,
+  "biosamples_tsv": "12d6e995a6a913f8dac0409c-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/molbev/msae116",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1093/molbev/msae116",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "12d6e995a6a913f8dac0409c-runs.tsv"
+}

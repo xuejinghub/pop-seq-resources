@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA865653",
+  "title": "Population genomics identifies genetic signatures of carrot domestication and improvement and uncovers the origin of high-carotenoid orange carrots",
+  "taxon": "Daucus carota and relatives",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA865653",
+  "origin": "reviewed cohort",
+  "runs": 621,
+  "biosamples": 621,
+  "biosamples_tsv": "61538586396dfd5b7182bad4-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41477-023-01526-6",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1038/s41477-023-01526-6",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "61538586396dfd5b7182bad4-runs.tsv"
+}

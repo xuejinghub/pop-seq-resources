@@ -1,0 +1,4 @@
+﻿subject	attribute	value	source	locator	license
+assembly mention	assembly accession	GCA_009873245.3	https://pmc-oa-opendata.s3.amazonaws.com/PMC9804413.1/PMC9804413.1.xml	body/p[6]	CC BY 4.0
+cohort mention	reported individuals	49	https://pmc-oa-opendata.s3.amazonaws.com/PMC9804413.1/PMC9804413.1.xml	body/p[14]	CC BY 4.0
+cohort mention	reported samples	22	https://pmc-oa-opendata.s3.amazonaws.com/PMC9804413.1/PMC9804413.1.xml	body/p[7]	CC BY 4.0

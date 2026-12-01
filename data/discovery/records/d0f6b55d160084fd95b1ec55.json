@@ -1,0 +1,96 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12864-023-09347-9",
+  "doi": "10.1186/s12864-023-09347-9",
+  "pmid": "37170226",
+  "pmcid": "PMC10176694",
+  "title": "A comprehensive analysis of copy number variations in diverse apple populations.",
+  "authors": "Xu J, Zhang W, Zhang P, Sun W, Han Y, Li L.",
+  "journal": "BMC genomics",
+  "published": "2023-05-11",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/37170226",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "CRA003964",
+      "taxon": "Malus spp.",
+      "count": 346,
+      "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA003964",
+      "unit": "accessions",
+      "depth": "~7.2× average for the 346-accession panel"
+    }
+  ],
+  "sample_fact_rows": 10,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10176694.1/PMC10176694.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "3835fe85b9af184a395b42cfc12e7a7dd7fc45dbf555033a22141ed1659ca2c8"
+    }
+  ],
+  "projects": [
+    {
+      "project": "CRA003964",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s12864-023-09347-9",
+      "locator": "Results and data availability: the CNV reanalysis combines CRA003964 and SRP075497. Excludes RNA-seq CRA003991; overlaps the earlier apple history cohort. Article: https://doi.org/10.1186/s12864-023-09347-9"
+    },
+    {
+      "project": "CRA003964",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10176694.1/PMC10176694.1.xml",
+      "locator": "body/p[29]"
+    },
+    {
+      "project": "CRA003964",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10176694.1/PMC10176694.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "CRA003991",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10176694.1/PMC10176694.1.xml",
+      "locator": "body/p[30]"
+    },
+    {
+      "project": "CRA003991",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10176694.1/PMC10176694.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "GVM000128",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10176694.1/PMC10176694.1.xml",
+      "locator": "body/p[34]"
+    },
+    {
+      "project": "GVM000128",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10176694.1/PMC10176694.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "SRP075497",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10176694.1/PMC10176694.1.xml",
+      "locator": "body/p[29]"
+    },
+    {
+      "project": "SRP075497",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10176694.1/PMC10176694.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "d0f6b55d160084fd95b1ec55-samples.tsv"
+}

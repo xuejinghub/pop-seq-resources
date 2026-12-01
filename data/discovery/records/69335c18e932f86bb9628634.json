@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41588-019-0518-4",
+  "doi": "10.1038/s41588-019-0518-4",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Resequencing of 414 cultivated and wild watermelon accessions identifies selection for fruit quality traits",
+  "authors": null,
+  "journal": null,
+  "published": null,
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41588-019-0518-4",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [
+    {
+      "id": "PRJNA527790",
+      "taxon": "Citrullus spp. (seven species)",
+      "count": 414,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA527790",
+      "unit": "accessions",
+      "depth": "14.5× mean across 414 accessions"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA527790",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41588-019-0518-4",
+      "locator": "Genome variation map, Supplementary Table 5 and Data availability; 414 study accessions across seven species. Raw WGS project is distinct from transcriptome SRP192188. Article: https://doi.org/10.1038/s41588-019-0518-4 The current ENA snapshot for this specific project lists 402 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    }
+  ],
+  "versions": []
+}

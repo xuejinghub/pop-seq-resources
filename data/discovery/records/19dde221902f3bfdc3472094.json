@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.3390/plants13182548",
+  "doi": "10.3390/plants13182548",
+  "pmid": "39339523",
+  "pmcid": "PMC11434861",
+  "title": "Whole-Genome Resequencing Identifies SNPs in Sucrose Synthase and Sugar Transporter Genes Associated with Sweetness in Coconut.",
+  "authors": "Khongmaluan M, Aesomnuk W, Dumhai R, Pitaloka MK, Xiao Y, Xia R, Kraithong T, Phonsatta N, Panya A, Ruanjaichon V, Wanchana S, Arikit S.",
+  "journal": "Plants (Basel, Switzerland)",
+  "published": "2024-09-11",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/39339523",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[2]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1153526",
+      "taxon": "Cocos nucifera",
+      "count": 81,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1153526",
+      "unit": "individuals",
+      "depth": "14.16× mean for the broader 130-sample cohort"
+    }
+  ],
+  "sample_fact_rows": 3,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11434861.1/PMC11434861.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "9d637c4aef2ba4b139e845c6d2ad1d382274e454976506aaae25dc925a87e338"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1153526",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3390/plants13182548",
+      "locator": "Results and Table S1: 49 independent accessions plus 81 sequenced F2 individuals. This row counts only the F2 subset. Raw-read deposit and authors’ SNP dataset 10.5281/zenodo.13352204. Article: https://doi.org/10.3390/plants13182548"
+    },
+    {
+      "project": "PRJNA1153526",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11434861.1/PMC11434861.1.xml",
+      "locator": "notes[2]"
+    }
+  ],
+  "versions": [],
+  "manifest": "19dde221902f3bfdc3472094-samples.tsv"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA1524532",
+  "title": "Genomic characterization of a MAGIC population containing introgressions from four tetraploid Gossypium species",
+  "taxon": "Gossypium hirsutum with wild tetraploid cotton introgressions",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1524532",
+  "origin": "reviewed cohort",
+  "runs": 37,
+  "biosamples": 37,
+  "biosamples_tsv": "0ae857ce38d8982841a8af83-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1002/tpg2.70308",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "0ae857ce38d8982841a8af83-runs.tsv"
+}

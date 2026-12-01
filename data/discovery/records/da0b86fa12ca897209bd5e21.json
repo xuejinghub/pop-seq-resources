@@ -1,0 +1,25 @@
+{
+  "type": "project",
+  "id": "PRJNA516776",
+  "title": "Whole genome resequencing of watermelons to identify single nucleotide polymorphisms related to flesh color and lycopene content",
+  "taxon": "Citrullus lanatus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA516776",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1371/journal.pone.0223441",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1371/journal.pone.0223441",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1371/journal.pone.0223441",
+      "relation": "reviewed cohort"
+    }
+  ]
+}

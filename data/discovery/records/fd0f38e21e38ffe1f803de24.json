@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/2041-210x.14286",
+  "doi": "10.1111/2041-210x.14286",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Population assignment from genotype likelihoods for low‐coverage whole‐genome sequencing data",
+  "authors": null,
+  "journal": null,
+  "published": null,
+  "kind": "publication",
+  "url": "https://doi.org/10.1111/2041-210x.14286",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [
+    {
+      "id": "Dryad-h9w0vt4pj",
+      "taxon": "Setophaga petechia",
+      "count": 105,
+      "archive_url": "https://doi.org/10.5061/dryad.h9w0vt4pj",
+      "unit": "individuals",
+      "depth": "2× target; reads above 2× downsampled for the deposited panel"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Dryad-h9w0vt4pj",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/2041-210x.14286",
+      "locator": "Yellow-warbler reference panel from three populations. The Dryad README lists a BEAGLE file for 105 IDs and its sample ID file. Source: author-deposited Dryad dataset 10.5061/dryad.h9w0vt4pj and its linked paper."
+    }
+  ],
+  "versions": []
+}

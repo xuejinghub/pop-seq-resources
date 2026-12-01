@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA1278788",
+  "title": "Demographic expansion and panmixia in a St. Martin endemic, Anolis pogus , coincides with the decline of a competitor",
+  "taxon": "Anolis pogus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1278788",
+  "origin": "reviewed cohort",
+  "runs": 54,
+  "biosamples": 54,
+  "biosamples_tsv": "56c16690e971699a4001e9a4-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/jhered/esaf039",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "56c16690e971699a4001e9a4-runs.tsv"
+}

@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1073/pnas.2414412122",
+  "doi": "10.1073/pnas.2414412122",
+  "pmid": "40460127",
+  "pmcid": "PMC12167989",
+  "title": "Natural dispersal is better than translocation for reducing risks of inbreeding depression in eastern black rhinoceros (&lt;i&gt;Diceros bicornis michaeli&lt;/i&gt;).",
+  "authors": "Mellya RVK, Hopcraft JGC, Mwakilema W, Eblate EM, Mduma S, Mnaya B, Chuma IS, Macha ES, Wambura D, Fyumagwa RD, Kilbride E, Ijaz UZ, Mable BK, Khan A.",
+  "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+  "published": "2025-06-03",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/40460127",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJEB82674",
+      "taxon": "Diceros bicornis michaeli",
+      "count": 21,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB82674",
+      "unit": "individuals",
+      "depth": "7–21× mean depth per sample after filtering"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJEB82674",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1073/pnas.2414412122",
+      "locator": "Methods and data availability; 3–5 animals per ancestry cohort. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12167989/"
+    }
+  ],
+  "versions": []
+}

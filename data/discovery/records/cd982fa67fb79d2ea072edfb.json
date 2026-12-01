@@ -1,0 +1,66 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/molbev/msag258",
+  "doi": "10.1093/molbev/msag258",
+  "pmid": "42839738",
+  "pmcid": "PMC13685806",
+  "title": "Comparative population genomics reveals evolutionary potential and conservation priorities in three Procapra species.",
+  "authors": "Wang H, Ma X, Huang X, Hu X, Zhang C, Gao H, Lu M, Wang Y, Zhang T, Gao Z, Nie Y.",
+  "journal": "Molecular biology and evolution",
+  "published": "2026-10-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/42839738",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[31]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJCA042468",
+      "taxon": "Procapra gutturosa; P. przewalskii; P. picticaudata",
+      "count": 93,
+      "archive_url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA042468",
+      "unit": "individuals",
+      "depth": "Group means 13.18× (Mongolian), 23.23× (Przewalski’s), 22.49× (Tibetan)"
+    }
+  ],
+  "sample_fact_rows": 5,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13685806.1/PMC13685806.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "add3fe5b5137ec1ab376d16df277afe6d99cee4167f2ded5637ccc51e3a4f9e5"
+    }
+  ],
+  "projects": [
+    {
+      "project": "CRA027485",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13685806.1/PMC13685806.1.xml",
+      "locator": "sec[31]"
+    },
+    {
+      "project": "CRA027702",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13685806.1/PMC13685806.1.xml",
+      "locator": "sec[31]"
+    },
+    {
+      "project": "PRJCA042468",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/molbev/msag258",
+      "locator": "Results and Table S13: 32, 49 and 12 individuals, respectively. Parent BioProject and GSA subprojects listed by the authors. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13685806/"
+    },
+    {
+      "project": "PRJCA042468",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13685806.1/PMC13685806.1.xml",
+      "locator": "sec[31]"
+    }
+  ],
+  "versions": [],
+  "manifest": "cd982fa67fb79d2ea072edfb-samples.tsv"
+}

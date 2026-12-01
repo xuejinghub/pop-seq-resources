@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/tpj.70866",
+  "doi": "10.1111/tpj.70866",
+  "pmid": "41980462",
+  "pmcid": "PMC13078855",
+  "title": "Natural selection and recombination interact to structure genome-wide variation in pines.",
+  "authors": "Yang CJ, Funda T, Chaudhary R, Chen ZQ, Estravis Barcala M, Wu H.",
+  "journal": "The Plant journal : for cell and molecular biology",
+  "published": "2026-04-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/41980462",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[23]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA945376",
+      "taxon": "Pinus banksiana; Pinus contorta; Pinus nigra",
+      "count": 100,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA945376",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13078855.1/PMC13078855.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "df683baeb9c2b656f6a0cc29485cc9cc4e859381280f745b8677929f742ea7dc"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA945376",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/tpj.70866",
+      "locator": "Abstract: whole genomes across three pine species; raw sequences in the article Data availability. Article: https://doi.org/10.1111/tpj.70866"
+    },
+    {
+      "project": "PRJNA945376",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13078855.1/PMC13078855.1.xml",
+      "locator": "sec[23]"
+    }
+  ],
+  "versions": [],
+  "manifest": "89ae8f5e130a8d364b54a8b2-samples.tsv"
+}

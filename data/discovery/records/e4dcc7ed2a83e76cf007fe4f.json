@@ -1,0 +1,66 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41467-021-23879-2",
+  "doi": "10.1038/s41467-021-23879-2",
+  "pmid": "34127667",
+  "pmcid": "PMC8203738",
+  "title": "Population-scale peach genome analyses unravel selection patterns and biochemical basis underlying fruit flavor.",
+  "authors": "Yu Y, Guan J, Xu Y, Ren F, Zhang Z, Yan J, Fu J, Guo J, Shen Z, Zhao J, Jiang Q, Wei J, Xie H.",
+  "journal": "Nature communications",
+  "published": "2021-06-14",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/34127667",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "access conditions reported",
+  "availability_location": "notes[2]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA715782",
+      "taxon": "Prunus persica and wild Prunus relatives",
+      "count": 564,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA715782",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8203738.1/PMC8203738.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "061ea3cfce2adfb4d22a480d2ee5469830a46d1d39eb69db40d84c07013273dd"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA663114",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8203738.1/PMC8203738.1.xml",
+      "locator": "notes[2]"
+    },
+    {
+      "project": "PRJNA707388",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8203738.1/PMC8203738.1.xml",
+      "locator": "notes[2]"
+    },
+    {
+      "project": "PRJNA715782",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41467-021-23879-2",
+      "locator": "Paper-wide resequenced panel. Population reads are split between PRJNA715782 and PRJNA663114; PRJNA707388 contains the reference assembly work. Article: https://doi.org/10.1038/s41467-021-23879-2 The current ENA snapshot for this specific project lists 379 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    },
+    {
+      "project": "PRJNA715782",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8203738.1/PMC8203738.1.xml",
+      "locator": "notes[2]"
+    }
+  ],
+  "versions": [],
+  "manifest": "e4dcc7ed2a83e76cf007fe4f-samples.tsv"
+}

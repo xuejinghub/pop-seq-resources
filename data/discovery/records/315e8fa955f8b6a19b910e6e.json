@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1371/journal.pgen.1010811",
+  "doi": "10.1371/journal.pgen.1010811",
+  "pmid": "37339133",
+  "pmcid": "PMC10321653",
+  "title": "Genomic conservation of crop wild relatives: A case study of citrus.",
+  "authors": "Wang N, Cao S, Liu Z, Xiao H, Hu J, Xu X, Chen P, Ma Z, Ye J, Chai L, Guo W, Larkin RM, Xu Q, Morrell PL, Zhou Y, Deng X.",
+  "journal": "PLoS genetics",
+  "published": "2023-06-20",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/37339133",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[1]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA735863",
+      "taxon": "Fortunella spp.",
+      "count": 73,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA735863",
+      "unit": "accessions",
+      "depth": "30× mean for the 71-accession Fortunella subset"
+    }
+  ],
+  "sample_fact_rows": 6,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10321653.1/PMC10321653.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "29a545374250914285ffd6abb6b43eef8e72cffc18f9a6596d7bf10bb622c3a1"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA735863",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1371/journal.pgen.1010811",
+      "locator": "Abstract, heterozygosity methods and source statement; panel includes 73 accessions. Article: https://doi.org/10.1371/journal.pgen.1010811 The current ENA snapshot for this specific project lists 63 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    },
+    {
+      "project": "PRJNA735863",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10321653.1/PMC10321653.1.xml",
+      "locator": "custom-meta[20]"
+    },
+    {
+      "project": "PRJNA735863",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10321653.1/PMC10321653.1.xml",
+      "locator": "notes[1]"
+    }
+  ],
+  "versions": [],
+  "manifest": "315e8fa955f8b6a19b910e6e-samples.tsv"
+}

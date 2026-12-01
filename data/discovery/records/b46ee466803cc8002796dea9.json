@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41467-024-55020-4",
+  "doi": "10.1038/s41467-024-55020-4",
+  "pmid": "39746982",
+  "pmcid": "PMC11695932",
+  "title": "Genomic signatures of adaptation in native lizards exposed to human-introduced fire ants.",
+  "authors": "Assis BA, Sullivan AP, Marciniak S, Bergey CM, Garcia V, Szpiech ZA, Langkilde T, Perry GH.",
+  "journal": "Nature communications",
+  "published": "2025-01-02",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/39746982",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "Dryad-tht76hf50",
+      "taxon": "Sceloporus undulatus",
+      "count": 420,
+      "archive_url": "https://doi.org/10.5061/dryad.tht76hf50",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Dryad-tht76hf50",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41467-024-55020-4",
+      "locator": "420 whole-genome sequenced lizards from three populations; filtered multi-individual SNP VCF is explicitly described in the deposit. Source: author-deposited Dryad dataset 10.5061/dryad.tht76hf50 and its linked paper."
+    }
+  ],
+  "versions": []
+}

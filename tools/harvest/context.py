@@ -1,12 +1,11 @@
 """Evidence-backed sampling locations and parent–offspring diagrams for study pages."""
 
+import csv
 from collections import Counter, defaultdict
-from functools import lru_cache
 from html import escape
 import json
 import math
 import re
-from xml.etree import ElementTree as ET
 
 from .store import key, accession_url
 
@@ -111,35 +110,6 @@ def save_places(db, project, rows, url=""):
             if r[0] not in keep
         ],
     )
-
-
-@lru_cache(maxsize=2)
-def basemap(path):
-    if not path.is_file():
-        return {}, {}
-    shapes = {}
-    names = {}
-    for el in ET.parse(path).getroot().findall(".//{*}path"):
-        code = el.get("data-code")
-        shapes[code] = el.get("d")
-        for n in el.get("data-names", "").split("|"):
-            names[n.casefold()] = code
-    names.update(
-        {
-            "usa": "USA",
-            "u.s.a.": "USA",
-            "united states": "USA",
-            "uk": "GBR",
-            "south korea": "KOR",
-            "russian federation": "RUS",
-            "viet nam": "VNM",
-            "czech republic": "CZE",
-            "people's republic of china": "CHN",
-            "turkiye": "TUR",
-            "czechia": "CZE",
-        }
-    )
-    return shapes, names
 
 
 def summarize_places(rows):
@@ -269,6 +239,36 @@ def collection_context(db, root):
                     evidence_urls=sorted({url for _, url in relations}),
                 )
             )
+    curated = root / "data/pedigree-links.tsv"
+    if curated.is_file():
+        verified = defaultdict(set)
+        with curated.open(encoding="utf-8-sig") as f:
+            for row in csv.DictReader(f, delimiter="\t"):
+                parents = (label(row["sire"]), label(row["dam"]))
+                child = label(row["offspring"])
+                if child and any(parents) and child not in parents:
+                    verified[
+                        (
+                            row["dataset_id"],
+                            row["family"],
+                            *parents,
+                            row["source"],
+                            row["locator"],
+                        )
+                    ].add(child)
+        for (project, family, sire, dam, source, table), children in sorted(
+            verified.items()
+        ):
+            archive_families[project].append(
+                dict(
+                    family=family,
+                    sire=sire,
+                    dam=dam,
+                    source=source,
+                    table=table,
+                    children=sorted(children),
+                )
+            )
     designs = root / "data/pedigree-designs.json"
     return (
         archive,
@@ -304,93 +304,13 @@ def study_context(index, r, primary_articles):
 
 def section(ed, r):
     data = r.get("context", {})
-    if not any(data.values()):
+    if not (data.get("pedigree") or data.get("design")):
         return ""
     t = ed.t
     en = ed.en
     e = lambda s: escape(str(s), quote=True)
     prefix = "../" if en else "../../"
-    shapes, names = basemap(ed.root / "assets/sampling-world.svg")
-    out = []
-    for i, group in enumerate(data.get("geography", [])):
-        rows = group["places"]
-        total = sum(v["n"] for v in rows)
-        regions = Counter()
-        dots = Counter()
-        labels = Counter()
-        for v in rows:
-            name = v["name"]
-            lab = name or (
-                f"{v['lat']:g}°, {v['lon']:g}°"
-                if v["lat"] is not None
-                else t("Unspecified", "未注明")
-            )
-            labels[lab] += v["n"]
-            if v["lat"] is not None:
-                dots[(v["lat"], v["lon"], lab)] += v["n"]
-            elif name:
-                code = names.get(name.split(":")[0].strip().casefold()) or names.get(
-                    name.split(",")[-1].strip().casefold()
-                )
-                if code:
-                    regions[code] += v["n"]
-        heading = t("Sampling distribution", "采样地理分布")
-        showmap = ""
-        if dots or regions:
-            layers = [
-                f'<image href="{prefix}assets/sampling-world.svg" width="720" height="360"/>'
-            ]
-            for code, n in sorted(regions.items()):
-                layers.append(
-                    f'<path data-region="{code}" fill="#5fac9a" fill-opacity="{0.26 + 0.65 * math.sqrt(n / max(regions.values())):.2f}" d="{shapes[code]}"><title>{code} · {n}</title></path>'
-                )
-            for (lat, lon, lab), n in sorted(dots.items(), key=lambda x: -x[1]):
-                layers.append(
-                    f'<circle data-place="{e(lab)}" cx="{(lon + 180) * 2:.3f}" cy="{(90 - lat) * 2:.3f}" r="{min(9, 2 + math.log2(n + 1)):.2f}" fill="#913a22" fill-opacity=".74" stroke="white" stroke-width=".8"><title>{e(lab)} · {lat:g}, {lon:g} · {n}</title></circle>'
-                )
-            showmap = f'<svg viewBox="0 0 720 360" class="sampling-map" role="img" aria-label="{heading}">{"".join(layers)}</svg>'
-        if not showmap:
-            maximum = max(labels.values(), default=1)
-            showmap = (
-                '<div class="region-bars">'
-                + "".join(
-                    f'<div><span>{e(k)}</span><meter min="0" max="{maximum}" value="{n}">{n}</meter><b>{n:,}</b></div>'
-                    for k, n in labels.most_common(8)
-                )
-                + "</div>"
-            )
-        bars = "".join(
-            f"<tr><td>{e(k)}</td><td>{n:,}</td></tr>" for k, n in labels.most_common()
-        )
-        picker = ""
-        if showmap.startswith("<svg") and len(labels) > 1:
-            alternatives = []
-            for lab, n in sorted(labels.items()):
-                region = names.get(lab.split(":")[0].strip().casefold()) or names.get(
-                    lab.split(",")[-1].strip().casefold(), ""
-                )
-                alternatives.append(
-                    f'<option data-code="{e(region)}" data-n="{n}" value="{e(lab)}">{e(lab)} ({n:,})</option>'
-                )
-            picker = f'<label class="geo-picker">{t("Highlight locality", "突出显示采样地")} <select><option value="">{t("All localities", "全部地点")}</option>{"".join(alternatives)}</select></label>'
-        source = f'<a href="{e(group["source"])}">{e(group["table"])} ↗</a>'
-        out.append(
-            f'<div class="geo-source"><p>{total:,} {t("identifiers with locality or coordinates", "个带地理信息的编号")} · {source}</p>{picker}{showmap}<details><summary>{t("Location counts", "各采样地数量")} ({len(labels)})</summary><div class="geo-table"><table><thead><tr><th>{t("Reported locality", "来源地名")}</th><th>{t("Count", "数量")}</th></tr></thead><tbody>{bars}</tbody></table></div></details></div>'
-        )
     result = ""
-    if out:
-        result = (
-            '<section class="cohort-panel" id="sampling"><h2>'
-            + t("Sampling distribution", "采样地理分布")
-            + "</h2><p>"
-            + t(
-                "Dots mark reported coordinates. Shading shows country-only records. Each source has its own counts.",
-                "圆点为来源提供的坐标，国家着色代表仅能匹配到国家的记录。各来源单独计数。",
-            )
-            + "</p>"
-            + "".join(out)
-            + "</section>"
-        )
     families = data.get("pedigree", [])
     design = data.get("design")
     if families or design:

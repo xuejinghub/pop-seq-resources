@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA527790",
+  "title": "Resequencing of 414 cultivated and wild watermelon accessions identifies selection for fruit quality traits",
+  "taxon": "Citrullus spp. (seven species)",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA527790",
+  "origin": "reviewed cohort",
+  "runs": 402,
+  "biosamples": 402,
+  "biosamples_tsv": "171bed0757949ce873e6b742-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41588-019-0518-4",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "171bed0757949ce873e6b742-runs.tsv"
+}

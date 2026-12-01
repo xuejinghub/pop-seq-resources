@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1073/pnas.2502584122",
+  "doi": "10.1073/pnas.2502584122",
+  "pmid": "41055990",
+  "pmcid": "PMC12541318",
+  "title": "Exceedingly low genetic diversity in snow leopards due to persistently small population size.",
+  "authors": "Solari KA, Morgan S, Poyarkov AD, Weckworth B, Samelius G, Sharma K, Ostrowski S, Ramakrishnan U, Kubanychbekov Z, Kachel S, Johansson Ö, Lkhagvajav P, Hemmingmoore H, Alexandrov DY, Bayaraa M, Grachev A, Korablev MP, Hernandez-Blanco JA, Munkhtsog B, Rosenbaum B, Rozhnov VV, Madad Rajabi A, Noori H, Suryawanshi KR, Armstrong EE, Petrov DA.",
+  "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+  "published": "2025-10-07",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/41055990",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1048427",
+      "taxon": "Panthera uncia",
+      "count": 34,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1048427",
+      "unit": "individuals",
+      "depth": "7.3× mean across 34 new genomes (3–16.8×)"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA1048427",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1073/pnas.2502584122",
+      "locator": "Results: 34 newly generated samples retained; final comparative dataset adds three previously published animals. Archive snapshot: 37 distinct WGS BioSamples. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12541318/"
+    }
+  ],
+  "versions": []
+}

@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA974180",
+  "title": "A breeding strategy for high-oleic acid content and high-yield peanut using Tag SNPs and genomic selection",
+  "taxon": "Arachis hypogaea",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA974180",
+  "origin": "reviewed cohort",
+  "runs": 199,
+  "biosamples": 199,
+  "biosamples_tsv": "88109caccba50652ce46a0ff-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s12870-026-08473-2",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1186/s12870-026-08473-2",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "88109caccba50652ce46a0ff-runs.tsv"
+}

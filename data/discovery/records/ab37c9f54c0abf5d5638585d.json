@@ -1,0 +1,48 @@
+{
+  "type": "paper",
+  "id": "doi:10.3390/genes17101206",
+  "doi": "10.3390/genes17101206",
+  "pmid": "42938322",
+  "pmcid": "PMC13704591",
+  "title": "Population Genomics of North Carolina's Black Bears (&lt;i&gt;Ursus americanus&lt;/i&gt;) Reveals Substructure and Identifies Informative SNPs for Population Assignment and Individualization.",
+  "authors": "Livingston IG, Dickey AN, Dillon MN, Gould NP, Strules J, DePerno CS, Stoskopf MK, Meiklejohn KA, Breen M.",
+  "journal": "Genes",
+  "published": "2026-09-29",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/42938322",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "statement located",
+  "availability_location": "notes[4]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "Dryad-NCblackbear82",
+      "taxon": "Ursus americanus",
+      "count": 82,
+      "archive_url": "https://doi.org/10.5061/dryad.76hdr7tbk",
+      "unit": "individuals",
+      "depth": "10.95× mean sequencing depth"
+    }
+  ],
+  "sample_fact_rows": 13,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13704591.1/PMC13704591.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "92356065a1cf19fcf4a9f5475f21afd1a752ede171d57c51b0a3698a3438f412"
+    }
+  ],
+  "projects": [
+    {
+      "project": "Dryad-NCblackbear82",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3390/genes17101206",
+      "locator": "Methods: DNA sequence from 82 bears; 76 passed the quality/relatedness filters. Dryad README and joint_filtered_final.vcf.gz describe the deposited 82-bear merged SNP file. Repository-to-paper link: https://doi.org/10.5061/dryad.76hdr7tbk; paper: https://pmc.ncbi.nlm.nih.gov/articles/PMC13704591/."
+    }
+  ],
+  "versions": [],
+  "manifest": "ab37c9f54c0abf5d5638585d-samples.tsv"
+}

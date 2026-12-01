@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.17367",
+  "doi": "10.1111/mec.17367",
+  "pmid": "38686435",
+  "pmcid": "PMC12684370",
+  "title": "Genomic insights on conservation priorities for North Sea houting and European lake whitefish (Coregonus spp.).",
+  "authors": "Tengstedt ANB, Liu S, Jacobsen MW, Gundlund C, Møller PR, Berg S, Bekkevold D, Hansen MM.",
+  "journal": "Molecular ecology",
+  "published": "2024-04-30",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/38686435",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "Dryad-qfttdz0r0",
+      "taxon": "Coregonus oxyrinchus; Coregonus lavaretus",
+      "count": 35,
+      "archive_url": "https://doi.org/10.5061/dryad.qfttdz0r0",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Dryad-qfttdz0r0",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.17367",
+      "locator": "35 fish underwent WGS; 95 underwent ddRAD and 23 were shared. WGS.raw.chr01-40.vcf and WGS-specific filtered calls are distinguished from the ddRAD data. Source: author-deposited Dryad dataset 10.5061/dryad.qfttdz0r0 and its linked paper."
+    }
+  ],
+  "versions": []
+}

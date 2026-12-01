@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJEB48359",
+  "title": "Extensive genome introgression between domestic ferret and European polecat during population recovery in Great Britain",
+  "taxon": "Mustela spp. and domestic ferrets",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB48359",
+  "origin": "reviewed cohort",
+  "runs": 45,
+  "biosamples": 45,
+  "biosamples_tsv": "5463cd44f0c911e5c24ff486-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/jhered/esac038",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1093/jhered/esac038",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "5463cd44f0c911e5c24ff486-runs.tsv"
+}

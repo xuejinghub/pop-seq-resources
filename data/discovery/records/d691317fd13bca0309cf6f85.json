@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA938516",
+  "title": "The genomic footprint of whaling and isolation in fin whale populations",
+  "taxon": "Balaenoptera physalus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA938516",
+  "origin": "reviewed cohort",
+  "runs": 50,
+  "biosamples": 50,
+  "biosamples_tsv": "d691317fd13bca0309cf6f85-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41467-023-40052-z",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1038/s41467-023-40052-z",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "d691317fd13bca0309cf6f85-runs.tsv"
+}

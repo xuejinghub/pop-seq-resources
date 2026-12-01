@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA913591",
+  "title": "Range-wide whole-genome resequencing of the brown bear reveals drivers of intraspecies divergence",
+  "taxon": "Ursus arctos",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA913591",
+  "origin": "reviewed cohort",
+  "runs": 96,
+  "biosamples": 96,
+  "biosamples_tsv": "73bc9f99b74ebfaf46e65792-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s42003-023-04514-w",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1038/s42003-023-04514-w",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "73bc9f99b74ebfaf46e65792-runs.tsv"
+}

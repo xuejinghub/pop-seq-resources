@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJEB102393",
+  "title": "Whole‐Genome Data to Investigate Recent and Historical Dog Introgression Patterns in Italian Wolves",
+  "taxon": "Canis lupus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB102393",
+  "origin": "reviewed cohort",
+  "runs": 63,
+  "biosamples": 3,
+  "biosamples_tsv": "e022656c84ba1340e7372516-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1002/ece3.72508",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1002/ece3.72508",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "e022656c84ba1340e7372516-runs.tsv"
+}

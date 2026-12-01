@@ -1,0 +1,25 @@
+{
+  "type": "project",
+  "id": "CRA001674",
+  "title": "Population Genomics Reveals Demographic History and Genomic Differentiation of Populus davidiana and Populus tremula",
+  "taxon": "Populus davidiana; Populus tremula",
+  "url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA001674",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3389/fpls.2020.01103",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.3389/fpls.2020.01103",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.3389/fpls.2020.01103",
+      "relation": "reviewed cohort"
+    }
+  ]
+}

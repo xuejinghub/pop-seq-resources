@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1016/j.xplc.2024.101000",
+  "doi": "10.1016/j.xplc.2024.101000",
+  "pmid": "38859586",
+  "pmcid": "PMC11574287",
+  "title": "Haplotype-resolved T2T genome assemblies and pangenome graph of pear reveal diverse patterns of allele-specific expression and the genomic basis of fruit quality traits.",
+  "authors": "Li Q, Qiao X, Li L, Gu C, Yin H, Qi K, Xie Z, Yang S, Zhao Q, Wang Z, Yang Y, Pan J, Li H, Wang J, Wang C, Rieseberg LH, Zhang S, Tao S.",
+  "journal": "Plant communications",
+  "published": "2024-06-10",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/38859586",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "CRA013997",
+      "taxon": "Pyrus spp.",
+      "count": 97,
+      "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA013997",
+      "unit": "genotypes",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "CRA013997",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1016/j.xplc.2024.101000",
+      "locator": "Abstract and Data availability. Count restricted to the 97 newly sequenced genotypes in the 139-genotype analysis. Article: https://doi.org/10.1016/j.xplc.2024.101000"
+    }
+  ],
+  "versions": []
+}

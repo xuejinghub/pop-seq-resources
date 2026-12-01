@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA783438",
+  "title": "Whole-Genome Resequencing of Near-Isogenic Lines Reveals a Genomic Region Associated with High Trans-Lycopene Contents in Watermelon",
+  "taxon": "Citrullus lanatus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA783438",
+  "origin": "reviewed cohort",
+  "runs": 5,
+  "biosamples": 5,
+  "biosamples_tsv": "c3d3d6439b5c85273dc96c32-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3390/plants11010008",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.3390/plants11010008",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "c3d3d6439b5c85273dc96c32-runs.tsv"
+}

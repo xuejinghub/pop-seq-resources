@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA381668",
+  "title": "Diversification and independent domestication of Asian and European pears",
+  "taxon": "Pyrus spp.",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA381668",
+  "origin": "reviewed cohort",
+  "runs": 113,
+  "biosamples": 113,
+  "biosamples_tsv": "2b470ae261172316d622c738-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s13059-018-1452-y",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "2b470ae261172316d622c738-runs.tsv"
+}

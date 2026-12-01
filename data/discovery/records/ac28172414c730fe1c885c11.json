@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA924019",
+  "title": "The effect of environmental factors on the genetic differentiation of Cucurbita ficifolia populations based on whole-genome resequencing",
+  "taxon": "Cucurbita ficifolia",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA924019",
+  "origin": "reviewed cohort",
+  "runs": 223,
+  "biosamples": 223,
+  "biosamples_tsv": "ac28172414c730fe1c885c11-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s12870-023-04602-3",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1186/s12870-023-04602-3",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "ac28172414c730fe1c885c11-runs.tsv"
+}

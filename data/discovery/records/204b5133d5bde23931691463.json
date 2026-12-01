@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA1494197",
+  "title": "Whole-genome resequencing of the Kazakh coarse-wool fat-tailed sheep identifies functional variants in disease-associated genes",
+  "taxon": "Ovis aries",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1494197",
+  "origin": "reviewed cohort",
+  "runs": 20,
+  "biosamples": 20,
+  "biosamples_tsv": "204b5133d5bde23931691463-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3389/fvets.2026.1936482",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.3389/fvets.2026.1936482",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "204b5133d5bde23931691463-runs.tsv"
+}

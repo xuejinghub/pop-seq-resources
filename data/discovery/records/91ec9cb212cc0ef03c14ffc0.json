@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/eva.70058",
+  "doi": "10.1111/eva.70058",
+  "pmid": "39703673",
+  "pmcid": "PMC11655672",
+  "title": "Reduced Representation and Whole-Genome Sequencing Approaches Highlight Beluga Whale Populations Associated to Eastern Canada Summer Aggregations.",
+  "authors": "Montana L, Bringloe TT, Bourret A, Sauvé C, Mosnier A, Ferguson SH, Postma L, Lesage V, Watt CA, Hammill MO, Parent GJ.",
+  "journal": "Evolutionary applications",
+  "published": "2024-12-18",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/39703673",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[19]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA984210",
+      "taxon": "Delphinapterus leucas",
+      "count": 341,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA984210",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 7,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11655672.1/PMC11655672.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "0de6729ddf90f32630df40ef45e12c846d99a8d6aead8425959abee05de11181"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA984210",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/eva.70058",
+      "locator": "Data availability; only WGS-labelled genomic BioSamples counted within this mixed WGS/ddRAD project. Some WGS run taxon fields are blank. The numeric directory count is the deduplicated public GENOMIC/WGS BioSample count for this project. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11655672/"
+    },
+    {
+      "project": "PRJNA984210",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11655672.1/PMC11655672.1.xml",
+      "locator": "sec[19]"
+    }
+  ],
+  "versions": [],
+  "manifest": "91ec9cb212cc0ef03c14ffc0-samples.tsv"
+}

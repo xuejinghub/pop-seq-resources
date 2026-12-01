@@ -1,0 +1,4 @@
+﻿species	biosamples	source
+Gypsophila annamensis	3	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA669821&result=read_run&fields=run_accession,study_accession,secondary_study_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,location,lat,lon&format=tsv&limit=0
+Gypsophila calcicola	5	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA669821&result=read_run&fields=run_accession,study_accession,secondary_study_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,location,lat,lon&format=tsv&limit=0
+Gypsophila crispifrons	7	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA669821&result=read_run&fields=run_accession,study_accession,secondary_study_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,location,lat,lon&format=tsv&limit=0

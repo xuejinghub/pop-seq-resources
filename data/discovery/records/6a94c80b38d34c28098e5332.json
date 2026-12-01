@@ -1,0 +1,59 @@
+{
+  "type": "paper",
+  "id": "doi:10.3390/ijms24021055",
+  "doi": "10.3390/ijms24021055",
+  "pmid": "36674569",
+  "pmcid": "PMC9860558",
+  "title": "Resequencing of 410 Sesame Accessions Identifies SINST1 as the Major Underlying Gene for Lignans Variation.",
+  "authors": "Dossou SSK, Song S, Liu A, Li D, Zhou R, Berhe M, Zhang Y, Sheng C, Wang Z, You J, Wang L.",
+  "journal": "International journal of molecular sciences",
+  "published": "2023-01-05",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/36674569",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "access conditions reported",
+  "availability_location": "notes[4]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "CRA006452",
+      "taxon": "Sesamum indicum",
+      "count": 410,
+      "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA006452",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9860558.1/PMC9860558.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "0d2109266538340f83bc6bb8634300bc78bd33f31985cade1d64f63d6f740caf"
+    }
+  ],
+  "projects": [
+    {
+      "project": "CRA006452",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3390/ijms24021055",
+      "locator": "Study title and data deposit; verify sample-level identifiers in the supplementary material. Article: https://doi.org/10.3390/ijms24021055"
+    },
+    {
+      "project": "CRA006452",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9860558.1/PMC9860558.1.xml",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "PRJNA806786",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9860558.1/PMC9860558.1.xml",
+      "locator": "notes[4]"
+    }
+  ],
+  "versions": []
+}

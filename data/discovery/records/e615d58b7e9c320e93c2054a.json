@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.3390/genes13020221",
+  "doi": "10.3390/genes13020221",
+  "pmid": "35205265",
+  "pmcid": "PMC8872558",
+  "title": "Conservation Genomics of Two Threatened Subspecies of Northern Giraffe: The West African and the Kordofan Giraffe.",
+  "authors": "Coimbra RTF, Winter S, Mitchell B, Fennessy J, Janke A.",
+  "journal": "Genes",
+  "published": "2022-01-25",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/35205265",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[5]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA772549",
+      "taxon": "Giraffa camelopardalis peralta; G. c. antiquorum",
+      "count": 10,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA772549",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 7,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8872558.1/PMC8872558.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "2118764825cfcb359b625a551bbbacc53ce5a084216619b7d3f3a713e1c08565"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA772549",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3390/genes13020221",
+      "locator": "New WGS archive: five west African and five Kordofan giraffes. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8872558/"
+    },
+    {
+      "project": "PRJNA772549",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8872558.1/PMC8872558.1.xml",
+      "locator": "notes[5]"
+    }
+  ],
+  "versions": [],
+  "manifest": "e615d58b7e9c320e93c2054a-samples.tsv"
+}

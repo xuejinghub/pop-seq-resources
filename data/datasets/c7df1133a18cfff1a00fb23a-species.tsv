@@ -1,0 +1,3 @@
+﻿species	biosamples	source
+Phocoena phocoena phocoena	69	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA997110&result=read_run&fields=study_accession,secondary_study_accession,run_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,lat,lon&format=tsv&limit=0
+Phocoena phocoena relicta	5	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA997110&result=read_run&fields=study_accession,secondary_study_accession,run_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,lat,lon&format=tsv&limit=0

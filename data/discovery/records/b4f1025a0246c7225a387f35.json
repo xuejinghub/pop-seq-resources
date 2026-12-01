@@ -1,0 +1,53 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/molbev/msz159",
+  "doi": "10.1093/molbev/msz159",
+  "pmid": "31297530",
+  "pmcid": "PMC6805234",
+  "title": "De Novo Mutation Rate Estimation in Wolves of Known Pedigree.",
+  "authors": "Koch EM, Schweizer RM, Schweizer TM, Stahler DR, Smith DW, Wayne RK, Novembre J.",
+  "journal": "Molecular biology and evolution",
+  "published": "2019-11-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/31297530",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "",
+  "availability_location": "",
+  "design_hint": "pedigree",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA543877",
+      "taxon": "Canis lupus",
+      "count": 7,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA543877",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6805234.1/PMC6805234.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "483341cc79491a29ef7a25804bc28dbcf1e25a009cea6a5f3b77c523ca04c791"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA543877",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/molbev/msz159",
+      "locator": "Study pedigree of seven individuals. Raw data availability names PRJNA543877 for newly generated sequence; two previously sequenced animals were from SRP044399. Archive snapshot: 5 distinct WGS BioSamples. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC6805234/"
+    },
+    {
+      "project": "SRP044399",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6805234.1/PMC6805234.1.xml",
+      "locator": "body/p[37]"
+    }
+  ],
+  "versions": []
+}

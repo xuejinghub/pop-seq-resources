@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA1187868",
+  "title": "Red Deer Resequencing Reveals the Importance of Sex Chromosomes for Reconstructing Late Quaternary Events",
+  "taxon": "Cervus elaphus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1187868",
+  "origin": "reviewed cohort",
+  "runs": 145,
+  "biosamples": 145,
+  "biosamples_tsv": "9f52eb28381ca322f77b9b2c-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/molbev/msaf031",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "9f52eb28381ca322f77b9b2c-runs.tsv"
+}

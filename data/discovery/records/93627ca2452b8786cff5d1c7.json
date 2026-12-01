@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA669821",
+  "title": "The interplay of colour and bioacoustic traits in the differentiation of a Southeast Asian songbird complex",
+  "taxon": "Napothera crispifrons complex",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA669821",
+  "origin": "reviewed cohort",
+  "runs": 15,
+  "biosamples": 15,
+  "biosamples_tsv": "93627ca2452b8786cff5d1c7-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/mec.15718",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "93627ca2452b8786cff5d1c7-runs.tsv"
+}

@@ -1,0 +1,72 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/hr/uhae034",
+  "doi": "10.1093/hr/uhae034",
+  "pmid": "38544549",
+  "pmcid": "PMC10967694",
+  "title": "The chromosome-scale genome and population genomics reveal the adaptative evolution of &lt;i&gt;Populus pruinosa&lt;/i&gt; to desertification environment.",
+  "authors": "Sun J, Xu J, Qiu C, Zhai J, Zhang S, Zhang X, Wu Z, Li Z.",
+  "journal": "Horticulture research",
+  "published": "2024-02-06",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/38544549",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[23]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA865525",
+      "taxon": "Populus pruinosa",
+      "count": 156,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA865525",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 6,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10967694.1/PMC10967694.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "557aa340d380e8e69ee5ae0819252af35502d164cf78f7a065b6e7af8f6ebb4a"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA863418",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10967694.1/PMC10967694.1.xml",
+      "locator": "body/p[45]"
+    },
+    {
+      "project": "PRJNA863418",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10967694.1/PMC10967694.1.xml",
+      "locator": "sec[23]"
+    },
+    {
+      "project": "PRJNA865525",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/hr/uhae034",
+      "locator": "Results/Methods: genomes of 156 individuals were resequenced. The reference assembly uses a separate project. Article: https://doi.org/10.1093/hr/uhae034"
+    },
+    {
+      "project": "PRJNA865525",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10967694.1/PMC10967694.1.xml",
+      "locator": "body/p[45]"
+    },
+    {
+      "project": "PRJNA865525",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10967694.1/PMC10967694.1.xml",
+      "locator": "sec[23]"
+    }
+  ],
+  "versions": [],
+  "manifest": "2dbd7f28344c1e5c4df851b9-samples.tsv"
+}

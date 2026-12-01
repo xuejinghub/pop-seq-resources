@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA1152625",
+  "title": "Quantifying the evolutionary potential for Delta Smelt persistence in a warming habitat",
+  "taxon": "Hypomesus transpacificus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1152625",
+  "origin": "reviewed cohort",
+  "runs": 3175,
+  "biosamples": 3175,
+  "biosamples_tsv": "5f2a3ab88f7728f90fea4d28-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/eva.70317",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1111/eva.70317",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "5f2a3ab88f7728f90fea4d28-runs.tsv"
+}

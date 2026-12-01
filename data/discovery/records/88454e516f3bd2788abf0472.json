@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA728665",
+  "title": "Genomic evidence for inbreeding depression and purging of deleterious genetic variation in Indian tigers",
+  "taxon": "Panthera tigris tigris",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA728665",
+  "origin": "reviewed cohort",
+  "runs": 28,
+  "biosamples": 28,
+  "biosamples_tsv": "88454e516f3bd2788abf0472-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1073/pnas.2023018118",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "88454e516f3bd2788abf0472-runs.tsv"
+}

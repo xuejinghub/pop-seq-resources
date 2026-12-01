@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s13059-018-1452-y",
+  "doi": "10.1186/s13059-018-1452-y",
+  "pmid": "29890997",
+  "pmcid": "PMC5996476",
+  "title": "Diversification and independent domestication of Asian and European pears.",
+  "authors": "Wu J, Wang Y, Xu J, Korban SS, Fei Z, Tao S, Ming R, Tai S, Khan AM, Postman JD, Gu C, Yin H, Zheng D, Qi K, Li Y, Wang R, Deng CH, Kumar S, Chagné D, Li X, Wu J, Huang X, Zhang H, Xie Z, Li X, Zhang M, Li Y, Yue Z, Fang X, Li J, Li L, Jin C, Qin M, Zhang J, Wu X, Ke Y, Wang J, Yang H, Zhang S.",
+  "journal": "Genome biology",
+  "published": "2018-06-11",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/29890997",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA381668",
+      "taxon": "Pyrus spp.",
+      "count": 113,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA381668",
+      "unit": "accessions",
+      "depth": "Approximately 11× mean"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA381668",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s13059-018-1452-y",
+      "locator": "Results and availability of data: 63 Asian and 50 European pear accessions. Article: https://doi.org/10.1186/s13059-018-1452-y"
+    }
+  ],
+  "versions": []
+}

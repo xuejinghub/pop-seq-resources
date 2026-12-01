@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA663442",
+  "title": "Whole genome resequencing and custom genotyping unveil clonal lineages in ‘Malbec’ grapevines (Vitis vinifera L.)",
+  "taxon": "Vitis vinifera",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA663442",
+  "origin": "reviewed cohort",
+  "runs": 4,
+  "biosamples": 4,
+  "biosamples_tsv": "a48bbb30315b7d7b67986ce8-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41598-021-87445-y",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1038/s41598-021-87445-y",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "a48bbb30315b7d7b67986ce8-runs.tsv"
+}

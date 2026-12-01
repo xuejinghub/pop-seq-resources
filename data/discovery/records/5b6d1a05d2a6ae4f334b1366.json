@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA970517",
+  "title": "The pangenome enhances the understanding of the genetic diversity of papaya",
+  "taxon": "Carica papaya",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA970517",
+  "origin": "reviewed cohort",
+  "runs": 50,
+  "biosamples": 50,
+  "biosamples_tsv": "5b6d1a05d2a6ae4f334b1366-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/hr/uhaf282",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1093/hr/uhaf282",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "5b6d1a05d2a6ae4f334b1366-runs.tsv"
+}

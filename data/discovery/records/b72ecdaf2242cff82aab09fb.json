@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/1755-0998.13860",
+  "doi": "10.1111/1755-0998.13860",
+  "pmid": "37681405",
+  "pmcid": "PMC12142726",
+  "title": "Evolutionary history and seascape genomics of Harbour porpoises (Phocoena phocoena) across environmental gradients in the North Atlantic and adjacent waters.",
+  "authors": "Celemín E, Autenrieth M, Roos A, Pawliczka I, Quintela M, Lindstrøm U, Benke H, Siebert U, Lockyer C, Berggren P, Özturk AA, Özturk B, Lesage V, Tiedemann R.",
+  "journal": "Molecular ecology resources",
+  "published": "2023-09-08",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/37681405",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA997110",
+      "taxon": "Phocoena phocoena",
+      "count": 74,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA997110",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA997110",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/1755-0998.13860",
+      "locator": "Abstract: 74 newly produced whole genomes spanning the North Atlantic and adjacent waters. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12142726/"
+    }
+  ],
+  "versions": []
+}

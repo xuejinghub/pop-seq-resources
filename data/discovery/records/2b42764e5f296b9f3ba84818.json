@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/sysbio/syad062",
+  "doi": "10.1093/sysbio/syad062",
+  "pmid": "37801684",
+  "pmcid": "PMC11129591",
+  "title": "Introgression Underlies Phylogenetic Uncertainty But Not Parallel Plumage Evolution in a Recent Songbird Radiation.",
+  "authors": "Rancilhac L, Enbody ED, Harris R, Saitoh T, Irestedt M, Liu Y, Lei F, Andersson L, Alström P.",
+  "journal": "Systematic biology",
+  "published": "2024-05-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/37801684",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "Dryad-bg79cnpfr",
+      "taxon": "Motacilla spp.",
+      "count": 29,
+      "archive_url": "https://doi.org/10.5061/dryad.bg79cnpfr",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Dryad-bg79cnpfr",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/sysbio/syad062",
+      "locator": "Genome-wide variants for 29 individuals from six species. The released SNAPPER SNP VCFs are four- and five-species subsets. Source: author-deposited Dryad dataset 10.5061/dryad.bg79cnpfr and its linked paper."
+    }
+  ],
+  "versions": []
+}

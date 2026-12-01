@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.16481",
+  "doi": "10.1111/mec.16481",
+  "pmid": "35460311",
+  "pmcid": "PMC9320829",
+  "title": "Whole-genome analysis of multiple wood ant population pairs supports similar speciation histories, but different degrees of gene flow, across their European ranges.",
+  "authors": "Portinha B, Avril A, Bernasconi C, Helanterä H, Monaghan J, Seifert B, Sousa VC, Kulmuni J, Nouhaud P.",
+  "journal": "Molecular ecology",
+  "published": "2022-05-05",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/35460311",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[30]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "Dryad-j6q573ngd",
+      "taxon": "Formica polyctena; Formica aquilonia",
+      "count": 20,
+      "archive_url": "https://doi.org/10.5061/dryad.j6q573ngd",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9320829.1/PMC9320829.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "4a0225272cd42915c4ae930d9076412b6879f48d1c0830bdd8d3a1773384000e"
+    }
+  ],
+  "projects": [
+    {
+      "project": "Dryad-j6q573ngd",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.16481",
+      "locator": "20 individuals from multiple locations across both species’ European ranges. Depositor describes whole_genome.vcf.gz and non_genic.vcf.gz. Source: author-deposited Dryad dataset 10.5061/dryad.j6q573ngd and its linked paper."
+    },
+    {
+      "project": "PRJEB51899",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9320829.1/PMC9320829.1.xml",
+      "locator": "sec[30]"
+    }
+  ],
+  "versions": [],
+  "manifest": "d52671627c4feb8bd214f8e8-samples.tsv"
+}

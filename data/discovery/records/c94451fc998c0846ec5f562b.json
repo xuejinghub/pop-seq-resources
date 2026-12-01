@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJEB39198",
+  "title": "Whole‐genome analyses provide no evidence for dog introgression in Fennoscandian wolf populations",
+  "taxon": "Canis lupus; Canis lupus x Canis lupus familiaris",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB39198",
+  "origin": "reviewed cohort",
+  "runs": 214,
+  "biosamples": 116,
+  "biosamples_tsv": "c94451fc998c0846ec5f562b-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/eva.13151",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1111/eva.13151",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "c94451fc998c0846ec5f562b-runs.tsv"
+}

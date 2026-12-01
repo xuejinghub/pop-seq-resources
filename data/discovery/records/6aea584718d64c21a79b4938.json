@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12870-023-04602-3",
+  "doi": "10.1186/s12870-023-04602-3",
+  "pmid": "38102604",
+  "pmcid": "PMC10722772",
+  "title": "The effect of environmental factors on the genetic differentiation of Cucurbita ficifolia populations based on whole-genome resequencing.",
+  "authors": "He S, Li G, Zhang J, Ding Y, Wu H, Xie J, Wu H, Yang Z.",
+  "journal": "BMC plant biology",
+  "published": "2023-12-15",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/38102604",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA924019",
+      "taxon": "Cucurbita ficifolia",
+      "count": 223,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA924019",
+      "unit": "individuals",
+      "depth": "9× mean aligned depth"
+    }
+  ],
+  "sample_fact_rows": 5,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10722772.1/PMC10722772.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "a3cbcf4519bbf261d048875143c72cfcf5d3f0fd26c13ace3d02913617250144"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA924019",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s12870-023-04602-3",
+      "locator": "Results; 223 samples from 32 populations; original sequencing IDs listed in Data availability. Article: https://doi.org/10.1186/s12870-023-04602-3"
+    },
+    {
+      "project": "PRJNA924019",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10722772.1/PMC10722772.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "6aea584718d64c21a79b4938-samples.tsv"
+}

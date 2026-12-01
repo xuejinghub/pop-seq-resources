@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/gigascience/giae121",
+  "doi": "10.1093/gigascience/giae121",
+  "pmid": "39931028",
+  "pmcid": "PMC11811526",
+  "title": "High-quality phenotypic and genotypic dataset of barley genebank core collection to unlock untapped genetic diversity.",
+  "authors": "Yuan Z, Rembe M, Mascher M, Stein N, Himmelbach A, Jayakodi M, Börner A, Oldach K, Jahoor A, Jensen JD, Rudloff J, Dohrendorf VE, Kuhfus LP, Dyrszka E, Conte M, Hinz F, Trouchaud S, Reif JC, El Hanafi S.",
+  "journal": "GigaScience",
+  "published": "2025-01-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/39931028",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[24]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJEB53924",
+      "taxon": "Hordeum vulgare and wild relatives",
+      "count": 1110,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB53924",
+      "unit": "genotypes",
+      "depth": "4.7× mean across 1,110 genotypes (0.5–22.6×)"
+    }
+  ],
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11811526.1/PMC11811526.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "bb6efab8cfa39163555782516a0948a2010e9a80a2cabd07baf753b4b7329992"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB53924",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/gigascience/giae121",
+      "locator": "Data availability identifies the FASTQ collection and EVA accession for VCFs; study reprocesses previously released sequence data. Article: https://doi.org/10.1093/gigascience/giae121 The current ENA snapshot for this specific project lists 1345 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    },
+    {
+      "project": "PRJEB53924",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11811526.1/PMC11811526.1.xml",
+      "locator": "sec[24]"
+    },
+    {
+      "project": "PRJEB80159",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11811526.1/PMC11811526.1.xml",
+      "locator": "sec[24]"
+    }
+  ],
+  "versions": [],
+  "manifest": "afda10c6ccb4fdd5e288c7ec-samples.tsv"
+}

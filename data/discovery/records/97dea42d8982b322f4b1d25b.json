@@ -1,0 +1,71 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41467-018-04093-z",
+  "doi": "10.1038/s41467-018-04093-z",
+  "pmid": "29703940",
+  "pmcid": "PMC5923208",
+  "title": "The genetic architecture of floral traits in the woody plant Prunus mume.",
+  "authors": "Zhang Q, Zhang H, Sun L, Fan G, Ye M, Jiang L, Liu X, Ma K, Shi C, Bao F, Guan R, Han Y, Fu Y, Pan H, Chen Z, Li L, Wang J, Lv M, Zheng T, Yuan C, Zhou Y, Lee SM, Yan X, Xu X, Wu R, Chen W, Cheng T.",
+  "journal": "Nature communications",
+  "published": "2018-04-27",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/29703940",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "access conditions reported",
+  "availability_location": "sec[20]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA352648",
+      "taxon": "Prunus mume and close relatives",
+      "count": 351,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA352648",
+      "unit": "samples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5923208.1/PMC5923208.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "52a2d1f7e21629ea83bf8fd84b361cdd8e1025ad1aca62d95f6fb3f098c82382"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA352648",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41467-018-04093-z",
+      "locator": "Abstract and data availability: study sequenced 348 mei accessions and three other Prunus samples. Article: https://doi.org/10.1038/s41467-018-04093-z"
+    },
+    {
+      "project": "PRJNA352648",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5923208.1/PMC5923208.1.xml",
+      "locator": "body/p[46]"
+    },
+    {
+      "project": "PRJNA352648",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5923208.1/PMC5923208.1.xml",
+      "locator": "sec[20]"
+    },
+    {
+      "project": "SRP093801",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5923208.1/PMC5923208.1.xml",
+      "locator": "body/p[46]"
+    },
+    {
+      "project": "SRP093801",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5923208.1/PMC5923208.1.xml",
+      "locator": "sec[20]"
+    }
+  ],
+  "versions": []
+}

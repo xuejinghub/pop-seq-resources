@@ -1,0 +1,25 @@
+{
+  "type": "project",
+  "id": "PRJNA798892",
+  "title": "Quantitative Trait Locus Mapping and Identification of Candidate Genes for Resistance to Fusarium Wilt Race 7 Using a Resequencing-Based High Density Genetic Bin Map in a Recombinant Inbred Line Population of Gossypium barbadense",
+  "taxon": "Gossypium barbadense",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA798892",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3389/fpls.2022.815643",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.3389/fpls.2022.815643",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.3389/fpls.2022.815643",
+      "relation": "mentioned in full text"
+    }
+  ]
+}

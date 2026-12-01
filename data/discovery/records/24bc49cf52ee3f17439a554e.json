@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA997110",
+  "title": "Evolutionary history and seascape genomics of Harbour porpoises (Phocoena phocoena) across environmental gradients in the North Atlantic and adjacent waters",
+  "taxon": "Phocoena phocoena",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA997110",
+  "origin": "reviewed cohort",
+  "runs": 74,
+  "biosamples": 74,
+  "biosamples_tsv": "24bc49cf52ee3f17439a554e-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/1755-0998.13860",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "24bc49cf52ee3f17439a554e-runs.tsv"
+}

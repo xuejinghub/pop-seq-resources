@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA1148792",
+  "title": "Potential Adaptive Introgression From Dogs in Iberian Grey Wolves ( Canis lupus )",
+  "taxon": "Canis lupus signatus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1148792",
+  "origin": "reviewed cohort",
+  "runs": 25,
+  "biosamples": 24,
+  "biosamples_tsv": "38ef3d4edd4c8da271f96ca4-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/mec.17639",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "38ef3d4edd4c8da271f96ca4-runs.tsv"
+}

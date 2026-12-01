@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "CNP0003840",
+  "title": null,
+  "taxon": null,
+  "url": "https://db.cngb.org/search/project/CNP0003840/",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/gigascience/giad061",
+      "relation": "data availability statement"
+    }
+  ]
+}

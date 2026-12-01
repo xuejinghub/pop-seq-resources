@@ -1,0 +1,77 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s13059-020-01959-8",
+  "doi": "10.1186/s13059-020-01959-8",
+  "pmid": "32143734",
+  "pmcid": "PMC7059373",
+  "title": "The genome evolution and domestication of tropical fruit mango.",
+  "authors": "Wang P, Luo Y, Huang J, Gao S, Zhu G, Dang Z, Gai J, Yang M, Zhu M, Zhang H, Ye X, Gao A, Tan X, Wang S, Wu S, Cahoon EB, Bai B, Zhao Z, Li Q, Wei J, Chen H, Luo R, Gong D, Tang K, Zhang B, Ni Z, Huang G, Hu S, Chen Y.",
+  "journal": "Genome biology",
+  "published": "2020-03-06",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/32143734",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA487154",
+      "taxon": "Mangifera spp.",
+      "count": 53,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA487154",
+      "unit": "genomes",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7059373.1/PMC7059373.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "8ccccc0b11ec54a74debac213aeea18ea4d98cd88becbcca5f12a181981638af"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA487154",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s13059-020-01959-8",
+      "locator": "Genotyping Methods: 53 genomes; Data availability explicitly identifies the raw SRA project. Article: https://doi.org/10.1186/s13059-020-01959-8"
+    },
+    {
+      "project": "PRJNA487154",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7059373.1/PMC7059373.1.xml",
+      "locator": "body/p[34]"
+    },
+    {
+      "project": "PRJNA487154",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7059373.1/PMC7059373.1.xml",
+      "locator": "body/p[35]"
+    },
+    {
+      "project": "PRJNA487154",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7059373.1/PMC7059373.1.xml",
+      "locator": "body/p[36]"
+    },
+    {
+      "project": "PRJNA487154",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7059373.1/PMC7059373.1.xml",
+      "locator": "body/p[43]"
+    },
+    {
+      "project": "PRJNA487154",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7059373.1/PMC7059373.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": []
+}

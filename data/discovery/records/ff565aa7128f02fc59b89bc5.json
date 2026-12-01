@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1073/pnas.2205986119",
+  "doi": "10.1073/pnas.2205986119",
+  "pmid": "35969758",
+  "pmcid": "PMC9407222",
+  "title": "Comparative genomics uncovers the evolutionary history, demography, and molecular adaptations of South American canids.",
+  "authors": "Chavez DE, Gronau I, Hains T, Dikow RB, Frandsen PB, Figueiró HV, Garcez FS, Tchaicka L, de Paula RC, Rodrigues FHG, Jorge RSP, Lima ES, Songsasen N, Johnson WE, Eizirik E, Koepfli KP, Wayne RK.",
+  "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+  "published": "2022-08-15",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/35969758",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[15]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA822671",
+      "taxon": "Atelocynus microtis; Cerdocyon thous; Chrysocyon brachyurus; Lycalopex fulvipes; Lycalopex griseus; Lycalopex gymnocercus; Lycalopex sechurae; Lycalopex vetulus; Speothos venaticus",
+      "count": 18,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA822671",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9407222.1/PMC9407222.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "8708c8d62a16c38eb927049a98b568c8abda20eefeb4519f3b0bea4bc1d22494"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA822671",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1073/pnas.2205986119",
+      "locator": "New population WGS reads in the Sequence Read Archive; maned-wolf and bush-dog assemblies are distinct resources. The numeric directory count is the deduplicated public GENOMIC/WGS BioSample count for this project. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9407222/"
+    },
+    {
+      "project": "PRJNA822671",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9407222.1/PMC9407222.1.xml",
+      "locator": "sec[15]"
+    }
+  ],
+  "versions": [],
+  "manifest": "ff565aa7128f02fc59b89bc5-samples.tsv"
+}

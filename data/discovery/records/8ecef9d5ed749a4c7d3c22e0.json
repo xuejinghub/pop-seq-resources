@@ -1,0 +1,90 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fpls.2020.01103",
+  "doi": "10.3389/fpls.2020.01103",
+  "pmid": "32849683",
+  "pmcid": "PMC7396531",
+  "title": "Population Genomics Reveals Demographic History and Genomic Differentiation of <i>Populus davidiana</i> and <i>Populus tremula</i>.",
+  "authors": "Hou Z, Li A.",
+  "journal": "Frontiers in plant science",
+  "published": "2020-07-22",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/32849683",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[18]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "CRA001674",
+      "taxon": "Populus davidiana; Populus tremula",
+      "count": 41,
+      "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA001674",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7396531.1/PMC7396531.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "aada42ea0a70c88c0d64f634073d131202ee1d89b97a23fbe8e37648ac510fa7"
+    }
+  ],
+  "projects": [
+    {
+      "project": "CRA001674",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3389/fpls.2020.01103",
+      "locator": "Abstract: 41 individuals combined across two species and both deposited GSA projects. Article: https://doi.org/10.3389/fpls.2020.01103"
+    },
+    {
+      "project": "CRA001674",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7396531.1/PMC7396531.1.xml",
+      "locator": "body/p[48]"
+    },
+    {
+      "project": "CRA001674",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7396531.1/PMC7396531.1.xml",
+      "locator": "body/p[5]"
+    },
+    {
+      "project": "CRA001674",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7396531.1/PMC7396531.1.xml",
+      "locator": "sec[18]"
+    },
+    {
+      "project": "CRA001683",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7396531.1/PMC7396531.1.xml",
+      "locator": "body/p[48]"
+    },
+    {
+      "project": "CRA001683",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7396531.1/PMC7396531.1.xml",
+      "locator": "body/p[5]"
+    },
+    {
+      "project": "CRA001683",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7396531.1/PMC7396531.1.xml",
+      "locator": "sec[18]"
+    },
+    {
+      "project": "SRP065065",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7396531.1/PMC7396531.1.xml",
+      "locator": "body/p[7]"
+    }
+  ],
+  "versions": [],
+  "manifest": "8ecef9d5ed749a4c7d3c22e0-samples.tsv"
+}

@@ -1,0 +1,48 @@
+{
+  "type": "paper",
+  "id": "doi:10.1002/ece3.5804",
+  "doi": "10.1002/ece3.5804",
+  "pmid": "31871659",
+  "pmcid": "PMC6912898",
+  "title": "Divergent selection and drift shape the genomes of two avian sister species spanning a saline-freshwater ecotone.",
+  "authors": "Walsh J, Clucas GV, MacManes MD, Thomas WK, Kovach AI.",
+  "journal": "Ecology and evolution",
+  "published": "2019-11-07",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/31871659",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "statement located",
+  "availability_location": "sec[15]",
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [
+    {
+      "id": "Dryad-54gb2m9",
+      "taxon": "Ammospiza caudacuta; Ammospiza nelsoni",
+      "count": 20,
+      "archive_url": "https://doi.org/10.5061/dryad.54gb2m9",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 6,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6912898.1/PMC6912898.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "427609db4586af940d3c25279bacfa11c0adead8a868394e9ef5d02066477f0d"
+    }
+  ],
+  "projects": [
+    {
+      "project": "Dryad-54gb2m9",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1002/ece3.5804",
+      "locator": "Ten individuals per species. Dryad lists ComparativeGenomics_Autosomal.vcf.recode.vcf.gz, assembly, and annotation; this release may overlap other sparrow studies. Source: author-deposited Dryad dataset 10.5061/dryad.54gb2m9 and its linked paper."
+    }
+  ],
+  "versions": [],
+  "manifest": "29aa36cf07f7f7684563f5cc-samples.tsv"
+}

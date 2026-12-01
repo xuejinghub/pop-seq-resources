@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/molbev/msac147",
+  "doi": "10.1093/molbev/msac147",
+  "pmid": "35771663",
+  "pmcid": "PMC9290555",
+  "title": "De novo Mutations in Domestic Cat are Consistent with an Effect of Reproductive Longevity on Both the Rate and Spectrum of Mutations",
+  "authors": "Richard J Wang, Muthuswamy Raveendran, R Alan Harris, William J Murphy, Leslie A Lyons, Jeffrey Rogers, Matthew W Hahn, Kelley Harris",
+  "journal": "Molecular Biology and Evolution",
+  "published": "2022-06-30",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/molbev/msac147",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[17]",
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [
+    {
+      "id": "PRJNA740309",
+      "taxon": "Felis catus",
+      "count": 22,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA740309",
+      "unit": "BioSamples",
+      "depth": "41× median across the sequenced pedigree material"
+    }
+  ],
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9290555.1/PMC9290555.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "5a9859f10e813944c2139eca365eb9f313a77744476a2a438bcef3fbc7b2b0a6"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA740309",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/molbev/msac147",
+      "locator": "Methods: 11 domestic cat trios. Archive count is distinct WGS BioSamples, not three times the number of trios. The numeric directory count is the deduplicated public GENOMIC/WGS BioSample count for this project. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9290555/"
+    },
+    {
+      "project": "PRJNA740309",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9290555.1/PMC9290555.1.xml",
+      "locator": "sec[17]"
+    }
+  ],
+  "versions": [],
+  "manifest": "a37476984e09bf32a0be4548-samples.tsv"
+}

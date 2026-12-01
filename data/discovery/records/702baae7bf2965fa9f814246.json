@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA735863",
+  "title": "Genomic conservation of crop wild relatives: A case study of citrus",
+  "taxon": "Fortunella spp.",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA735863",
+  "origin": "reviewed cohort",
+  "runs": 64,
+  "biosamples": 63,
+  "biosamples_tsv": "702baae7bf2965fa9f814246-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1371/journal.pgen.1010811",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1371/journal.pgen.1010811",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "702baae7bf2965fa9f814246-runs.tsv"
+}

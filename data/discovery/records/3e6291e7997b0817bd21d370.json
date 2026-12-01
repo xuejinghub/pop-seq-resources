@@ -1,0 +1,27 @@
+{
+  "type": "project",
+  "id": "PRJNA809035",
+  "title": "Genomics reveal population structure, evolutionary history, and signatures of selection in the northern bottlenose whale, Hyperoodon ampullatus",
+  "taxon": "Hyperoodon ampullatus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA809035",
+  "origin": "reviewed cohort",
+  "runs": 50,
+  "biosamples": 50,
+  "biosamples_tsv": "3e6291e7997b0817bd21d370-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/mec.16643",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1111/mec.16643",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1111/mec.16643",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "3e6291e7997b0817bd21d370-runs.tsv"
+}

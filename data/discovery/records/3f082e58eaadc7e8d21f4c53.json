@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA1284928",
+  "title": "Surviving the Squeeze: Genomic Analysis of a Successful Invasion by European Common Wall Lizards ( Podarcis muralis ) in North America (Ohio, USA )",
+  "taxon": "Podarcis muralis",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1284928",
+  "origin": "reviewed cohort",
+  "runs": 28,
+  "biosamples": 28,
+  "biosamples_tsv": "3f082e58eaadc7e8d21f4c53-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/mec.70288",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1111/mec.70288",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "3f082e58eaadc7e8d21f4c53-runs.tsv"
+}

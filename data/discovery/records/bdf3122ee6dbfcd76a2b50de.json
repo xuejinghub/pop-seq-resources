@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJEB82674",
+  "title": "Natural dispersal is better than translocation for reducing risks of inbreeding depression in eastern black rhinoceros (Diceros bicornis michaeli)",
+  "taxon": "Diceros bicornis michaeli",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB82674",
+  "origin": "reviewed cohort",
+  "runs": 21,
+  "biosamples": 21,
+  "biosamples_tsv": "bdf3122ee6dbfcd76a2b50de-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1073/pnas.2414412122",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "bdf3122ee6dbfcd76a2b50de-runs.tsv"
+}

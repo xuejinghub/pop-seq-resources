@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1016/j.jare.2023.03.006",
+  "doi": "10.1016/j.jare.2023.03.006",
+  "pmid": "36966917",
+  "pmcid": "PMC10834806",
+  "title": "Gossypium purpurascens genome provides insight into the origin and domestication of upland cotton.",
+  "authors": "Cheng Y, Huang C, Hu Y, Jin S, Zhang X, Si Z, Zhao T, Chen J, Fang L, Dai F, Yang W, Wang P, Mei G, Guan X, Zhang T.",
+  "journal": "Journal of advanced research",
+  "published": "2023-03-24",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/36966917",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA883829",
+      "taxon": "Gossypium spp. (upland cotton cross)",
+      "count": 177,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA883829",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA883829",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1016/j.jare.2023.03.006",
+      "locator": "Assembly validation Results and Data availability: 177 F2 plants resequenced here; PRJNA884852 was used for the assembly. Article: https://doi.org/10.1016/j.jare.2023.03.006"
+    }
+  ],
+  "versions": []
+}

@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12863-026-01486-8",
+  "doi": "10.1186/s12863-026-01486-8",
+  "pmid": "42773411",
+  "pmcid": "PMC13599304",
+  "title": "Population-resourced species-specific InDel markers for identifying putative interspecific hybrids between Populus euphratica and Populus pruinosa.",
+  "authors": "Li Y, Zhang S, Ma W, Long X, Chen Y, Gai Z.",
+  "journal": "BMC genomic data",
+  "published": "2026-09-03",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/42773411",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1427129",
+      "taxon": "Populus euphratica",
+      "count": 499,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1427129",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA1427129",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s12863-026-01486-8",
+      "locator": "Data availability assigns the two tree species to separate archives. This record contains the P. euphratica WGS project. Count is the number of distinct genomic WGS BioSamples in the linked archive. Article: https://doi.org/10.1186/s12863-026-01486-8"
+    }
+  ],
+  "versions": []
+}

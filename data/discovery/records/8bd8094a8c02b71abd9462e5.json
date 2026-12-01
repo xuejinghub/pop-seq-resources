@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41467-023-40304-y",
+  "doi": "10.1038/s41467-023-40304-y",
+  "pmid": "37532727",
+  "pmcid": "PMC10397287",
+  "title": "Genomic insight into domestication of rubber tree.",
+  "authors": "Chao J, Wu S, Shi M, Xu X, Gao Q, Du H, Gao B, Guo D, Yang S, Zhang S, Li Y, Fan X, Hai C, Kou L, Zhang J, Wang Z, Li Y, Xue W, Xu J, Deng X, Huang X, Gao X, Zhang X, Hu Y, Zeng X, Li W, Zhang L, Peng S, Wu J, Hao B, Wang X, Yu H, Li J, Liang C, Tian WM.",
+  "journal": "Nature communications",
+  "published": "2023-08-02",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/37532727",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJCA004986",
+      "taxon": "Hevea brasiliensis",
+      "count": 335,
+      "archive_url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA004986",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 3,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10397287.1/PMC10397287.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ecf271cab20168a8c3c8da894c99bff19492296d90adaf4912319fc0013cdf3e"
+    }
+  ],
+  "projects": [
+    {
+      "project": "GSE80596",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10397287.1/PMC10397287.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJCA004986",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41467-023-40304-y",
+      "locator": "Abstract and Data availability: resequencing panel; mixed BioProject also contains other assays. Article: https://doi.org/10.1038/s41467-023-40304-y"
+    },
+    {
+      "project": "PRJCA004986",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10397287.1/PMC10397287.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "8bd8094a8c02b71abd9462e5-samples.tsv"
+}

@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.7554/elife.104923.3",
+  "doi": "10.7554/elife.104923.3",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Large inversions in Lake Malawi cichlids are associated with habitat, lineage, and sex determination",
+  "authors": null,
+  "journal": null,
+  "published": null,
+  "kind": "publication",
+  "url": "https://doi.org/10.7554/elife.104923.3",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [
+    {
+      "id": "Dryad-z08kprrx1",
+      "taxon": "Lake Malawi cichlids (multiple species)",
+      "count": 498,
+      "archive_url": "https://doi.org/10.5061/dryad.z08kprrx1",
+      "unit": "individuals",
+      "depth": "Retained variants: mean sample read depth 19.2×; median 17.3×; range 2.9–52.5×"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Dryad-z08kprrx1",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.7554/elife.104923.3",
+      "locator": "The deposited master VCF contains 498 individuals, including reanalysed public material. The number is the combined variant cohort, not 498 newly generated genomes. Source: author-deposited Dryad dataset 10.5061/dryad.z08kprrx1 and its linked paper."
+    }
+  ],
+  "versions": []
+}

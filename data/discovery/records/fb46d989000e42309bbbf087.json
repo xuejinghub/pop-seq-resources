@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41467-024-52933-y",
+  "doi": "10.1038/s41467-024-52933-y",
+  "pmid": "39362898",
+  "pmcid": "PMC11450180",
+  "title": "Genomic variation of European beech reveals signals of local adaptation despite high levels of phenotypic plasticity.",
+  "authors": "Lazic D, Geßner C, Liepe KJ, Lesur-Kupin I, Mader M, Blanc-Jolivet C, Gömöry D, Liesebach M, González-Martínez SC, Fladung M, Degen B, Müller NA.",
+  "journal": "Nature communications",
+  "published": "2024-10-03",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/39362898",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[4]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA1005581",
+      "taxon": "Fagus sylvatica",
+      "count": 874,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1005581",
+      "unit": "individuals",
+      "depth": "42.5× mean depth of the resequenced trees"
+    }
+  ],
+  "sample_fact_rows": 24,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11450180.1/PMC11450180.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "48f2c512e7590d5f73e482d3eb6c0451300103eea40566c9e589918383d35802"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB80328",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11450180.1/PMC11450180.1.xml",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "PRJNA1005581",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41467-024-52933-y",
+      "locator": "Abstract: 874 trees sampled across 100 populations; Methods and Supplementary Data 2; Data availability identifies EVA VCFs. Article: https://doi.org/10.1038/s41467-024-52933-y"
+    },
+    {
+      "project": "PRJNA1005581",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11450180.1/PMC11450180.1.xml",
+      "locator": "notes[4]"
+    }
+  ],
+  "versions": [],
+  "manifest": "fb46d989000e42309bbbf087-samples.tsv"
+}

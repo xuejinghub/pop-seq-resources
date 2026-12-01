@@ -1,0 +1,21 @@
+{
+  "type": "project",
+  "id": "PRJCA016655",
+  "title": null,
+  "taxon": null,
+  "url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA016655",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1073/pnas.2222041120",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1073/pnas.2222041120",
+      "relation": "data availability statement"
+    }
+  ]
+}

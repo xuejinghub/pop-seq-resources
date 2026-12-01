@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/eva.70317",
+  "doi": "10.1111/eva.70317",
+  "pmid": "42683006",
+  "pmcid": "PMC13531369",
+  "title": "Quantifying the Evolutionary Potential for Delta Smelt Persistence in a Warming Habitat.",
+  "authors": "Griffiths JS, Finger AJ, Rahman MM, Davis BE, Hung TC, Fangue NA, Whitehead A.",
+  "journal": "Evolutionary applications",
+  "published": "2026-09-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/42683006",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[32]",
+  "design_hint": "pedigree",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA1152625",
+      "taxon": "Hypomesus transpacificus",
+      "count": 87,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1152625",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 11,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13531369.1/PMC13531369.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "a97d6bd01a1c33d7ca6773f2c3dc47a539efb31f5a1b7d3f690c1fcdc2046cd8"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1152625",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/eva.70317",
+      "locator": "Parent sequencing panel only. The paper also sequenced roughly 3,000 offspring; their deposited genotypes were imputed using the phased 87-parent panel. Depositor identifies PRJNA1152625 for reads and separate parent/offspring VCFs. Source: author-deposited Dryad dataset 10.5061/dryad.qz612jmx7 and its linked paper."
+    },
+    {
+      "project": "PRJNA1152625",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13531369.1/PMC13531369.1.xml",
+      "locator": "sec[32]"
+    }
+  ],
+  "versions": [],
+  "manifest": "21c7552934b25b14ffc43039-samples.tsv"
+}

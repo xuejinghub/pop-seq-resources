@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/evolut/qpag062",
+  "doi": "10.1093/evolut/qpag062",
+  "pmid": "42012459",
+  "pmcid": null,
+  "title": "Phenotypic crypticity despite strong phylogenetic divergence: diversification dynamics in a species complex of Arabian Pristurus geckos.",
+  "authors": "Koppetsch T, Burriel-Carranza B, Glynne E, Wipfler B, Luo XZ, Johnsen A, Adams DC, Carranza S, Matschiner M.",
+  "journal": "Evolution; international journal of organic evolution",
+  "published": "2026-06-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/42012459",
+  "license": null,
+  "fulltext": "open JATS unavailable",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [
+    {
+      "id": "PRJNA1444514",
+      "taxon": "Pristurus rupestris species complex; Pristurus flavipunctatus",
+      "count": 30,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1444514",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA1444514",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/evolut/qpag062",
+      "locator": "Dryad specifies whole-genome Illumina reads from 30 specimens on NCBI, separated from wider morphometric and other specimen panels. Source: author-deposited Dryad dataset 10.5061/dryad.jq2bvq8qx and its linked paper."
+    }
+  ],
+  "versions": []
+}

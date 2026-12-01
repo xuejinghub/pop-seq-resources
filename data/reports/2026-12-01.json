@@ -2,19 +2,29 @@
   "date_utc": "2026-12-01",
   "changes": [
     {
+      "entity": "deposit_files",
+      "action": "added",
+      "n": 260
+    },
+    {
+      "entity": "deposits",
+      "action": "added",
+      "n": 14
+    },
+    {
       "entity": "documents",
       "action": "added",
-      "n": 192
+      "n": 308
     },
     {
       "entity": "links",
       "action": "added",
-      "n": 359
+      "n": 813
     },
     {
       "entity": "observations",
       "action": "added",
-      "n": 28449
+      "n": 29214
     },
     {
       "entity": "observations",
@@ -24,7 +34,7 @@
     {
       "entity": "papers",
       "action": "added",
-      "n": 93
+      "n": 283
     },
     {
       "entity": "papers",
@@ -34,17 +44,17 @@
     {
       "entity": "projects",
       "action": "added",
-      "n": 200
+      "n": 482
     },
     {
       "entity": "runs",
       "action": "added",
-      "n": 43019
+      "n": 74386
     },
     {
       "entity": "samples",
       "action": "added",
-      "n": 17029
+      "n": 42838
     },
     {
       "entity": "samples",
@@ -55,10 +65,46 @@
   "sources": [],
   "papers": [
     {
+      "id": "doi:10.1002/advs.202003634",
+      "title": "Parallel and Intertwining Threads of Domestication in Allopolyploid Cotton.",
+      "url": "https://europepmc.org/article/MED/34026441",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1002/eap.3062",
       "title": "Genomics identifies koala populations at risk across eastern Australia",
       "url": "https://doi.org/10.1002/eap.3062",
       "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1002/ece3.10571",
+      "title": "Genomic analysis of the rhesus macaque (&lt;i&gt;Macaca mulatta&lt;/i&gt;) and the cynomolgus macaque (&lt;i&gt;Macaca fascicularis&lt;/i&gt;) uncover polygenic signatures of reinforcement speciation.",
+      "url": "https://europepmc.org/article/MED/37849934",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1002/ece3.11068",
+      "title": "Variable parallelism in the genomic basis of age at maturity across spatial scales in Atlantic Salmon.",
+      "url": "https://europepmc.org/article/MED/38584771",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1002/ece3.5804",
+      "title": "Divergent selection and drift shape the genomes of two avian sister species spanning a saline-freshwater ecotone.",
+      "url": "https://europepmc.org/article/MED/31871659",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1002/ece3.71358",
+      "title": "Synteny Enabled Upgrade of the Galapagos Giant Tortoise Genome Improves Inferences of Runs of Homozygosity.",
+      "url": "https://europepmc.org/article/MED/40290375",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1002/ece3.72508",
+      "title": "Whole-Genome Data to Investigate Recent and Historical Dog Introgression Patterns in Italian Wolves.",
+      "url": "https://europepmc.org/article/MED/41323074",
+      "fulltext": "open full text processed"
     },
     {
       "id": "doi:10.1002/ece3.7878",
@@ -67,10 +113,76 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1002/ece3.8580",
+      "title": "Admixture in Africanized honey bees (<i>Apis mellifera</i>) from Panamá to San Diego, California (U.S.A.).",
+      "url": "https://europepmc.org/article/MED/35222958",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1002/tpg2.20125",
+      "title": "Characterization of heterosis and genomic prediction-based establishment of heterotic patterns for developing better hybrids in pigeonpea.",
+      "url": "https://europepmc.org/article/MED/34337867",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1002/tpg2.20544",
+      "title": "Deep resequencing unveils novel SNPs, InDels, and large structural variants for the clonal fingerprinting of sweet orange [Citrus sinensis (L.) Osbeck].",
+      "url": "https://europepmc.org/article/MED/39906956",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1002/tpg2.70277",
+      "title": "Genomic prediction in quinoa across contrasting environments using statistical and machine learning models.",
+      "url": "https://europepmc.org/article/MED/42619371",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1002/tpg2.70308",
+      "title": "Genomic characterization of a MAGIC population containing introgressions from four tetraploid Gossypium species.",
+      "url": "https://europepmc.org/article/MED/42803307",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1007/s00425-024-04551-7",
+      "title": "Chromosome-level genome assembly and functional annotation of Citrullus colocynthis: unlocking genetic resources for drought-resilient crop development.",
+      "url": "https://europepmc.org/article/MED/39443340",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1016/j.cub.2024.06.076",
+      "title": "Genome analysis reveals three distinct lineages of the cosmopolitan white shark.",
+      "url": "https://europepmc.org/article/MED/39047735",
+      "fulltext": "open JATS unavailable"
+    },
+    {
       "id": "doi:10.1016/j.isci.2026.115539",
       "title": "The pangenome of Acanthopagrus provides genomic variation evidence for genetic diversity",
       "url": "https://doi.org/10.1016/j.isci.2026.115539",
       "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1016/j.jare.2023.03.006",
+      "title": "Gossypium purpurascens genome provides insight into the origin and domestication of upland cotton.",
+      "url": "https://europepmc.org/article/MED/36966917",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1016/j.molp.2023.08.013",
+      "title": "Comparative and population genomics of buckwheat species reveal key determinants of flavor and fertility.",
+      "url": "https://europepmc.org/article/MED/37649255",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1016/j.xplc.2024.101000",
+      "title": "Haplotype-resolved T2T genome assemblies and pangenome graph of pear reveal diverse patterns of allele-specific expression and the genomic basis of fruit quality traits.",
+      "url": "https://europepmc.org/article/MED/38859586",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1038/hdy.2016.107",
+      "title": "The comparative landscape of duplications in Heliconius melpomene and Heliconius cydno.",
+      "url": "https://europepmc.org/article/MED/27925618",
+      "fulltext": "open full text processed"
     },
     {
       "id": "doi:10.1038/nature12228",
@@ -103,9 +215,21 @@
       "fulltext": "open JATS unavailable"
     },
     {
+      "id": "doi:10.1038/s41437-025-00762-0",
+      "title": "Phylogeography of introgression: Spatial and temporal analyses identify two introgression events between brown and American black bears.",
+      "url": "https://europepmc.org/article/MED/40253500",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1038/s41437-025-00767-9",
       "title": "Rate of de novo mutations in the three-spined stickleback.",
       "url": "https://europepmc.org/article/MED/40506496",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41467-017-00336-7",
+      "title": "Genome re-sequencing reveals the history of apple and supports a two-stage model for fruit enlargement.",
+      "url": "https://europepmc.org/article/MED/28811498",
       "fulltext": "open full text processed"
     },
     {
@@ -115,9 +239,33 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1038/s41467-018-04093-z",
+      "title": "The genetic architecture of floral traits in the woody plant Prunus mume.",
+      "url": "https://europepmc.org/article/MED/29703940",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41467-019-09135-8",
+      "title": "Whole-genome resequencing of 472 Vitis accessions for grapevine diversity and demographic history analyses.",
+      "url": "https://europepmc.org/article/MED/30867414",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1038/s41467-019-13730-0",
       "title": "Relaxed purifying selection in autopolyploids drives transposable element over-accumulation which provides variants for local adaptation",
       "url": "https://doi.org/10.1038/s41467-019-13730-0",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41467-020-18228-8",
+      "title": "Population sequencing enhances understanding of tea plant evolution.",
+      "url": "https://europepmc.org/article/MED/32895382",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1038/s41467-021-23879-2",
+      "title": "Population-scale peach genome analyses unravel selection patterns and biochemical basis underlying fruit flavor.",
+      "url": "https://europepmc.org/article/MED/34127667",
       "fulltext": "open full text processed"
     },
     {
@@ -127,16 +275,58 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1038/s41467-023-40052-z",
+      "title": "The genomic footprint of whaling and isolation in fin whale populations.",
+      "url": "https://europepmc.org/article/MED/37699896",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41467-023-40304-y",
+      "title": "Genomic insight into domestication of rubber tree.",
+      "url": "https://europepmc.org/article/MED/37532727",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1038/s41467-023-40434-3",
       "title": "Accurate haplotype construction and detection of selection signatures enabled by high quality pig genome sequences.",
       "url": "https://europepmc.org/article/MED/37612277",
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1038/s41467-024-46124-y",
+      "title": "Japanese wolves are most closely related to dogs and share DNA with East Eurasian dogs.",
+      "url": "https://europepmc.org/article/MED/38396028",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41467-024-52933-y",
+      "title": "Genomic variation of European beech reveals signals of local adaptation despite high levels of phenotypic plasticity.",
+      "url": "https://europepmc.org/article/MED/39362898",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41467-024-55020-4",
+      "title": "Genomic signatures of adaptation in native lizards exposed to human-introduced fire ants.",
+      "url": "https://europepmc.org/article/MED/39746982",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
       "id": "doi:10.1038/s41467-025-66716-6",
       "title": "Little millet genome reveals evolutionary insights into tetraploid structure and genetic basis of micronutrient density",
       "url": "https://doi.org/10.1038/s41467-025-66716-6",
       "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41477-023-01526-6",
+      "title": "Population genomics identifies genetic signatures of carrot domestication and improvement and uncovers the origin of high-carotenoid orange carrots.",
+      "url": "https://europepmc.org/article/MED/37770615",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41559-018-0717-x",
+      "title": "Whole-genome sequences of Malawi cichlids reveal multiple radiations interconnected by gene flow.",
+      "url": "https://europepmc.org/article/MED/30455444",
+      "fulltext": "rights unconfirmed"
     },
     {
       "id": "doi:10.1038/s41586-018-0063-9",
@@ -161,6 +351,18 @@
       "title": "Evolution of the germline mutation rate across vertebrates",
       "url": "https://doi.org/10.1038/s41586-023-05752-y",
       "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41588-019-0518-4",
+      "title": "Resequencing of 414 cultivated and wild watermelon accessions identifies selection for fruit quality traits",
+      "url": "https://doi.org/10.1038/s41588-019-0518-4",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1038/s41588-019-0522-8",
+      "title": "A comprehensive genome variation map of melon identifies multiple domestication events and loci influencing agronomic traits.",
+      "url": "https://europepmc.org/article/MED/31676864",
+      "fulltext": "open JATS unavailable"
     },
     {
       "id": "doi:10.1038/s41588-020-00722-w",
@@ -331,9 +533,21 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1038/s41598-021-87445-y",
+      "title": "Whole genome resequencing and custom genotyping unveil clonal lineages in 'Malbec' grapevines (Vitis vinifera L.).",
+      "url": "https://europepmc.org/article/MED/33833358",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1038/s41598-022-09427-y",
       "title": "Recovery of mitogenomes from whole genome sequences to infer maternal diversity in 1883 modern taurine and indicine cattle.",
       "url": "https://europepmc.org/article/MED/35379858",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41598-022-09828-z",
+      "title": "Genomic evaluation of hybridization in historic and modern North American Bison (Bison bison).",
+      "url": "https://europepmc.org/article/MED/35430616",
       "fulltext": "open full text processed"
     },
     {
@@ -349,10 +563,28 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1038/s42003-023-04514-w",
+      "title": "Range-wide whole-genome resequencing of the brown bear reveals drivers of intraspecies divergence.",
+      "url": "https://europepmc.org/article/MED/36746982",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s42003-024-06901-3",
+      "title": "Whole genomes of Amazonian uakari monkeys reveal complex connectivity and fast differentiation driven by high environmental dynamism.",
+      "url": "https://europepmc.org/article/MED/39379612",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
       "id": "doi:10.1038/s42003-025-08120-w",
       "title": "Standing genetic variation and introgression shape the cryptic radiation of Aquilegia in the mountains of Southwest China",
       "url": "https://doi.org/10.1038/s42003-025-08120-w",
       "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1038/s42003-025-09379-9",
+      "title": "Continent-wide view of genomic diversity and divergence in the wolves of Asia.",
+      "url": "https://europepmc.org/article/MED/41444823",
+      "fulltext": "open full text processed"
     },
     {
       "id": "doi:10.1038/sdata.2016.75",
@@ -367,6 +599,54 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1073/pnas.2023018118",
+      "title": "Genomic evidence for inbreeding depression and purging of deleterious genetic variation in Indian tigers.",
+      "url": "https://europepmc.org/article/MED/34848534",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1073/pnas.2025273118",
+      "title": "High frequency of an otherwise rare phenotype in a small and isolated tiger population.",
+      "url": "https://europepmc.org/article/MED/34518374",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1073/pnas.2205986119",
+      "title": "Comparative genomics uncovers the evolutionary history, demography, and molecular adaptations of South American canids.",
+      "url": "https://europepmc.org/article/MED/35969758",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1073/pnas.2222041120",
+      "title": "Adaptive and maladaptive introgression in grapevine domestication.",
+      "url": "https://europepmc.org/article/MED/37276420",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1073/pnas.2401106122",
+      "title": "Estimating realized relatedness in free-ranging macaques by inferring identity-by-descent segments.",
+      "url": "https://europepmc.org/article/MED/39808663",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1073/pnas.2402924121",
+      "title": "Unraveling the genomic diversity and admixture history of captive tigers in the United States.",
+      "url": "https://europepmc.org/article/MED/39298482",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1073/pnas.2414412122",
+      "title": "Natural dispersal is better than translocation for reducing risks of inbreeding depression in eastern black rhinoceros (&lt;i&gt;Diceros bicornis michaeli&lt;/i&gt;).",
+      "url": "https://europepmc.org/article/MED/40460127",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1073/pnas.2502584122",
+      "title": "Exceedingly low genetic diversity in snow leopards due to persistently small population size.",
+      "url": "https://europepmc.org/article/MED/41055990",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
       "id": "doi:10.1073/pnas.2519649123",
       "title": "Controlling for life-history traits in vertebrates reveals that effective population size does not affect mutation rate or genome size",
       "url": "https://doi.org/10.1073/pnas.2519649123",
@@ -377,6 +657,36 @@
       "title": "Diversity and population-genetic properties of copy number variations and multicopy genes in cattle",
       "url": "https://doi.org/10.1093/dnares/dsw013",
       "fulltext": "rights unconfirmed"
+    },
+    {
+      "id": "doi:10.1093/evlett/qrae064",
+      "title": "Parallel and convergent evolution in genes underlying seasonal migration.",
+      "url": "https://europepmc.org/article/MED/40191407",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/evolut/qpaf077",
+      "title": "Selection on a single locus drives plumage differentiation in the Rufous-collared Sparrow (Zonotrichia capensis).",
+      "url": "https://europepmc.org/article/MED/40269489",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1093/evolut/qpaf198",
+      "title": "Extensive local introgression despite rare contemporary hybridization between two backyard songbirds.",
+      "url": "https://europepmc.org/article/MED/41032325",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1093/evolut/qpag062",
+      "title": "Phenotypic crypticity despite strong phylogenetic divergence: diversification dynamics in a species complex of Arabian Pristurus geckos.",
+      "url": "https://europepmc.org/article/MED/42012459",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1093/g3journal/jkab343",
+      "title": "Population genomics of Drosophila suzukii reveal longitudinal population structure and signals of migrations in and out of the continental United States.",
+      "url": "https://europepmc.org/article/MED/34599814",
+      "fulltext": "open full text processed"
     },
     {
       "id": "doi:10.1093/g3journal/jkab389",
@@ -397,16 +707,52 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1093/gbe/evaa005",
+      "title": "Demography and Natural Selection Have Shaped Genetic Variation in the Widely Distributed Conifer Norway Spruce (Picea abies).",
+      "url": "https://europepmc.org/article/MED/31958121",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1093/gbe/evaa027",
       "title": "Darwin’s Fancy Revised: An Updated Understanding of the Genomic Constitution of Pigeon Breeds",
       "url": "https://doi.org/10.1093/gbe/evaa027",
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1093/gbe/evac170",
+      "title": "Dual Domestication, Diversity, and Differential Introgression in Old World Cotton Diploids.",
+      "url": "https://europepmc.org/article/MED/36510772",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1093/gbe/evae021",
+      "title": "The Addis Ababa Lions: Whole-Genome Sequencing of a Rare and Precious Population.",
+      "url": "https://europepmc.org/article/MED/38302110",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/gbe/evae130",
+      "title": "Genomic Consequences of Isolation and Inbreeding in an Island Dingo Population.",
+      "url": "https://europepmc.org/article/MED/38913571",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
       "id": "doi:10.1093/gbe/evag027",
       "title": "Trio-sequencing Reveals High Germline Mutation Rates in the Colorado Potato Beetle (Leptinotarsa decemlineata)",
       "url": "https://doi.org/10.1093/gbe/evag027",
       "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/gbe/evag084",
+      "title": "One Sea, Different Whales: Genomics Sheds Light on a Small Population of Fin Whales.",
+      "url": "https://europepmc.org/article/MED/42046295",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/gbe/evag243",
+      "title": "Repeated Domestication Shaped the Evolution of Grain Amaranth in Mesoamerica.",
+      "url": "https://europepmc.org/article/MED/42814766",
+      "fulltext": "licence outside extraction policy"
     },
     {
       "id": "doi:10.1093/genetics/iyae190",
@@ -421,9 +767,21 @@
       "fulltext": "rights unconfirmed"
     },
     {
+      "id": "doi:10.1093/gigascience/giab029",
+      "title": "The germline mutational process in rhesus macaque and its implications for phylogenetic dating",
+      "url": "https://doi.org/10.1093/gigascience/giab029",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1093/gigascience/giac090",
       "title": "Chromosome-level genome assembly for the Aldabra giant tortoise enables insights into the genetic health of a threatened population",
       "url": "https://doi.org/10.1093/gigascience/giac090",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/gigascience/giad061",
+      "title": "Genome resequencing reveals independent domestication and breeding improvement of naked oat.",
+      "url": "https://europepmc.org/article/MED/37524540",
       "fulltext": "open full text processed"
     },
     {
@@ -439,10 +797,106 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1093/gigascience/giae121",
+      "title": "High-quality phenotypic and genotypic dataset of barley genebank core collection to unlock untapped genetic diversity.",
+      "url": "https://europepmc.org/article/MED/39931028",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/hr/uhab059",
+      "title": "Genomic population structure and local adaptation of the wild strawberry &lt;i&gt;Fragaria nilgerrensis&lt;/i&gt;.",
+      "url": "https://europepmc.org/article/MED/35043184",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/hr/uhac205",
+      "title": "Resequencing worldwide spinach germplasm for identification of field resistance QTLs to downy mildew and assessment of genomic selection methods.",
+      "url": "https://europepmc.org/article/MED/36467269",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/hr/uhad208",
+      "title": "Genome resequencing reveals the evolutionary history of garlic reproduction traits.",
+      "url": "https://europepmc.org/article/MED/38046855",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/hr/uhad214",
+      "title": "The haplotype-resolved autotetraploid genome assembly provides insights into the genomic evolution and fruit divergence in wax apple (<i>Syzygium samarangense</i> (Blume) Merr. and Perry).",
+      "url": "https://europepmc.org/article/MED/38077494",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/hr/uhad255",
+      "title": "<i>Populus cathayana</i> genome and population resequencing provide insights into its evolution and adaptation.",
+      "url": "https://europepmc.org/article/MED/38274646",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/hr/uhae034",
+      "title": "The chromosome-scale genome and population genomics reveal the adaptative evolution of &lt;i&gt;Populus pruinosa&lt;/i&gt; to desertification environment.",
+      "url": "https://europepmc.org/article/MED/38544549",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1093/hr/uhaf001",
       "title": "Haplotype-resolved and chromosome-level reference genome assembly of Diospyros deyangensis provides insights into the evolution and juvenile growth of persimmon",
       "url": "https://doi.org/10.1093/hr/uhaf001",
       "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/hr/uhaf087",
+      "title": "Integrating whole-genome resequencing and machine learning to refine QTL analysis for fruit quality traits in peach.",
+      "url": "https://europepmc.org/article/MED/40843222",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/hr/uhaf167",
+      "title": "Resequencing and phenotyping of the first highly inbred eggplant multiparent population reveal &lt;i&gt;SmLBD13&lt;/i&gt; as a key gene associated with root morphology.",
+      "url": "https://europepmc.org/article/MED/40809110",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/hr/uhaf237",
+      "title": "Genome resequencing and custom genotyping elucidates the origin and dissemination history of an emblematic grapevine cultivar, 'Tempranillo Tinto'.",
+      "url": "https://europepmc.org/article/MED/41355940",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/hr/uhaf282",
+      "title": "The pangenome enhances the understanding of the genetic diversity of papaya.",
+      "url": "https://europepmc.org/article/MED/41684645",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/hr/uhag042",
+      "title": "Whole-genome resequencing of 495 &lt;i&gt;Pyrus&lt;/i&gt; accessions provides insights into the genetics of agronomic traits and evolutionary history of pear.",
+      "url": "https://europepmc.org/article/MED/42111486",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/hr/uhag213",
+      "title": "Chromosome-scale genome assembly of Australian finger lime and resequencing reveal the hidden diversity of Oceanian citrus.",
+      "url": "https://europepmc.org/article/MED/42960378",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/jhered/esac038",
+      "title": "Extensive genome introgression between domestic ferret and European polecat during population recovery in Great Britain.",
+      "url": "https://europepmc.org/article/MED/35932226",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/jhered/esae041",
+      "title": "Beyond population size: Whole-genome data reveal bottleneck legacies in the peninsular Italian wolf.",
+      "url": "https://europepmc.org/article/MED/39189963",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/jhered/esaf039",
+      "title": "Demographic expansion and panmixia in a St. Martin endemic, Anolis pogus, coincides with the decline of a competitor.",
+      "url": "https://europepmc.org/article/MED/40570182",
+      "fulltext": "licence outside extraction policy"
     },
     {
       "id": "doi:10.1093/jhered/esaf090",
@@ -463,6 +917,30 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1093/molbev/msac008",
+      "title": "Demographic History and Natural Selection Shape Patterns of Deleterious Mutation Load and Barriers to Introgression across Populus Genome.",
+      "url": "https://europepmc.org/article/MED/35022759",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1093/molbev/msac147",
+      "title": "De novo Mutations in Domestic Cat are Consistent with an Effect of Reproductive Longevity on Both the Rate and Spectrum of Mutations",
+      "url": "https://doi.org/10.1093/molbev/msac147",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/molbev/msac277",
+      "title": "Long-term Small Population Size, Deleterious Variation, and Altitude Adaptation in the Ethiopian Wolf, a Severely Endangered Canid.",
+      "url": "https://europepmc.org/article/MED/36585842",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1093/molbev/msad055",
+      "title": "Tracing Eastern Wolf Origins From Whole-Genome Data in Context of Extensive Hybridization.",
+      "url": "https://europepmc.org/article/MED/37046402",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
       "id": "doi:10.1093/molbev/msad105",
       "title": "Low Spontaneous Mutation Rate in Complex Multicellular Eukaryotes with a Haploid–Diploid Life Cycle",
       "url": "https://doi.org/10.1093/molbev/msad105",
@@ -475,9 +953,27 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1093/molbev/msae116",
+      "title": "Ancient and Recent Hybridization in the Oreochromis Cichlid Fishes.",
+      "url": "https://europepmc.org/article/MED/38865496",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/molbev/msaf031",
+      "title": "Red Deer Resequencing Reveals the Importance of Sex Chromosomes for Reconstructing Late Quaternary Events.",
+      "url": "https://europepmc.org/article/MED/39908346",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
       "id": "doi:10.1093/molbev/msaf123",
       "title": "Sex-biased Migration and Demographic History of the Big European Firefly Lampyris noctiluca",
       "url": "https://doi.org/10.1093/molbev/msaf123",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1093/molbev/msaf254",
+      "title": "The Genomic Imprint of Chromosomal Inversions and Demographic History in Island Populations of Deer Mice.",
+      "url": "https://europepmc.org/article/MED/41056465",
       "fulltext": "licence outside extraction policy"
     },
     {
@@ -485,6 +981,36 @@
       "title": "Germline de novo mutation rate of the highly heterozygous amphioxus genome.",
       "url": "https://europepmc.org/article/MED/41530943",
       "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/molbev/msag258",
+      "title": "Comparative population genomics reveals evolutionary potential and conservation priorities in three Procapra species.",
+      "url": "https://europepmc.org/article/MED/42839738",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/molbev/msy041",
+      "title": "Insights into Platypus Population Structure and History from Whole-Genome Sequencing.",
+      "url": "https://europepmc.org/article/MED/29688544",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/molbev/msz159",
+      "title": "De Novo Mutation Rate Estimation in Wolves of Known Pedigree.",
+      "url": "https://europepmc.org/article/MED/31297530",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/ornithology/ukae030",
+      "title": "The Great Rift Valley is a more pronounced biogeographic barrier than the Blue Nile Valley for six Ethiopian Highland passerines in the eastern Afromontane biodiversity hotspot",
+      "url": "https://doi.org/10.1093/ornithology/ukae030",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1093/sysbio/syad062",
+      "title": "Introgression Underlies Phylogenetic Uncertainty But Not Parallel Plumage Evolution in a Recent Songbird Radiation.",
+      "url": "https://europepmc.org/article/MED/37801684",
+      "fulltext": "licence outside extraction policy"
     },
     {
       "id": "doi:10.1098/rspb.2016.1016",
@@ -499,9 +1025,21 @@
       "fulltext": "licence outside extraction policy"
     },
     {
+      "id": "doi:10.1101/gr.204255.116",
+      "title": "The population genomics of rhesus macaques (Macaca mulatta) based on whole-genome sequences.",
+      "url": "https://europepmc.org/article/MED/27934697",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
       "id": "doi:10.1101/gr.276015.121",
       "title": "Long-read sequencing of 111 rice genomes reveals significantly larger pan-genomes.",
       "url": "https://europepmc.org/article/MED/35396275",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1101/gr.277414.122",
+      "title": "The fine-scale recombination rate variation and associations with genomic features in a butterfly.",
+      "url": "https://europepmc.org/article/MED/37308293",
       "fulltext": "licence outside extraction policy"
     },
     {
@@ -511,9 +1049,63 @@
       "fulltext": "rights unconfirmed"
     },
     {
+      "id": "doi:10.1111/1755-0998.13669",
+      "title": "Chromosome-scale genomes reveal genomic consequences of inbreeding in the South China tiger: A comparative study with the Amur tiger.",
+      "url": "https://europepmc.org/article/MED/35723950",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1111/1755-0998.13860",
+      "title": "Evolutionary history and seascape genomics of Harbour porpoises (Phocoena phocoena) across environmental gradients in the North Atlantic and adjacent waters.",
+      "url": "https://europepmc.org/article/MED/37681405",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1111/1755-0998.70085",
+      "title": "Development of High-Throughput Genomic Resources to Inform White-Tailed Deer Population and Disease Management.",
+      "url": "https://europepmc.org/article/MED/41293965",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/2041-210x.14286",
+      "title": "Population assignment from genotype likelihoods for low‐coverage whole‐genome sequencing data",
+      "url": "https://doi.org/10.1111/2041-210x.14286",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1111/ddi.13628",
+      "title": "Forecasting climate change response in an alpine specialist songbird reveals the importance of considering novel climate",
+      "url": "https://doi.org/10.1111/ddi.13628",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1111/eva.13046",
+      "title": "Genetic architecture, demographic history, and genomic differentiation of <i>Populus davidiana</i> revealed by whole-genome resequencing.",
+      "url": "https://europepmc.org/article/MED/33294010",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/eva.13151",
+      "title": "Whole-genome analyses provide no evidence for dog introgression in Fennoscandian wolf populations.",
+      "url": "https://europepmc.org/article/MED/33767747",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/eva.13302",
+      "title": "Bottleneck-associated changes in the genomic landscape of genetic diversity in wild lynx populations.",
+      "url": "https://europepmc.org/article/MED/34815746",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1111/eva.13480",
       "title": "Whole‐genome resequencing reveals signature of local adaptation and divergence in wild soybean",
       "url": "https://doi.org/10.1111/eva.13480",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/eva.13585",
+      "title": "Contrasting genomic consequences of anthropogenic reintroduction and natural recolonization in high-arctic wild reindeer.",
+      "url": "https://europepmc.org/article/MED/37752961",
       "fulltext": "open full text processed"
     },
     {
@@ -523,10 +1115,214 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1111/eva.70058",
+      "title": "Reduced Representation and Whole-Genome Sequencing Approaches Highlight Beluga Whale Populations Associated to Eastern Canada Summer Aggregations.",
+      "url": "https://europepmc.org/article/MED/39703673",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/eva.70124",
+      "title": "Going New Places: Successful Adaptation and Genomic Integrity of Grain Amaranth in India.",
+      "url": "https://europepmc.org/article/MED/40585861",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/eva.70317",
+      "title": "Quantifying the Evolutionary Potential for Delta Smelt Persistence in a Warming Habitat.",
+      "url": "https://europepmc.org/article/MED/42683006",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/evo.13581",
+      "title": "Bidirectional adaptive introgression between two ecologically divergent sparrow species.",
+      "url": "https://europepmc.org/article/MED/30101975",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1111/jeb.13698",
+      "title": "Speciation and gene flow across an elevational gradient in New Guinea kingfishers.",
+      "url": "https://europepmc.org/article/MED/32916016",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1111/jipb.70002",
+      "title": "Genome-wide association studies reveal genetic diversity and regulatory loci underlying dwarfing traits in banana.",
+      "url": "https://europepmc.org/article/MED/40728107",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1111/mec.13827",
+      "title": "Region-wide and ecotype-specific differences in demographic histories of threespine stickleback populations, estimated from whole genome sequences.",
+      "url": "https://europepmc.org/article/MED/27569902",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1111/mec.14054",
+      "title": "The fire ant social chromosome supergene variant Sb shows low diversity but high divergence from SB.",
+      "url": "https://europepmc.org/article/MED/28220980",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/mec.15310",
+      "title": "Demographic history has shaped the strongly differentiated corkwing wrasse populations in Northern Europe.",
+      "url": "https://europepmc.org/article/MED/31733084",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1111/mec.15718",
+      "title": "The interplay of colour and bioacoustic traits in the differentiation of a Southeast Asian songbird complex.",
+      "url": "https://europepmc.org/article/MED/33135269",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1111/mec.16291",
+      "title": "A genomic and morphometric analysis of alpine bumblebees: Ongoing reductions in tongue length but no clear genetic component.",
+      "url": "https://europepmc.org/article/MED/34837435",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1111/mec.16409",
+      "title": "Whole-genome sequencing illuminates multifaceted targets of selection to humic substances in Eurasian perch.",
+      "url": "https://europepmc.org/article/MED/35202502",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1111/mec.16469",
+      "title": "Population genomic evidence of selection on structural variants in a natural hybrid zone.",
+      "url": "https://europepmc.org/article/MED/35398939",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1111/mec.16481",
+      "title": "Whole-genome analysis of multiple wood ant population pairs supports similar speciation histories, but different degrees of gene flow, across their European ranges.",
+      "url": "https://europepmc.org/article/MED/35460311",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/mec.16643",
+      "title": "Genomics reveal population structure, evolutionary history, and signatures of selection in the northern bottlenose whale, Hyperoodon ampullatus.",
+      "url": "https://europepmc.org/article/MED/35947506",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1111/mec.16651",
       "title": "Complex population history affects admixture analyses in nine-spined sticklebacks.",
       "url": "https://europepmc.org/article/MED/35962788",
       "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1111/mec.16841",
+      "title": "Demography and linked selection interact to shape the genomic landscape of codistributed woodpeckers during the Ice Age.",
+      "url": "https://europepmc.org/article/MED/36617622",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1111/mec.16858",
+      "title": "Genomic diversity and differentiation between island and mainland populations of white-tailed eagles (Haliaeetus albicilla).",
+      "url": "https://europepmc.org/article/MED/36680370",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1111/mec.17121",
+      "title": "Rapid genetic adaptation to a novel ecosystem despite a large founder event.",
+      "url": "https://europepmc.org/article/MED/37668092",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1111/mec.17126",
+      "title": "Conserved islands of divergence associated with adaptive variation in sockeye salmon are maintained by multiple mechanisms.",
+      "url": "https://europepmc.org/article/MED/37695544",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1111/mec.17137",
+      "title": "Low-coverage whole genome sequencing for highly accurate population assignment: Mapping migratory connectivity in the American Redstart (Setophaga ruticilla).",
+      "url": "https://europepmc.org/article/MED/37706673",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1111/mec.17199",
+      "title": "Genomics-informed conservation units reveal spatial variation in climate vulnerability in a migratory bird.",
+      "url": "https://europepmc.org/article/MED/38018020",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1111/mec.17216",
+      "title": "Genomic landscape of introgression from the ghost lineage in a gobiid fish uncovers the generality of forces shaping hybrid genomes.",
+      "url": "https://europepmc.org/article/MED/38047388",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1111/mec.17367",
+      "title": "Genomic insights on conservation priorities for North Sea houting and European lake whitefish (Coregonus spp.).",
+      "url": "https://europepmc.org/article/MED/38686435",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1111/mec.17538",
+      "title": "Whole-Genome Resequencing Reveals Polygenic Signatures of Directional and Balancing Selection on Alternative Migratory Life Histories.",
+      "url": "https://europepmc.org/article/MED/39497337",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/mec.17619",
+      "title": "Ocean-Wide Conservation Genomics of Blue Whales Suggest New Northern Hemisphere Subspecies.",
+      "url": "https://europepmc.org/article/MED/39688592",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/mec.17639",
+      "title": "Potential Adaptive Introgression From Dogs in Iberian Grey Wolves (Canis lupus).",
+      "url": "https://europepmc.org/article/MED/39791197",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1111/mec.17650",
+      "title": "Seascape genomics of red abalone: limited range-wide population structure and evidence for local adaptation",
+      "url": "https://doi.org/10.1111/mec.17650",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1111/mec.17657",
+      "title": "Whole-Genome Evaluation of Genetic Rescue: The Case of a Curiously Isolated and Endangered Butterfly.",
+      "url": "https://europepmc.org/article/MED/39898688",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1111/mec.17689",
+      "title": "Admixture Increases Genetic Diversity and Adaptive Potential in Australasian Killer Whales.",
+      "url": "https://europepmc.org/article/MED/40019383",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/mec.70239",
+      "title": "Comparative Population Genomics of Relictual Caribbean Island Gossypium hirsutum.",
+      "url": "https://europepmc.org/article/MED/41532447",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/mec.70288",
+      "title": "Surviving the Squeeze: Genomic Analysis of a Successful Invasion by European Common Wall Lizards (Podarcis muralis) in North America (Ohio, USA).",
+      "url": "https://europepmc.org/article/MED/41776974",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/mec.70388",
+      "title": "Summer Rainfall Drives Adaptation with Gene Flow in a Widespread Butterfly.",
+      "url": "https://europepmc.org/article/MED/42309968",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1111/mec.70448",
+      "title": "Introgression and Divergence in a Young Species Group.",
+      "url": "https://europepmc.org/article/MED/42360183",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/mec.70513",
+      "title": "Over-Representation of Sperm-Associated Deleterious Mutations Across Wild and Ex Situ Cheetah (Acinonyx jubatus) Populations.",
+      "url": "https://europepmc.org/article/MED/42605495",
+      "fulltext": "open full text processed"
     },
     {
       "id": "doi:10.1111/mec.70598",
@@ -535,10 +1331,52 @@
       "fulltext": "licence outside extraction policy"
     },
     {
+      "id": "doi:10.1111/pbi.13112",
+      "title": "Comparative population genomics identified genomic regions and candidate genes associated with fruit domestication traits in peach.",
+      "url": "https://europepmc.org/article/MED/30950186",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1111/pbi.13186",
       "title": "Genome‐wide identification and analysis of heterotic loci in three maize hybrids",
       "url": "https://doi.org/10.1111/pbi.13186",
       "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/pbi.13434",
+      "title": "Resequencing of 297 melon accessions reveals the genomic history of improvement and loci related to fruit traits in melon.",
+      "url": "https://europepmc.org/article/MED/32559013",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/tpj.70866",
+      "title": "Natural selection and recombination interact to structure genome-wide variation in pines.",
+      "url": "https://europepmc.org/article/MED/41980462",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/tpj.70908",
+      "title": "Insights into lentil diversity, domestication, and the genetic basis of important agronomic traits through resequencing of 238 Lens accessions.",
+      "url": "https://europepmc.org/article/MED/42130455",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1126/science.aac9927",
+      "title": "Genomic islands of speciation separate cichlid ecomorphs in an East African crater lake.",
+      "url": "https://europepmc.org/article/MED/26680190",
+      "fulltext": "rights unconfirmed"
+    },
+    {
+      "id": "doi:10.1126/science.abk0639",
+      "title": "Ancestry-inclusive dog genomics challenges popular breed stereotypes.",
+      "url": "https://europepmc.org/article/MED/35482869",
+      "fulltext": "rights unconfirmed"
+    },
+    {
+      "id": "doi:10.1126/science.abm1742",
+      "title": "The critically endangered vaquita is not doomed to extinction by inbreeding depression",
+      "url": "https://doi.org/10.1126/science.abm1742",
+      "fulltext": "rights unconfirmed"
     },
     {
       "id": "doi:10.1186/s12284-016-0130-5",
@@ -577,6 +1415,12 @@
       "fulltext": "licence outside extraction policy"
     },
     {
+      "id": "doi:10.1186/s12863-026-01486-8",
+      "title": "Population-resourced species-specific InDel markers for identifying putative interspecific hybrids between Populus euphratica and Populus pruinosa.",
+      "url": "https://europepmc.org/article/MED/42773411",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
       "id": "doi:10.1186/s12864-015-1977-3",
       "title": "Runs of homozygosity reveal signatures of positive selection for reproduction traits in breed and non-breed horses",
       "url": "https://doi.org/10.1186/s12864-015-1977-3",
@@ -589,9 +1433,33 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1186/s12864-020-6619-8",
+      "title": "Whole genome resequencing of the Iranian native dogs and wolves to unravel variome during dog domestication.",
+      "url": "https://europepmc.org/article/MED/32131720",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1186/s12864-022-08598-2",
       "title": "Galbase: a comprehensive repository for integrating chicken multi-omics data.",
       "url": "https://europepmc.org/article/MED/35549894",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s12864-022-08896-9",
+      "title": "Population genomics reveals moderate genetic differentiation between populations of endangered Forest Musk Deer located in Shaanxi and Sichuan.",
+      "url": "https://europepmc.org/article/MED/36138352",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s12864-023-09347-9",
+      "title": "A comprehensive analysis of copy number variations in diverse apple populations.",
+      "url": "https://europepmc.org/article/MED/37170226",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s12864-023-09807-2",
+      "title": "RecView: an interactive R application for locating recombination positions using pedigree data.",
+      "url": "https://europepmc.org/article/MED/38007417",
       "fulltext": "open full text processed"
     },
     {
@@ -601,9 +1469,51 @@
       "fulltext": "licence outside extraction policy"
     },
     {
+      "id": "doi:10.1186/s12864-025-11541-w",
+      "title": "Population genomics of sika deer reveals recent speciation and genetic selective signatures during evolution and domestication.",
+      "url": "https://europepmc.org/article/MED/40217144",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1186/s12864-025-11616-8",
+      "title": "Whole-genome sequencing reveals patterns of runs of homozygosity underlying genetic diversity and selection in domestic rabbits.",
+      "url": "https://europepmc.org/article/MED/40301718",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1186/s12864-026-12966-7",
+      "title": "Whole-genome resequencing revealed genetic diversity and the haplotype containing MC1R associated with black coat color in Liangshan sheep.",
+      "url": "https://europepmc.org/article/MED/42226115",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
       "id": "doi:10.1186/s12864-026-13113-y",
       "title": "SorghumHub: featuring the next phase for the KBCommons web portal with new molecular biology features",
       "url": "https://doi.org/10.1186/s12864-026-13113-y",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s12864-026-13134-7",
+      "title": "Genome-wide analysis across Indian camel populations reveals genetic distinctiveness of the Kharai camel breed.",
+      "url": "https://europepmc.org/article/MED/42402553",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1186/s12870-023-04602-3",
+      "title": "The effect of environmental factors on the genetic differentiation of Cucurbita ficifolia populations based on whole-genome resequencing.",
+      "url": "https://europepmc.org/article/MED/38102604",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s12870-026-08287-2",
+      "title": "Population structure of wild and cultivated grapevines in Armenia.",
+      "url": "https://europepmc.org/article/MED/41673573",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1186/s12870-026-08473-2",
+      "title": "A breeding strategy for high-oleic acid content and high-yield peanut using Tag SNPs and genomic selection.",
+      "url": "https://europepmc.org/article/MED/41965514",
       "fulltext": "open full text processed"
     },
     {
@@ -613,9 +1523,27 @@
       "fulltext": "licence outside extraction policy"
     },
     {
+      "id": "doi:10.1186/s13059-016-1090-1",
+      "title": "Extreme genomic erosion after recurrent demographic bottlenecks in the highly endangered Iberian lynx",
+      "url": "https://doi.org/10.1186/s13059-016-1090-1",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s13059-018-1452-y",
+      "title": "Diversification and independent domestication of Asian and European pears.",
+      "url": "https://europepmc.org/article/MED/29890997",
+      "fulltext": "pending metadata"
+    },
+    {
       "id": "doi:10.1186/s13059-019-1686-3",
       "title": "Whole genomes and transcriptomes reveal adaptation and domestication of pistachio",
       "url": "https://doi.org/10.1186/s13059-019-1686-3",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s13059-020-01959-8",
+      "title": "The genome evolution and domestication of tropical fruit mango.",
+      "url": "https://europepmc.org/article/MED/32143734",
       "fulltext": "open full text processed"
     },
     {
@@ -625,16 +1553,52 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1186/s13059-021-02467-z",
+      "title": "Introgression among North American wild grapes (Vitis) fuels biotic and abiotic adaptation.",
+      "url": "https://europepmc.org/article/MED/34479604",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s13059-021-02524-7",
+      "title": "Resequencing of 388 cassava accessions identifies valuable loci and selection for variation in heterozygosity.",
+      "url": "https://europepmc.org/article/MED/34784936",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s13059-024-03203-z",
+      "title": "Genomic insight into the origin, domestication, dispersal, diversification and human selection of Tartary buckwheat.",
+      "url": "https://europepmc.org/article/MED/38414075",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s13059-025-03541-6",
+      "title": "Dissecting the genetic architecture of key agronomic traits in lettuce using a MAGIC population.",
+      "url": "https://europepmc.org/article/MED/40122830",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
       "id": "doi:10.1186/s13059-025-03804-2",
       "title": "Determinants of de novo mutations in extended pedigrees of 43 dog breeds",
       "url": "https://doi.org/10.1186/s13059-025-03804-2",
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1186/s13059-026-03959-6",
+      "title": "Resolving sampling and population-size biases in domestication genomics supports a South Asian origin of walnuts.",
+      "url": "https://europepmc.org/article/MED/41618441",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
       "id": "doi:10.1371/journal.pbio.2006288",
       "title": "Recombination rate variation shapes barriers to introgression across butterfly genomes",
       "url": "https://doi.org/10.1371/journal.pbio.2006288",
       "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1371/journal.pbio.3000391",
+      "title": "Widespread selection and gene flow shape the genomic landscape during a radiation of monkeyflowers",
+      "url": "https://doi.org/10.1371/journal.pbio.3000391",
+      "fulltext": "pending metadata"
     },
     {
       "id": "doi:10.1371/journal.pbio.3000838",
@@ -649,15 +1613,45 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1371/journal.pgen.1006792",
+      "title": "Two extended haplotype blocks are associated with adaptation to high altitude habitats in East African honey bees.",
+      "url": "https://europepmc.org/article/MED/28542163",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1371/journal.pgen.1008003",
+      "title": "Imputation of canine genotype array data using 365 whole-genome sequences improves power of genome-wide association studies.",
+      "url": "https://europepmc.org/article/MED/31525180",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1371/journal.pgen.1009987",
       "title": "Demography and selection analysis of the incipient adaptive radiation of a Hawaiian woody species",
       "url": "https://doi.org/10.1371/journal.pgen.1009987",
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1371/journal.pgen.1010811",
+      "title": "Genomic conservation of crop wild relatives: A case study of citrus.",
+      "url": "https://europepmc.org/article/MED/37339133",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1371/journal.pgen.1011661",
       "title": "Germline mutation rates and fine-scale recombination parameters in zebra finch",
       "url": "https://doi.org/10.1371/journal.pgen.1011661",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1371/journal.pone.0223441",
+      "title": "Whole genome resequencing of watermelons to identify single nucleotide polymorphisms related to flesh color and lycopene content.",
+      "url": "https://europepmc.org/article/MED/31596903",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1371/journal.pone.0324988",
+      "title": "Out of Africa: The genomic footprints of Vietnamese Robusta coffee.",
+      "url": "https://europepmc.org/article/MED/40435003",
       "fulltext": "open full text processed"
     },
     {
@@ -670,6 +1664,12 @@
       "id": "doi:10.1534/g3.119.400871",
       "title": "<i>De novo</i> Genome Assembly of the <i>indica</i> Rice Variety IR64 Using Linked-Read Sequencing and Nanopore Sequencing.",
       "url": "https://europepmc.org/article/MED/32184372",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1534/g3.120.401521",
+      "title": "Genome Resequencing, Improvement of Variant Calling, and Population Genomic Analyses Provide Insights into the Seedlessness in the Genus <i>Vitis</i>.",
+      "url": "https://europepmc.org/article/MED/32699042",
       "fulltext": "open full text processed"
     },
     {
@@ -691,6 +1691,12 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.3389/fgene.2022.841198",
+      "title": "Identifying Quantitative Trait Loci for Thousand Grain Weight in Eggplant by Genome Re-Sequencing Analysis.",
+      "url": "https://europepmc.org/article/MED/35664340",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.3389/fgene.2022.941340",
       "title": "Development of a High-Density 665 K SNP Array for Rainbow Trout Genome-Wide Genotyping",
       "url": "https://doi.org/10.3389/fgene.2022.941340",
@@ -709,9 +1715,75 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.3389/fpls.2018.00508",
+      "title": "Diversity and Genome Analysis of Australian and Global Oilseed <i>Brassica napus</i> L. Germplasm Using Transcriptomics and Whole Genome Re-sequencing.",
+      "url": "https://europepmc.org/article/MED/29725344",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3389/fpls.2020.01103",
+      "title": "Population Genomics Reveals Demographic History and Genomic Differentiation of <i>Populus davidiana</i> and <i>Populus tremula</i>.",
+      "url": "https://europepmc.org/article/MED/32849683",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3389/fpls.2020.603819",
+      "title": "Revealing Distinctions in Genetic Diversity and Adaptive Evolution Between Two Varieties of <i>Camellia sinensis</i> by Whole-Genome Resequencing.",
+      "url": "https://europepmc.org/article/MED/33329675",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3389/fpls.2022.1043784",
+      "title": "Resequencing of 558 Chinese mungbean landraces identifies genetic loci associated with key agronomic traits.",
+      "url": "https://europepmc.org/article/MED/36311125",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3389/fpls.2022.815643",
+      "title": "Quantitative Trait Locus Mapping and Identification of Candidate Genes for Resistance to Fusarium Wilt Race 7 Using a Resequencing-Based High Density Genetic Bin Map in a Recombinant Inbred Line Population of &lt;i&gt;Gossypium barbadense&lt;/i&gt;.",
+      "url": "https://europepmc.org/article/MED/35371113",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3389/fpls.2023.1131975",
+      "title": "Genetic mapping of QTLs controlling brown seed coat traits by genome resequencing in sesame (<i>Sesamum indicum</i> L.).",
+      "url": "https://europepmc.org/article/MED/36909448",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3389/fpls.2024.1510487",
+      "title": "Identifcation and fine mapping of <i>qHSW1</i>, a major QTL for hundred-seed weight in mungbean.",
+      "url": "https://europepmc.org/article/MED/39925368",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3389/fpls.2025.1644621",
+      "title": "Whole-genome sequencing and phenotyping of neglected and underutilized vegetable melons from the Salento diversity centre (Southern Italy).",
+      "url": "https://europepmc.org/article/MED/40904870",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3389/fpls.2025.1702527",
+      "title": "Whole-genome sequencing reveals genetic diversity, population structure, and core collection construction in Korean peach (&lt;i&gt;Prunus persica&lt;/i&gt;) germplasm.",
+      "url": "https://europepmc.org/article/MED/41281343",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.3389/fvets.2024.1409282",
       "title": "Whole-genome resequencing of native and imported dairy goat identifies genes associated with productivity and immunity",
       "url": "https://doi.org/10.3389/fvets.2024.1409282",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3389/fvets.2025.1559764",
+      "title": "Whole-genome resequencing reveals genetic diversity and selection signatures of Tongjiang and five goat breeds.",
+      "url": "https://europepmc.org/article/MED/40496916",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3389/fvets.2026.1936482",
+      "title": "Whole-genome resequencing of the Kazakh coarse-wool fat-tailed sheep identifies functional variants in disease-associated genes.",
+      "url": "https://europepmc.org/article/MED/42840686",
       "fulltext": "open full text processed"
     },
     {
@@ -739,6 +1811,12 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.3390/biology15181619",
+      "title": "Genome Analyses Support Global Effective Panmixia in Sperm Whales.",
+      "url": "https://europepmc.org/article/MED/42792565",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.3390/biology15222137",
       "title": "Whole-Genome Resequencing Reveals Population Structure and Differentiated Genomic Regions in Five Large-Bodied Indigenous Pig Breeds from Yunnan.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43088777/",
@@ -751,9 +1829,39 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.3390/genes13020221",
+      "title": "Conservation Genomics of Two Threatened Subspecies of Northern Giraffe: The West African and the Kordofan Giraffe.",
+      "url": "https://europepmc.org/article/MED/35205265",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3390/genes14030743",
+      "title": "Past Connectivity but Recent Inbreeding in Cross River Gorillas Determined Using Whole Genomes from Single Hairs.",
+      "url": "https://europepmc.org/article/MED/36981014",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3390/genes15111359",
+      "title": "Whole Genome Analysis Reveals Evolutionary History and Introgression Events in Bale Monkeys.",
+      "url": "https://europepmc.org/article/MED/39596559",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3390/genes17101206",
+      "title": "Population Genomics of North Carolina's Black Bears (&lt;i&gt;Ursus americanus&lt;/i&gt;) Reveals Substructure and Identifies Informative SNPs for Population Assignment and Individualization.",
+      "url": "https://europepmc.org/article/MED/42938322",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.3390/genes17111422",
       "title": "Genomic Diversity and Genome-Wide Association Analysis of Growth Traits in a Chongming White Goat Conservation Population.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43089418/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3390/ijms24021055",
+      "title": "Resequencing of 410 Sesame Accessions Identifies SINST1 as the Major Underlying Gene for Lignans Variation.",
+      "url": "https://europepmc.org/article/MED/36674569",
       "fulltext": "open full text processed"
     },
     {
@@ -763,9 +1871,27 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.3390/plants11010008",
+      "title": "Whole-Genome Resequencing of Near-Isogenic Lines Reveals a Genomic Region Associated with High <i>Trans</i>-Lycopene Contents in Watermelon.",
+      "url": "https://europepmc.org/article/MED/35009012",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.3390/plants12142702",
       "title": "A Genomic Evaluation of Six Selected Inbred Lines of the Naturalized Plants of Milk Thistle (Silybum marianum L. Gaertn.) in Korea",
       "url": "https://doi.org/10.3390/plants12142702",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3390/plants13182548",
+      "title": "Whole-Genome Resequencing Identifies SNPs in Sucrose Synthase and Sugar Transporter Genes Associated with Sweetness in Coconut.",
+      "url": "https://europepmc.org/article/MED/39339523",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3390/vetsci12090887",
+      "title": "Detection of the Candidate Genes of Economically Important Traits in Dorper Sheep Through Whole-Genome Resequencing.",
+      "url": "https://europepmc.org/article/MED/41012812",
       "fulltext": "open full text processed"
     },
     {
@@ -775,15 +1901,39 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.3835/plantgenome2017.08.0068",
+      "title": "Resequencing of Common Bean Identifies Regions of Inter-Gene Pool Introgression and Provides Comprehensive Resources for Molecular Breeding.",
+      "url": "https://europepmc.org/article/MED/30025029",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.46471/gigabyte.142",
+      "title": "Whole-genome re-sequencing of the Baikal seal and other phocid seals for a glimpse into their genetic diversity, demographic history, and phylogeny.",
+      "url": "https://europepmc.org/article/MED/39610871",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.48130/forres-0026-0016",
       "title": "Spatiotemporal genomic patterns of Quercus gilva: decoupling historical isolation from contemporary environmental adaptation",
       "url": "https://doi.org/10.48130/forres-0026-0016",
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.7554/elife.104923.3",
+      "title": "Large inversions in Lake Malawi cichlids are associated with habitat, lineage, and sex determination",
+      "url": "https://doi.org/10.7554/elife.104923.3",
+      "fulltext": "pending metadata"
+    },
+    {
       "id": "doi:10.7554/elife.43606",
       "title": "Long-term balancing selection drives evolution of immunity genes in Capsella",
       "url": "https://doi.org/10.7554/elife.43606",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.7554/elife.66873",
+      "title": "Genome-wide association study in quinoa reveals selection pattern typical for crops with a short breeding history.",
+      "url": "https://europepmc.org/article/MED/35801689",
       "fulltext": "open full text processed"
     },
     {
@@ -802,15 +1952,15 @@
   "queue": [
     {
       "kind": "archive",
-      "n": 258
+      "n": 524
     },
     {
       "kind": "fulltext",
-      "n": 28
+      "n": 191
     },
     {
       "kind": "lookup",
-      "n": 125
+      "n": 315
     },
     {
       "kind": "lookup_id",
@@ -818,7 +1968,7 @@
     },
     {
       "kind": "ngdc",
-      "n": 19
+      "n": 29
     },
     {
       "kind": "pdf",
@@ -830,7 +1980,7 @@
     },
     {
       "kind": "study_refs",
-      "n": 21
+      "n": 22
     }
   ],
   "retry_examples": [
@@ -843,24 +1993,24 @@
     }
   ],
   "totals": {
-    "sampling_places": 11581,
-    "archive_census": 100,
-    "papers": 128,
-    "identifiers": 161,
+    "sampling_places": 29452,
+    "archive_census": 224,
+    "papers": 318,
+    "identifiers": 505,
     "versions": 1,
-    "projects": 265,
-    "samples": 22785,
-    "documents": 192,
+    "projects": 547,
+    "samples": 48594,
+    "documents": 308,
     "sample_relations": 0,
-    "runs": 50164,
-    "links": 383,
+    "runs": 81531,
+    "links": 837,
     "files": 515,
-    "observations": 30869,
-    "deposits": 5,
-    "deposit_files": 0,
-    "events": 92681,
+    "observations": 31634,
+    "deposits": 19,
+    "deposit_files": 260,
+    "events": 151938,
     "completed": 1,
-    "tasks": 456,
+    "tasks": 1086,
     "windows": 16,
     "settings": 11
   }

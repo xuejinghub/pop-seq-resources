@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA322175",
+  "title": "Genome re-sequencing reveals the history of apple and supports a two-stage model for fruit enlargement",
+  "taxon": "Malus spp.",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA322175",
+  "origin": "reviewed cohort",
+  "runs": 282,
+  "biosamples": 117,
+  "biosamples_tsv": "daedab73d74db9cf60bf2b3d-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41467-017-00336-7",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "daedab73d74db9cf60bf2b3d-runs.tsv"
+}

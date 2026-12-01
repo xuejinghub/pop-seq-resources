@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJEB97093",
+  "title": "Chromosome-scale genome assembly of Australian finger lime and resequencing reveal the hidden diversity of Oceanian citrus",
+  "taxon": "Citrus spp.",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB97093",
+  "origin": "reviewed cohort",
+  "runs": 186,
+  "biosamples": 186,
+  "biosamples_tsv": "6b4c1e2ea74ed5ee5a4778ac-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/hr/uhag213",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1093/hr/uhag213",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "6b4c1e2ea74ed5ee5a4778ac-runs.tsv"
+}

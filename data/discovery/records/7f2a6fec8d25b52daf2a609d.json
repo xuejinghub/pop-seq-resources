@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/jhered/esae041",
+  "doi": "10.1093/jhered/esae041",
+  "pmid": "39189963",
+  "pmcid": "PMC11700593",
+  "title": "Beyond population size: Whole-genome data reveal bottleneck legacies in the peninsular Italian wolf.",
+  "authors": "Battilani D, Gargiulo R, Caniglia R, Fabbri E, Madrigal JR, Fontsere C, Ciucani MM, Gopalakrishnan S, Girardi M, Fracasso I, Mastroiaco M, Ciucci P, Vernesi C.",
+  "journal": "The Journal of heredity",
+  "published": "2025-01-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/39189963",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[22]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJEB80121",
+      "taxon": "Canis lupus",
+      "count": 13,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB80121",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 5,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11700593.1/PMC11700593.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "8f039e149aeec4bf3fe64ce827c04471b305b73151566ba16081f86cc882f76e"
+    }
+  ],
+  "projects": [
+    {
+      "project": "ERP164161",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11700593.1/PMC11700593.1.xml",
+      "locator": "sec[22]"
+    },
+    {
+      "project": "PRJEB80121",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/jhered/esae041",
+      "locator": "Abstract and ENA data statement for 13 sampled individuals in the historical core range. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11700593/"
+    },
+    {
+      "project": "PRJEB80121",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11700593.1/PMC11700593.1.xml",
+      "locator": "sec[22]"
+    }
+  ],
+  "versions": [],
+  "manifest": "7f2a6fec8d25b52daf2a609d-samples.tsv"
+}

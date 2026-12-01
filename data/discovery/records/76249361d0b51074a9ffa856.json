@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA749163",
+  "title": "High frequency of an otherwise rare phenotype in a small and isolated tiger population",
+  "taxon": "Panthera tigris tigris",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA749163",
+  "origin": "reviewed cohort",
+  "runs": 21,
+  "biosamples": 21,
+  "biosamples_tsv": "76249361d0b51074a9ffa856-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1073/pnas.2025273118",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1073/pnas.2025273118",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "76249361d0b51074a9ffa856-runs.tsv"
+}

@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.3390/genes14030743",
+  "doi": "10.3390/genes14030743",
+  "pmid": "36981014",
+  "pmcid": "PMC10048488",
+  "title": "Past Connectivity but Recent Inbreeding in Cross River Gorillas Determined Using Whole Genomes from Single Hairs.",
+  "authors": "Alvarez-Estape M, Pawar H, Fontsere C, Trujillo AE, Gunson JL, Bergl RA, Bermejo M, Linder JM, McFarland K, Oates JF, Sunderland-Groves JL, Orkin J, Higham JP, Viaud-Martinez KA, Lizano E, Marques-Bonet T.",
+  "journal": "Genes",
+  "published": "2023-03-18",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/36981014",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[4]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJEB60463",
+      "taxon": "Gorilla gorilla",
+      "count": 41,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB60463",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 8,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10048488.1/PMC10048488.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "0b87ae24f86f3a25388a3c43758011abb4cc85ac9c969f98e0d959205909ee1a"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB60463",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3390/genes14030743",
+      "locator": "Abstract and data availability. 41 newly generated western gorilla genomes, including 25 Cross River gorillas; archive also includes other material. Archive snapshot: 115 distinct WGS BioSamples. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10048488/"
+    },
+    {
+      "project": "PRJEB60463",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10048488.1/PMC10048488.1.xml",
+      "locator": "notes[4]"
+    }
+  ],
+  "versions": [],
+  "manifest": "089a9b8a9e3f65390c39148f-samples.tsv"
+}

@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA921897",
+  "title": "Genome resequencing reveals independent domestication and breeding improvement of naked oat",
+  "taxon": "Avena spp. (hexaploid oat collection)",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA921897",
+  "origin": "reviewed cohort",
+  "runs": 189,
+  "biosamples": 189,
+  "biosamples_tsv": "99c392c4710ee53e102824fc-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/gigascience/giad061",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1093/gigascience/giad061",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "99c392c4710ee53e102824fc-runs.tsv"
+}

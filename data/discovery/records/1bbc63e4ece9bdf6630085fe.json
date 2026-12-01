@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA984210",
+  "title": "Reduced Representation and Whole‐Genome Sequencing Approaches Highlight Beluga Whale Populations Associated to Eastern Canada Summer Aggregations",
+  "taxon": "Delphinapterus leucas",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA984210",
+  "origin": "reviewed cohort",
+  "runs": 149,
+  "biosamples": 149,
+  "biosamples_tsv": "1bbc63e4ece9bdf6630085fe-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/eva.70058",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1111/eva.70058",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "1bbc63e4ece9bdf6630085fe-runs.tsv"
+}

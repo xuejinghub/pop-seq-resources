@@ -1,0 +1,65 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s13059-024-03203-z",
+  "doi": "10.1186/s13059-024-03203-z",
+  "pmid": "38414075",
+  "pmcid": "PMC10898187",
+  "title": "Genomic insight into the origin, domestication, dispersal, diversification and human selection of Tartary buckwheat.",
+  "authors": "He Y, Zhang K, Shi Y, Lin H, Huang X, Lu X, Wang Z, Li W, Feng X, Shi T, Chen Q, Wang J, Tang Y, Chapman MA, Germ M, Luthar Z, Kreft I, Janovská D, Meglič V, Woo SH, Quinet M, Fernie AR, Liu X, Zhou M.",
+  "journal": "Genome biology",
+  "published": "2024-02-27",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/38414075",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJCA020346",
+      "taxon": "Fagopyrum tataricum",
+      "count": 78,
+      "archive_url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA020346",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10898187.1/PMC10898187.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "1d55137616cff41d79528b6ab77ce8c1b77fe7b47f4d590321c1c752081f90e0"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJCA003285",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10898187.1/PMC10898187.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJCA020346",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s13059-024-03203-z",
+      "locator": "Availability explicitly identifies 78 newly resequenced accessions plus one assembly; larger 567-accession analysis reuses earlier projects. Article: https://doi.org/10.1186/s13059-024-03203-z"
+    },
+    {
+      "project": "PRJCA020346",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10898187.1/PMC10898187.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJNA600676",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10898187.1/PMC10898187.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": []
+}

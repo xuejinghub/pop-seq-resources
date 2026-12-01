@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJDB12777",
+  "title": "Japanese wolves are most closely related to dogs and share DNA with East Eurasian dogs",
+  "taxon": "Canis lupus hodophilax; Canis lupus familiaris",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJDB12777",
+  "origin": "reviewed cohort",
+  "runs": 23,
+  "biosamples": 20,
+  "biosamples_tsv": "556a066c37cbcfde304565cd-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41467-024-46124-y",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1038/s41467-024-46124-y",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "556a066c37cbcfde304565cd-runs.tsv"
+}

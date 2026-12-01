@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA945376",
+  "title": "Natural selection and recombination interact to structure genome‐wide variation in pines",
+  "taxon": "Pinus banksiana; Pinus contorta; Pinus nigra",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA945376",
+  "origin": "reviewed cohort",
+  "runs": 100,
+  "biosamples": 100,
+  "biosamples_tsv": "e27b92718f47e8060df99dec-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/tpj.70866",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1111/tpj.70866",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "e27b92718f47e8060df99dec-runs.tsv"
+}

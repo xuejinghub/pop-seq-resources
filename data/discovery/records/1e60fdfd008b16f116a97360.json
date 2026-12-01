@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJEB78297",
+  "title": "Chromosome-level genome assembly and functional annotation of Citrullus colocynthis: unlocking genetic resources for drought-resilient crop development",
+  "taxon": "Citrullus colocynthis",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB78297",
+  "origin": "reviewed cohort",
+  "runs": 29,
+  "biosamples": 28,
+  "biosamples_tsv": "1e60fdfd008b16f116a97360-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1007/s00425-024-04551-7",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "1e60fdfd008b16f116a97360-runs.tsv"
+}

@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA1005581",
+  "title": "Genomic variation of European beech reveals signals of local adaptation despite high levels of phenotypic plasticity",
+  "taxon": "Fagus sylvatica",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1005581",
+  "origin": "reviewed cohort",
+  "runs": 874,
+  "biosamples": 874,
+  "biosamples_tsv": "b5cb2e6facf9b8e38a08487b-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41467-024-52933-y",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1038/s41467-024-52933-y",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "b5cb2e6facf9b8e38a08487b-runs.tsv"
+}

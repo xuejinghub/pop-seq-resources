@@ -1,0 +1,84 @@
+{
+  "type": "paper",
+  "id": "doi:10.3835/plantgenome2017.08.0068",
+  "doi": "10.3835/plantgenome2017.08.0068",
+  "pmid": "30025029",
+  "pmcid": "PMC12810085",
+  "title": "Resequencing of Common Bean Identifies Regions of Inter-Gene Pool Introgression and Provides Comprehensive Resources for Molecular Breeding.",
+  "authors": "Lobaton JD, Miller T, Gil J, Ariza D, de la Hoz JF, Soler A, Beebe S, Duitama J, Gepts P, Raatz B.",
+  "journal": "The plant genome",
+  "published": "2018-07-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/30025029",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[15]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJEB18671",
+      "taxon": "Phaseolus vulgaris",
+      "count": 37,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB18671",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 4,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12810085.1/PMC12810085.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ae6c8c18edb64600e917126aa2e7d8623b077bea83ce0c0c648def4f05976ebc"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB18671",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3835/plantgenome2017.08.0068",
+      "locator": "Abstract and Data availability: 37 varieties; main link is the EVA variant archive, raw reads split across two BioProjects. Article: https://doi.org/10.3835/plantgenome2017.08.0068"
+    },
+    {
+      "project": "PRJEB18671",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12810085.1/PMC12810085.1.xml",
+      "locator": "body/p[45]"
+    },
+    {
+      "project": "PRJEB18671",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12810085.1/PMC12810085.1.xml",
+      "locator": "sec[15]"
+    },
+    {
+      "project": "PRJNA294602",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12810085.1/PMC12810085.1.xml",
+      "locator": "body/p[45]"
+    },
+    {
+      "project": "PRJNA294602",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12810085.1/PMC12810085.1.xml",
+      "locator": "sec[15]"
+    },
+    {
+      "project": "PRJNA354243",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12810085.1/PMC12810085.1.xml",
+      "locator": "body/p[45]"
+    },
+    {
+      "project": "PRJNA354243",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12810085.1/PMC12810085.1.xml",
+      "locator": "sec[15]"
+    }
+  ],
+  "versions": [],
+  "manifest": "4e6d405ea43aae1f74c3b482-samples.tsv"
+}

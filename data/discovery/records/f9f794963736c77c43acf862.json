@@ -1,0 +1,27 @@
+{
+  "type": "project",
+  "id": "PRJNA658430",
+  "title": "Genomic evaluation of hybridization in historic and modern North American Bison (Bison bison)",
+  "taxon": "Bison bison",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA658430",
+  "origin": "reviewed cohort",
+  "runs": 41,
+  "biosamples": 41,
+  "biosamples_tsv": "f9f794963736c77c43acf862-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41598-022-09828-z",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1038/s41598-022-09828-z",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1038/s41598-022-09828-z",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "f9f794963736c77c43acf862-runs.tsv"
+}

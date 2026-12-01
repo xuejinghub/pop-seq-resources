@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/evolut/qpaf198",
+  "doi": "10.1093/evolut/qpaf198",
+  "pmid": "41032325",
+  "pmcid": null,
+  "title": "Extensive local introgression despite rare contemporary hybridization between two backyard songbirds.",
+  "authors": "Grabenstein KC, Theodosopoulos AN, Semenov GA, Kenyon HL, Pravosudov VV, Taylor SA.",
+  "journal": "Evolution; international journal of organic evolution",
+  "published": "2025-12-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/41032325",
+  "license": null,
+  "fulltext": "open JATS unavailable",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA893818",
+      "taxon": "Poecile atricapillus; Poecile gambeli",
+      "count": 569,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA893818",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA893818",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/evolut/qpaf198",
+      "locator": "Whole-genome cohort consists of 222 adult birds, 274 associated nestlings and 73 allopatric birds. The authors link PRJNA893818 to raw reads; the publication-wide cohort also uses samples outside the currently visible project manifest. Source: author-deposited Dryad dataset 10.5061/dryad.n2z34tnbc and its linked paper."
+    }
+  ],
+  "versions": []
+}

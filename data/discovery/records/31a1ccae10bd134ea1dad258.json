@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/hr/uhag042",
+  "doi": "10.1093/hr/uhag042",
+  "pmid": "42111486",
+  "pmcid": "PMC13156035",
+  "title": "Whole-genome resequencing of 495 &lt;i&gt;Pyrus&lt;/i&gt; accessions provides insights into the genetics of agronomic traits and evolutionary history of pear.",
+  "authors": "Zhang S, Zhang Y, Bi J, Xu J, Tian L, Dong X, Yu Y, Heng W, Qi D, Huo H, Liu C, Pan R, Yang X, Xu C, Cao Y.",
+  "journal": "Horticulture research",
+  "published": "2026-03-02",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/42111486",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[8]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1102892",
+      "taxon": "Pyrus spp.",
+      "count": 495,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1102892",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13156035.1/PMC13156035.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "a0323656a45263ac69031c03c75447d3460cdb76329839f1e2b53a209525e2ed"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1102892",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/hr/uhag042",
+      "locator": "Study title and Data availability explicitly identify short-read data for the 495 Pyrus accessions; includes reused/cross-study germplasm where documented. Article: https://doi.org/10.1093/hr/uhag042"
+    },
+    {
+      "project": "PRJNA1102892",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13156035.1/PMC13156035.1.xml",
+      "locator": "sec[8]"
+    }
+  ],
+  "versions": [],
+  "manifest": "31a1ccae10bd134ea1dad258-samples.tsv"
+}

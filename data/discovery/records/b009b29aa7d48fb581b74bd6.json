@@ -1,0 +1,25 @@
+{
+  "type": "project",
+  "id": "CRA003964",
+  "title": "A comprehensive analysis of copy number variations in diverse apple populations",
+  "taxon": "Malus spp.",
+  "url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA003964",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s12864-023-09347-9",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1186/s12864-023-09347-9",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1186/s12864-023-09347-9",
+      "relation": "mentioned in full text"
+    }
+  ]
+}

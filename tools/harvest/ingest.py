@@ -19,7 +19,16 @@ from .extract import (
     permitted_zip,
 )
 from .net import address, trusted
-from .sources import EPMC, ENA, RUN_FIELDS, VAR_FIELDS, eligible, paper_epmc, DESIGN
+from .sources import (
+    EPMC,
+    ENA,
+    RUN_FIELDS,
+    VAR_FIELDS,
+    eligible,
+    paper_epmc,
+    DESIGN,
+    taxon_pattern,
+)
 from .store import doi, key, link, accession_url, dump
 
 ARCHIVE_DOI = re.compile(
@@ -43,10 +52,7 @@ def taxon_ok(t, cfg):
     return bool(
         t
         and "homo sapiens" not in t.lower()
-        and any(
-            re.search(r"(?<!\w)" + re.escape(a) + r"(?!\w)", t, re.I)
-            for a in cfg["taxon_terms"]
-        )
+        and taxon_pattern(tuple(cfg["taxon_terms"])).search(t)
     )
 
 
@@ -219,9 +225,11 @@ def ingest(db, x, cfg, force=False):
             updated=x.get("updated", ""),
         )
         for rel in x["related"]:
-            if rel.get("relation") in ("IsSupplementTo", "IsDescribedBy") and doi(
-                rel["id"]
-            ):
+            if rel.get("relation") in (
+                "IsSupplementTo",
+                "IsDescribedBy",
+                "IsPublishedIn",
+            ) and doi(rel["id"]):
                 d = doi(rel["id"])
                 db.queue("lookup", "doi:" + d, {"doi": d})
         if ARCHIVE_DOI.fullmatch(x["id"]):

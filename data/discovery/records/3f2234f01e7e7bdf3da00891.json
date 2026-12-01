@@ -1,0 +1,77 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/hr/uhag213",
+  "doi": "10.1093/hr/uhag213",
+  "pmid": "42960378",
+  "pmcid": "PMC13719177",
+  "title": "Chromosome-scale genome assembly of Australian finger lime and resequencing reveal the hidden diversity of Oceanian citrus.",
+  "authors": "Hufnagel B, Alves M, Piet Q, Dereeper A, Giraud D, Calvez L, Belser C, Labadie K, Duprat S, Cruaud C, Istace B, Curk F, Dos Santos Menezes F, Diop K, Miranda M, Froelicher Y, Smith M, Aleza P, Lebegin S, Martin C, Micheli F, Mournet P, Droc G, Peña L, Wulff N, Morillon R, Wincker P, Aury JM, Lemainque A, Ollitrault P.",
+  "journal": "Horticulture research",
+  "published": "2026-06-02",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/42960378",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[25]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJEB97093",
+      "taxon": "Citrus spp.",
+      "count": 33,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB97093",
+      "unit": "accessions",
+      "depth": "~30× mean per newly sequenced accession across both library types"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13719177.1/PMC13719177.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "944618ca58a3949cf094fc35a1e11eb7b3600427782444f68b36028ccf37ed89"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB103773",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13719177.1/PMC13719177.1.xml",
+      "locator": "sec[25]"
+    },
+    {
+      "project": "PRJEB104880",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13719177.1/PMC13719177.1.xml",
+      "locator": "sec[25]"
+    },
+    {
+      "project": "PRJEB78475",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13719177.1/PMC13719177.1.xml",
+      "locator": "sec[25]"
+    },
+    {
+      "project": "PRJEB78536",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13719177.1/PMC13719177.1.xml",
+      "locator": "sec[25]"
+    },
+    {
+      "project": "PRJEB97093",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/hr/uhag213",
+      "locator": "Methods: 33 standard Illumina accessions in PRJEB97093. A separate 21 linked-read accessions belong to PRJEB103773. The larger diversity analysis includes reused data. Article: https://doi.org/10.1093/hr/uhag213 The current ENA snapshot for this specific project lists 186 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    },
+    {
+      "project": "PRJEB97093",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13719177.1/PMC13719177.1.xml",
+      "locator": "sec[25]"
+    }
+  ],
+  "versions": []
+}

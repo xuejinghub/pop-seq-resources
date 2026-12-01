@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1126/science.abm1742",
+  "doi": "10.1126/science.abm1742",
+  "pmid": "35511971",
+  "pmcid": "PMC9881057",
+  "title": "The critically endangered vaquita is not doomed to extinction by inbreeding depression",
+  "authors": "Jacqueline A. Robinson, Christopher C. Kyriazis, Sergio F. Nigenda-Morales, Annabel C. Beichman, Lorenzo Rojas-Bracho, Kelly M. Robertson, Michael C. Fontaine, Robert K. Wayne, Kirk E. Lohmueller, Barbara L. Taylor, Phillip A. Morin",
+  "journal": "Science (New York, N.Y.)",
+  "published": "2022-05-05",
+  "kind": "publication",
+  "url": "https://doi.org/10.1126/science.abm1742",
+  "license": null,
+  "fulltext": "rights unconfirmed",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA751981",
+      "taxon": "Phocoena sinus",
+      "count": 19,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA751981",
+      "unit": "individuals",
+      "depth": "60× mean across the full panel of 20 genomes"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA751981",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1126/science.abm1742",
+      "locator": "Study design, Data and materials availability, and Table S1: 19 archival tissues newly sequenced plus one previously published genome. Paper and data source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9881057/"
+    }
+  ],
+  "versions": []
+}

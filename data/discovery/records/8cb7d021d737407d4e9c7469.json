@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1016/j.molp.2023.08.013",
+  "doi": "10.1016/j.molp.2023.08.013",
+  "pmid": "37649255",
+  "pmcid": "PMC10512774",
+  "title": "Comparative and population genomics of buckwheat species reveal key determinants of flavor and fertility.",
+  "authors": "Zhang K, He Y, Lu X, Shi Y, Zhao H, Li X, Li J, Liu Y, Ouyang Y, Tang Y, Ren X, Zhang X, Yang W, Sun Z, Zhang C, Quinet M, Luthar Z, Germ M, Kreft I, Janovská D, Meglič V, Pipan B, Georgiev MI, Studer B, Chapman MA, Zhou M.",
+  "journal": "Molecular plant",
+  "published": "2023-08-30",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/37649255",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJCA010349",
+      "taxon": "Fagopyrum esculentum",
+      "count": 572,
+      "archive_url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA010349",
+      "unit": "accessions",
+      "depth": "10× average across 572 accessions"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJCA010349",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1016/j.molp.2023.08.013",
+      "locator": "Results and Supplemental Table 25. Accession includes resequencing, assembly, transcriptome and metabolome data. Article: https://doi.org/10.1016/j.molp.2023.08.013"
+    }
+  ],
+  "versions": []
+}

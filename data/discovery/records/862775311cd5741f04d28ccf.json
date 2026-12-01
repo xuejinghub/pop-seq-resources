@@ -1,0 +1,59 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41467-019-09135-8",
+  "doi": "10.1038/s41467-019-09135-8",
+  "pmid": "30867414",
+  "pmcid": "PMC6416300",
+  "title": "Whole-genome resequencing of 472 Vitis accessions for grapevine diversity and demographic history analyses.",
+  "authors": "Liang Z, Duan S, Sheng J, Zhu S, Ni X, Shao J, Liu C, Nick P, Du F, Fan P, Mao R, Zhu Y, Deng W, Yang M, Huang H, Liu Y, Ding Y, Liu X, Jiang J, Zhu Y, Li S, He X, Chen W, Dong Y.",
+  "journal": "Nature communications",
+  "published": "2019-03-13",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/30867414",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "access conditions reported",
+  "availability_location": "notes[2]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA393611",
+      "taxon": "Vitis spp. (48 species)",
+      "count": 472,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA393611",
+      "unit": "accessions",
+      "depth": "~15.5× mean including four additional related-species samples"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6416300.1/PMC6416300.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "2a0b93f3b5496aed626d6910df99a184effa90982a90d0e5841709c66598f027"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA388292",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6416300.1/PMC6416300.1.xml",
+      "locator": "body/p[30]"
+    },
+    {
+      "project": "PRJNA393611",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41467-019-09135-8",
+      "locator": "Abstract, Results and Data availability. 472 Vitis accessions; archive also contains four outgroup samples. Article: https://doi.org/10.1038/s41467-019-09135-8 The current ENA snapshot for this specific project lists 476 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    },
+    {
+      "project": "PRJNA393611",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6416300.1/PMC6416300.1.xml",
+      "locator": "notes[2]"
+    }
+  ],
+  "versions": []
+}

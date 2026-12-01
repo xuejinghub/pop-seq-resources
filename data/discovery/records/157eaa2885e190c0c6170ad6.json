@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.17126",
+  "doi": "10.1111/mec.17126",
+  "pmid": "37695544",
+  "pmcid": "PMC11628665",
+  "title": "Conserved islands of divergence associated with adaptive variation in sockeye salmon are maintained by multiple mechanisms.",
+  "authors": "Euclide PT, Larson WA, Shi Y, Gruenthal K, Christensen KA, Seeb J, Seeb L.",
+  "journal": "Molecular ecology",
+  "published": "2023-09-11",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/37695544",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA1006708",
+      "taxon": "Oncorhynchus nerka",
+      "count": 189,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1006708",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA1006708",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.17126",
+      "locator": "SOCKYEYE_METADATA.tsv documents 27 fish per population in seven Alaskan populations. The study also combined other published sequences; their counts are not added. Dryad documents chromosome-wide genotype VCFs. Source: author-deposited Dryad dataset 10.5061/dryad.zcrjdfnh5 and its linked paper."
+    }
+  ],
+  "versions": []
+}

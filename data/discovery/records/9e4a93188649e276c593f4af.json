@@ -1,0 +1,21 @@
+{
+  "type": "project",
+  "id": "PRJNA1305154",
+  "title": "Genome Analyses Support Global Effective Panmixia in Sperm Whales",
+  "taxon": "Physeter macrocephalus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1305154",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3390/biology15181619",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.3390/biology15181619",
+      "relation": "reviewed cohort"
+    }
+  ]
+}

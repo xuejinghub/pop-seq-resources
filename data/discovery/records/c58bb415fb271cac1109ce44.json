@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1002/tpg2.70277",
+  "doi": "10.1002/tpg2.70277",
+  "pmid": "42619371",
+  "pmcid": "PMC13492584",
+  "title": "Genomic prediction in quinoa across contrasting environments using statistical and machine learning models.",
+  "authors": "Stanschewski CS, Warmington M, Afzal I, Rey E, Fiene G, Craine E, Murphy K, Tester M, Poland J.",
+  "journal": "The plant genome",
+  "published": "2026-09-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/42619371",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA1357073",
+      "taxon": "Chenopodium quinoa",
+      "count": 610,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1357073",
+      "unit": "accessions",
+      "depth": "6–8× average coverage for newly generated libraries"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA1357073",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1002/tpg2.70277",
+      "locator": "Data availability: combined panel spans PRJNA1357073 and published subset PRJNA673789; the two linked quinoa studies overlap. Article: https://doi.org/10.1002/tpg2.70277 The current ENA snapshot for this specific project lists 331 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    }
+  ],
+  "versions": []
+}

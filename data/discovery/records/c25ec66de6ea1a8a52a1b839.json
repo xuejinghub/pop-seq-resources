@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12864-023-09807-2",
+  "doi": "10.1186/s12864-023-09807-2",
+  "pmid": "38007417",
+  "pmcid": "PMC10676570",
+  "title": "RecView: an interactive R application for locating recombination positions using pedigree data.",
+  "authors": "Zhang H, Hansson B.",
+  "journal": "BMC genomics",
+  "published": "2023-11-25",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/38007417",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "statement located",
+  "availability_location": "notes[3]",
+  "design_hint": "pedigree",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "Dryad-2fqz612w5",
+      "taxon": "Acrocephalus arundinaceus",
+      "count": 8,
+      "archive_url": "https://doi.org/10.5061/dryad.2fqz612w5",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10676570.1/PMC10676570.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ee14c784889691a5eb8c84ff7d16187d51b6c976f9c8708f9943d0b05e9269f8"
+    }
+  ],
+  "projects": [
+    {
+      "project": "Dryad-2fqz612w5",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s12864-023-09807-2",
+      "locator": "RecView example pedigree: four grandparents, two parents and two offspring. The deposited full and downsampled VCFs contain only biallelic SNPs from chromosomes 1 and 21; PRJNA765537 describes the reference genome. Source: author-deposited Dryad dataset 10.5061/dryad.2fqz612w5 and its linked paper."
+    },
+    {
+      "project": "PRJNA970100",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10676570.1/PMC10676570.1.xml",
+      "locator": "body/p[15]"
+    }
+  ],
+  "versions": [],
+  "manifest": "c25ec66de6ea1a8a52a1b839-samples.tsv"
+}

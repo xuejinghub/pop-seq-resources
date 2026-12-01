@@ -1,0 +1,71 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/hr/uhaf282",
+  "doi": "10.1093/hr/uhaf282",
+  "pmid": "41684645",
+  "pmcid": "PMC12893817",
+  "title": "The pangenome enhances the understanding of the genetic diversity of papaya.",
+  "authors": "Yang M, Zhou C, Kong X, Kuang R, Liu C, Wu X, Xu Z, He H, Wei Y.",
+  "journal": "Horticulture research",
+  "published": "2025-10-16",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/41684645",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[22]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA970517",
+      "taxon": "Carica papaya",
+      "count": 222,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA970517",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12893817.1/PMC12893817.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "8e45972d6d743f2ee5ba302db9a2f1745a6b199dfd5ce0d684b1192c4d9d4414"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1154410",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12893817.1/PMC12893817.1.xml",
+      "locator": "sec[22]"
+    },
+    {
+      "project": "PRJNA470602",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12893817.1/PMC12893817.1.xml",
+      "locator": "body/p[32]"
+    },
+    {
+      "project": "PRJNA968045",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12893817.1/PMC12893817.1.xml",
+      "locator": "sec[22]"
+    },
+    {
+      "project": "PRJNA970517",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/hr/uhaf282",
+      "locator": "Abstract and Data availability: 222 accessions aligned to the graph pangenome; raw resequencing was reused from PRJNA970517, distinct from the assembly projects. Article: https://doi.org/10.1093/hr/uhaf282 The current ENA snapshot for this specific project lists 50 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    },
+    {
+      "project": "PRJNA970517",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12893817.1/PMC12893817.1.xml",
+      "locator": "sec[22]"
+    }
+  ],
+  "versions": []
+}

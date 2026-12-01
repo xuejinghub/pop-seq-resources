@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.70288",
+  "doi": "10.1111/mec.70288",
+  "pmid": "41776974",
+  "pmcid": "PMC12957861",
+  "title": "Surviving the Squeeze: Genomic Analysis of a Successful Invasion by European Common Wall Lizards (Podarcis muralis) in North America (Ohio, USA).",
+  "authors": "Bode ER, Mason AJ, Bolton PE, Petren K, Gangloff EJ, Gibbs HL.",
+  "journal": "Molecular ecology",
+  "published": "2026-03-01",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/41776974",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[28]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA1284928",
+      "taxon": "Podarcis muralis",
+      "count": 35,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1284928",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 13,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12957861.1/PMC12957861.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "efeb60657add67215aee744e9bd6b10316af01941a62663f9afe1085ac83e13a"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1284928",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.70288",
+      "locator": "35 whole genomes across native and introduced locations and timepoints; Dryad describes both individual-level variant and all-sites VCFs. Source: author-deposited Dryad dataset 10.5061/dryad.4b8gthtq6 and its linked paper."
+    },
+    {
+      "project": "PRJNA1284928",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12957861.1/PMC12957861.1.xml",
+      "locator": "sec[28]"
+    }
+  ],
+  "versions": [],
+  "manifest": "fd4f508b6521e0de4d940ca0-samples.tsv"
+}

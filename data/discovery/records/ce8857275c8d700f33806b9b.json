@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA883829",
+  "title": "Gossypium purpurascens genome provides insight into the origin and domestication of upland cotton",
+  "taxon": "Gossypium spp. (upland cotton cross)",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA883829",
+  "origin": "reviewed cohort",
+  "runs": 177,
+  "biosamples": 177,
+  "biosamples_tsv": "ce8857275c8d700f33806b9b-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1016/j.jare.2023.03.006",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "ce8857275c8d700f33806b9b-runs.tsv"
+}

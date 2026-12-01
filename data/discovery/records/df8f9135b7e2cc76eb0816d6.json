@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.16469",
+  "doi": "10.1111/mec.16469",
+  "pmid": "35398939",
+  "pmcid": null,
+  "title": "Population genomic evidence of selection on structural variants in a natural hybrid zone.",
+  "authors": "Zhang L, Chaturvedi S, Nice CC, Lucas LK, Gompert Z.",
+  "journal": "Molecular ecology",
+  "published": "2022-05-07",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/35398939",
+  "license": null,
+  "fulltext": "open JATS unavailable",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "Dryad-79cnp5hxm",
+      "taxon": "Lycaeides melissa; Jackson Hole Lycaeides",
+      "count": 37,
+      "archive_url": "https://doi.org/10.5061/dryad.79cnp5hxm",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Dryad-79cnp5hxm",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.16469",
+      "locator": "Dryad methods specify individually sequenced ONT libraries from 37 butterflies and a structural-variant VCF (merged_SURVIVOR_1kbpdist_typesave_new.vcf). Source: author-deposited Dryad dataset 10.5061/dryad.79cnp5hxm and its linked paper."
+    }
+  ],
+  "versions": []
+}

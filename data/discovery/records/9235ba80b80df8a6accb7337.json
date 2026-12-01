@@ -1,0 +1,48 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/evlett/qrae064",
+  "doi": "10.1093/evlett/qrae064",
+  "pmid": "40191407",
+  "pmcid": "PMC11968193",
+  "title": "Parallel and convergent evolution in genes underlying seasonal migration.",
+  "authors": "Zamudio-Beltrán LE, Bossu CM, Bueno-Hernández AA, Dunn PO, Sly ND, Rayne C, Anderson EC, Hernández-Baños BE, Ruegg KC.",
+  "journal": "Evolution letters",
+  "published": "2024-11-30",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/40191407",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "statement located",
+  "availability_location": "sec[24]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "Dryad-4j0zpc8j9",
+      "taxon": "Geothlypis trichas",
+      "count": 202,
+      "archive_url": "https://doi.org/10.5061/dryad.4j0zpc8j9",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 6,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11968193.1/PMC11968193.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "40af7a85180fde27f186c8d2c4ad67ccd0eebc71ad673486adac34cc77de3971"
+    }
+  ],
+  "projects": [
+    {
+      "project": "Dryad-4j0zpc8j9",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/evlett/qrae064",
+      "locator": "Dryad README reports 202 low-coverage WGS individuals and lists Genotype_files.zip and genotype-probability files. Source: author-deposited Dryad dataset 10.5061/dryad.4j0zpc8j9 and its linked paper."
+    }
+  ],
+  "versions": [],
+  "manifest": "9235ba80b80df8a6accb7337-samples.tsv"
+}

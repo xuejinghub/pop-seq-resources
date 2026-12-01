@@ -1,0 +1,72 @@
+{
+  "type": "paper",
+  "id": "doi:10.1371/journal.pone.0324988",
+  "doi": "10.1371/journal.pone.0324988",
+  "pmid": "40435003",
+  "pmcid": "PMC12118859",
+  "title": "Out of Africa: The genomic footprints of Vietnamese Robusta coffee.",
+  "authors": "Vi T, Le TN, Cubry P, Phan VH, Dinh TTO, Tran TBN, Nguyen VT, Millet CP, Kambale JL, Karine GKM, Musoli P, Sumirat U, Mahinga JC, Stoffelen P, Zhang D, Marraccini P, Vigouroux Y, Khong NG, Poncet V.",
+  "journal": "PloS one",
+  "published": "2025-05-28",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/40435003",
+  "license": "CC0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[1]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA950219",
+      "taxon": "Coffea canephora",
+      "count": 45,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA950219",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 9,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12118859.1/PMC12118859.1.xml",
+      "kind": "JATS full text",
+      "license": "CC0",
+      "sha256": "bf311ad6ebdd4deb59a6e4759fd096ca11cc613e1eb2f1bc0101f1690f5564e5"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA803612",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12118859.1/PMC12118859.1.xml",
+      "locator": "custom-meta[18]"
+    },
+    {
+      "project": "PRJNA803612",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12118859.1/PMC12118859.1.xml",
+      "locator": "notes[1]"
+    },
+    {
+      "project": "PRJNA950219",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1371/journal.pone.0324988",
+      "locator": "Data availability: raw WGS for 45 Vietnamese core accessions, selected from 126 germplasm records. African comparison reads are separate. Article: https://doi.org/10.1371/journal.pone.0324988 The current ENA snapshot for this specific project lists 10 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    },
+    {
+      "project": "PRJNA950219",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12118859.1/PMC12118859.1.xml",
+      "locator": "custom-meta[18]"
+    },
+    {
+      "project": "PRJNA950219",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12118859.1/PMC12118859.1.xml",
+      "locator": "notes[1]"
+    }
+  ],
+  "versions": [],
+  "manifest": "402b9a3e16992bc32c1ee7fd-samples.tsv"
+}

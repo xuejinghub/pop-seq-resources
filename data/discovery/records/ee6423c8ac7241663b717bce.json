@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fpls.2024.1510487",
+  "doi": "10.3389/fpls.2024.1510487",
+  "pmid": "39925368",
+  "pmcid": "PMC11802520",
+  "title": "Identifcation and fine mapping of <i>qHSW1</i>, a major QTL for hundred-seed weight in mungbean.",
+  "authors": "Han X, Zhao L, Yu J, Wang X, Zhang S, Li L, Liu C.",
+  "journal": "Frontiers in plant science",
+  "published": "2025-01-24",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/39925368",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[18]",
+  "design_hint": "pedigree",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA1034219",
+      "taxon": "Vigna radiata",
+      "count": 200,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1034219",
+      "unit": "strains",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11802520.1/PMC11802520.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "7993f2ef71862062f790de06013e768fd22138d58c67e015ebe1612f07dfe4d9"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1034219",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3389/fpls.2024.1510487",
+      "locator": "Study abstract and population description name 200 RILs genotyped by WGS; data availability specifies the NCBI project. Article: https://doi.org/10.3389/fpls.2024.1510487"
+    },
+    {
+      "project": "PRJNA1034219",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11802520.1/PMC11802520.1.xml",
+      "locator": "sec[18]"
+    }
+  ],
+  "versions": [],
+  "manifest": "ee6423c8ac7241663b717bce-samples.tsv"
+}

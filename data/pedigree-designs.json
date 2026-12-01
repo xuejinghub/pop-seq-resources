@@ -184,5 +184,231 @@
     "note_zh": "这个归档中能确认的测序材料是六个亲本品系。",
     "source": "https://doi.org/10.1111/pbi.13186",
     "locator": "Study design; sequence data statement"
+  },
+  "PRJNA1174391": {
+    "nodes_en": [
+      "Eight founders",
+      "Multiparent intercross",
+      "325 MEGGIC lines resequenced"
+    ],
+    "nodes_zh": [
+      "八个创始亲本",
+      "多亲本杂交",
+      "325 个 MEGGIC 株系重测序"
+    ],
+    "note_en": "The phenotyped core comprised 212 lines.",
+    "note_zh": "用于核心表型分析的是其中 212 个株系。",
+    "source": "https://doi.org/10.1093/hr/uhaf167",
+    "locator": "Methods: experimental population and sequencing"
+  },
+  "PRJNA1167467": {
+    "nodes_en": [
+      "September Free × Zhongyou Pan #9",
+      "235 progeny resequenced"
+    ],
+    "nodes_zh": [
+      "September Free × Zhongyou Pan #9",
+      "235 株子代重测序"
+    ],
+    "note_en": "237 individuals including the two parents.",
+    "note_zh": "连同两株亲本共 237 个个体。",
+    "source": "https://doi.org/10.1093/hr/uhaf087",
+    "locator": "Methods: experimental population and sequencing"
+  },
+  "PRJNA1524532": {
+    "nodes_en": [
+      "32 chromosome-substitution lines and five cultivars",
+      "MAGIC intercross",
+      "797 RILs in the study"
+    ],
+    "nodes_zh": [
+      "32 个染色体代换系与 5 个栽培品种",
+      "多亲本杂交",
+      "论文分析 797 个重组自交系"
+    ],
+    "note_en": "Only the 37 parental lines are confirmed in this accession.",
+    "note_zh": "此项目号中可确认的测序材料仅为 37 个亲本株系。",
+    "source": "https://doi.org/10.1002/tpg2.70308",
+    "locator": "Methods: experimental population and sequencing"
+  },
+  "PRJNA883829": {
+    "nodes_en": [
+      "Two cotton parents",
+      "Segregating F2 population",
+      "177 F2 plants sequenced"
+    ],
+    "nodes_zh": [
+      "两个棉花亲本",
+      "F2 分离群体",
+      "177 株 F2 植物重测序"
+    ],
+    "note_en": "The directory count represents the sequenced F2 progeny.",
+    "note_zh": "目录计数为重测序的 F2 子代。",
+    "source": "https://doi.org/10.1016/j.jare.2023.03.006",
+    "locator": "Methods: experimental population and sequencing"
+  },
+  "PRJNA1226568": {
+    "nodes_en": [
+      "16 Lactuca founders",
+      "MAGIC intercross",
+      "381 inbred progeny"
+    ],
+    "nodes_zh": [
+      "16 个莴苣属创始亲本",
+      "多亲本杂交",
+      "381 个自交后代"
+    ],
+    "note_en": "The sequenced cohort contains 397 individuals.",
+    "note_zh": "测序队列合计 397 个个体。",
+    "source": "https://doi.org/10.1186/s13059-025-03541-6",
+    "locator": "Methods: experimental population and sequencing"
+  },
+  "PRJNA798892": {
+    "nodes_en": [
+      "Xinhai 14 × 06-146",
+      "Selfing to F2:7",
+      "110 recombinant inbred lines"
+    ],
+    "nodes_zh": [
+      "新海 14 × 06-146",
+      "自交至 F2:7",
+      "110 个重组自交系"
+    ],
+    "note_en": "Depth is reported separately for parents and RILs.",
+    "note_zh": "亲本与 RIL 的测序深度分别统计。",
+    "source": "https://doi.org/10.3389/fpls.2022.815643",
+    "locator": "Methods: experimental population and sequencing"
+  },
+  "PRJNA934094": {
+    "nodes_en": [
+      "Yuzhi No. 8 × Yanzhou Erhongpi",
+      "Ten generations of self-fertilization",
+      "Resequenced RIL population"
+    ],
+    "nodes_zh": [
+      "豫芝 8 号 × 兖州二红皮",
+      "连续自交十代",
+      "重测序的重组自交群体"
+    ],
+    "note_en": "The count shown is archived BioSamples, including parental material.",
+    "note_zh": "目录计数为归档 BioSample，包含亲本材料。",
+    "source": "https://doi.org/10.3389/fpls.2023.1131975",
+    "locator": "Methods: experimental population and sequencing"
+  },
+  "PRJNA1153526": {
+    "nodes_en": [
+      "Dwarf coconut × tall coconut",
+      "81 F2 individuals"
+    ],
+    "nodes_zh": [
+      "矮种椰子 × 高种椰子",
+      "81 个 F2 子代"
+    ],
+    "note_en": "An additional 49 unrelated accessions belong to the diversity panel.",
+    "note_zh": "另有 49 份独立种质用于多样性研究。",
+    "source": "https://doi.org/10.3390/plants13182548",
+    "locator": "Methods: experimental population and sequencing"
+  },
+  "CRA004017": {
+    "nodes_en": [
+      "17C01 × 17C02",
+      "F1 self-fertilization",
+      "100 F2 progeny resequenced"
+    ],
+    "nodes_zh": [
+      "17C01 × 17C02",
+      "F1 自交",
+      "100 个 F2 子代重测序"
+    ],
+    "note_en": "The mapping reads represent a subset of the larger F2 phenotyping population.",
+    "note_zh": "作图测序材料是较大 F2 表型群体的子集。",
+    "source": "https://doi.org/10.3389/fgene.2022.841198",
+    "locator": "Methods: experimental population and sequencing"
+  },
+  "PRJNA1034219": {
+    "nodes_en": [
+      "D2945 × D4702",
+      "200 recombinant inbred lines"
+    ],
+    "nodes_zh": [
+      "D2945 × D4702",
+      "200 个重组自交系"
+    ],
+    "note_en": "Count refers to the offspring lines, not parental plants.",
+    "note_zh": "计数为子代株系，未加计亲本。",
+    "source": "https://doi.org/10.3389/fpls.2024.1510487",
+    "locator": "Methods: experimental population and sequencing"
+  },
+  "PRJNA588178": {
+    "nodes_en": [
+      "Two independent families",
+      "19 parent–offspring trios"
+    ],
+    "nodes_zh": [
+      "两个独立家系",
+      "19 个双亲–子代 trio"
+    ],
+    "note_en": "The study sequenced 33 distinct individuals.",
+    "note_zh": "研究测序了 33 个不同个体。",
+    "source": "https://doi.org/10.1093/gigascience/giab029",
+    "locator": "Study design; Fig. 1 and Table 1"
+  },
+  "PRJNA740309": {
+    "nodes_en": [
+      "Related parental individuals",
+      "Offspring in 11 trios"
+    ],
+    "nodes_zh": [
+      "亲本个体",
+      "11 个 trio 的子代"
+    ],
+    "note_en": "Sequencing was performed at median coverage of 41×.",
+    "note_zh": "测序中位深度 41×。",
+    "source": "https://doi.org/10.1093/molbev/msac147",
+    "locator": "Study design; pedigree and sequencing methods"
+  },
+  "PRJNA543877": {
+    "nodes_en": [
+      "Related wolves in the published pedigree",
+      "Parent-to-offspring transmission"
+    ],
+    "nodes_zh": [
+      "论文记录的相关狼个体",
+      "亲本至子代的遗传传递"
+    ],
+    "note_en": "The seven-animal analysis combines five archived new samples and two previously sequenced wolves.",
+    "note_zh": "7 只狼的分析含 5 个新归档样本及 2 个既有测序样本。",
+    "source": "https://doi.org/10.1093/molbev/msz159",
+    "locator": "Methods; Fig. 1; Data availability"
+  },
+  "Dryad-2fqz612w5": {
+    "nodes_en": [
+      "Four grandparents",
+      "Two parents",
+      "Two full siblings"
+    ],
+    "nodes_zh": [
+      "4 只祖辈个体",
+      "2 只亲本",
+      "2 只全同胞子代"
+    ],
+    "note_en": "All eight birds were sequenced. The released demonstration VCFs contain SNPs on chromosomes 1 and 21.",
+    "note_zh": "8 只鸟均已测序。公开的示例 VCF 包含 1 号与 21 号染色体的 SNP。",
+    "source": "https://doi.org/10.5061/dryad.2fqz612w5",
+    "locator": "Methods and README §1.2, VCF column identities"
+  },
+  "PRJNA1152625": {
+    "nodes_en": [
+      "87 sequenced parents in the breeding panel",
+      "Approximately 3,000 offspring in the imputed panel"
+    ],
+    "nodes_zh": [
+      "繁殖队列中 87 个测序亲本",
+      "约 3,000 个子代进入基因型填充面板"
+    ],
+    "note_en": "Two distinct VCFs were released. The directory count refers to the parent panel.",
+    "note_zh": "作者发布了亲本和子代两个 VCF，目录样本数对应亲本面板。",
+    "source": "https://doi.org/10.5061/dryad.qz612jmx7",
+    "locator": "Methods and released-data descriptions"
   }
 }

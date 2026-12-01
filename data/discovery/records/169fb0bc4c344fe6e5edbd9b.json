@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA356989",
+  "title": "Resolving sampling and population-size biases in domestication genomics supports a South Asian origin of walnuts",
+  "taxon": "Juglans regia",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA356989",
+  "origin": "reviewed cohort",
+  "runs": 986,
+  "biosamples": 986,
+  "biosamples_tsv": "169fb0bc4c344fe6e5edbd9b-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s13059-026-03959-6",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "169fb0bc4c344fe6e5edbd9b-runs.tsv"
+}

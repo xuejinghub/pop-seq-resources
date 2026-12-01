@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "Dryad-canid365",
+  "title": "Imputation of canine genotype array data using 365 whole-genome sequences improves power of genome-wide association studies",
+  "taxon": "Canis lupus; Canis lupus familiaris",
+  "url": "https://doi.org/10.5061/dryad.jk9504s",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1371/journal.pgen.1008003",
+      "relation": "reviewed cohort"
+    }
+  ]
+}

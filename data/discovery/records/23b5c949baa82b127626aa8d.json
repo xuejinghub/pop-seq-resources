@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.17216",
+  "doi": "10.1111/mec.17216",
+  "pmid": "38047388",
+  "pmcid": "PMC13084972",
+  "title": "Genomic landscape of introgression from the ghost lineage in a gobiid fish uncovers the generality of forces shaping hybrid genomes.",
+  "authors": "Kato S, Arakaki S, Nagano AJ, Kikuchi K, Hirase S.",
+  "journal": "Molecular ecology",
+  "published": "2023-12-04",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/38047388",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "Dryad-7wm37pw09",
+      "taxon": "Chaenogobius annularis",
+      "count": 18,
+      "archive_url": "https://doi.org/10.5061/dryad.7wm37pw09",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "Dryad-7wm37pw09",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.17216",
+      "locator": "The WGS data comprise 18 focal fish in three populations; the outgroup and separate RAD panel of 279 are excluded. The deposit names WGS_C.annularis_only_SNPs.vcf.gz. Source: author-deposited Dryad dataset 10.5061/dryad.7wm37pw09 and its linked paper."
+    }
+  ],
+  "versions": []
+}

@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1007/s00425-024-04551-7",
+  "doi": "10.1007/s00425-024-04551-7",
+  "pmid": "39443340",
+  "pmcid": "PMC11499410",
+  "title": "Chromosome-level genome assembly and functional annotation of Citrullus colocynthis: unlocking genetic resources for drought-resilient crop development.",
+  "authors": "Gkanogiannis A, Rahman H, Singh RK, Lopez-Lavalle AB.",
+  "journal": "Planta",
+  "published": "2024-10-23",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/39443340",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJEB78297",
+      "taxon": "Citrullus colocynthis",
+      "count": 27,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB78297",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJEB78297",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1007/s00425-024-04551-7",
+      "locator": "Abstract and Table 2: 27 resequenced UAE accessions. Linked sequencing subproject also includes reference work. Article: https://doi.org/10.1007/s00425-024-04551-7 The current ENA snapshot for this specific project lists 28 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    }
+  ],
+  "versions": []
+}

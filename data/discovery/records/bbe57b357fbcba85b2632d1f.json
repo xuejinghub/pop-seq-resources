@@ -1,0 +1,27 @@
+{
+  "type": "project",
+  "id": "PRJNA731597",
+  "title": "Introgression among North American wild grapes (Vitis) fuels biotic and abiotic adaptation",
+  "taxon": "Vitis spp.",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA731597",
+  "origin": "reviewed cohort",
+  "runs": 130,
+  "biosamples": 130,
+  "biosamples_tsv": "bbe57b357fbcba85b2632d1f-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s13059-021-02467-z",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1186/s13059-021-02467-z",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1186/s13059-021-02467-z",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "bbe57b357fbcba85b2632d1f-runs.tsv"
+}

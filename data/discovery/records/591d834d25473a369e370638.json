@@ -1,0 +1,21 @@
+{
+  "type": "project",
+  "id": "PRJNA1034219",
+  "title": "Identifcation and fine mapping of qHSW1, a major QTL for hundred-seed weight in mungbean",
+  "taxon": "Vigna radiata",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1034219",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3389/fpls.2024.1510487",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.3389/fpls.2024.1510487",
+      "relation": "reviewed cohort"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA251548",
+  "title": "The population genomics of rhesus macaques (Macaca mulatta) based on whole-genome sequences",
+  "taxon": "Macaca mulatta",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA251548",
+  "origin": "reviewed cohort",
+  "runs": 1785,
+  "biosamples": 853,
+  "biosamples_tsv": "ad8a3f73f56b8a4dc4187da6-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1101/gr.204255.116",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "ad8a3f73f56b8a4dc4187da6-runs.tsv"
+}
