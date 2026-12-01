@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-06360-3",
+  "doi": "10.1038/s41597-025-06360-3",
+  "pmid": "41353230",
+  "pmcid": "PMC12820102",
+  "title": "Whole-genome variant of 220 Tibetan sheep from the Qinghai-Tibetan Plateau",
+  "authors": "Zengkui Lu, Chao Yuan, Tingting Guo, Fan Wang, Bowei Chen, Jianbin Liu",
+  "journal": "Scientific Data",
+  "published": "2025-12-06",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41597-025-06360-3",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "datasets": [
+    {
+      "id": "PRJNA1138910",
+      "taxon": "Ovis aries",
+      "count": 220,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1138910",
+      "unit": "individuals",
+      "depth": "Study-reported mean: 6.20×"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA1138910",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41597-025-06360-3",
+      "locator": "Public study abstract; archived data identifiers."
+    }
+  ],
+  "versions": []
+}

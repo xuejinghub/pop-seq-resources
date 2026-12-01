@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41597-026-07727-w",
+  "doi": "10.1038/s41597-026-07727-w",
+  "pmid": "42608407",
+  "pmcid": "PMC13483050",
+  "title": "Whole-Genome Variants Resource of 144 Oryza rufipogon Accessions",
+  "authors": "Lihao Zheng, Mohamad Iqbal Hakim Mohd Azhan, Shairul Izan Ramlee, Erneeza Mohd Hata, Dzarifah Zulperi, Kumar Gaurav, Sanu Arora, Muhammad Asyraf Md Hatta",
+  "journal": "Scientific Data",
+  "published": "2026-08-17",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41597-026-07727-w",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "datasets": [
+    {
+      "id": "PRJNA1279604",
+      "taxon": "Oryza rufipogon",
+      "count": 144,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1279604",
+      "unit": "accessions",
+      "depth": "12.47× mean across accessions"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA1279604",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41597-026-07727-w",
+      "locator": "Public title and abstract; NCBI SRA project (SRP593153)."
+    }
+  ],
+  "versions": []
+}

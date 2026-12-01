@@ -14,7 +14,8 @@ import sqlite3
 import tempfile
 
 SCHEMA = {
-    "papers": "id TEXT PRIMARY KEY,doi TEXT,pmid TEXT,pmcid TEXT,title TEXT,authors TEXT,journal TEXT,published TEXT,kind TEXT,url TEXT,license TEXT,fulltext TEXT",
+    "archive_census": "id TEXT PRIMARY KEY,samples INTEGER,runs INTEGER,taxa TEXT,source TEXT,sample_groups TEXT",
+    "papers": "id TEXT PRIMARY KEY,doi TEXT,pmid TEXT,pmcid TEXT,title TEXT,authors TEXT,journal TEXT,published TEXT,kind TEXT,url TEXT,license TEXT,fulltext TEXT,availability TEXT,availability_location TEXT",
     "identifiers": "id TEXT PRIMARY KEY,paper TEXT REFERENCES papers(id),source TEXT,url TEXT",
     "versions": "id TEXT PRIMARY KEY,paper TEXT REFERENCES papers(id),relation TEXT,target TEXT",
     "projects": "id TEXT PRIMARY KEY,title TEXT,taxon TEXT,url TEXT,origin TEXT",
@@ -24,7 +25,7 @@ SCHEMA = {
     "runs": "id TEXT PRIMARY KEY,project TEXT REFERENCES projects(id),sample TEXT,taxon TEXT,strategy TEXT,platform TEXT,bases INTEGER,fastq TEXT,md5 TEXT,experiment TEXT,layout TEXT,model TEXT,bytes TEXT",
     "links": "id TEXT PRIMARY KEY,paper TEXT REFERENCES papers(id),project TEXT REFERENCES projects(id),relation TEXT,source TEXT,locator TEXT",
     "files": "id TEXT PRIMARY KEY,project TEXT REFERENCES projects(id),kind TEXT,url TEXT,record TEXT",
-    "observations": "id TEXT PRIMARY KEY,paper TEXT REFERENCES papers(id),subject TEXT,attribute TEXT,value TEXT,source TEXT,locator TEXT,license TEXT",
+    "observations": "id TEXT PRIMARY KEY,paper TEXT REFERENCES papers(id),subject TEXT,attribute TEXT,value TEXT,source TEXT,locator TEXT,license TEXT,metric TEXT",
     "deposits": "id TEXT PRIMARY KEY,title TEXT,repository TEXT,url TEXT,related TEXT,updated TEXT",
     "deposit_files": "id TEXT PRIMARY KEY,deposit TEXT REFERENCES deposits(id),filename TEXT,url TEXT,bytes INTEGER,license TEXT",
     "events": "id TEXT PRIMARY KEY,day TEXT,entity TEXT,record TEXT,action TEXT",
@@ -249,6 +250,9 @@ def link(db, pid, acc, rel, source, locator):
 
 
 def seed(db, root):
+    if (root/"data/cohort-reviews.tsv").exists():
+        from .directory import register_reviews
+        register_reviews(db, root)
     digest = hashlib.sha256()
     for p in [root / "data/catalog.json", *sorted((root / "data/files").glob("*.tsv"))]:
         digest.update(p.name.encode())
@@ -314,7 +318,8 @@ def seed(db, root):
                         related=study,
                     )
                 continue
-            pid = "doi:" + d
+            existing = db.db.execute("SELECT id FROM papers WHERE doi=? LIMIT 1",(d,)).fetchone()
+            pid = existing[0] if existing else "doi:" + d
             if not db.get("papers", pid):
                 db.put(
                     "papers",

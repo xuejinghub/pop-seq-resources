@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA767781",
+  "title": "PRJNA767781",
+  "taxon": "Capra hircus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA767781",
+  "origin": "ENA",
+  "runs": 680,
+  "biosamples": 316,
+  "biosamples_tsv": "446e58ef607e1cc6e708adde-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41586-023-05752-y",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1038/s41586-023-05752-y",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "446e58ef607e1cc6e708adde-runs.tsv"
+}

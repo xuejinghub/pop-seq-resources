@@ -1,0 +1,52 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/g3journal/jkag210",
+  "doi": "10.1093/g3journal/jkag210",
+  "pmid": "42538859",
+  "pmcid": "PMC13643758",
+  "title": "A population genomic resource for Drosophila pseudoobscura",
+  "authors": "Yesbol Manat, Zhao Zheng, Camryn A Kritzell, Christopher A Gonzales, Richard P Meisel, R Kulathinal",
+  "journal": "G3: Genes | Genomes | Genetics",
+  "published": "2026-08-01",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/g3journal/jkag210",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[15]",
+  "datasets": [
+    {
+      "id": "PRJNA1413398",
+      "taxon": "Drosophila pseudoobscura",
+      "count": 60,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1413398",
+      "unit": "strains",
+      "depth": "61.5× mean per strain"
+    }
+  ],
+  "sample_fact_rows": 7,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13643758.1/PMC13643758.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "23027480cc525586fd0ed53f76141118fbb3f8351ee94b5926b68f93177a494b"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1413398",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/g3journal/jkag210",
+      "locator": "Results, first paragraph; Supplementary Fig. 1; Data availability."
+    },
+    {
+      "project": "PRJNA1413398",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13643758.1/PMC13643758.1.xml",
+      "locator": "sec[15]"
+    }
+  ],
+  "versions": [],
+  "manifest": "29dd8fe22c9b6cbb42113d1a-samples.tsv"
+}

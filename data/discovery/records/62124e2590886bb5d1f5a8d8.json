@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "PRJEB90816",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB90816",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41597-025-06188-x",
+      "relation": "reviewed cohort"
+    }
+  ]
+}

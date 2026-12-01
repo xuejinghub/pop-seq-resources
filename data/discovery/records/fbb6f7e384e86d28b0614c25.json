@@ -12,16 +12,46 @@
   "url": "https://europepmc.org/article/MED/35165296",
   "license": "CC BY 4.0",
   "fulltext": "open full text processed",
-  "sample_fact_rows": 236,
+  "availability": "public archive cited",
+  "availability_location": "sec[8]",
+  "datasets": [
+    {
+      "id": "PRJEB39275",
+      "taxon": "Gallus gallus",
+      "count": 234,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB39275",
+      "unit": "individuals",
+      "depth": "57× mean coverage (study estimate)"
+    }
+  ],
+  "sample_fact_rows": 2,
   "evidence_documents": [
     {
-      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8844291/fullTextXML",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8844291.1/PMC8844291.1.xml",
       "kind": "JATS full text",
       "license": "CC BY 4.0",
-      "sha256": "8f23585c9137e0cf08dfe4dcda1f091cba55937d6524df0d4a7798df90d3d707"
+      "sha256": "f41afecec575148923bba50e9b95dac730d2c458fe7c57e8b1a75fc06aef701e"
     }
   ],
   "projects": [
+    {
+      "project": "PRJEB39275",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8844291.1/PMC8844291.1.xml",
+      "locator": "body/p[16]"
+    },
+    {
+      "project": "PRJEB39275",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8844291.1/PMC8844291.1.xml",
+      "locator": "body/p[9]"
+    },
+    {
+      "project": "PRJEB39275",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8844291.1/PMC8844291.1.xml",
+      "locator": "sec[8]"
+    },
     {
       "project": "PRJEB39275",
       "relation": "curated",
@@ -29,22 +59,16 @@
       "locator": "v0 catalogue"
     },
     {
-      "project": "PRJEB3927513",
+      "project": "PRJEB46494",
       "relation": "mentioned in full text",
-      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8844291/fullTextXML",
-      "locator": "body/p[17]"
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8844291.1/PMC8844291.1.xml",
+      "locator": "body/p[16]"
     },
     {
-      "project": "PRJEB3927513",
-      "relation": "mentioned in full text",
-      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8844291/fullTextXML",
-      "locator": "body/p[9]"
-    },
-    {
-      "project": "PRJEB4649421",
-      "relation": "mentioned in full text",
-      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8844291/fullTextXML",
-      "locator": "body/p[17]"
+      "project": "PRJEB46494",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8844291.1/PMC8844291.1.xml",
+      "locator": "sec[8]"
     }
   ],
   "versions": [],

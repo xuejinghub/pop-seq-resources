@@ -9,6 +9,15 @@
   "biosamples": 45,
   "biosamples_tsv": "532b4011ea859f375ce8670c-biosamples.tsv",
   "biosample_relationships": [],
-  "articles": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41597-023-02097-z",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1038/s41597-023-02097-z",
+      "relation": "data availability statement"
+    }
+  ],
   "manifest": "532b4011ea859f375ce8670c-runs.tsv"
 }

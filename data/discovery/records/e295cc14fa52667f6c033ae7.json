@@ -10,11 +10,96 @@
   "published": "2016-09-13",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/27622383",
-  "license": null,
-  "fulltext": "pending metadata",
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[15]",
+  "datasets": [
+    {
+      "id": "PRJEB11742",
+      "taxon": "Mus musculus · M. spretus",
+      "count": 24,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB11742",
+      "unit": "BioSamples",
+      "depth": ""
+    },
+    {
+      "id": "PRJEB2176",
+      "taxon": "Mus musculus · M. famulus",
+      "count": 33,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB2176",
+      "unit": "BioSamples",
+      "depth": ""
+    },
+    {
+      "id": "PRJEB9450",
+      "taxon": "Mus musculus",
+      "count": 27,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB9450",
+      "unit": "BioSamples",
+      "depth": ""
+    },
+    {
+      "id": "PRJEB14167",
+      "taxon": "Mus musculus musculus",
+      "count": 6,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB14167",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 277,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5020872.1/PMC5020872.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "979696c28c6d2f8bedbf47689aa6d89cb598421f35c5936f2d50d629b5766c24"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5020872.1/sdata201675-s2.xlsx",
+      "kind": "supplement: sdata201675-s2.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "32e007681369740075575ed7c0256d76fc3891487eb43f732e74316c1ba9b82b"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5020872.1/sdata201675-s3.xlsx",
+      "kind": "supplement: sdata201675-s3.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "7cc5531cb545e4ff34fd50ba7a13cfeab2c7bf7f8d25513226657636686a114e"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5020872.1/sdata201675-s4.xlsx",
+      "kind": "supplement: sdata201675-s4.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "9ebf39029694a19abe9302294a6981afa4a410e15c1b4afef0fac679350b5093"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5020872.1/sdata201675-s5.xlsx",
+      "kind": "supplement: sdata201675-s5.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "fdb41719b6b8f74d673d9455e780f3d4f2e0a4da8db413a844165072582eb401"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5020872.1/sdata201675-s6.xlsx",
+      "kind": "supplement: sdata201675-s6.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "a20075a8228d7f1897d8c99c5706c8a4ebc5d481a8d5e8bc5e398808f117f4d6"
+    }
+  ],
   "projects": [
+    {
+      "project": "PRJEB11742",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5020872.1/PMC5020872.1.xml",
+      "locator": "body/p[28]"
+    },
+    {
+      "project": "PRJEB11742",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5020872.1/PMC5020872.1.xml",
+      "locator": "sec[15]"
+    },
     {
       "project": "PRJEB11742",
       "relation": "curated",
@@ -28,10 +113,58 @@
       "locator": "v0 catalogue"
     },
     {
+      "project": "PRJEB11897",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5020872.1/PMC5020872.1.xml",
+      "locator": "body/p[28]"
+    },
+    {
+      "project": "PRJEB11897",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5020872.1/PMC5020872.1.xml",
+      "locator": "sec[15]"
+    },
+    {
+      "project": "PRJEB14167",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5020872.1/PMC5020872.1.xml",
+      "locator": "body/p[28]"
+    },
+    {
+      "project": "PRJEB14167",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5020872.1/PMC5020872.1.xml",
+      "locator": "sec[15]"
+    },
+    {
+      "project": "PRJEB2176",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5020872.1/PMC5020872.1.xml",
+      "locator": "body/p[28]"
+    },
+    {
+      "project": "PRJEB2176",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5020872.1/PMC5020872.1.xml",
+      "locator": "sec[15]"
+    },
+    {
       "project": "PRJEB2176",
       "relation": "curated",
       "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5020872/#s3",
       "locator": "v0 catalogue"
+    },
+    {
+      "project": "PRJEB9450",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5020872.1/PMC5020872.1.xml",
+      "locator": "body/p[28]"
+    },
+    {
+      "project": "PRJEB9450",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5020872.1/PMC5020872.1.xml",
+      "locator": "sec[15]"
     },
     {
       "project": "PRJEB9450",
@@ -40,5 +173,6 @@
       "locator": "v0 catalogue"
     }
   ],
-  "versions": []
+  "versions": [],
+  "manifest": "e295cc14fa52667f6c033ae7-samples.tsv"
 }

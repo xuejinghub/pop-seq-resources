@@ -91,7 +91,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- data/registry data/discovery data/reports discoveries.html zh/discoveries.html records zh/records
+          git add -- data/registry data/discovery data/datasets data/reports data/catalog*.tsv *.html zh/*.html records zh/records studies zh/studies
           if ! git diff --cached --quiet; then
             git commit -m "Update PopSeq metadata and daily report"
             git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"

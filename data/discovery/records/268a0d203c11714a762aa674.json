@@ -10,11 +10,78 @@
   "published": "2020-08-12",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/32787779",
-  "license": null,
-  "fulltext": "pending metadata",
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "datasets": [
+    {
+      "id": "PRJEB34846",
+      "taxon": "Anas platyrhynchos",
+      "count": 123,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB34846",
+      "unit": "individuals",
+      "depth": "25.7× mean for 20 newly sequenced Korean native ducks"
+    }
+  ],
+  "sample_fact_rows": 5,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7430827.1/12864_2020_6933_MOESM1_ESM.xlsx",
+      "kind": "supplement: 12864_2020_6933_MOESM1_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "3661b04cbfd58c3cadf4efef16f35440300fdb0da6f035b5a38021d6fb2d7f1d"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7430827.1/12864_2020_6933_MOESM2_ESM.xlsx",
+      "kind": "supplement: 12864_2020_6933_MOESM2_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "b4954f83bc846c08272d933795ab6743de1af552c0fe109438f4fd54d0369392"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7430827.1/12864_2020_6933_MOESM3_ESM.xlsx",
+      "kind": "supplement: 12864_2020_6933_MOESM3_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "72ad38c25342bc24c9c977ca8777d9407c7506a3b8e4d3c6c117f0f058360634"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7430827.1/12864_2020_6933_MOESM4_ESM.xlsx",
+      "kind": "supplement: 12864_2020_6933_MOESM4_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "7fe494d3408d432181c5033a122237257edcf089aa87c817e7c97ac9c644edb7"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7430827.1/12864_2020_6933_MOESM5_ESM.xlsx",
+      "kind": "supplement: 12864_2020_6933_MOESM5_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "ee2a568321b60b4cab117c711f539c85bb1245191f09b3988c4d300dff5216eb"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7430827.1/12864_2020_6933_MOESM6_ESM.xlsx",
+      "kind": "supplement: 12864_2020_6933_MOESM6_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "12f7fd4cac569e90acd68ba198a833cfb88d1deed7b1f812acfced43a47b4671"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7430827.1/PMC7430827.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ceebd7ee070c450a00c0271a5b6537a2843873c6d0aae9518a4f33de9245eb51"
+    }
+  ],
   "projects": [
+    {
+      "project": "PRJEB34846",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s12864-020-06933-z",
+      "locator": "Results, paragraph 6; Additional file 2 Table S2."
+    },
+    {
+      "project": "PRJEB34846",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7430827.1/PMC7430827.1.xml",
+      "locator": "notes[3]"
+    },
     {
       "project": "PRJEB34846",
       "relation": "curated",
@@ -22,5 +89,6 @@
       "locator": "v0 catalogue"
     }
   ],
-  "versions": []
+  "versions": [],
+  "manifest": "268a0d203c11714a762aa674-samples.tsv"
 }

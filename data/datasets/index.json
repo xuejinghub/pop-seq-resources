@@ -1,0 +1,1466 @@
+[
+  {
+    "id": "CRA027444",
+    "species": "Branchiostoma floridae",
+    "title": "Germline mutation in a two-generation Florida lancelet pedigree",
+    "count": 106,
+    "unit": "individuals",
+    "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA027444",
+    "design": [
+      "家系"
+    ],
+    "depth": "Approximately 50× or higher for each individual",
+    "reference": "Study-specific allele-aware parental assemblies (Platanus-allee)",
+    "articles": [
+      "10.1093/molbev/msag017"
+    ],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJEB82216",
+    "species": "Gasterosteus aculeatus",
+    "title": "De novo mutation in four stickleback families",
+    "count": 48,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB82216",
+    "design": [
+      "家系"
+    ],
+    "depth": "Approximately 45×",
+    "reference": "Stickleback reference genome v5",
+    "articles": [
+      "10.1038/s41437-025-00767-9"
+    ],
+    "evidence": "",
+    "archive_species_counts": {
+      "Gasterosteus aculeatus": 48
+    }
+  },
+  {
+    "id": "GVM001075",
+    "species": "Canis lupus familiaris",
+    "title": "Extended pedigrees across 43 dog breeds",
+    "count": 643,
+    "unit": "individuals",
+    "archive_url": "https://ngdc.cncb.ac.cn/gvm/getProjectDetail?project=GVM001075",
+    "design": [
+      "家系"
+    ],
+    "depth": "Mean coverage of 43.3× across 643 dogs",
+    "reference": "CanFam3.1",
+    "articles": [
+      "10.1186/s13059-025-03804-2"
+    ],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA1172395",
+    "species": "Tyto alba",
+    "title": "Sequencing a long-term Swiss barn owl pedigree",
+    "count": 326,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1172395",
+    "design": [
+      "家系"
+    ],
+    "depth": "12× mean (8–37×) for the 285 birds sequenced in 2020–21",
+    "reference": "",
+    "articles": [
+      "10.1093/genetics/iyae190"
+    ],
+    "evidence": "Methods, pedigree sequencing paragraph 10; Zenodo 13982583, Supplemental samples table.",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJEB59912",
+    "species": "Apis mellifera",
+    "title": "AmelHap honey bee haplotype map",
+    "count": 1328,
+    "unit": "VCF samples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB59912",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "Amel_HAv3.1",
+    "articles": [
+      "10.1038/s41597-023-02097-z"
+    ],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJEB62420",
+    "species": "Canis spp.",
+    "title": "Dog10K phase 1 canid variation panel",
+    "count": 1987,
+    "unit": "VCF samples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB62420",
+    "design": [
+      "群体"
+    ],
+    "depth": "18.99× median effective autosomal mean coverage across 1,987 samples",
+    "reference": "UU_Cfam_GSD_1.0",
+    "articles": [
+      "10.1186/s13059-023-03023-7"
+    ],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA982083",
+    "species": "Tautogolabrus adspersus",
+    "title": "Population genomics of a Northwest Atlantic reef fish",
+    "count": 803,
+    "unit": "individuals",
+    "archive_url": "https://www.ncbi.nlm.nih.gov/bioproject/982083",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "1001G-v3.1",
+    "species": "Arabidopsis thaliana",
+    "title": "1001 Genomes global Arabidopsis variation panel",
+    "count": 1135,
+    "unit": "accessions",
+    "archive_url": "https://1001genomes.org/data/GMI-MPI/releases/v3.1/",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "TAIR10",
+    "articles": [
+      "10.1016/j.cell.2016.05.063"
+    ],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJEB66288",
+    "species": "Conogethes punctiferalis",
+    "title": "Whole-genome resequencing of yellow peach moths in China",
+    "count": 110,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/SRP451679",
+    "design": [
+      "群体"
+    ],
+    "depth": "18.4× mean coverage across 110 individuals (study estimate)",
+    "reference": "GCA_031163375.1",
+    "articles": [
+      "10.1038/s41597-023-02730-x"
+    ],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJEB34846",
+    "species": "Anas platyrhynchos",
+    "title": "Korean native ducks and other duck breeds",
+    "count": 123,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB34846",
+    "design": [
+      "群体"
+    ],
+    "depth": "25.7× mean for 20 newly sequenced Korean native ducks",
+    "reference": "IASCAAS_PekingDuck_PBH1.5",
+    "articles": [
+      "10.1186/s12864-020-06933-z"
+    ],
+    "evidence": "Results, paragraph 6; Additional file 2 Table S2.",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJEB55239",
+    "species": "Gallus gallus",
+    "title": "Genetic diversity and population structure of Wenchang chickens",
+    "count": 358,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB55239",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1111/age.13293"
+    ],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJEB39599",
+    "species": "Pungitius pungitius · P. tymensis",
+    "title": "Whole-genome sequencing of wild nine-spined sticklebacks",
+    "count": 870,
+    "unit": "BioSamples",
+    "archive_url": "https://zenodo.org/records/6951309",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1111/mec.16651"
+    ],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA1047030",
+    "species": "Pygoscelis papua",
+    "title": "Gentoo penguin genomes from the Antarctic Peninsula",
+    "count": 129,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1047030",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJEB14685",
+    "species": "Ovis aries",
+    "title": "Sheep Genomes Run 1 variant calls",
+    "count": 453,
+    "unit": "VCF samples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB14685",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "Oar_v3.1",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJEB22989",
+    "species": "Chlorocebus spp.",
+    "title": "Genomic variation in African and Caribbean vervet monkeys",
+    "count": 163,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/ERZ479236",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "Chlorocebus_sabeus 1.1",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA942350",
+    "species": "Gallus gallus",
+    "title": "Genetic diversity of indigenous Chinese chickens",
+    "count": 209,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA942350",
+    "design": [
+      "群体"
+    ],
+    "depth": "14.38–53.09× across 209 sample rows (Supplementary Table S3)",
+    "reference": "GRCg7b (GCF_016699485.2)",
+    "articles": [
+      "10.1038/s41597-024-02995-w"
+    ],
+    "evidence": "Supplementary Tables S2 (IDs) and S3 (individual depth).",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJEB39275",
+    "species": "Gallus gallus",
+    "title": "Resequencing of Ethiopian indigenous chickens",
+    "count": 234,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB39275",
+    "design": [
+      "群体"
+    ],
+    "depth": "57× mean coverage (study estimate)",
+    "reference": "GRCg6a",
+    "articles": [
+      "10.1038/s41597-022-01129-4"
+    ],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "GVM000479",
+    "species": "Sus scrofa",
+    "title": "Phased reference panel for multiple pig breeds",
+    "count": 937,
+    "unit": "panel individuals",
+    "archive_url": "https://ngdc.cncb.ac.cn/gvm/getProjectDetail?project=GVM000479",
+    "design": [
+      "家系",
+      "群体"
+    ],
+    "depth": "17.1× mean coverage across the 1,096 genomes in the study",
+    "reference": "",
+    "articles": [
+      "10.1038/s41467-023-40434-3"
+    ],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "GVM000310",
+    "species": "Sus scrofa",
+    "title": "Genomes from the F6 and F7 generations of a pig population",
+    "count": 1504,
+    "unit": "samples",
+    "archive_url": "https://ngdc.cncb.ac.cn/gvm/getProjectDetail?project=GVM000310",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "Sscrofa11.1",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "Ce-20231213",
+    "species": "Caenorhabditis elegans",
+    "title": "CaeNDR wild strains of C. elegans",
+    "count": 1617,
+    "unit": "sequenced strains",
+    "archive_url": "https://caendr.org/data/data-release/c-elegans/20231213",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "WS283",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "Cb-20240129",
+    "species": "Caenorhabditis briggsae",
+    "title": "CaeNDR wild strains of C. briggsae",
+    "count": 1785,
+    "unit": "sequenced strains",
+    "archive_url": "https://caendr.org/data/data-release/c-briggsae/20240129",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "QX1410_nanopore Feb2020",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "CNP0002456",
+    "species": "Bombyx mori · B. mandarina",
+    "title": "Domestic and wild silkworm pangenome",
+    "count": 1082,
+    "unit": "genomes",
+    "archive_url": "https://db.cngb.org/search/project/CNP0002456/",
+    "design": [
+      "群体"
+    ],
+    "depth": "Approximately 65× short-read sequencing (1,078 samples; Supplementary Data 1)",
+    "reference": "",
+    "articles": [
+      "10.1038/s41467-022-33366-x"
+    ],
+    "evidence": "Results and Supplementary Data 1. Long-read assembly depth is reported separately.",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "mGAP-v2.5",
+    "species": "Macaca mulatta",
+    "title": "mGAP rhesus macaque variation resource",
+    "count": 3562,
+    "unit": "VCF sample columns",
+    "archive_url": "https://mgap.ohsu.edu/",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "Mmul_10",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "Zenodo-5592452",
+    "species": "Apis mellifera",
+    "title": "Population structure and haplotypes of western European honey bees",
+    "count": 870,
+    "unit": "VCF sample columns",
+    "archive_url": "https://zenodo.org/records/5592452",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "Amel_HAv3.1",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJEB34225",
+    "species": "Salmo salar",
+    "title": "SNP discovery in farmed North American Atlantic salmon",
+    "count": 80,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB34225",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJDB11027",
+    "species": "Mus musculus",
+    "title": "Wild house mouse genomes across Eurasia",
+    "count": 98,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJDB11027",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJDB11969",
+    "species": "Mus musculus",
+    "title": "Population history of house mice in Madagascar",
+    "count": 5,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJDB11969",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJEB11742",
+    "species": "Mus musculus · M. spretus",
+    "title": "Genomic resources for wild house mice and Mus spretus",
+    "count": 24,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB11742",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1038/sdata.2016.75"
+    ],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJEB2176",
+    "species": "Mus musculus · M. famulus",
+    "title": "Genomic diversity of wild-derived mice",
+    "count": 33,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB2176",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1038/sdata.2016.75"
+    ],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJEB2922",
+    "species": "Rattus norvegicus · R. rattus",
+    "title": "Population diversity in wild rats",
+    "count": 13,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB2922",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJEB9450",
+    "species": "Mus musculus",
+    "title": "Copy-number variation in wild house mice",
+    "count": 27,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB9450",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1038/sdata.2016.75"
+    ],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA293011",
+    "species": "Rattus norvegicus",
+    "title": "Genomes and DNA methylation in rats from northern and southern China",
+    "count": 18,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA293011",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA344413",
+    "species": "Rattus norvegicus · R. rattus",
+    "title": "Global phylogeography of the brown rat",
+    "count": 447,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA344413",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA487943",
+    "species": "Rattus norvegicus",
+    "title": "Founder genomes of a heterogeneous stock rat population",
+    "count": 8,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA487943",
+    "design": [
+      "群体"
+    ],
+    "depth": "Approximately 30× per sample (project estimate)",
+    "reference": "",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA587779",
+    "species": "Mus musculus domesticus",
+    "title": "Genomes of wild Gough Island mice",
+    "count": 16,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA587779",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA678815",
+    "species": "Anser cygnoides · A. anser",
+    "title": "Domestication and population genomics of geese",
+    "count": 994,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA678815",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA700797",
+    "species": "Tyto alba",
+    "title": "Population genomics of barn owls in the British Isles",
+    "count": 63,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA700797",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1093/genetics/iyae190"
+    ],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA727977",
+    "species": "Tyto alba",
+    "title": "Population genomics of barn owls in the Western Palearctic",
+    "count": 61,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA727977",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1093/genetics/iyae190"
+    ],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA774943",
+    "species": "Tyto alba",
+    "title": "Population genomics of barn owls in the Canary Islands",
+    "count": 14,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA774943",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1093/genetics/iyae190"
+    ],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA851025",
+    "species": "Mus musculus castaneus",
+    "title": "Taxonomic assessment of wild house mice from Pakistan",
+    "count": 14,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA851025",
+    "design": [
+      "群体"
+    ],
+    "depth": "17–45× for the 14 newly sequenced mice",
+    "reference": "",
+    "articles": [
+      "10.1038/s41598-022-25420-x"
+    ],
+    "evidence": "Methods, museum specimens; Data availability.",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA925445",
+    "species": "Tyto alba",
+    "title": "Genomic basis of plumage color variation in barn owls",
+    "count": 20,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA925445",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1093/genetics/iyae190"
+    ],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJEB65290",
+    "species": "Fringilla spp. and other taxa",
+    "title": "Finch diversification in Macaronesia",
+    "count": 479,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB65290",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJEB47918",
+    "species": "Equus caballus",
+    "title": "Catalog of whole-genome variation in horses",
+    "count": 504,
+    "unit": "VCF samples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/ERZ3634652",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "EquCab3.0",
+    "articles": [
+      "10.1038/s41598-024-57872-8",
+      "10.3389/fgene.2021.758366"
+    ],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA189439",
+    "species": "Pan · Gorilla · Pongo",
+    "title": "Genomic diversity of great apes",
+    "count": 79,
+    "unit": "individuals",
+    "archive_url": "https://eichlerlab.gs.washington.edu/greatape/data.html",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "hg18",
+    "articles": [
+      "10.1038/nature12228"
+    ],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "Galbase-928",
+    "species": "Gallus gallus",
+    "title": "Galbase genomic variation in chickens and junglefowl",
+    "count": 928,
+    "unit": "genomes",
+    "archive_url": "http://animal.omics.pro/code/source/download/Chicken/variation/GRCg6a.928.SNP.vcf.gz",
+    "design": [
+      "群体"
+    ],
+    "depth": "2.16–56.44× across 928 sample rows (Table S1)",
+    "reference": "GRCg6a",
+    "articles": [
+      "10.1186/s12864-022-08598-2"
+    ],
+    "evidence": "Additional file 1, Table S1: sample ID, depth and subspecies for the WGS collection.",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJEB42783",
+    "species": "Bos taurus and related taxa",
+    "title": "1000 Bull Genomes Run 8 public variants",
+    "count": 1832,
+    "unit": "reported individuals",
+    "archive_url": "https://agdatacommons.nal.usda.gov/articles/dataset/Run8_The_1000_Bull_Genomes_Project/25088234",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "ARS-UCD1.2",
+    "articles": [
+      "10.1038/s41598-022-09427-y"
+    ],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "GVM-Bos-taurus",
+    "species": "Bos taurus",
+    "title": "Genome Variation Map cattle variants",
+    "count": 95,
+    "unit": "samples",
+    "archive_url": "https://ngdc.cncb.ac.cn/gvm/download",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "UMD_3.1",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "GVM-Felis-catus",
+    "species": "Felis catus",
+    "title": "Genome Variation Map cat variants",
+    "count": 95,
+    "unit": "VCF sample columns",
+    "archive_url": "https://ngdc.cncb.ac.cn/gvm/download",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "Felis_catus_9.0",
+    "articles": [],
+    "evidence": "",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA1196793",
+    "species": "Leptinotarsa decemlineata",
+    "title": "De novo mutations in two beetle families",
+    "count": 20,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1196793",
+    "design": [
+      "家系"
+    ],
+    "depth": "32.8× mean across 20 individuals",
+    "reference": "CPB-MAv2",
+    "articles": [
+      "10.1093/gbe/evag027"
+    ],
+    "evidence": "Results, first paragraph and Table S1; Data availability. Two parental pairs and 16 offspring; the larger archive also contains other samples.",
+    "archive_species_counts": {
+      "Leptinotarsa decemlineata": 30
+    }
+  },
+  {
+    "id": "PRJEB60682",
+    "species": "Pungitius pungitius",
+    "title": "Multigenerational nine-spined stickleback pedigrees",
+    "count": 128,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB60682",
+    "design": [
+      "家系"
+    ],
+    "depth": "50× sequencing target",
+    "reference": "GCA_902500615.3",
+    "articles": [
+      "10.1093/molbev/msad192"
+    ],
+    "evidence": "Study design and sequencing methods, paragraphs 5 and 9; Data availability. ENA BioSample count shown separately.",
+    "archive_species_counts": {
+      "Pungitius pungitius pungitius": 127
+    }
+  },
+  {
+    "id": "PRJNA1152924",
+    "species": "Taeniopygia castanotis",
+    "title": "Mutation and recombination in zebra finch pedigrees",
+    "count": 74,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1152924",
+    "design": [
+      "家系"
+    ],
+    "depth": "25× mean across 74 birds",
+    "reference": "GCF_003957565.2",
+    "articles": [
+      "10.1371/journal.pgen.1011661"
+    ],
+    "evidence": "Results, Fig. 1A; S1 Table; Data Availability. WGS accession only.",
+    "archive_species_counts": {
+      "Taeniopygia castanotis": 74
+    }
+  },
+  {
+    "id": "PRJNA1413398",
+    "species": "Drosophila pseudoobscura",
+    "title": "Population genomes of 60 North American inbred lines",
+    "count": 60,
+    "unit": "strains",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1413398",
+    "design": [
+      "群体"
+    ],
+    "depth": "61.5× mean per strain",
+    "reference": "UCI_Dpse_MV25",
+    "articles": [
+      "10.1093/g3journal/jkag210"
+    ],
+    "evidence": "Results, first paragraph; Supplementary Fig. 1; Data availability.",
+    "archive_species_counts": {
+      "Drosophila pseudoobscura": 64
+    }
+  },
+  {
+    "id": "PRJEB37507",
+    "species": "Capra hircus and wild Capra spp.",
+    "title": "VarGoats worldwide sequence panel",
+    "count": 1159,
+    "unit": "genomes",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB37507",
+    "design": [
+      "群体"
+    ],
+    "depth": "15× protocol target for HiSeq X Ten libraries",
+    "reference": "ARS1",
+    "articles": [
+      "10.1186/s12711-021-00659-6"
+    ],
+    "evidence": "Findings; sequencing methods; Additional file 2 Table S2 (MeanDP); Data availability. 652 newly sequenced and 507 reused; see consortium terms.",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA1369724",
+    "species": "Bos taurus",
+    "title": "Resequencing of five indigenous cattle breeds",
+    "count": 56,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1369724",
+    "design": [
+      "群体"
+    ],
+    "depth": "12.98× mean for the 56 newly sequenced cattle",
+    "reference": "ARS-UCD1.2 (GCF_002263795.3)",
+    "articles": [
+      "10.1038/s41597-026-06610-y"
+    ],
+    "evidence": "Technical Validation, paragraph 16 and Supplementary Table 3; Data records. The broader analysis includes 10 public animals.",
+    "archive_species_counts": {
+      "Bos taurus": 56
+    }
+  },
+  {
+    "id": "PRJEB6180",
+    "species": "Oryza sativa",
+    "title": "3,010 rice accessions retained after quality control",
+    "count": 3010,
+    "unit": "accessions",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB6180",
+    "design": [
+      "群体"
+    ],
+    "depth": "453-accession SV subset: sequencing depth >20× and mapping depth >15×",
+    "reference": "Nipponbare IRGSP 1.0",
+    "articles": [
+      "10.1038/s41586-018-0063-9",
+      "10.1038/sdata.2018.79"
+    ],
+    "evidence": "Genome mapping and size variation; Extended Data Fig. 4; Supplementary Data 1; Data availability.",
+    "archive_species_counts": {
+      "Oryza sativa": 3024
+    }
+  },
+  {
+    "id": "PRJEB97324",
+    "species": "Pan spp., Gorilla spp., Pongo spp.",
+    "title": "Curated whole-genome genotypes for great apes",
+    "count": 332,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB97324",
+    "design": [
+      "群体"
+    ],
+    "depth": "23× median; retained individuals ≥12×, maximum 141×",
+    "reference": "",
+    "articles": [
+      "10.1038/s41597-025-06124-z"
+    ],
+    "evidence": "Data Records and Technical Validation; Tables S1 and S4. Joint call set; raw inputs overlap older studies.",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "Sbicolor988v5.1",
+    "species": "Sorghum bicolor",
+    "title": "SorghumHub core allele catalogue",
+    "count": 988,
+    "unit": "accessions",
+    "archive_url": "https://kbcommons.org/system/home/Sbicolor/SorghumHub",
+    "design": [
+      "群体"
+    ],
+    "depth": "Contributing panels of 499 and 400 accessions averaged 17× and 38×, respectively",
+    "reference": "",
+    "articles": [
+      "10.1186/s12864-026-13113-y"
+    ],
+    "evidence": "Methods, Datasets; allele catalog Sbicolor988v5.1; Availability of data and materials.",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA1139788",
+    "species": "Monodelphis domestica",
+    "title": "Gray short-tailed opossum pedigree WGS",
+    "count": 34,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1139788",
+    "design": [
+      "家系"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1093/genetics/iyaf177"
+    ],
+    "evidence": "ENA WGS filereport (distinct BioSample accessions); published abstract reports 22 trios.",
+    "archive_species_counts": {
+      "Monodelphis domestica": 34
+    }
+  },
+  {
+    "id": "PRJNA1085880",
+    "species": "Capra hircus",
+    "title": "Whole-genome variation in 298 Saanen goats",
+    "count": 298,
+    "unit": "individuals",
+    "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA017705",
+    "design": [
+      "群体"
+    ],
+    "depth": "14.6× mean sequencing depth",
+    "reference": "",
+    "articles": [
+      "10.1038/s41597-025-04880-6"
+    ],
+    "evidence": "Public article title and abstract; SRA BioProject and GSA CRA017705.",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "CRA017503",
+    "species": "Ovis ammon",
+    "title": "Resequencing across four argali subspecies",
+    "count": 32,
+    "unit": "individuals",
+    "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA017503",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1038/s41597-025-04400-6"
+    ],
+    "evidence": "Public article abstract (32 resequenced animals); Genome Sequence Archive project.",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA1279604",
+    "species": "Oryza rufipogon",
+    "title": "Genomic variation in 144 wild rice accessions",
+    "count": 144,
+    "unit": "accessions",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1279604",
+    "design": [
+      "群体"
+    ],
+    "depth": "12.47× mean across accessions",
+    "reference": "",
+    "articles": [
+      "10.1038/s41597-026-07727-w"
+    ],
+    "evidence": "Public title and abstract; NCBI SRA project (SRP593153).",
+    "archive_species_counts": {
+      "Oryza rufipogon": 144
+    }
+  },
+  {
+    "id": "PRJNA343658",
+    "species": "Sus scrofa",
+    "title": "Public Duroc and Landrace subset used in a depth comparison",
+    "count": 6,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA343658",
+    "design": [
+      "群体"
+    ],
+    "depth": "Approximately 20× per animal in the public subset",
+    "reference": "",
+    "articles": [
+      "10.1186/s12859-019-3164-z"
+    ],
+    "evidence": "Abstract, Table 1, Availability of data and materials. Three Yorkshire boars in the same paper are on request.",
+    "archive_species_counts": {
+      "Sus scrofa": 72
+    }
+  },
+  {
+    "id": "PRJNA767781",
+    "species": "Vertebrata (see species manifest)",
+    "title": "Cross-species vertebrate pedigree reads",
+    "count": 316,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA767781",
+    "design": [
+      "家系"
+    ],
+    "depth": "Paper-wide mean >67× for 323 individuals; includes samples outside this archive",
+    "reference": "",
+    "articles": [
+      "10.1038/s41586-023-05752-y"
+    ],
+    "evidence": "Data availability and Supplementary Table 1. Count refers to public nonhuman WGS BioSamples in the ENA run manifest.",
+    "archive_species_counts": {
+      "Ailurus fulgens": 4,
+      "Amphiprion ocellaris": 4,
+      "Aptenodytes forsteri": 3,
+      "Ara glaucogularis": 3,
+      "Arctocephalus gazella": 11,
+      "Betta splendens": 5,
+      "Bubo scandiacus": 3,
+      "Canis lupus familiaris": 6,
+      "Capra hircus": 6,
+      "Cavia aperea": 12,
+      "Ceratotherium simum simum": 3,
+      "Cervus hanglu yarkandensis": 3,
+      "Cervus nippon": 3,
+      "Chauna torquata": 3,
+      "Chrysemys picta": 15,
+      "Coleonyx brevis": 3,
+      "Coturnix japonica": 14,
+      "Cyanistes caeruleus": 9,
+      "Cynoglossus semilaevis": 5,
+      "Cyprinus carpio": 3,
+      "Eublepharis macularius": 3,
+      "Felis catus": 3,
+      "Fukomys damarensis": 6,
+      "Gallus gallus": 3,
+      "Giraffa camelopardalis": 3,
+      "Gyps fulvus": 3,
+      "Hippopotamus amphibius": 3,
+      "Hylobates lar": 3,
+      "Larimichthys crocea": 3,
+      "Larus argentatus": 13,
+      "Larus marinus": 4,
+      "Mandrillus leucophaeus": 5,
+      "Monodelphis domestica": 3,
+      "Moschus berezovskii": 3,
+      "Mus musculus": 3,
+      "Neogale vison": 3,
+      "Odobenus rosmarus": 3,
+      "Orcinus orca": 3,
+      "Panthera pardus": 3,
+      "Panthera tigris": 3,
+      "Paralichthys olivaceus": 4,
+      "Pelecanus crispus": 3,
+      "Phoenicopterus roseus": 3,
+      "Pithecia pithecia": 7,
+      "Platalea ajaja": 3,
+      "Pogona vitticeps": 5,
+      "Procavia capensis": 5,
+      "Pygoscelis adeliae": 3,
+      "Rangifer tarandus": 5,
+      "Rhea pennata": 3,
+      "Rousettus aegyptiacus": 3,
+      "Saimiri boliviensis boliviensis": 8,
+      "Salmo salar": 3,
+      "Sarcophilus harrisii": 3,
+      "Saxicola maurus": 7,
+      "Sphaerodactylus inigoi": 3,
+      "Sus scrofa": 9,
+      "Syngnathus scovelli": 8,
+      "Taeniopygia guttata": 5,
+      "Tapirus indicus": 3,
+      "Thamnophis sirtalis": 5,
+      "Tupaia belangeri chinensis": 9,
+      "Turdus merula": 6,
+      "Tursiops truncatus": 3,
+      "Vicugna pacos": 3,
+      "Vulpes vulpes": 3
+    }
+  },
+  {
+    "id": "PRJEB90914",
+    "species": "Bos taurus",
+    "title": "Whole-genome sequences of 240 indigenous African cattle from Egypt, Uganda, and South Africa",
+    "count": 240,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB90914",
+    "design": [
+      "群体"
+    ],
+    "depth": "Study-reported mean: ~10×",
+    "reference": "ARS-UCD1.2",
+    "articles": [
+      "10.1038/s41597-026-07458-y"
+    ],
+    "evidence": "Public study abstract; archived data identifiers.",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA1138910",
+    "species": "Ovis aries",
+    "title": "Whole-genome variant of 220 Tibetan sheep from the Qinghai-Tibetan Plateau",
+    "count": 220,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1138910",
+    "design": [
+      "群体"
+    ],
+    "depth": "Study-reported mean: 6.20×",
+    "reference": "",
+    "articles": [
+      "10.1038/s41597-025-06360-3"
+    ],
+    "evidence": "Public study abstract; archived data identifiers.",
+    "archive_species_counts": {
+      "Ovis aries": 220
+    }
+  },
+  {
+    "id": "SRP620567",
+    "species": "Capra hircus",
+    "title": "Whole-genome sequencing of 56 Yunling goats and 21 Nubian goats",
+    "count": 77,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/SRP620567",
+    "design": [
+      "群体"
+    ],
+    "depth": "Study-reported mean: 22×",
+    "reference": "",
+    "articles": [
+      "10.1038/s41597-025-06302-z"
+    ],
+    "evidence": "Public study abstract; archived data identifiers. 56 Yunling and 21 Nubian goats.",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJEB90816",
+    "species": "Bos taurus",
+    "title": "Whole genome sequences of 289 native cattle from Finland, the Netherlands, and Portugal",
+    "count": 274,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB90816",
+    "design": [
+      "群体"
+    ],
+    "depth": "Study-reported mean: ~10× (289-animal study)",
+    "reference": "",
+    "articles": [
+      "10.1038/s41597-025-06188-x"
+    ],
+    "evidence": "Public study abstract; archived data identifiers. 274 indigenous cattle in this accession; the study includes 15 additional Holstein-Friesians.",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA1194142",
+    "species": "Ovis aries",
+    "title": "Genome assembly and whole-genome resequencing study of Butuo Black sheep (Ovis aries)",
+    "count": 50,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1194142",
+    "design": [
+      "群体"
+    ],
+    "depth": "Study-reported mean: 10.36×",
+    "reference": "",
+    "articles": [
+      "10.1038/s41597-025-05805-z"
+    ],
+    "evidence": "Public study abstract; archived data identifiers. 50 shotgun genomes; assembly sample reported separately.",
+    "archive_species_counts": {
+      "Ovis aries": 50
+    }
+  },
+  {
+    "id": "PRJNA1173400",
+    "species": "Capra hircus",
+    "title": "Whole genome sequencing data of 14 indigenous Greek goats",
+    "count": 14,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1173400",
+    "design": [
+      "群体"
+    ],
+    "depth": "Study-reported mean: 3.18×",
+    "reference": "",
+    "articles": [
+      "10.1038/s41597-025-05999-2"
+    ],
+    "evidence": "Public study abstract; archived data identifiers.",
+    "archive_species_counts": {
+      "Capra hircus": 14
+    }
+  },
+  {
+    "id": "CRA025744",
+    "species": "Capra hircus",
+    "title": "Whole-genome sequencing and variants data of 304 indigenous goats from Southwest China",
+    "count": 304,
+    "unit": "individuals",
+    "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA025744",
+    "design": [
+      "群体"
+    ],
+    "depth": "Study-reported mean: 7.5×",
+    "reference": "",
+    "articles": [
+      "10.1038/s41597-025-05893-x"
+    ],
+    "evidence": "Public study abstract; archived data identifiers.",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "CRA017832",
+    "species": "Ovis aries",
+    "title": "Whole genome sequencing and structural variations provide insights into the body size traits of Hu sheep",
+    "count": 300,
+    "unit": "individuals",
+    "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA017832",
+    "design": [
+      "群体"
+    ],
+    "depth": "Study-reported mean: 16.51×",
+    "reference": "",
+    "articles": [
+      "10.1038/s41597-025-05734-x"
+    ],
+    "evidence": "Public study abstract; archived data identifiers.",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "CRA024483",
+    "species": "Ovis aries",
+    "title": "Whole-genome sequencing resources of 301 indigenous Tibetan sheep from the Himalayan region",
+    "count": 301,
+    "unit": "individuals",
+    "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA024483",
+    "design": [
+      "群体"
+    ],
+    "depth": "Study-reported mean: 13.8×",
+    "reference": "ARS-UI_Ramb_v3.0",
+    "articles": [
+      "10.1038/s41597-025-05650-0"
+    ],
+    "evidence": "Public study abstract; archived data identifiers.",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "SRP552063",
+    "species": "Bos taurus",
+    "title": "Whole-Genome Sequencing of 54 Dengchuan Cattle (Bos taurus) from Southwest China",
+    "count": 54,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/SRP552063",
+    "design": [
+      "群体"
+    ],
+    "depth": "Study-reported mean: 32.78×",
+    "reference": "ARS-UCD2.0",
+    "articles": [
+      "10.1038/s41597-025-05429-3"
+    ],
+    "evidence": "Public study abstract; archived data identifiers.",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJNA1177205",
+    "species": "Ovis aries",
+    "title": "Whole genome sequences of 297 Duolang sheep for litter size",
+    "count": 297,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1177205",
+    "design": [
+      "群体"
+    ],
+    "depth": "Study-reported mean: 13.35×",
+    "reference": "",
+    "articles": [
+      "10.1038/s41597-025-05448-0"
+    ],
+    "evidence": "Public study abstract; archived data identifiers.",
+    "archive_species_counts": {
+      "Ovis aries": 302
+    }
+  },
+  {
+    "id": "PRJNA1027325",
+    "species": "Gallus gallus",
+    "title": "Whole genome sequencing of three native chicken varieties (Common Deshi, Hilly and Naked Neck) of Bangladesh",
+    "count": 96,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1027325",
+    "design": [
+      "群体"
+    ],
+    "depth": "Study-reported mean: ~23× (20–25×)",
+    "reference": "GRCg7b",
+    "articles": [
+      "10.1038/s41597-024-04291-z"
+    ],
+    "evidence": "Public study abstract; archived data identifiers. 96 sequenced birds selected from 390 sampled birds.",
+    "archive_species_counts": {
+      "Gallus gallus": 96
+    }
+  },
+  {
+    "id": "PRJEB75238",
+    "species": "Bos taurus (Ethiopian indigenous cattle)",
+    "title": "Whole genome sequences of 70 indigenous Ethiopian cattle",
+    "count": 70,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB75238",
+    "design": [
+      "群体"
+    ],
+    "depth": "Study-reported mean: 14×",
+    "reference": "",
+    "articles": [
+      "10.1038/s41597-024-03342-9"
+    ],
+    "evidence": "Public study abstract; archived data identifiers. Raw reads are split between SRP478348 and SRP480803. Directory accession is the joint variant archive.",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "SRP464279",
+    "species": "Capra hircus",
+    "title": "Whole-genome resource sequences of 57 indigenous Ethiopian goats",
+    "count": 57,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/SRP464279",
+    "design": [
+      "群体"
+    ],
+    "depth": "Study-reported mean: 9.71×",
+    "reference": "",
+    "articles": [
+      "10.1038/s41597-024-02973-2"
+    ],
+    "evidence": "Public study abstract; archived data identifiers.",
+    "archive_species_counts": {}
+  },
+  {
+    "id": "PRJEB14167",
+    "species": "Mus musculus musculus",
+    "title": "Genomic resources for wild populations of the house mouse, Mus musculus and its close relative Mus spretus.",
+    "count": 6,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB14167",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1038/sdata.2016.75"
+    ],
+    "evidence": "",
+    "archive_species_counts": {
+      "Mus musculus musculus": 6
+    }
+  }
+]

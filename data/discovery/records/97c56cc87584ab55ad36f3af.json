@@ -1,26 +1,70 @@
 {
   "type": "paper",
   "id": "pmcid:PMC10426128",
-  "doi": null,
-  "pmid": null,
+  "doi": "10.1186/s13059-023-03023-7",
+  "pmid": "37582787",
   "pmcid": "PMC10426128",
-  "title": null,
-  "authors": null,
-  "journal": null,
-  "published": null,
+  "title": "Genome sequencing of 2000 canids by the Dog10K consortium advances the understanding of demography, genome function and architecture",
+  "authors": "Jennifer R. S. Meadows, Jeffrey M. Kidd, Guo-Dong Wang, Heidi G. Parker, Peter Z. Schall, Matteo Bianchi, Matthew J. Christmas, Katia Bougiouri, Reuben M. Buckley, Christophe Hitte, Anthony K. Nguyen, Chao Wang, Vidhya Jagannathan, Julia E. Niskanen, Laurent A. F. Frantz, Meharji Arumilli, Sruthi Hundi, Kerstin Lindblad-Toh, Catarina Ginja, Kadek Karang Agustina, Catherine André, Adam R. Boyko, Brian W. Davis, Michaela Drögemüller, Xin-Yao Feng, Konstantinos Gkagkavouzis, Giorgos Iliopoulos, Alexander C. Harris, Marjo K. Hytönen, Daniela C. Kalthoff, Yan-Hu Liu, Petros Lymberakis, Nikolaos Poulakakis, Ana Elisabete Pires, Fernando Racimo, Fabian Ramos-Almodovar, Peter Savolainen, Semina Venetsani, Imke Tammen, Alexandros Triantafyllidis, Bridgett vonHoldt, Robert K. Wayne, Greger Larson, Frank W. Nicholas, Hannes Lohi, Tosso Leeb, Ya-Ping Zhang, Elaine A. Ostrander",
+  "journal": "Genome Biology",
+  "published": "2023-08-15",
   "kind": "publication",
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426128/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "datasets": [
+    {
+      "id": "PRJEB62420",
+      "taxon": "Canis spp.",
+      "count": 1987,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB62420",
+      "unit": "VCF samples",
+      "depth": "18.99× median effective autosomal mean coverage across 1,987 samples"
+    }
+  ],
+  "sample_fact_rows": 4258,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10426128.1/13059_2023_3023_MOESM1_ESM.xlsx",
+      "kind": "supplement: 13059_2023_3023_MOESM1_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "63e1b8c1d33cb0b927d6bc75dc7459248ab5c2169b51d4e3ed07211f3c59453c"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10426128/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "0d95a3e8639531429c75ea53a818443d9ba81a4ff0fdd4becb086a6e9f77b0f8"
+    }
+  ],
   "projects": [
+    {
+      "project": "PRJEB62420",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10426128/fullTextXML",
+      "locator": "notes[3]"
+    },
     {
       "project": "PRJEB62420",
       "relation": "curated",
       "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426128/",
       "locator": "v0 catalogue"
+    },
+    {
+      "project": "PRJNA188158",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10426128/fullTextXML",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJNA648123",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10426128/fullTextXML",
+      "locator": "notes[3]"
     }
   ],
-  "versions": []
+  "versions": [],
+  "manifest": "97c56cc87584ab55ad36f3af-samples.tsv"
 }

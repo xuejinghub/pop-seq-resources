@@ -10,10 +10,123 @@
   "published": "2016-03-29",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/27025270",
-  "license": null,
-  "fulltext": "pending metadata",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "",
+  "availability_location": "",
+  "datasets": [],
   "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4812630.1/PMC4812630.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "16a5ce09910cd522cb8b96e53a3f414f3f3e48498c4da2e983b90a91f7fd75df"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB1683",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4812630.1/PMC4812630.1.xml",
+      "locator": "body/p[1]"
+    },
+    {
+      "project": "PRJEB9115",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4812630.1/PMC4812630.1.xml",
+      "locator": "body/p[1]"
+    },
+    {
+      "project": "PRJEB9326",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4812630.1/PMC4812630.1.xml",
+      "locator": "body/p[1]"
+    },
+    {
+      "project": "PRJEB9922",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4812630.1/PMC4812630.1.xml",
+      "locator": "body/p[1]"
+    },
+    {
+      "project": "PRJNA144099",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4812630.1/PMC4812630.1.xml",
+      "locator": "body/p[1]"
+    },
+    {
+      "project": "PRJNA176189",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4812630.1/PMC4812630.1.xml",
+      "locator": "body/p[1]"
+    },
+    {
+      "project": "PRJNA186497",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4812630.1/PMC4812630.1.xml",
+      "locator": "body/p[1]"
+    },
+    {
+      "project": "PRJNA190683",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4812630.1/PMC4812630.1.xml",
+      "locator": "body/p[1]"
+    },
+    {
+      "project": "PRJNA213179",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4812630.1/PMC4812630.1.xml",
+      "locator": "body/p[1]"
+    },
+    {
+      "project": "PRJNA221763",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4812630.1/PMC4812630.1.xml",
+      "locator": "body/p[1]"
+    },
+    {
+      "project": "PRJNA231897",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4812630.1/PMC4812630.1.xml",
+      "locator": "body/p[1]"
+    },
+    {
+      "project": "PRJNA238851",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4812630.1/PMC4812630.1.xml",
+      "locator": "body/p[1]"
+    },
+    {
+      "project": "PRJNA239399",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4812630.1/PMC4812630.1.xml",
+      "locator": "body/p[1]"
+    },
+    {
+      "project": "PRJNA255085",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4812630.1/PMC4812630.1.xml",
+      "locator": "body/p[1]"
+    },
+    {
+      "project": "PRJNA260763",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4812630.1/PMC4812630.1.xml",
+      "locator": "body/p[1]"
+    },
+    {
+      "project": "PRJNA281548",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4812630.1/PMC4812630.1.xml",
+      "locator": "body/p[1]"
+    },
+    {
+      "project": "PRJNA41185",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4812630.1/PMC4812630.1.xml",
+      "locator": "body/p[1]"
+    }
+  ],
   "versions": []
 }

@@ -1,0 +1,21 @@
+{
+  "type": "project",
+  "id": "ERP005654",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ebi.ac.uk/ena/browser/view/ERP005654",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41586-018-0063-9",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1038/s41586-018-0063-9",
+      "relation": "data availability statement"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41597-024-02973-2",
+  "doi": "10.1038/s41597-024-02973-2",
+  "pmid": "38287052",
+  "pmcid": "PMC10825132",
+  "title": "Whole-genome resource sequences of 57 indigenous Ethiopian goats",
+  "authors": "Shumuye Belay, Gurja Belay, Helen Nigussie, Han Jian-Lin, Abdulfatai Tijjani, Abulgasim M. Ahbara, Getinet M. Tarekegn, Helina S. Woldekiros, Siobhan Mor, Keith Dobney, Ophelie Lebrasseur, Olivier Hanotte, Joram M. Mwacharo",
+  "journal": "Scientific Data",
+  "published": "2024-01-29",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41597-024-02973-2",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[6]",
+  "datasets": [
+    {
+      "id": "SRP464279",
+      "taxon": "Capra hircus",
+      "count": 57,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/SRP464279",
+      "unit": "individuals",
+      "depth": "Study-reported mean: 9.71×"
+    }
+  ],
+  "sample_fact_rows": 9,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10825132.1/PMC10825132.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "d53b32fd8b9d1930d4d937b1a9169885dc6227874503e47dcc9b1d3eaff89392"
+    }
+  ],
+  "projects": [
+    {
+      "project": "SRP464279",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41597-024-02973-2",
+      "locator": "Public study abstract; archived data identifiers."
+    },
+    {
+      "project": "SRP464279",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10825132.1/PMC10825132.1.xml",
+      "locator": "body/p[12]"
+    },
+    {
+      "project": "SRP464279",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10825132.1/PMC10825132.1.xml",
+      "locator": "sec[6]"
+    }
+  ],
+  "versions": [],
+  "manifest": "03d787dee567983c1ad2a99f-samples.tsv"
+}

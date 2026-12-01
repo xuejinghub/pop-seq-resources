@@ -1,0 +1,75 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12864-026-13113-y",
+  "doi": "10.1186/s12864-026-13113-y",
+  "pmid": "42464105",
+  "pmcid": "PMC13656370",
+  "title": "SorghumHub: featuring the next phase for the KBCommons web portal with new molecular biology features",
+  "authors": "Nathan Grant, Yen On Chan, Anser Mahmood, Jana Biová, Mária Škrabišová, Trupti Joshi, Kristin Bilyeu",
+  "journal": "BMC Genomics",
+  "published": "2026-07-16",
+  "kind": "publication",
+  "url": "https://doi.org/10.1186/s12864-026-13113-y",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "statement located",
+  "availability_location": "notes[3]",
+  "datasets": [
+    {
+      "id": "Sbicolor988v5.1",
+      "taxon": "Sorghum bicolor",
+      "count": 988,
+      "archive_url": "https://kbcommons.org/system/home/Sbicolor/SorghumHub",
+      "unit": "accessions",
+      "depth": "Contributing panels of 499 and 400 accessions averaged 17× and 38×, respectively"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13656370.1/PMC13656370.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "86aa7b8d2cfa61aa01aa18d52e8b2a601ebd697fbaf0ef5231942fd4af4f7071"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB50066",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13656370.1/PMC13656370.1.xml",
+      "locator": "body/p[4]"
+    },
+    {
+      "project": "PRJNA182489",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13656370.1/PMC13656370.1.xml",
+      "locator": "body/p[4]"
+    },
+    {
+      "project": "PRJNA374837",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13656370.1/PMC13656370.1.xml",
+      "locator": "body/p[4]"
+    },
+    {
+      "project": "PRJNA513297",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13656370.1/PMC13656370.1.xml",
+      "locator": "body/p[4]"
+    },
+    {
+      "project": "PRJNA74553",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13656370.1/PMC13656370.1.xml",
+      "locator": "body/p[4]"
+    },
+    {
+      "project": "Sbicolor988v5.1",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s12864-026-13113-y",
+      "locator": "Methods, Datasets; allele catalog Sbicolor988v5.1; Availability of data and materials."
+    }
+  ],
+  "versions": []
+}

@@ -1,0 +1,25 @@
+{
+  "type": "project",
+  "id": "PRJEB75238",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB75238",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41597-024-03342-9",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1038/s41597-024-03342-9",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1038/s41597-024-03342-9",
+      "relation": "data availability statement"
+    }
+  ]
+}

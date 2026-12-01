@@ -386,6 +386,10 @@ def main():
                 raise ValueError("Output already exists")
             with sqlite3.connect(args.output) as output:
                 db.db.backup(output)
+                if (ROOT / "data/datasets/index.json").exists():
+                    from harvest.directory import export_directory
+
+                    export_directory(output, ROOT)
             return 0
         if mode == "render":
             render(db, ROOT)

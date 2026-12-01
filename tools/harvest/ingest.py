@@ -448,23 +448,71 @@ def api_extract(db, pid, root, source, license):
             )
 
 
+PMC_OBJECTS = "https://pmc-oa-opendata.s3.amazonaws.com"
+
+
+def pmc_objects(client, pmcid):
+    if not re.fullmatch(r"PMC\d+", pmcid):
+        return {}
+    root = xml(
+        client.bytes(
+            address(PMC_OBJECTS + "/", **{"list-type": 2, "prefix": pmcid + "."})
+        )
+    )
+    if root.findtext("{*}IsTruncated") == "true":
+        raise ValueError("PMC object listing truncated")
+    revisions = {}
+    for obj in root.findall("{*}Contents"):
+        match = re.fullmatch(
+            re.escape(pmcid) + r"\.(\d+)/([^/]+)", obj.findtext("{*}Key", "")
+        )
+        if match:
+            revisions.setdefault(int(match[1]), {})[match[2]] = (
+                PMC_OBJECTS + "/" + quote(match[0])
+            )
+    return revisions[max(revisions)] if revisions else {}
+
+
+def pmc_xml(files, pmcid):
+    return next(
+        (
+            u
+            for n, u in files.items()
+            if re.fullmatch(re.escape(pmcid) + r"\.\d+\.xml", n)
+        ),
+        None,
+    )
+
+
 def article(db, pid, payload, client):
     url = payload["url"]
     try:
         raw = client.bytes(url)
-    except HTTPError as error:
-        if (
-            error.code not in (403, 404, 410)
-            or not payload.get("pdfs")
-            or not open_license(payload.get("license", ""))
+    except OSError as error:
+        pmcid = payload.get("xml_id", "")
+        files = pmc_objects(client, pmcid)
+        fallback = pmc_xml(files, pmcid)
+        if fallback:
+            url = fallback
+            raw = client.bytes(url)
+        elif (
+            isinstance(error, HTTPError)
+            and error.code in (403, 404, 410)
+            and payload.get("pdfs")
+            and open_license(payload.get("license", ""))
         ):
+            db.queue(
+                "pdf",
+                pid,
+                {
+                    "url": payload["pdfs"][0],
+                    "paper": pid,
+                    "license": payload["license"],
+                },
+            )
+            return
+        else:
             raise
-        db.queue(
-            "pdf",
-            pid,
-            {"url": payload["pdfs"][0], "license": payload["license"], "paper": pid},
-        )
-        return
     root = parse_jats(db, pid, raw, url)
     if root is None:
         return
@@ -686,7 +734,34 @@ def process(db, task, client, cfg):
         if db.get("papers", target):
             article(db, target, p, client)
     elif k == "supplements":
-        with permitted_zip(client.bytes(p["url"], 32_000_000)) as z:
+        try:
+            bundle = client.bytes(p["url"], 32_000_000)
+        except (OSError, ValueError):
+            pmcid = p["url"].split("/")[-2]
+            matches = pmc_objects(client, pmcid)
+            xml_url = pmc_xml(matches, pmcid)
+            if not xml_url or not all(n in matches for n in p["names"]):
+                raise
+            from .extract import article_license
+
+            document = xml(client.bytes(xml_url))
+            if article_license(document) != p["license"] or not set(
+                p["names"]
+            ).issubset(supplement_names(document)):
+                raise ValueError("PMC attachment licence or declaration changed")
+            for name in p["names"]:
+                db.queue(
+                    "samplefile",
+                    key(target, matches[name]),
+                    {
+                        "paper": p["paper"],
+                        "license": p["license"],
+                        "url": matches[name],
+                        "name": name,
+                    },
+                )
+            return True
+        with permitted_zip(bundle) as z:
             matches = 0
             for info in z.infolist():
                 name = info.filename.rsplit("/", 1)[-1]
@@ -801,6 +876,22 @@ def process(db, task, client, cfg):
         )
         if not isinstance(data, list):
             raise ValueError("Unexpected archive file report")
+        if kind == "read_run":
+            from .directory import census
+
+            census(
+                db,
+                acc,
+                data,
+                address(
+                    ENA + "/filereport",
+                    accession=acc,
+                    result=kind,
+                    fields=fields,
+                    format="tsv",
+                    limit=0,
+                ),
+            )
         for v in data:
             ingest(
                 db,

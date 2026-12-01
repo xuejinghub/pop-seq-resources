@@ -1,26 +1,52 @@
 {
   "type": "paper",
   "id": "pmcid:PMC4949382",
-  "doi": null,
-  "pmid": null,
+  "doi": "10.1016/j.cell.2016.05.063",
+  "pmid": "27293186",
   "pmcid": "PMC4949382",
-  "title": null,
+  "title": "1,135 Genomes Reveal the Global Pattern of Polymorphism in Arabidopsis thaliana",
   "authors": null,
-  "journal": null,
-  "published": null,
+  "journal": "Cell",
+  "published": "2016-07-14",
   "kind": "publication",
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4949382/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "",
+  "availability_location": "",
+  "datasets": [
+    {
+      "id": "1001G-v3.1",
+      "taxon": "Arabidopsis thaliana",
+      "count": 1135,
+      "archive_url": "https://1001genomes.org/data/GMI-MPI/releases/v3.1/",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4949382.1/PMC4949382.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "20a4b0bb310dbaf6d91589d6625b7f72368132daf7e4a993ee859621a50470f5"
+    }
+  ],
   "projects": [
     {
       "project": "1001G-v3.1",
       "relation": "curated",
       "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4949382/",
       "locator": "v0 catalogue"
+    },
+    {
+      "project": "SRP056687",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4949382.1/PMC4949382.1.xml",
+      "locator": "body/p[36]"
     }
   ],
-  "versions": []
+  "versions": [],
+  "manifest": "ee6de1f11da03cc49d7159a3-samples.tsv"
 }

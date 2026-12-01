@@ -12,6 +12,18 @@
   "url": "https://europepmc.org/article/MED/36639920",
   "license": null,
   "fulltext": "open JATS unavailable",
+  "availability": null,
+  "availability_location": null,
+  "datasets": [
+    {
+      "id": "PRJEB55239",
+      "taxon": "Gallus gallus",
+      "count": 358,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB55239",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
   "sample_fact_rows": 0,
   "evidence_documents": [],
   "projects": [

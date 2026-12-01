@@ -6,7 +6,7 @@
   "title": "Molecular genetics of Aedes aegypti: historical advances and oversights.",
   "taxon": "",
   "published": "2026-Nov-06",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/43097721/"
  },
@@ -17,7 +17,7 @@
   "title": "Whole-Genome Resequencing Reveals Population Structure and Differentiated Genomic Regions in Five Large-Bodied Indigenous Pig Breeds from Yunnan.",
   "taxon": "",
   "published": "2026-11-19",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/43088777/"
  },
@@ -28,7 +28,7 @@
   "title": "Genome-Wide Analysis in Equine Genomics: Population Genomics, Genetic Variation, and Functional Traits.",
   "taxon": "",
   "published": "2026-11-19",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/43087644/"
  },
@@ -39,7 +39,7 @@
   "title": "A Pilot Whole-Genome Sequencing Study of Candidate Genes for Myxomatous Mitral Valve Disease in Maltese Dogs.",
   "taxon": "",
   "published": "2026-11-18",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/43094028/"
  },
@@ -50,7 +50,7 @@
   "title": "Large-Scale Resequencing Identifies Novel Genetic Loci Associated with Weaning-to-Estrus Interval in Primiparous Sows.",
   "taxon": "",
   "published": "2026-11-16",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/43087593/"
  },
@@ -61,7 +61,7 @@
   "title": "Genomic Diversity and Genome-Wide Association Analysis of Growth Traits in a Chongming White Goat Conservation Population.",
   "taxon": "",
   "published": "2026-11-11",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/43089418/"
  },
@@ -83,9 +83,75 @@
   "title": "Genome-wide diversity of Chinese Sinan and Xiangxi beef cattle populations based on whole-genome resequencing.",
   "taxon": "",
   "published": "2026-09-05",
-  "stage": "pending metadata",
+  "stage": "licence outside extraction policy",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/43104474/"
+ },
+ {
+  "slug": "98db95fd5fadec316ee0ae98",
+  "type": "paper",
+  "id": "doi:10.1038/s41597-026-07727-w",
+  "title": "Whole-Genome Variants Resource of 144 Oryza rufipogon Accessions",
+  "taxon": "",
+  "published": "2026-08-17",
+  "stage": "licence outside extraction policy",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41597-026-07727-w"
+ },
+ {
+  "slug": "29dd8fe22c9b6cbb42113d1a",
+  "type": "paper",
+  "id": "doi:10.1093/g3journal/jkag210",
+  "title": "A population genomic resource for Drosophila pseudoobscura",
+  "taxon": "",
+  "published": "2026-08-01",
+  "stage": "open full text processed",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1093/g3journal/jkag210"
+ },
+ {
+  "slug": "9a5414b5a36dd54f6a7b5e4b",
+  "type": "paper",
+  "id": "doi:10.1186/s12864-026-13113-y",
+  "title": "SorghumHub: featuring the next phase for the KBCommons web portal with new molecular biology features",
+  "taxon": "",
+  "published": "2026-07-16",
+  "stage": "open full text processed",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1186/s12864-026-13113-y"
+ },
+ {
+  "slug": "90f051ec1045d45f0735ef74",
+  "type": "paper",
+  "id": "doi:10.1038/s41597-026-07458-y",
+  "title": "Whole-genome sequences of 240 indigenous African cattle from Egypt, Uganda, and South Africa",
+  "taxon": "",
+  "published": "2026-05-19",
+  "stage": "licence outside extraction policy",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41597-026-07458-y"
+ },
+ {
+  "slug": "29f35b7d6fc19f8cf243c824",
+  "type": "paper",
+  "id": "doi:10.1093/gbe/evag027",
+  "title": "Trio-sequencing Reveals High Germline Mutation Rates in the Colorado Potato Beetle (Leptinotarsa decemlineata)",
+  "taxon": "",
+  "published": "2026-02-04",
+  "stage": "open full text processed",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1093/gbe/evag027"
+ },
+ {
+  "slug": "203673d8fa27fc2e92f7dd95",
+  "type": "paper",
+  "id": "doi:10.1073/pnas.2519649123",
+  "title": "Controlling for life-history traits in vertebrates reveals that effective population size does not affect mutation rate or genome size",
+  "taxon": "",
+  "published": "2026-02-03",
+  "stage": "licence outside extraction policy",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1073/pnas.2519649123"
  },
  {
   "slug": "5dd4398a0ff9f34b17d1aadf",
@@ -94,9 +160,108 @@
   "title": "Germline de novo mutation rate of the highly heterozygous amphioxus genome.",
   "taxon": "",
   "published": "2026-02-01",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/41530943"
+ },
+ {
+  "slug": "9ac208febb3cd2c512875bda",
+  "type": "paper",
+  "id": "doi:10.1038/s41597-026-06610-y",
+  "title": "Whole-genome resequencing and genetic diversity of five indigenous cattle breeds from China",
+  "taxon": "",
+  "published": "2026-01-21",
+  "stage": "open full text processed",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41597-026-06610-y"
+ },
+ {
+  "slug": "3cf7d21013a9dc8e89697a1c",
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-06302-z",
+  "title": "Whole-genome sequencing of 56 Yunling goats and 21 Nubian goats",
+  "taxon": "",
+  "published": "2025-12-16",
+  "stage": "licence outside extraction policy",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41597-025-06302-z"
+ },
+ {
+  "slug": "c1b3ea687d49beae2bb69f8b",
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-06360-3",
+  "title": "Whole-genome variant of 220 Tibetan sheep from the Qinghai-Tibetan Plateau",
+  "taxon": "",
+  "published": "2025-12-06",
+  "stage": "licence outside extraction policy",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41597-025-06360-3"
+ },
+ {
+  "slug": "4aa93ecd503a189c07a41744",
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-06188-x",
+  "title": "Whole genome sequences of 289 native cattle from Finland, the Netherlands, and Portugal",
+  "taxon": "",
+  "published": "2025-12-03",
+  "stage": "licence outside extraction policy",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41597-025-06188-x"
+ },
+ {
+  "slug": "e012af2dcf48244a01ed7c29",
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-06124-z",
+  "title": "A curated dataset of great ape genome diversity",
+  "taxon": "",
+  "published": "2025-11-19",
+  "stage": "open full text processed",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41597-025-06124-z"
+ },
+ {
+  "slug": "82f1653c7230040028c0c1ec",
+  "type": "paper",
+  "id": "doi:10.1093/genetics/iyaf177",
+  "title": "Low mutation rate but high male-bias in the germline of a short-lived opossum",
+  "taxon": "",
+  "published": "2025-11-12",
+  "stage": "rights unconfirmed",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1093/genetics/iyaf177"
+ },
+ {
+  "slug": "ac489fbce09ce014130c65ba",
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-05805-z",
+  "title": "Genome assembly and whole-genome resequencing study of Butuo Black sheep (Ovis aries)",
+  "taxon": "",
+  "published": "2025-10-31",
+  "stage": "licence outside extraction policy",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41597-025-05805-z"
+ },
+ {
+  "slug": "e6f9c6ea721fedbd5aac9a31",
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-05999-2",
+  "title": "Whole genome sequencing data of 14 indigenous Greek goats",
+  "taxon": "",
+  "published": "2025-10-30",
+  "stage": "open full text processed",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41597-025-05999-2"
+ },
+ {
+  "slug": "3c70d97429ea6a6fdccbf3a4",
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-05893-x",
+  "title": "Whole-genome sequencing and variants data of 304 indigenous goats from Southwest China",
+  "taxon": "",
+  "published": "2025-09-30",
+  "stage": "licence outside extraction policy",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41597-025-05893-x"
  },
  {
   "slug": "9e4dfce40fac266d6b85cb9a",
@@ -110,15 +275,81 @@
   "sources": "https://doi.org/10.1186/s13059-025-03804-2"
  },
  {
+  "slug": "1905f04993155e659c427de4",
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-05734-x",
+  "title": "Whole genome sequencing and structural variations provide insights into the body size traits of Hu sheep",
+  "taxon": "",
+  "published": "2025-08-06",
+  "stage": "licence outside extraction policy",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41597-025-05734-x"
+ },
+ {
+  "slug": "7d6a6aca880ecfac37309a07",
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-05650-0",
+  "title": "Whole-genome sequencing resources of 301 indigenous Tibetan sheep from the Himalayan region",
+  "taxon": "",
+  "published": "2025-08-04",
+  "stage": "licence outside extraction policy",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41597-025-05650-0"
+ },
+ {
+  "slug": "b6a96b06d7b8fc0492a3db79",
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-05448-0",
+  "title": "Whole genome sequences of 297 Duolang sheep for litter size",
+  "taxon": "",
+  "published": "2025-07-01",
+  "stage": "licence outside extraction policy",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41597-025-05448-0"
+ },
+ {
+  "slug": "97608d7fcea78bef48b102fa",
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-05429-3",
+  "title": "Whole-Genome Sequencing of 54 Dengchuan Cattle (Bos taurus) from Southwest China",
+  "taxon": "",
+  "published": "2025-07-01",
+  "stage": "licence outside extraction policy",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41597-025-05429-3"
+ },
+ {
   "slug": "ec0a6238a558f87434859515",
   "type": "paper",
   "id": "doi:10.1038/s41437-025-00767-9",
   "title": "Rate of de novo mutations in the three-spined stickleback.",
   "taxon": "",
   "published": "2025-06-12",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/40506496"
+ },
+ {
+  "slug": "094a4ba177dfcf0b01231eaf",
+  "type": "paper",
+  "id": "doi:10.1371/journal.pgen.1011661",
+  "title": "Germline mutation rates and fine-scale recombination parameters in zebra finch",
+  "taxon": "",
+  "published": "2025-04-15",
+  "stage": "open full text processed",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1371/journal.pgen.1011661"
+ },
+ {
+  "slug": "9589f5d82ebbc7d70dc3c096",
+  "type": "paper",
+  "id": "doi:10.1186/s12711-025-00967-1",
+  "title": "Estimating mutation rate and characterising single nucleotide de novo mutations in pigs",
+  "taxon": "",
+  "published": "2025-04-14",
+  "stage": "open full text processed",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1186/s12711-025-00967-1"
  },
  {
   "slug": "7cb8ede5827f367bf5d197ff",
@@ -132,15 +363,59 @@
   "sources": "https://europepmc.org/article/PPR/PPR996492"
  },
  {
+  "slug": "f95d3ff1c6befb66c108974b",
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-04880-6",
+  "title": "Whole-genome variants resource of 298 Saanen dairy goats",
+  "taxon": "",
+  "published": "2025-03-29",
+  "stage": "licence outside extraction policy",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41597-025-04880-6"
+ },
+ {
+  "slug": "de30e55d22699151ec76b349",
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-04400-6",
+  "title": "Chromosome-level genome assembly, annotation, and population genomic resource of argali (Ovis ammon)",
+  "taxon": "",
+  "published": "2025-01-11",
+  "stage": "licence outside extraction policy",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41597-025-04400-6"
+ },
+ {
   "slug": "58c04d6a2e7af3f132069727",
   "type": "paper",
   "id": "doi:10.1093/genetics/iyae190",
   "title": "The recombination landscape of the barn owl, from families to populations.",
   "taxon": "",
   "published": "2025-01-01",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/39545468"
+ },
+ {
+  "slug": "27ffe5203d71a9054689609d",
+  "type": "paper",
+  "id": "doi:10.1038/s41597-024-04291-z",
+  "title": "Whole genome sequencing of three native chicken varieties (Common Deshi, Hilly and Naked Neck) of Bangladesh",
+  "taxon": "",
+  "published": "2024-12-24",
+  "stage": "open full text processed",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41597-024-04291-z"
+ },
+ {
+  "slug": "8c721235aec93a3016446410",
+  "type": "paper",
+  "id": "doi:10.1038/s41597-024-03342-9",
+  "title": "Whole genome sequences of 70 indigenous Ethiopian cattle",
+  "taxon": "",
+  "published": "2024-06-05",
+  "stage": "open full text processed",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41597-024-03342-9"
  },
  {
   "slug": "ec3eb74e57258136930dac60",
@@ -149,7 +424,7 @@
   "title": "Predicted genetic burden and frequency of phenotype-associated variants in the horse.",
   "taxon": "",
   "published": "2024-04-10",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/38600096"
  },
@@ -160,9 +435,20 @@
   "title": "Whole-genome variants dataset of 209 local chickens from China.",
   "taxon": "",
   "published": "2024-02-05",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/38316816"
+ },
+ {
+  "slug": "03d787dee567983c1ad2a99f",
+  "type": "paper",
+  "id": "doi:10.1038/s41597-024-02973-2",
+  "title": "Whole-genome resource sequences of 57 indigenous Ethiopian goats",
+  "taxon": "",
+  "published": "2024-01-29",
+  "stage": "open full text processed",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41597-024-02973-2"
  },
  {
   "slug": "79bb23dcabffd8345530ca71",
@@ -171,9 +457,20 @@
   "title": "Chromosome genome assembly and whole genome sequencing of 110 individuals of Conogethes punctiferalis (Guenée).",
   "taxon": "",
   "published": "2023-11-16",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/37973925"
+ },
+ {
+  "slug": "a27a100768ff7af494513ff0",
+  "type": "paper",
+  "id": "doi:10.1093/molbev/msad192",
+  "title": "De Novo Mutation Rates in Sticklebacks",
+  "taxon": "",
+  "published": "2023-08-30",
+  "stage": "open full text processed",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1093/molbev/msad192"
  },
  {
   "slug": "d2446b2676ff1128a4cdb4d6",
@@ -182,9 +479,31 @@
   "title": "Accurate haplotype construction and detection of selection signatures enabled by high quality pig genome sequences.",
   "taxon": "",
   "published": "2023-08-23",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/37612277"
+ },
+ {
+  "slug": "97c56cc87584ab55ad36f3af",
+  "type": "paper",
+  "id": "pmcid:PMC10426128",
+  "title": "Genome sequencing of 2000 canids by the Dog10K consortium advances the understanding of demography, genome function and architecture",
+  "taxon": "",
+  "published": "2023-08-15",
+  "stage": "open full text processed",
+  "kind": "publication",
+  "sources": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426128/"
+ },
+ {
+  "slug": "14649c5ecafb888d0f7b3103",
+  "type": "paper",
+  "id": "doi:10.1093/molbev/msad105",
+  "title": "Low Spontaneous Mutation Rate in Complex Multicellular Eukaryotes with a Haploid–Diploid Life Cycle",
+  "taxon": "",
+  "published": "2023-05-04",
+  "stage": "open full text processed",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1093/molbev/msad105"
  },
  {
   "slug": "f2dc1f5445b4ef9c603204c1",
@@ -193,9 +512,20 @@
   "title": "AmelHap: Leveraging drone whole-genome sequence data to create a honey bee HapMap.",
   "taxon": "",
   "published": "2023-04-10",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/37037860"
+ },
+ {
+  "slug": "74791592148f58991ff0ed73",
+  "type": "paper",
+  "id": "doi:10.1038/s41586-023-05752-y",
+  "title": "Evolution of the germline mutation rate across vertebrates",
+  "taxon": "",
+  "published": "2023-03-01",
+  "stage": "open full text processed",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41586-023-05752-y"
  },
  {
   "slug": "0af2f02136f53c11d3779032",
@@ -215,7 +545,7 @@
   "title": "Taxonomic assessment of two wild house mouse subspecies using whole-genome sequencing.",
   "taxon": "",
   "published": "2022-12-02",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/36460842"
  },
@@ -226,7 +556,7 @@
   "title": "Complex population history affects admixture analyses in nine-spined sticklebacks.",
   "taxon": "",
   "published": "2022-09-27",
-  "stage": "pending metadata",
+  "stage": "licence outside extraction policy",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/35962788"
  },
@@ -237,7 +567,7 @@
   "title": "High-resolution silkworm pan-genome provides genetic insights into artificial selection and ecological adaptation.",
   "taxon": "",
   "published": "2022-09-24",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/36153338"
  },
@@ -248,7 +578,7 @@
   "title": "Galbase: a comprehensive repository for integrating chicken multi-omics data.",
   "taxon": "",
   "published": "2022-05-12",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/35549894"
  },
@@ -259,7 +589,7 @@
   "title": "Long-read sequencing of 111 rice genomes reveals significantly larger pan-genomes.",
   "taxon": "",
   "published": "2022-04-08",
-  "stage": "pending metadata",
+  "stage": "licence outside extraction policy",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/35396275"
  },
@@ -270,7 +600,7 @@
   "title": "Recovery of mitogenomes from whole genome sequences to infer maternal diversity in 1883 modern taurine and indicine cattle.",
   "taxon": "",
   "published": "2022-04-04",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/35379858"
  },
@@ -292,9 +622,20 @@
   "title": "Genetic Variation and the Distribution of Variant Types in the Horse.",
   "taxon": "",
   "published": "2021-12-02",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/34925451"
+ },
+ {
+  "slug": "259c7d9532298816d168b227",
+  "type": "paper",
+  "id": "doi:10.1186/s12711-021-00659-6",
+  "title": "VarGoats project: a dataset of 1159 whole-genome sequences to dissect Capra hircus global diversity",
+  "taxon": "",
+  "published": "2021-11-08",
+  "stage": "open full text processed",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1186/s12711-021-00659-6"
  },
  {
   "slug": "32bbbdeaf46ee7a10fd4b9c0",
@@ -314,7 +655,7 @@
   "title": "Population analysis of the Korean native duck using whole-genome sequencing data.",
   "taxon": "",
   "published": "2020-08-12",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/32787779"
  },
@@ -325,7 +666,7 @@
   "title": "<i>De novo</i> Genome Assembly of the <i>indica</i> Rice Variety IR64 Using Linked-Read Sequencing and Nanopore Sequencing.",
   "taxon": "",
   "published": "2020-05-04",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/32184372"
  },
@@ -336,9 +677,42 @@
   "title": "Nanopore sequencing-based genome assembly and evolutionary genomics of circum-basmati rice.",
   "taxon": "",
   "published": "2020-02-05",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/32019604"
+ },
+ {
+  "slug": "367e263a2cfeca2d039cb25b",
+  "type": "paper",
+  "id": "doi:10.1186/s12859-019-3164-z",
+  "title": "Optimal sequencing depth design for whole genome re-sequencing in pigs",
+  "taxon": "",
+  "published": "2019-11-08",
+  "stage": "open full text processed",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1186/s12859-019-3164-z"
+ },
+ {
+  "slug": "190b815864cb581682dd43b7",
+  "type": "paper",
+  "id": "doi:10.1038/sdata.2018.79",
+  "title": "Novel sequences, structural variations and gene presence variations of Asian cultivated rice",
+  "taxon": "",
+  "published": "2018-05-02",
+  "stage": "open full text processed",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/sdata.2018.79"
+ },
+ {
+  "slug": "10cbf7b97a7caa12ef778a13",
+  "type": "paper",
+  "id": "doi:10.1038/s41586-018-0063-9",
+  "title": "Genomic variation in 3,010 diverse accessions of Asian cultivated rice",
+  "taxon": "",
+  "published": "2018-04-25",
+  "stage": "open full text processed",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41586-018-0063-9"
  },
  {
   "slug": "e295cc14fa52667f6c033ae7",
@@ -347,9 +721,20 @@
   "title": "Genomic resources for wild populations of the house mouse, Mus musculus and its close relative Mus spretus.",
   "taxon": "",
   "published": "2016-09-13",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/27622383"
+ },
+ {
+  "slug": "ee6de1f11da03cc49d7159a3",
+  "type": "paper",
+  "id": "pmcid:PMC4949382",
+  "title": "1,135 Genomes Reveal the Global Pattern of Polymorphism in Arabidopsis thaliana",
+  "taxon": "",
+  "published": "2016-07-14",
+  "stage": "open full text processed",
+  "kind": "publication",
+  "sources": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4949382/"
  },
  {
   "slug": "6ffebe2745ed378a7abeaf3c",
@@ -358,9 +743,20 @@
   "title": "A decade of pig genome sequencing: a window on pig domestication and evolution.",
   "taxon": "",
   "published": "2016-03-29",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/27025270"
+ },
+ {
+  "slug": "d2445d4817f4af682fd7d061",
+  "type": "paper",
+  "id": "doi:10.1534/genetics.115.174664",
+  "title": "The Drosophila Genome Nexus: A Population Genomic Resource of 623 Drosophila melanogaster Genomes, Including 197 from a Single Ancestral Range Population",
+  "taxon": "",
+  "published": "2015-01-27",
+  "stage": "rights unconfirmed",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1534/genetics.115.174664"
  },
  {
   "slug": "757fd40b7ef124867135f921",
@@ -369,31 +765,9 @@
   "title": "Great ape genetic diversity and population history.",
   "taxon": "",
   "published": "2013-07-03",
-  "stage": "pending metadata",
+  "stage": "rights unconfirmed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/23823723"
- },
- {
-  "slug": "ee6de1f11da03cc49d7159a3",
-  "type": "paper",
-  "id": "pmcid:PMC4949382",
-  "title": "pmcid:PMC4949382",
-  "taxon": "",
-  "published": "",
-  "stage": "pending metadata",
-  "kind": "publication",
-  "sources": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4949382/"
- },
- {
-  "slug": "97c56cc87584ab55ad36f3af",
-  "type": "paper",
-  "id": "pmcid:PMC10426128",
-  "title": "pmcid:PMC10426128",
-  "taxon": "",
-  "published": "",
-  "stage": "pending metadata",
-  "kind": "publication",
-  "sources": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426128/"
  },
  {
   "slug": "9646e800b2065e9daef04313",
@@ -418,6 +792,149 @@
   "sources": "studies/Zenodo-5592452.html"
  },
  {
+  "slug": "6b00d1558b815fa9232171aa",
+  "type": "project",
+  "id": "Sbicolor988v5.1",
+  "title": "Sbicolor988v5.1",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/Sbicolor988v5.1"
+ },
+ {
+  "slug": "d360a97dbc010cf3cafc498d",
+  "type": "project",
+  "id": "SRP655464",
+  "title": "SRP655464",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/SRP655464"
+ },
+ {
+  "slug": "c9a969a819b1efa362169e71",
+  "type": "project",
+  "id": "SRP620567",
+  "title": "SRP620567",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/SRP620567"
+ },
+ {
+  "slug": "a96f5625eea47cd81384f9d5",
+  "type": "project",
+  "id": "SRP552063",
+  "title": "SRP552063",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/SRP552063"
+ },
+ {
+  "slug": "3a7181cb0414cf2b842c3937",
+  "type": "project",
+  "id": "SRP480803",
+  "title": "SRP480803",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/SRP480803"
+ },
+ {
+  "slug": "6d555bd57e0aa8f62299c635",
+  "type": "project",
+  "id": "SRP478348",
+  "title": "SRP478348",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/SRP478348"
+ },
+ {
+  "slug": "e4660665845d53bc035b92cb",
+  "type": "project",
+  "id": "SRP464279",
+  "title": "SRP464279",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/SRP464279"
+ },
+ {
+  "slug": "656bf08bd6373de202cd59f7",
+  "type": "project",
+  "id": "SRP451679",
+  "title": "SRP451679",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/SRP451679"
+ },
+ {
+  "slug": "c6fd6f4f3f7a574d2d51c7e2",
+  "type": "project",
+  "id": "SRP426730",
+  "title": "SRP426730",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/SRP426730"
+ },
+ {
+  "slug": "af348b99c542cb50dd9ce09f",
+  "type": "project",
+  "id": "SRP127622",
+  "title": "SRP127622",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/SRP127622"
+ },
+ {
+  "slug": "76a1c0b3064be257a337f798",
+  "type": "project",
+  "id": "SRP056687",
+  "title": "SRP056687",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/SRP056687"
+ },
+ {
+  "slug": "4ca3e38675689e7a7cfab37b",
+  "type": "project",
+  "id": "PRJNA986879",
+  "title": "PRJNA986879",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA986879"
+ },
+ {
+  "slug": "aba0d747a2a8a59e2c50f59c",
+  "type": "project",
+  "id": "PRJNA986878",
+  "title": "PRJNA986878",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA986878"
+ },
+ {
   "slug": "deb8d796e31e73b6edff09ae",
   "type": "project",
   "id": "PRJNA982083",
@@ -427,6 +944,39 @@
   "stage": "curated",
   "kind": "",
   "sources": "studies/PRJNA982083.html"
+ },
+ {
+  "slug": "94cc0920062948a307c550c0",
+  "type": "project",
+  "id": "PRJNA976701",
+  "title": "PRJNA976701",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA976701"
+ },
+ {
+  "slug": "e3b104f26b003d81f96e6120",
+  "type": "project",
+  "id": "PRJNA976700",
+  "title": "PRJNA976700",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA976700"
+ },
+ {
+  "slug": "59ff03f7d2d0364e523fe309",
+  "type": "project",
+  "id": "PRJNA976699",
+  "title": "PRJNA976699",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA976699"
  },
  {
   "slug": "1876bfe157c9ffb6aa215d7d",
@@ -462,6 +1012,17 @@
   "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA858168"
  },
  {
+  "slug": "61cf75b49d840229d6811581",
+  "type": "project",
+  "id": "PRJNA856315",
+  "title": "PRJNA856315",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA856315"
+ },
+ {
   "slug": "f322313d3500aa74187904ba",
   "type": "project",
   "id": "PRJNA851025",
@@ -471,6 +1032,17 @@
   "stage": "curated",
   "kind": "",
   "sources": "studies/PRJNA851025.html"
+ },
+ {
+  "slug": "7830a88d05139300d29e11af",
+  "type": "project",
+  "id": "PRJNA785018",
+  "title": "PRJNA785018",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA785018"
  },
  {
   "slug": "1d10ba40a36e56ec4e93171d",
@@ -484,6 +1056,28 @@
   "sources": "studies/PRJNA774943.html"
  },
  {
+  "slug": "446e58ef607e1cc6e708adde",
+  "type": "project",
+  "id": "PRJNA767781",
+  "title": "PRJNA767781",
+  "taxon": "Capra hircus",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA767781"
+ },
+ {
+  "slug": "3af7829b3f3ae38e27ab2cd9",
+  "type": "project",
+  "id": "PRJNA74553",
+  "title": "PRJNA74553",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA74553"
+ },
+ {
   "slug": "48aabcd3b7b24a3b3da5e1e3",
   "type": "project",
   "id": "PRJNA727977",
@@ -493,6 +1087,17 @@
   "stage": "curated",
   "kind": "",
   "sources": "studies/PRJNA727977.html"
+ },
+ {
+  "slug": "e3304e6a6432df4b9856b8b0",
+  "type": "project",
+  "id": "PRJNA727915",
+  "title": "PRJNA727915",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA727915"
  },
  {
   "slug": "41e94e1171198d85c3906bd9",
@@ -517,6 +1122,61 @@
   "sources": "studies/PRJNA678815.html"
  },
  {
+  "slug": "761f2235b6a9cf3f97e9fa01",
+  "type": "project",
+  "id": "PRJNA648123",
+  "title": "PRJNA648123",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA648123"
+ },
+ {
+  "slug": "4f84ae699b3b57b4844f6d13",
+  "type": "project",
+  "id": "PRJNA635393",
+  "title": "PRJNA635393",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA635393"
+ },
+ {
+  "slug": "a693a9cd5f6156b4b40ce101",
+  "type": "project",
+  "id": "PRJNA602496",
+  "title": "PRJNA602496",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA602496"
+ },
+ {
+  "slug": "ae8f2f89ade46925479e5c56",
+  "type": "project",
+  "id": "PRJNA602326",
+  "title": "PRJNA602326",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA602326"
+ },
+ {
+  "slug": "8d8cb79f7ad7761fa4bd6b8a",
+  "type": "project",
+  "id": "PRJNA596071",
+  "title": "PRJNA596071",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA596071"
+ },
+ {
   "slug": "651f870d777261052ac88448",
   "type": "project",
   "id": "PRJNA587779",
@@ -526,6 +1186,72 @@
   "stage": "curated",
   "kind": "",
   "sources": "studies/PRJNA587779.html"
+ },
+ {
+  "slug": "f6967b5c8d3836b0e03aa0de",
+  "type": "project",
+  "id": "PRJNA578233",
+  "title": "PRJNA578233",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA578233"
+ },
+ {
+  "slug": "3d4d4fd56d3a33ef7b1fe832",
+  "type": "project",
+  "id": "PRJNA563344",
+  "title": "PRJNA563344",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA563344"
+ },
+ {
+  "slug": "1cdcaca36691676dda37ae5a",
+  "type": "project",
+  "id": "PRJNA557122",
+  "title": "PRJNA557122",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA557122"
+ },
+ {
+  "slug": "f47edc29d0b30a06fa7a46d6",
+  "type": "project",
+  "id": "PRJNA526933",
+  "title": "PRJNA526933",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA526933"
+ },
+ {
+  "slug": "4f5a915e4e77e4e56db8412f",
+  "type": "project",
+  "id": "PRJNA516678",
+  "title": "PRJNA516678",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA516678"
+ },
+ {
+  "slug": "f8941a71099ba407192d6d53",
+  "type": "project",
+  "id": "PRJNA513297",
+  "title": "PRJNA513297",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA513297"
  },
  {
   "slug": "461bc3814f6fd04a7f98c588",
@@ -539,6 +1265,83 @@
   "sources": "studies/PRJNA487943.html"
  },
  {
+  "slug": "683a778f6aac0d8faf02d08f",
+  "type": "project",
+  "id": "PRJNA483376",
+  "title": "PRJNA483376",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA483376"
+ },
+ {
+  "slug": "ab24dc6f13e1c30b55310660",
+  "type": "project",
+  "id": "PRJNA422249",
+  "title": "PRJNA422249",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA422249"
+ },
+ {
+  "slug": "caaa6d641e9bc699cbd1d99f",
+  "type": "project",
+  "id": "PRJNA41185",
+  "title": "PRJNA41185",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA41185"
+ },
+ {
+  "slug": "711376b88d5404b98e8a60d8",
+  "type": "project",
+  "id": "PRJNA407019",
+  "title": "PRJNA407019",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA407019"
+ },
+ {
+  "slug": "a25a19502e81104a14b0d44c",
+  "type": "project",
+  "id": "PRJNA374837",
+  "title": "PRJNA374837",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA374837"
+ },
+ {
+  "slug": "82f3a94b7de0031243210d69",
+  "type": "project",
+  "id": "PRJNA369439",
+  "title": "PRJNA369439",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA369439"
+ },
+ {
+  "slug": "3e9b4d261d9d4b0780087a03",
+  "type": "project",
+  "id": "PRJNA363032",
+  "title": "PRJNA363032",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA363032"
+ },
+ {
   "slug": "cfbc48919da9d7454292e3fc",
   "type": "project",
   "id": "PRJNA344413",
@@ -548,6 +1351,28 @@
   "stage": "curated",
   "kind": "",
   "sources": "studies/PRJNA344413.html"
+ },
+ {
+  "slug": "33b0664aab821fb792761734",
+  "type": "project",
+  "id": "PRJNA343658",
+  "title": "PRJNA343658",
+  "taxon": "Sus scrofa",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA343658"
+ },
+ {
+  "slug": "e6425cd649cc3cb966c60aff",
+  "type": "project",
+  "id": "PRJNA311274",
+  "title": "PRJNA311274",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA311274"
  },
  {
   "slug": "d8377ef5083641a963703734",
@@ -561,6 +1386,127 @@
   "sources": "studies/PRJNA293011.html"
  },
  {
+  "slug": "f1c51d69cb5dec56d5fa1cea",
+  "type": "project",
+  "id": "PRJNA281548",
+  "title": "PRJNA281548",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA281548"
+ },
+ {
+  "slug": "4df5c8fb9b06735d4cedceaf",
+  "type": "project",
+  "id": "PRJNA264587",
+  "title": "PRJNA264587",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA264587"
+ },
+ {
+  "slug": "7bf1314c03457aa9795750d6",
+  "type": "project",
+  "id": "PRJNA262539",
+  "title": "PRJNA262539",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA262539"
+ },
+ {
+  "slug": "b8831cd56829a06d668ca212",
+  "type": "project",
+  "id": "PRJNA260763",
+  "title": "PRJNA260763",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA260763"
+ },
+ {
+  "slug": "b18b5adf74f16e28abe37c23",
+  "type": "project",
+  "id": "PRJNA255085",
+  "title": "PRJNA255085",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA255085"
+ },
+ {
+  "slug": "2ad0687e595ee7a8f97fbac4",
+  "type": "project",
+  "id": "PRJNA239399",
+  "title": "PRJNA239399",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA239399"
+ },
+ {
+  "slug": "6495e40771dbb248ccd13337",
+  "type": "project",
+  "id": "PRJNA238851",
+  "title": "PRJNA238851",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA238851"
+ },
+ {
+  "slug": "a04adde48b544f35f33b184d",
+  "type": "project",
+  "id": "PRJNA231897",
+  "title": "PRJNA231897",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA231897"
+ },
+ {
+  "slug": "754f5b8407c8813d935e8b43",
+  "type": "project",
+  "id": "PRJNA221763",
+  "title": "PRJNA221763",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA221763"
+ },
+ {
+  "slug": "0c231c93b7dad7ea6b2ca526",
+  "type": "project",
+  "id": "PRJNA213179",
+  "title": "PRJNA213179",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA213179"
+ },
+ {
+  "slug": "de79cf948cf8b0700bda59c9",
+  "type": "project",
+  "id": "PRJNA190683",
+  "title": "PRJNA190683",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA190683"
+ },
+ {
   "slug": "44cbc4d10d0d618bd4fa3373",
   "type": "project",
   "id": "PRJNA189439",
@@ -570,6 +1516,50 @@
   "stage": "curated",
   "kind": "",
   "sources": "studies/PRJNA189439.html"
+ },
+ {
+  "slug": "6af87a0ae132e0be0b25512d",
+  "type": "project",
+  "id": "PRJNA188158",
+  "title": "PRJNA188158",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA188158"
+ },
+ {
+  "slug": "5b52cbc1ba32f62dad5e2b96",
+  "type": "project",
+  "id": "PRJNA186497",
+  "title": "PRJNA186497",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA186497"
+ },
+ {
+  "slug": "6489c2749860411b9eda7ef7",
+  "type": "project",
+  "id": "PRJNA182489",
+  "title": "PRJNA182489",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA182489"
+ },
+ {
+  "slug": "1dc444fdba4748a5f3e064c5",
+  "type": "project",
+  "id": "PRJNA176189",
+  "title": "PRJNA176189",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA176189"
  },
  {
   "slug": "904ffafd33b31e38add378d6",
@@ -583,6 +1573,94 @@
   "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1569400"
  },
  {
+  "slug": "63bf33a734017adf51cd6e04",
+  "type": "project",
+  "id": "PRJNA144099",
+  "title": "PRJNA144099",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA144099"
+ },
+ {
+  "slug": "0514594cc88d612076a887e1",
+  "type": "project",
+  "id": "PRJNA1413398",
+  "title": "PRJNA1413398",
+  "taxon": "Drosophila pseudoobscura",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1413398"
+ },
+ {
+  "slug": "6c6ae87cd29aeb5cce8cd839",
+  "type": "project",
+  "id": "PRJNA1369724",
+  "title": "PRJNA1369724",
+  "taxon": "Bos taurus",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1369724"
+ },
+ {
+  "slug": "c1e552a4cf501e1f7b07ef26",
+  "type": "project",
+  "id": "PRJNA1279604",
+  "title": "PRJNA1279604",
+  "taxon": "Oryza rufipogon",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1279604"
+ },
+ {
+  "slug": "e85780ee294597bac5fb7fd6",
+  "type": "project",
+  "id": "PRJNA1196793",
+  "title": "PRJNA1196793",
+  "taxon": "Leptinotarsa decemlineata",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1196793"
+ },
+ {
+  "slug": "83f988115eba4e0616c26f7c",
+  "type": "project",
+  "id": "PRJNA1194142",
+  "title": "PRJNA1194142",
+  "taxon": "Ovis aries",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1194142"
+ },
+ {
+  "slug": "789cde0b28c1d67471b1c3e6",
+  "type": "project",
+  "id": "PRJNA1177205",
+  "title": "PRJNA1177205",
+  "taxon": "Ovis aries",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1177205"
+ },
+ {
+  "slug": "8e5873524b4547c5694190f5",
+  "type": "project",
+  "id": "PRJNA1173400",
+  "title": "PRJNA1173400",
+  "taxon": "Capra hircus",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1173400"
+ },
+ {
   "slug": "f8610d1b3c573142bb3106dd",
   "type": "project",
   "id": "PRJNA1172395",
@@ -592,6 +1670,61 @@
   "stage": "curated",
   "kind": "",
   "sources": "studies/PRJNA1172395.html"
+ },
+ {
+  "slug": "3fd6b96eceb7c0d9702e2e74",
+  "type": "project",
+  "id": "PRJNA1152957",
+  "title": "PRJNA1152957",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1152957"
+ },
+ {
+  "slug": "7672f4abac4873c367d80967",
+  "type": "project",
+  "id": "PRJNA1152924",
+  "title": "PRJNA1152924",
+  "taxon": "Taeniopygia castanotis",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1152924"
+ },
+ {
+  "slug": "183895ca74de00b364643561",
+  "type": "project",
+  "id": "PRJNA1139788",
+  "title": "PRJNA1139788",
+  "taxon": "Monodelphis domestica",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1139788"
+ },
+ {
+  "slug": "6cdd64eaafe8f54eeb573c5f",
+  "type": "project",
+  "id": "PRJNA1138910",
+  "title": "PRJNA1138910",
+  "taxon": "Ovis aries",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1138910"
+ },
+ {
+  "slug": "3267b45aac1d48b28530fdb4",
+  "type": "project",
+  "id": "PRJNA1085880",
+  "title": "PRJNA1085880",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1085880"
  },
  {
   "slug": "f2e8114881024a453473aad7",
@@ -616,6 +1749,50 @@
   "sources": "studies/PRJNA1047030.html"
  },
  {
+  "slug": "b127b67127e877bf8f9a94cd",
+  "type": "project",
+  "id": "PRJNA1027325",
+  "title": "PRJNA1027325",
+  "taxon": "Gallus gallus",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1027325"
+ },
+ {
+  "slug": "9215b6bcf076dbf6b5df8d0b",
+  "type": "project",
+  "id": "PRJEB9922",
+  "title": "PRJEB9922",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB9922"
+ },
+ {
+  "slug": "e55d6541200cd2afee1e6056",
+  "type": "project",
+  "id": "PRJEB97324",
+  "title": "PRJEB97324",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB97324"
+ },
+ {
+  "slug": "770f36af3e5df217ad2625fc",
+  "type": "project",
+  "id": "PRJEB95944",
+  "title": "PRJEB95944",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB95944"
+ },
+ {
   "slug": "3017c80e0e4bf30f91a0b083",
   "type": "project",
   "id": "PRJEB9450",
@@ -627,6 +1804,50 @@
   "sources": "studies/PRJEB9450.html"
  },
  {
+  "slug": "1f19baf26bed4648d8103fd4",
+  "type": "project",
+  "id": "PRJEB9326",
+  "title": "PRJEB9326",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB9326"
+ },
+ {
+  "slug": "5bedec55ce06500e8181ceef",
+  "type": "project",
+  "id": "PRJEB9115",
+  "title": "PRJEB9115",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB9115"
+ },
+ {
+  "slug": "fded1eb872049d6a25dfe7c1",
+  "type": "project",
+  "id": "PRJEB90914",
+  "title": "PRJEB90914",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB90914"
+ },
+ {
+  "slug": "62124e2590886bb5d1f5a8d8",
+  "type": "project",
+  "id": "PRJEB90816",
+  "title": "PRJEB90816",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB90816"
+ },
+ {
   "slug": "bff3ae11678a8bc944be717a",
   "type": "project",
   "id": "PRJEB82216",
@@ -636,6 +1857,28 @@
   "stage": "curated",
   "kind": "",
   "sources": "studies/PRJEB82216.html"
+ },
+ {
+  "slug": "b736687e0225d5b6415d5e4a",
+  "type": "project",
+  "id": "PRJEB78357",
+  "title": "PRJEB78357",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB78357"
+ },
+ {
+  "slug": "408fda3600c62de9be9f5e9a",
+  "type": "project",
+  "id": "PRJEB75238",
+  "title": "PRJEB75238",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB75238"
  },
  {
   "slug": "f6207a69bd6707f21037a568",
@@ -682,6 +1925,39 @@
   "sources": "studies/PRJEB62420.html"
  },
  {
+  "slug": "f598db8022d25843f8ca3750",
+  "type": "project",
+  "id": "PRJEB6180",
+  "title": "PRJEB6180",
+  "taxon": "Oryza sativa",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB6180"
+ },
+ {
+  "slug": "867d24b3c26c3d8518bd5511",
+  "type": "project",
+  "id": "PRJEB60682",
+  "title": "PRJEB60682",
+  "taxon": "Pungitius pungitius pungitius",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB60682"
+ },
+ {
+  "slug": "06c6a2382a55f04ad4aa5439",
+  "type": "project",
+  "id": "PRJEB60463",
+  "title": "PRJEB60463",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB60463"
+ },
+ {
   "slug": "1e825336dada8494a6979a76",
   "type": "project",
   "id": "PRJEB59912",
@@ -691,6 +1967,39 @@
   "stage": "curated",
   "kind": "",
   "sources": "studies/PRJEB59912.html"
+ },
+ {
+  "slug": "d0653ae05f678ab46413ab6d",
+  "type": "project",
+  "id": "PRJEB59576",
+  "title": "PRJEB59576",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB59576"
+ },
+ {
+  "slug": "de8e0d1a7811ed1d889034c4",
+  "type": "project",
+  "id": "PRJEB5937",
+  "title": "PRJEB5937",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB5937"
+ },
+ {
+  "slug": "36923950e7aca90df209f5d5",
+  "type": "project",
+  "id": "PRJEB5900",
+  "title": "PRJEB5900",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB5900"
  },
  {
   "slug": "f654f14855e1ce8c395ed0bd",
@@ -704,6 +2013,28 @@
   "sources": "studies/PRJEB55239.html"
  },
  {
+  "slug": "90aba40f39b8dc637fdad932",
+  "type": "project",
+  "id": "PRJEB5166",
+  "title": "PRJEB5166",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB5166"
+ },
+ {
+  "slug": "ec6287db2e459c3f0e59ae26",
+  "type": "project",
+  "id": "PRJEB50066",
+  "title": "PRJEB50066",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB50066"
+ },
+ {
   "slug": "691954ee14d22a5b0225e0ea",
   "type": "project",
   "id": "PRJEB47918",
@@ -715,17 +2046,6 @@
   "sources": "studies/PRJEB47918.html"
  },
  {
-  "slug": "5a9810357e8fd19b2be5263f",
-  "type": "project",
-  "id": "PRJEB4649421",
-  "title": "PRJEB4649421",
-  "taxon": "",
-  "published": "",
-  "stage": "article mention",
-  "kind": "",
-  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB4649421"
- },
- {
   "slug": "b17a37dd11f38a39145ebad7",
   "type": "project",
   "id": "PRJEB46494",
@@ -735,6 +2055,17 @@
   "stage": "curated manifest",
   "kind": "",
   "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB46494"
+ },
+ {
+  "slug": "c7151aeda2be24f666bfe8eb",
+  "type": "project",
+  "id": "PRJEB4371",
+  "title": "PRJEB4371",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB4371"
  },
  {
   "slug": "b9fa36f4470a0c60f9b71296",
@@ -770,17 +2101,6 @@
   "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB39369"
  },
  {
-  "slug": "e2e336e7e15eaf92d2922e1f",
-  "type": "project",
-  "id": "PRJEB3927513",
-  "title": "PRJEB3927513",
-  "taxon": "",
-  "published": "",
-  "stage": "article mention",
-  "kind": "",
-  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB3927513"
- },
- {
   "slug": "56423e5f2d4efdf93b440924",
   "type": "project",
   "id": "PRJEB39275",
@@ -790,6 +2110,50 @@
   "stage": "curated",
   "kind": "",
   "sources": "studies/PRJEB39275.html"
+ },
+ {
+  "slug": "2022cb7413e79a03f4ed3155",
+  "type": "project",
+  "id": "PRJEB37507",
+  "title": "PRJEB37507",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB37507"
+ },
+ {
+  "slug": "1178bf9d82b856e4d98622d2",
+  "type": "project",
+  "id": "PRJEB37276",
+  "title": "PRJEB37276",
+  "taxon": "Capra hircus",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB37276"
+ },
+ {
+  "slug": "17cae152c1dc93433f2299c6",
+  "type": "project",
+  "id": "PRJEB37208",
+  "title": "PRJEB37208",
+  "taxon": "Capra hircus",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB37208"
+ },
+ {
+  "slug": "c4599e7b48ec1fe98e341a12",
+  "type": "project",
+  "id": "PRJEB37122",
+  "title": "PRJEB37122",
+  "taxon": "Capra pyrenaica",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB37122"
  },
  {
   "slug": "c14ab2fd8c1e1c1d4c399664",
@@ -814,6 +2178,83 @@
   "sources": "studies/PRJEB34225.html"
  },
  {
+  "slug": "7b1336f3b796f1a48c44cac3",
+  "type": "project",
+  "id": "PRJEB32431",
+  "title": "PRJEB32431",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB32431"
+ },
+ {
+  "slug": "b029b21291d93c9b4a22a91f",
+  "type": "project",
+  "id": "PRJEB3220",
+  "title": "PRJEB3220",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB3220"
+ },
+ {
+  "slug": "9abd26749553ddae4666bb06",
+  "type": "project",
+  "id": "PRJEB31857",
+  "title": "PRJEB31857",
+  "taxon": "Capra hircus",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB31857"
+ },
+ {
+  "slug": "10567ff0dc5a4094d705d7d7",
+  "type": "project",
+  "id": "PRJEB3136",
+  "title": "PRJEB3136",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB3136"
+ },
+ {
+  "slug": "3a6967a283ae32de50a2dae9",
+  "type": "project",
+  "id": "PRJEB3135",
+  "title": "PRJEB3135",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB3135"
+ },
+ {
+  "slug": "1763bbeae0d66379614c3ae3",
+  "type": "project",
+  "id": "PRJEB3134",
+  "title": "PRJEB3134",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB3134"
+ },
+ {
+  "slug": "f5239d96eade73cc5151954e",
+  "type": "project",
+  "id": "PRJEB29710",
+  "title": "PRJEB29710",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB29710"
+ },
+ {
   "slug": "211a2c83dd6798d92678d008",
   "type": "project",
   "id": "PRJEB2922",
@@ -823,6 +2264,17 @@
   "stage": "curated",
   "kind": "",
   "sources": "studies/PRJEB2922.html"
+ },
+ {
+  "slug": "e85cda2041199e95c7c0a7ec",
+  "type": "project",
+  "id": "PRJEB28274",
+  "title": "PRJEB28274",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB28274"
  },
  {
   "slug": "b3df4a73b6b4296957b0d94f",
@@ -847,6 +2299,72 @@
   "sources": "studies/PRJEB2176.html"
  },
  {
+  "slug": "c4f487e14aa4b1f146ba0b3a",
+  "type": "project",
+  "id": "PRJEB21589",
+  "title": "PRJEB21589",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB21589"
+ },
+ {
+  "slug": "65530509eb0bf84a3e7fcc0f",
+  "type": "project",
+  "id": "PRJEB19688",
+  "title": "PRJEB19688",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB19688"
+ },
+ {
+  "slug": "a34799878533eddc666e6a14",
+  "type": "project",
+  "id": "PRJEB1683",
+  "title": "PRJEB1683",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB1683"
+ },
+ {
+  "slug": "02bcf6fb2a78cf2b24123aa8",
+  "type": "project",
+  "id": "PRJEB1675",
+  "title": "PRJEB1675",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB1675"
+ },
+ {
+  "slug": "3cdfc569417893d2acdee375",
+  "type": "project",
+  "id": "PRJEB16533",
+  "title": "PRJEB16533",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB16533"
+ },
+ {
+  "slug": "35c68ff0344f13b19405a87f",
+  "type": "project",
+  "id": "PRJEB15086",
+  "title": "PRJEB15086",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB15086"
+ },
+ {
   "slug": "b8732fb5c72feb5103d45d59",
   "type": "project",
   "id": "PRJEB14685",
@@ -869,6 +2387,39 @@
   "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB14684"
  },
  {
+  "slug": "989933d427a5dde8af66066e",
+  "type": "project",
+  "id": "PRJEB14167",
+  "title": "PRJEB14167",
+  "taxon": "Mus musculus musculus",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB14167"
+ },
+ {
+  "slug": "8c5a8a058d1a3679e66cc766",
+  "type": "project",
+  "id": "PRJEB12821",
+  "title": "PRJEB12821",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB12821"
+ },
+ {
+  "slug": "5f7625f75ebd253102e7836e",
+  "type": "project",
+  "id": "PRJEB11897",
+  "title": "PRJEB11897",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB11897"
+ },
+ {
   "slug": "d3a64afdef9657b6ebd7208a",
   "type": "project",
   "id": "PRJEB11742",
@@ -878,6 +2429,17 @@
   "stage": "curated",
   "kind": "",
   "sources": "studies/PRJEB11742.html"
+ },
+ {
+  "slug": "afaa8ccd7b4256ed4be30a8c",
+  "type": "project",
+  "id": "PRJDB3537",
+  "title": "PRJDB3537",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJDB3537"
  },
  {
   "slug": "0184e9dc3dabe85208f3b1f6",
@@ -1012,6 +2574,28 @@
   "sources": "studies/GVM-Bos-taurus.html"
  },
  {
+  "slug": "0e0d8904973292110b6bd5ee",
+  "type": "project",
+  "id": "ERP159827",
+  "title": "ERP159827",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/ERP159827"
+ },
+ {
+  "slug": "53c17785f2ada1139a9813c7",
+  "type": "project",
+  "id": "ERP005654",
+  "title": "ERP005654",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/ERP005654"
+ },
+ {
   "slug": "4d55d7c58b2c7774676687cb",
   "type": "project",
   "id": "CgiVN1-SMGV",
@@ -1054,6 +2638,72 @@
   "stage": "curated",
   "kind": "",
   "sources": "studies/CRA027444.html"
+ },
+ {
+  "slug": "7da40e723b5342f601f6a735",
+  "type": "project",
+  "id": "CRA025744",
+  "title": "CRA025744",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://ngdc.cncb.ac.cn/gsa/browse/CRA025744"
+ },
+ {
+  "slug": "4ae8c52f034e6465ab09d29c",
+  "type": "project",
+  "id": "CRA024483",
+  "title": "CRA024483",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://ngdc.cncb.ac.cn/gsa/browse/CRA024483"
+ },
+ {
+  "slug": "14efd78d4d048570ab4c03b1",
+  "type": "project",
+  "id": "CRA017832",
+  "title": "CRA017832",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://ngdc.cncb.ac.cn/gsa/browse/CRA017832"
+ },
+ {
+  "slug": "bb4b515993ed36c618e1ea4c",
+  "type": "project",
+  "id": "CRA017503",
+  "title": "CRA017503",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://ngdc.cncb.ac.cn/gsa/browse/CRA017503"
+ },
+ {
+  "slug": "b1489015c5e4d9e2855a2520",
+  "type": "project",
+  "id": "CRA011506",
+  "title": "CRA011506",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://ngdc.cncb.ac.cn/gsa/browse/CRA011506"
+ },
+ {
+  "slug": "0d07c218c0f23396d0f21042",
+  "type": "project",
+  "id": "CRA007878",
+  "title": "CRA007878",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://ngdc.cncb.ac.cn/gsa/browse/CRA007878"
  },
  {
   "slug": "bd30d81c6a82a39d924d4baf",
@@ -1122,6 +2772,17 @@
   "sources": "https://ngdc.cncb.ac.cn/gsa/browse/CRA001113"
  },
  {
+  "slug": "6e21e44ba24b2da9b227e001",
+  "type": "project",
+  "id": "CNP0007552",
+  "title": "CNP0007552",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://db.cngb.org/search/project/CNP0007552/"
+ },
+ {
   "slug": "3fcb3dce54a832acd312af00",
   "type": "project",
   "id": "CNP0002456",
@@ -1131,6 +2792,28 @@
   "stage": "curated",
   "kind": "",
   "sources": "studies/CNP0002456.html"
+ },
+ {
+  "slug": "f0f397fa371e042e7d2b7110",
+  "type": "project",
+  "id": "CNP0001986",
+  "title": "CNP0001986",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://db.cngb.org/search/project/CNP0001986/"
+ },
+ {
+  "slug": "31b63fac0e38cc4a5ba29680",
+  "type": "project",
+  "id": "CNP0001815",
+  "title": "CNP0001815",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://db.cngb.org/search/project/CNP0001815/"
  },
  {
   "slug": "69ebfb15d5eb7a0e576e2ad9",

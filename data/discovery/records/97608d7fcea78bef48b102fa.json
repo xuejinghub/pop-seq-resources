@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-05429-3",
+  "doi": "10.1038/s41597-025-05429-3",
+  "pmid": "40593891",
+  "pmcid": "PMC12216714",
+  "title": "Whole-Genome Sequencing of 54 Dengchuan Cattle (Bos taurus) from Southwest China",
+  "authors": "Kun-Jiang Feng, Mei Yang, Yong-Yan Liu, Zong-You Huang, Ya-Man Li, Ling-Yue Wen, Heng Xiao, Shanyuan Chen",
+  "journal": "Scientific Data",
+  "published": "2025-07-01",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41597-025-05429-3",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "datasets": [
+    {
+      "id": "SRP552063",
+      "taxon": "Bos taurus",
+      "count": 54,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/SRP552063",
+      "unit": "individuals",
+      "depth": "Study-reported mean: 32.78×"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "SRP552063",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41597-025-05429-3",
+      "locator": "Public study abstract; archived data identifiers."
+    }
+  ],
+  "versions": []
+}

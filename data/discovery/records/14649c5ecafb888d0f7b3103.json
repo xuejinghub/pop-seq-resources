@@ -1,0 +1,30 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/molbev/msad105",
+  "doi": "10.1093/molbev/msad105",
+  "pmid": "37140022",
+  "pmcid": "PMC10254074",
+  "title": "Low Spontaneous Mutation Rate in Complex Multicellular Eukaryotes with a Haploid–Diploid Life Cycle",
+  "authors": "Marc Krasovec, Masakazu Hoshino, Min Zheng, Agnieszka P Lipinska, Susana M Coelho, Michael Purugganan",
+  "journal": "Molecular Biology and Evolution",
+  "published": "2023-05-04",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/molbev/msad105",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "statement located",
+  "availability_location": "sec[11]",
+  "datasets": [],
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10254074.1/PMC10254074.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "8a16b7c2b836facd87d3a5cd44ddfd5acb471072744af0c4fff494a173690ca5"
+    }
+  ],
+  "projects": [],
+  "versions": [],
+  "manifest": "14649c5ecafb888d0f7b3103-samples.tsv"
+}

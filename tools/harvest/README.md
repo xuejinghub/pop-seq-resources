@@ -67,3 +67,13 @@ python tools/metadata_agent.py article --doi DOI --jats article.xml \
 文件名须与 JATS 的补充材料声明匹配。可配置 `POPSEQ_EXTRACTOR_URL`（GitHub Variable，HTTPS）与可选的 `POPSEQ_EXTRACTOR_TOKEN`（Secret）。后台以 POST JSON 发送 `version, paper, source, license, sections:[{locator,text}]`，接收 `{"facts":[{"subject":"CK-7","attribute":"depth","value":"31","locator":"body/p[3]"}]}`。仅处理有允许许可的选段，subject/value 必须在同一定位段落中，输出以 API candidate 标注。接口超时独立重试；原始许可证和来源证据可复查。
 
 设计依据包括 [Europe PMC 全文与数据交叉链接](https://pmc.ncbi.nlm.nih.gov/articles/PMC4383902/)、[PMC 文本挖掘政策](https://pmc.ncbi.nlm.nih.gov/tools/textmining/)、[ENA 程序化检索](https://ena-docs.readthedocs.io/en/latest/retrieval/programmatic-access/advanced-search.html)、[DataCite API](https://support.datacite.org/docs/api-queries)、[Crossref 过滤器](https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-filters/)及 [bioRxiv/medRxiv API](https://api.biorxiv.org/)。
+
+## Dataset directory 的纳入和复核
+
+首页及群体、家系标签页读取同一版目录。每项须具备物种、带单位的正样本数和公开数据仓储位置。旧版仅提供 Run 数的条目优先使用该项目的 WGS BioSample 清单。BioSample、个体、种质、VCF 样本列等单位保留原口径。旧研究中缺基础字段的记录仍可在历史研究详情及 `data/datasets/incomplete.tsv` 查找。
+
+人工复核写在 `data/cohort-reviews.tsv`，一行描述一个可区分的队列；`doi` 指向论文，`archive` 指向数据，`evidence` 记录文章章节或补充表，`depth` 标明逐样本、队列、子集或设计目标。后续管理员可录入新的独立队列。检索程序也会根据已完成的项目归档清单、论文关联、物种和研究设计发现新的条目。混合物种项目单独记录每个物种已归档的 BioSample 数。正式纳入的记录见 `data/datasets/index.json` 和 `data/catalog.tsv`。从仓库根目录执行 `python tools/metadata_agent.py render` 即可重新生成两种语言的页面与下载文件。
+
+`data/datasets/articles.tsv` 每篇一行，汇总来源、全文解析状态、已确认的队列、对应样本数、归档以及单独的深度表。深度表的 `metric` 保留作者列名，`locator` 指向文档位置，`subject` 为作者使用的样本或表内对象编号。不同论文、不同表格或不同种群可复用一个编号；队列和子集可能重叠。测序目标、逐点过滤阈值、以百分比表示的覆盖广度和每个样本的实际测序深度各自保留其含义。仓储记录中仅有碱基量时保留碱基量。
+
+SQLite 导出同时包含已发布快照的 `dataset_directory` 和 `dataset_articles` 表，使用 `dataset_articles.paper = observations.paper` 可关联到样本证据。

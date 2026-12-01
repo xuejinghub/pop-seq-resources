@@ -10,11 +10,42 @@
   "published": "2022-12-02",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/36460842",
-  "license": null,
-  "fulltext": "pending metadata",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "datasets": [
+    {
+      "id": "PRJNA851025",
+      "taxon": "Mus musculus castaneus",
+      "count": 14,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA851025",
+      "unit": "individuals",
+      "depth": "17–45× for the 14 newly sequenced mice"
+    }
+  ],
   "sample_fact_rows": 0,
-  "evidence_documents": [],
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9718808.1/PMC9718808.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "1d30415201a7d8b0ea140d05ac062de6458a7d0d4086486b9a7986e7696f6efb"
+    }
+  ],
   "projects": [
+    {
+      "project": "PRJNA851025",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41598-022-25420-x",
+      "locator": "Methods, museum specimens; Data availability."
+    },
+    {
+      "project": "PRJNA851025",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9718808.1/PMC9718808.1.xml",
+      "locator": "notes[3]"
+    },
     {
       "project": "PRJNA851025",
       "relation": "curated",

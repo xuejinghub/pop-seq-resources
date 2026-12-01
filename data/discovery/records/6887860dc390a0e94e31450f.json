@@ -10,11 +10,54 @@
   "published": "2022-05-12",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/35549894",
-  "license": null,
-  "fulltext": "pending metadata",
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "statement located",
+  "availability_location": "notes[3]",
+  "datasets": [
+    {
+      "id": "Galbase-928",
+      "taxon": "Gallus gallus",
+      "count": 928,
+      "archive_url": "http://animal.omics.pro/code/source/download/Chicken/variation/GRCg6a.928.SNP.vcf.gz",
+      "unit": "genomes",
+      "depth": "2.16–56.44× across 928 sample rows (Table S1)"
+    }
+  ],
+  "sample_fact_rows": 3646,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9097087.1/12864_2022_8598_MOESM1_ESM.xlsx",
+      "kind": "supplement: 12864_2022_8598_MOESM1_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "6de97728468505a4b2e10c44aed945cc174105e176cbc65a067a809ae13f6e96"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9097087.1/12864_2022_8598_MOESM2_ESM.xlsx",
+      "kind": "supplement: 12864_2022_8598_MOESM2_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "e30a331f501c857327e5e52d247058cf888538f4a1fd3ecc32de52937f828df6"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9097087.1/12864_2022_8598_MOESM3_ESM.xlsx",
+      "kind": "supplement: 12864_2022_8598_MOESM3_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "c3c45949095a7131a7c9c80be36470ad3fa92eabe510a646f0399e71f3116e1d"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9097087.1/PMC9097087.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "86407acfc021da44bd3503a77c9a08925d22153f749ee3673ba2b9abaf1a908a"
+    }
+  ],
   "projects": [
+    {
+      "project": "Galbase-928",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s12864-022-08598-2",
+      "locator": "Additional file 1, Table S1: sample ID, depth and subspecies for the WGS collection."
+    },
     {
       "project": "Galbase-928",
       "relation": "curated",
@@ -22,5 +65,6 @@
       "locator": "v0 catalogue"
     }
   ],
-  "versions": []
+  "versions": [],
+  "manifest": "6887860dc390a0e94e31450f-samples.tsv"
 }

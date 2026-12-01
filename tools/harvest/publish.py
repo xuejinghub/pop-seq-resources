@@ -51,6 +51,31 @@ def navigation(root):
             if not path.exists():
                 continue
             data = path.read_text()
+            original = data
+
+            def public_chrome(match):
+                part = re.sub(
+                    r'<a\b[^>]*href="(?:\.\./)?lab\.html"[^>]*>[^<]*</a>', "", match[0]
+                )
+                part = re.sub(
+                    r"<span>(?:Cai Li Lab · Sun Yat-sen University|中山大学 · 李彩课题组)</span>",
+                    "",
+                    part,
+                )
+                return re.sub(
+                    r'<a href="https://caililab\.org/">(?:Lab website|课题组官网) ↗</a>',
+                    "",
+                    part,
+                )
+
+            data = re.sub(
+                r"<(?:nav|footer)\b.*?</(?:nav|footer)>",
+                public_chrome,
+                data,
+                flags=re.S,
+            )
+            if original != data:
+                write(path, data.encode())
             href = ("../" if path.parent.name == "studies" else "") + "discoveries.html"
             if re.search(
                 r'<nav\b[^>]*>.*?href="(?:\.\./)?discoveries\.html".*?</nav>',
@@ -77,6 +102,13 @@ def render(db, root):
     export = root / "data/discovery"
     docs = export / "records"
     navigation(root)
+    from .directory import render_directory
+    from collections import defaultdict
+
+    cohorts = defaultdict(list)
+    for dataset in render_directory(db, root):
+        for pid in dataset["paper_ids"]:
+            cohorts[pid].append(dataset)
     for typ, table in [
         ("paper", "papers"),
         ("project", "projects"),
@@ -95,6 +127,11 @@ def render(db, root):
                         (r["id"],),
                     )
                 )
+                obj["datasets"] = [
+                    {k: v[k] for k in ("id", "taxon", "count", "archive_url")}
+                    | {"unit": v["en"]["unit"], "depth": v["en"]["depth"]}
+                    for v in cohorts[r["id"]]
+                ]
                 obj["sample_fact_rows"] = len(facts)
                 obj["evidence_documents"] = [
                     dict(v)
@@ -273,6 +310,42 @@ def render(db, root):
                     )
                     + "</dl>"
                 )
+                if typ == "paper":
+                    main += "<h2>" + t("Dataset directory", "数据集目录") + "</h2>"
+                    if cohorts[r["id"]]:
+                        for dataset in cohorts[r["id"]]:
+                            loc = ed.local(dataset)
+                            main += (
+                                f'<p><a href="../studies/{esc(dataset["id"])}.html">{esc(loc["title"])}</a><br>'
+                                + esc(loc["taxon"])
+                                + " · "
+                                + esc(dataset["count"])
+                                + " "
+                                + esc(loc["unit"])
+                                + " · "
+                                + anchor(
+                                    t("Data archive", "数据归档"),
+                                    dataset["archive_url"],
+                                )
+                                + "</p>"
+                            )
+                    else:
+                        main += (
+                            "<p>"
+                            + t(
+                                "Species, cohort size and an accessible sequencing archive have yet to be confirmed together.",
+                                "尚待联合核实物种、样本数及可访问的测序归档。",
+                            )
+                            + "</p>"
+                        )
+                    if r.get("availability"):
+                        main += (
+                            "<p>"
+                            + esc(r["availability"])
+                            + " · "
+                            + esc(r["availability_location"])
+                            + "</p>"
+                        )
                 if typ == "paper" and facts:
                     preview = "".join(
                         "<tr><td>"
@@ -395,7 +468,7 @@ def render(db, root):
                 "自动检索的论文、预印本及归档记录。样本字段附有原始证据，文章中提及某项目不代表全部样本均纳入研究。",
             ),
         )
-        body += f'''<section class="frame catalog registry-list"><div class="catalog-heading"><h2>{t("Metadata registry", "元数据库")}</h2><a href="{prefix}data/discovery/index.json">JSON ↓</a></div>
+        body += f'''<section class="frame catalog registry-list"><div class="catalog-heading"><h2>{t("Metadata registry", "元数据库")}</h2><a href="{prefix}data/datasets/articles.tsv">{t("Article evidence audit", "逐篇核对清单")} ↓</a><a href="{prefix}data/datasets/incomplete.tsv">{t("Incomplete cohorts", "待补全队列")} ↓</a><a href="{prefix}data/discovery/index.json">JSON ↓</a></div>
         <label>{t("Search", "搜索")} <input type="search" id="registry-query"></label>
         <select id="registry-type" aria-label="{t("Record type", "记录类型")}"><option value="">{t("All records", "全部记录")}</option>{"".join(f'<option value="{k}">{v}</option>' for k, v in labels.items())}</select>
         <p id="registry-count" aria-live="polite">{len(entries)}</p><table><thead><tr>{"".join("<th>" + s + "</th>" for s in (t("Record type", "类型"), t("Title / ID", "名称 / 编号"), t("Taxon / type", "类群 / 文献类型"), t("Published", "发表日期")))}</tr></thead><tbody id="registry-rows">{rows}</tbody></table></section>

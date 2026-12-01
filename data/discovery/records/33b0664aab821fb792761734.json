@@ -1,0 +1,27 @@
+{
+  "type": "project",
+  "id": "PRJNA343658",
+  "title": "PRJNA343658",
+  "taxon": "Sus scrofa",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA343658",
+  "origin": "ENA",
+  "runs": 144,
+  "biosamples": 72,
+  "biosamples_tsv": "33b0664aab821fb792761734-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s12859-019-3164-z",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1186/s12859-019-3164-z",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1186/s12859-019-3164-z",
+      "relation": "mentioned in full text"
+    }
+  ],
+  "manifest": "33b0664aab821fb792761734-runs.tsv"
+}

@@ -10,17 +10,49 @@
   "published": "2026-02-01",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/41530943",
-  "license": null,
-  "fulltext": "pending metadata",
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[32]",
+  "datasets": [
+    {
+      "id": "CRA027444",
+      "taxon": "Branchiostoma floridae",
+      "count": 106,
+      "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA027444",
+      "unit": "individuals",
+      "depth": "Approximately 50× or higher for each individual"
+    }
+  ],
+  "sample_fact_rows": 10,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12862219.1/PMC12862219.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "b617b95ab87ed3356ae674fdfd479fc8b0bf70f2b73b1b2e19d6145001f4bef0"
+    }
+  ],
   "projects": [
+    {
+      "project": "CRA027444",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12862219.1/PMC12862219.1.xml",
+      "locator": "sec[32]"
+    },
     {
       "project": "CRA027444",
       "relation": "curated",
       "source": "https://doi.org/10.1093/molbev/msag017",
       "locator": "v0 catalogue"
+    },
+    {
+      "project": "PRJNA602496",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12862219.1/PMC12862219.1.xml",
+      "locator": "sec[32]"
     }
   ],
-  "versions": []
+  "versions": [],
+  "manifest": "5dd4398a0ff9f34b17d1aadf-samples.tsv"
 }

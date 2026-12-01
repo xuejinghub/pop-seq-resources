@@ -10,17 +10,111 @@
   "published": "2025-01-01",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/39545468",
-  "license": null,
-  "fulltext": "pending metadata",
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[22]",
+  "datasets": [
+    {
+      "id": "PRJNA1172395",
+      "taxon": "Tyto alba",
+      "count": 326,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1172395",
+      "unit": "BioSamples",
+      "depth": "12× mean (8–37×) for the 285 birds sequenced in 2020–21"
+    },
+    {
+      "id": "PRJNA700797",
+      "taxon": "Tyto alba",
+      "count": 63,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA700797",
+      "unit": "BioSamples",
+      "depth": ""
+    },
+    {
+      "id": "PRJNA727977",
+      "taxon": "Tyto alba",
+      "count": 61,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA727977",
+      "unit": "BioSamples",
+      "depth": ""
+    },
+    {
+      "id": "PRJNA774943",
+      "taxon": "Tyto alba",
+      "count": 14,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA774943",
+      "unit": "BioSamples",
+      "depth": ""
+    },
+    {
+      "id": "PRJNA925445",
+      "taxon": "Tyto alba",
+      "count": 20,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA925445",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 25,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11708917/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "eaff8312454684f29063226ae59841af17a38ddbdefc29538d23b2cda43f3686"
+    }
+  ],
   "projects": [
+    {
+      "project": "PRJNA1172395",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/genetics/iyae190",
+      "locator": "Methods, pedigree sequencing paragraph 10; Zenodo 13982583, Supplemental samples table."
+    },
+    {
+      "project": "PRJNA1172395",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11708917/fullTextXML",
+      "locator": "sec[22]"
+    },
     {
       "project": "PRJNA1172395",
       "relation": "curated",
       "source": "https://doi.org/10.1093/genetics/iyae190",
       "locator": "v0 catalogue"
+    },
+    {
+      "project": "PRJNA700797",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11708917/fullTextXML",
+      "locator": "sec[22]"
+    },
+    {
+      "project": "PRJNA727915",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11708917/fullTextXML",
+      "locator": "sec[22]"
+    },
+    {
+      "project": "PRJNA727977",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11708917/fullTextXML",
+      "locator": "sec[22]"
+    },
+    {
+      "project": "PRJNA774943",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11708917/fullTextXML",
+      "locator": "sec[22]"
+    },
+    {
+      "project": "PRJNA925445",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11708917/fullTextXML",
+      "locator": "sec[22]"
     }
   ],
-  "versions": []
+  "versions": [],
+  "manifest": "58c04d6a2e7af3f132069727-samples.tsv"
 }

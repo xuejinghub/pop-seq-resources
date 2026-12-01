@@ -10,11 +10,72 @@
   "published": "2023-08-23",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/37612277",
-  "license": null,
-  "fulltext": "pending metadata",
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "datasets": [
+    {
+      "id": "GVM000479",
+      "taxon": "Sus scrofa",
+      "count": 937,
+      "archive_url": "https://ngdc.cncb.ac.cn/gvm/getProjectDetail?project=GVM000479",
+      "unit": "panel individuals",
+      "depth": "17.1× mean coverage across the 1,096 genomes in the study"
+    }
+  ],
+  "sample_fact_rows": 2619,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10447580.1/41467_2023_40434_MOESM4_ESM.xlsx",
+      "kind": "supplement: 41467_2023_40434_MOESM4_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "d1a3a4ea51bc0cfc846cf99552a86bc07fa03c24ef619eb44f5d4cdaa812c3da"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10447580.1/41467_2023_40434_MOESM5_ESM.xlsx",
+      "kind": "supplement: 41467_2023_40434_MOESM5_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "92c1778b41c5898fbf96a327a67ab1409c49ae50c111e5637567dd3be9be5218"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10447580.1/41467_2023_40434_MOESM6_ESM.xlsx",
+      "kind": "supplement: 41467_2023_40434_MOESM6_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "9b89a6c8ad32859181f4b3e007f7722b1bcba656da36dd95d67c6e508ecf7c28"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10447580.1/41467_2023_40434_MOESM7_ESM.xlsx",
+      "kind": "supplement: 41467_2023_40434_MOESM7_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "48ef076c995d48a06d204791ec0ac3df5d2956af42260608ae7947d6c5e3d868"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10447580.1/41467_2023_40434_MOESM8_ESM.xlsx",
+      "kind": "supplement: 41467_2023_40434_MOESM8_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "d81466e58ce11469444dad4c6319eebe2ea62ec9a5ed543cf77bbd0b7fae81cc"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10447580/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "d7de05c5616292aab77701dd44811afbe01b852e1219958dd68ca545a9b2138a"
+    }
+  ],
   "projects": [
+    {
+      "project": "CRA011506",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10447580/fullTextXML",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "GVM000479",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10447580/fullTextXML",
+      "locator": "notes[3]"
+    },
     {
       "project": "GVM000479",
       "relation": "curated",
@@ -22,5 +83,6 @@
       "locator": "v0 catalogue"
     }
   ],
-  "versions": []
+  "versions": [],
+  "manifest": "d2446b2676ff1128a4cdb4d6-samples.tsv"
 }

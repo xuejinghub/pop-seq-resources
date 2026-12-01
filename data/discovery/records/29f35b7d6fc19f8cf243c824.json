@@ -1,0 +1,70 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/gbe/evag027",
+  "doi": "10.1093/gbe/evag027",
+  "pmid": "41635933",
+  "pmcid": "PMC12914578",
+  "title": "Trio-sequencing Reveals High Germline Mutation Rates in the Colorado Potato Beetle (Leptinotarsa decemlineata)",
+  "authors": "Shuqing Xu, Somaia Al-Madhagy, Pablo Duchen, Alitha Edison, Wenfeng Qian",
+  "journal": "Genome Biology and Evolution",
+  "published": "2026-02-04",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/gbe/evag027",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[17]",
+  "datasets": [
+    {
+      "id": "PRJNA1196793",
+      "taxon": "Leptinotarsa decemlineata",
+      "count": 20,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1196793",
+      "unit": "individuals",
+      "depth": "32.8× mean across 20 individuals"
+    }
+  ],
+  "sample_fact_rows": 6,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12914578/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "56ed16253702673e7b8e577b5280da04243b8e795bc1970a192bc1402cd4aacf"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1196793",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/gbe/evag027",
+      "locator": "Results, first paragraph and Table S1; Data availability. Two parental pairs and 16 offspring; the larger archive also contains other samples."
+    },
+    {
+      "project": "PRJNA1196793",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12914578/fullTextXML",
+      "locator": "body/p[31]"
+    },
+    {
+      "project": "PRJNA1196793",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12914578/fullTextXML",
+      "locator": "body/p[32]"
+    },
+    {
+      "project": "PRJNA1196793",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12914578/fullTextXML",
+      "locator": "sec[17]"
+    },
+    {
+      "project": "PRJNA1196793",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12914578/fullTextXML",
+      "locator": "sec[22]"
+    }
+  ],
+  "versions": [],
+  "manifest": "29f35b7d6fc19f8cf243c824-samples.tsv"
+}

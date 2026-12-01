@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJEB37122",
+  "title": "PRJEB37122",
+  "taxon": "Capra pyrenaica",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB37122",
+  "origin": "ENA",
+  "runs": 391,
+  "biosamples": 337,
+  "biosamples_tsv": "c4599e7b48ec1fe98e341a12-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s12711-021-00659-6",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "c4599e7b48ec1fe98e341a12-runs.tsv"
+}
