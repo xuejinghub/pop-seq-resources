@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "PRJNA1238231",
+  "title": "Sex-biased Migration and Demographic History of the Big European Firefly Lampyris noctiluca",
+  "taxon": "Lampyris noctiluca",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1238231",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/molbev/msaf123",
+      "relation": "reviewed cohort"
+    }
+  ]
+}

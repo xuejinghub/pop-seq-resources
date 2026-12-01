@@ -1,0 +1,53 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/pbi.13186",
+  "doi": "10.1111/pbi.13186",
+  "pmid": "31199059",
+  "pmcid": "PMC6920156",
+  "title": "Genome‐wide identification and analysis of heterotic loci in three maize hybrids",
+  "authors": "Hongjun Liu, Qin Wang, Mengjiao Chen, Yahui Ding, Xuerong Yang, Jie Liu, Xiaohan Li, Congcong Zhou, Qilin Tian, Yiqi Lu, Danlin Fan, Junpeng Shi, Lin Zhang, Congbin Kang, Mingfei Sun, Fangyuan Li, Yujian Wu, Yongzhong Zhang, Baoshen Liu, Xiang Yu Zhao, Qi Feng, Jinliang Yang, Bin Han, Jinsheng Lai, Xian Sheng Zhang, Xuehui Huang",
+  "journal": "Plant Biotechnology Journal",
+  "published": "2019-06-27",
+  "kind": "publication",
+  "url": "https://doi.org/10.1111/pbi.13186",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "",
+  "availability_location": "",
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [
+    {
+      "id": "PRJEB30082",
+      "taxon": "Zea mays",
+      "count": 6,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB30082",
+      "unit": "strains",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6920156.1/PMC6920156.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "03d8065801978fb5b50fd7aae2ef80da247ace36d02d3c2ccee2505562d9b630"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB30082",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/pbi.13186",
+      "locator": "Data statement explicitly assigns this archive to six parental lines. The reported 5,360 F2 offspring are outside this archive count."
+    },
+    {
+      "project": "PRJEB30082",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6920156.1/PMC6920156.1.xml",
+      "locator": "body/p[31]"
+    }
+  ],
+  "versions": []
+}

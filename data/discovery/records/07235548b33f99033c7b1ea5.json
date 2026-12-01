@@ -1,0 +1,59 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s13059-019-1686-3",
+  "doi": "10.1186/s13059-019-1686-3",
+  "pmid": "30999938",
+  "pmcid": "PMC6474056",
+  "title": "Whole genomes and transcriptomes reveal adaptation and domestication of pistachio",
+  "authors": "Lin Zeng, Xiao-Long Tu, He Dai, Feng-Ming Han, Bing-She Lu, Ming-Shan Wang, Hojjat Asadollahpour Nanaei, Ali Tajabadipour, Mehdi Mansouri, Xiao-Long Li, Li-Li Ji, David M. Irwin, Hong Zhou, Min Liu, Hong-Kun Zheng, Ali Esmailizadeh, Dong-Dong Wu",
+  "journal": "Genome Biology",
+  "published": "2019-04-18",
+  "kind": "publication",
+  "url": "https://doi.org/10.1186/s13059-019-1686-3",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[40]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA526975",
+      "taxon": "Pistacia spp.",
+      "count": 144,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA526975",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6474056.1/PMC6474056.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "d87d395aaf5658d31dcec8194698aa6ea89ca886e01c1038ac999fa16c1b4410"
+    }
+  ],
+  "projects": [
+    {
+      "project": "CRA000978",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6474056.1/PMC6474056.1.xml",
+      "locator": "sec[40]"
+    },
+    {
+      "project": "PRJNA526975",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s13059-019-1686-3",
+      "locator": "Data availability and project WGS manifest. Count is the archive WGS sample count, not a study-wide individual count."
+    },
+    {
+      "project": "PRJNA526975",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6474056.1/PMC6474056.1.xml",
+      "locator": "sec[40]"
+    }
+  ],
+  "versions": []
+}

@@ -1,0 +1,138 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41586-021-04066-1",
+  "doi": "10.1038/s41586-021-04066-1",
+  "pmid": "34759320",
+  "pmcid": "PMC8612933",
+  "title": "A chickpea genetic variation map based on the sequencing of 3,366 genomes",
+  "authors": "Rajeev K. Varshney, Manish Roorkiwal, Shuai Sun, Prasad Bajaj, Annapurna Chitikineni, Mahendar Thudi, Narendra P. Singh, Xiao Du, Hari D. Upadhyaya, Aamir W. Khan, Yue Wang, Vanika Garg, Guangyi Fan, Wallace A. Cowling, José Crossa, Laurent Gentzbittel, Kai Peter Voss-Fels, Vinod Kumar Valluri, Pallavi Sinha, Vikas K. Singh, Cécile Ben, Abhishek Rathore, Ramu Punna, Muneendra K. Singh, Bunyamin Tar’an, Chellapilla Bharadwaj, Mohammad Yasin, Motisagar S. Pithia, Servejeet Singh, Khela Ram Soren, Himabindu Kudapa, Diego Jarquín, Philippe Cubry, Lee T. Hickey, Girish Prasad Dixit, Anne-Céline Thuillet, Aladdin Hamwieh, Shiv Kumar, Amit A. Deokar, Sushil K. Chaturvedi, Aleena Francis, Réka Howard, Debasis Chattopadhyay, David Edwards, Eric Lyons, Yves Vigouroux, Ben J. Hayes, Eric von Wettberg, Swapan K. Datta, Huanming Yang, Henry T. Nguyen, Jian Wang, Kadambot H. M. Siddique, Trilochan Mohapatra, Jeffrey L. Bennetzen, Xun Xu, Xin Liu",
+  "journal": "Nature",
+  "published": "2021-11-10",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41586-021-04066-1",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[2]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA657888",
+      "taxon": "Cicer arietinum and seven wild Cicer species",
+      "count": 3366,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA657888",
+      "unit": "accessions",
+      "depth": "Approximately 12× mean across the panel"
+    }
+  ],
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8612933.1/41586_2021_4066_MOESM10_ESM.xlsx",
+      "kind": "supplement: 41586_2021_4066_MOESM10_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "fbb6572f1f3decbddd544ce9156c98e00045eca9acd14444f87078ff6cdaf974"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8612933.1/41586_2021_4066_MOESM11_ESM.xlsx",
+      "kind": "supplement: 41586_2021_4066_MOESM11_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "2bd9ed569e0c008bf67b120649e19187ee6267c8295f42dcc89bbd8ab48d2cf2"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8612933.1/41586_2021_4066_MOESM12_ESM.xlsx",
+      "kind": "supplement: 41586_2021_4066_MOESM12_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "2af077e0d732dc3b1b16c77830012de776c38ffc92a7cd8795cfa171b0bae55c"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8612933.1/41586_2021_4066_MOESM14_ESM.xlsx",
+      "kind": "supplement: 41586_2021_4066_MOESM14_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "149da51115674e8590801a6c2a897e5ca6eedf6efb28693f4f8fac24c03ef4d7"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8612933.1/41586_2021_4066_MOESM15_ESM.xlsx",
+      "kind": "supplement: 41586_2021_4066_MOESM15_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "1c6322ffba0a56ef34ca52a6f36cba814e1ae89ed2bad238cade318004ba5cef"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8612933.1/41586_2021_4066_MOESM16_ESM.xlsx",
+      "kind": "supplement: 41586_2021_4066_MOESM16_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "020673f6e86c3178f3d293de8f173891ebd6cf62dfc1198ac0f9b707f594a0dc"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8612933.1/41586_2021_4066_MOESM17_ESM.xlsx",
+      "kind": "supplement: 41586_2021_4066_MOESM17_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "d058ce1d4211965545ffb54b8f9c88358cc1f4acb22e7f90db487007c8341850"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8612933.1/41586_2021_4066_MOESM3_ESM.xlsx",
+      "kind": "supplement: 41586_2021_4066_MOESM3_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "30dba0f39cdb33cfea2cd30a9a8db9d2648e353c3dd4cfda455096f7a9ea591d"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8612933.1/41586_2021_4066_MOESM4_ESM.xlsx",
+      "kind": "supplement: 41586_2021_4066_MOESM4_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "f0e0e2dd16c8cbf4263edf74cea529ba8fb031b1871cec959e4cd85c346e004f"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8612933.1/41586_2021_4066_MOESM5_ESM.xlsx",
+      "kind": "supplement: 41586_2021_4066_MOESM5_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "3b87274abf9f7eda32dc36c387efbd1defd46a14572975b4e3bb3a94d8ba2831"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8612933.1/41586_2021_4066_MOESM6_ESM.xlsx",
+      "kind": "supplement: 41586_2021_4066_MOESM6_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "9182e3e8df68531fba084913afb9e208e5c3222577c5ddc1ce24d3d24bca9ba8"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8612933.1/41586_2021_4066_MOESM7_ESM.xlsx",
+      "kind": "supplement: 41586_2021_4066_MOESM7_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "9966c5adb9fd418655b0167912b7c0cf88bc872edf45b29a85d8ba863779ee4e"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8612933.1/41586_2021_4066_MOESM8_ESM.xlsx",
+      "kind": "supplement: 41586_2021_4066_MOESM8_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "e3f899e1debe600c06bee5a205a01be0005a5e7ae299624d854519d8cc56e3da"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8612933.1/41586_2021_4066_MOESM9_ESM.xlsx",
+      "kind": "supplement: 41586_2021_4066_MOESM9_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "6bd907e56626f82ea2634ce8531e66f650b150fd0200687a6791e2dacc6e57cc"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8612933.1/PMC8612933.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "2ff0f3958ea9da56b22c020ec0476e18ab7f5e87fc1454c2b3b90d531930eae2"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA657888",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41586-021-04066-1",
+      "locator": "Results, Methods and Data availability. 3,171 cultivated and 195 wild accessions."
+    },
+    {
+      "project": "PRJNA657888",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8612933.1/PMC8612933.1.xml",
+      "locator": "notes[2]"
+    }
+  ],
+  "versions": [],
+  "manifest": "73050df1d2e6bec095c833da-samples.tsv"
+}

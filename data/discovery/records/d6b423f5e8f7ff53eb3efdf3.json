@@ -1,0 +1,21 @@
+{
+  "type": "project",
+  "id": "PRJNA978997",
+  "title": "Genomic insights into endangerment and conservation of the garlic-fruit tree (Malania oleifera), a plant species with extremely small populations",
+  "taxon": "Malania oleifera",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA978997",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/gigascience/giae070",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1093/gigascience/giae070",
+      "relation": "reviewed cohort"
+    }
+  ]
+}

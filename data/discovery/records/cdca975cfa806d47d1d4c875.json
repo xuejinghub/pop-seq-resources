@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fvets.2024.1409282",
+  "doi": "10.3389/fvets.2024.1409282",
+  "pmid": "39040818",
+  "pmcid": "PMC11260678",
+  "title": "Whole-genome resequencing of native and imported dairy goat identifies genes associated with productivity and immunity",
+  "authors": "Jianqing Zhao, Yuanpan Mu, Ping Gong, Baolong Liu, Fuhong Zhang, Lu Zhu, Chenbo Shi, Xuefeng Lv, Jun Luo",
+  "journal": "Frontiers in Veterinary Science",
+  "published": "2024-07-08",
+  "kind": "publication",
+  "url": "https://doi.org/10.3389/fvets.2024.1409282",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[17]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1127047",
+      "taxon": "Capra hircus",
+      "count": 50,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1127047",
+      "unit": "individuals",
+      "depth": "17.01× for the 50 newly sequenced animals"
+    }
+  ],
+  "sample_fact_rows": 13,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11260678.1/PMC11260678.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "42b7c61778e6ba602aae70150b8f6740637ceceb29e69bff21e582e29a76b95d"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1127047",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3389/fvets.2024.1409282",
+      "locator": "Methods, local dairy goat sequencing; broader analysis includes 134 animals."
+    },
+    {
+      "project": "PRJNA1127047",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11260678.1/PMC11260678.1.xml",
+      "locator": "body/p[28]"
+    },
+    {
+      "project": "PRJNA1127047",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11260678.1/PMC11260678.1.xml",
+      "locator": "sec[17]"
+    }
+  ],
+  "versions": [],
+  "manifest": "cdca975cfa806d47d1d4c875-samples.tsv"
+}

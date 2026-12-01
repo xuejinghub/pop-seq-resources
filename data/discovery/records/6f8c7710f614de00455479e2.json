@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fgene.2025.1692544",
+  "doi": "10.3389/fgene.2025.1692544",
+  "pmid": "41446393",
+  "pmcid": "PMC12726600",
+  "title": "Development and application of an updated haplotype reference panel for association analysis of spontaneous sex reversal in XX rainbow trout",
+  "authors": "Sixin Liu, Gregory M. Weber, Kyle E. Martin, Roseanna Long, Jill E. Birkett, Yniv Palti",
+  "journal": "Frontiers in Genetics",
+  "published": "2025-12-10",
+  "kind": "publication",
+  "url": "https://doi.org/10.3389/fgene.2025.1692544",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[18]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA1297171",
+      "taxon": "Oncorhynchus mykiss",
+      "count": 390,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1297171",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 7,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12726600.1/PMC12726600.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "d127063e7c2f320f94f91a48644037c938000f3ce9665e9834cb60f9448707e1"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1297171",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3389/fgene.2025.1692544",
+      "locator": "New sequence reads in the SRA. The 410-sample imputation panel is wider than this archive. Count is the archive WGS sample count, not a study-wide individual count."
+    },
+    {
+      "project": "PRJNA1297171",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12726600.1/PMC12726600.1.xml",
+      "locator": "sec[18]"
+    }
+  ],
+  "versions": [],
+  "manifest": "6f8c7710f614de00455479e2-samples.tsv"
+}

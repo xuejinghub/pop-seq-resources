@@ -1,0 +1,48 @@
+{
+  "type": "paper",
+  "id": "doi:10.1371/journal.pbio.2006288",
+  "doi": "10.1371/journal.pbio.2006288",
+  "pmid": "30730876",
+  "pmcid": "PMC6366726",
+  "title": "Recombination rate variation shapes barriers to introgression across butterfly genomes",
+  "authors": "Simon H. Martin, John W. Davey, Camilo Salazar, Chris D. Jiggins, Leonie Moyle",
+  "journal": "PLoS Biology",
+  "published": "2019-02-07",
+  "kind": "publication",
+  "url": "https://doi.org/10.1371/journal.pbio.2006288",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "statement located",
+  "availability_location": "sec[18]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "Heliconius92-Dryad",
+      "taxon": "Heliconius spp.",
+      "count": 92,
+      "archive_url": "https://doi.org/10.5061/dryad.sk2pd88",
+      "unit": "individuals",
+      "depth": "29.22× mean across 92 samples"
+    }
+  ],
+  "sample_fact_rows": 9,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6366726.1/PMC6366726.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "e539627150924bb3898701e8c1c79686381739a5c22b24fddb84cca36d90cf3e"
+    }
+  ],
+  "projects": [
+    {
+      "project": "Heliconius92-Dryad",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1371/journal.pbio.2006288",
+      "locator": "Methods, variant calling and Table S1: nine populations and three species; published VCF is a reanalysis of previously sequenced individuals."
+    }
+  ],
+  "versions": [],
+  "manifest": "6cc5578283e6ea7f85abae57-samples.tsv"
+}

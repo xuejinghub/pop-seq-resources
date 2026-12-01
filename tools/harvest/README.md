@@ -77,3 +77,13 @@ python tools/metadata_agent.py article --doi DOI --jats article.xml \
 `data/datasets/articles.tsv` 每篇一行，汇总来源、全文解析状态、已确认的队列、对应样本数、归档以及单独的深度表。深度表的 `metric` 保留作者列名，`locator` 指向文档位置，`subject` 为作者使用的样本或表内对象编号。不同论文、不同表格或不同种群可复用一个编号；队列和子集可能重叠。测序目标、逐点过滤阈值、以百分比表示的覆盖广度和每个样本的实际测序深度各自保留其含义。仓储记录中仅有碱基量时保留碱基量。
 
 SQLite 导出同时包含已发布快照的 `dataset_directory` 和 `dataset_articles` 表，使用 `dataset_articles.paper = observations.paper` 可关联到样本证据。
+
+## 历史检索的题名–摘要对照
+
+`python tools/search_cohorts.py --start 2005-01-01 --end 2026-12-01 --output data/search --cache tmp/search-cache` 可复跑本轮 PubMed 检索。日期为发表日期，两端均纳入。按哺乳类、鸟类、鱼类及爬行两栖类、无脊椎动物、植物分别检索。检索词涵盖全基因组重测序、种群和种质资源，也单独组合系谱设计与生殖系突变、重组等术语。各组使用相同的分类词与 MeSH 条件做对照，只把测序和研究设计词从 `[tiab]` 改为 `[ti]`。PubMed 的 `[tiab]` 包含题名、摘要以及作者关键词。只在宽检索中出现的 PMID 因而并不全部等同于摘要正文独有命中。跨类群按 PMID 去重。检索上限按日期拆分，完整查询、返回数和数据库警告写入 `data/search/search.json`。
+
+`candidates.tsv` 是初筛结果，可能命中临床、微生物、芯片、RAD 或仅一个参考个体的文章。优先核查有数据归档线索的文献，跨发表年代、期刊、类群补查宽检索独有记录，并辅以经典项目定向检索。逐篇用论文 DOI/PMCID、原始数据声明、ENA/GSA 或作者发布文件核对。Run、BioSample、测序个体及分析子集分开记录；同一归档的别名合并。公开的本轮核对结果见 `screened.tsv`，其中未命中宽检索的资料可以由上述定向途径纳入。后台每日最多取两批、每批 40 个历史候选 PMID 核对题录和摘要，队列及断点随仓库保存。通过初筛的论文继续进入已有全文、补充材料与归档任务。
+
+## 采样地与系谱
+
+研究详情中的地理模块按 BioSample 或作者样本表去重，同一材料的多个 Run 只计一次。坐标来自 ENA 的 lat/lon 或样本表同一行的经纬度。仅有国家时着色，多义地点以原标签和数量展示；不同来源分别计数。国家底图源自 [Natural Earth 1:110m Admin 0](https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/)，为公共领域数据。带实际亲本 ID 的样本表按亲本组展示，可切换查看子代；研究设计图的依据保存在 `data/pedigree-designs.json`。家系规模、论文分析样本以及归档中的样本范围可能不同。采样地及可核实的亲子边可从详情页下载 TSV。

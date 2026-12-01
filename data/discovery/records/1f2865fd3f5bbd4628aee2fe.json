@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.24272/j.issn.2095-8137.2023.270",
+  "doi": "10.24272/j.issn.2095-8137.2023.270",
+  "pmid": "38485503",
+  "pmcid": "PMC11017084",
+  "title": "Deciphering the population structure and genetic basis of growth traits from whole-genome resequencing of the leopard coral grouper (Plectropomus leopardus)",
+  "authors": "Shao-Xuan Wu, Qi-Fan Zeng, Wen-Tao Han, Meng-Ya Wang, Hui Ding, Ming-Xuan Teng, Ming-Yi Wang, Pei-Yu Li, Xin Gao, Zhen-Min Bao, Bo Wang, Jing-Jie Hu",
+  "journal": "Zoological Research",
+  "published": "2024-03-18",
+  "kind": "publication",
+  "url": "https://doi.org/10.24272/j.issn.2095-8137.2023.270",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA955737",
+      "taxon": "Plectropomus leopardus",
+      "count": 326,
+      "archive_url": "https://doi.org/10.57760/sciencedb.14280",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA955737",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.24272/j.issn.2095-8137.2023.270",
+      "locator": "Abstract: 326 individuals across six groups. Multiple data access routes in the deposit statement."
+    }
+  ],
+  "versions": []
+}

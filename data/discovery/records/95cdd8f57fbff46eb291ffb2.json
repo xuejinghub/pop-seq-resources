@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.3390/ani15111626",
+  "doi": "10.3390/ani15111626",
+  "pmid": "40509092",
+  "pmcid": "PMC12153678",
+  "title": "Global Whole-Genome Resequencing of Beef Cattle Reveals Characteristic Traits Related Genes in Pinan Cattle",
+  "authors": "Dongdong Bo, Yuanyuan Wang, Yilin Bai, Jing Li, Jiameng Shen, Jinxiao Wei, Yueyu Bai, Huitong Zhou",
+  "journal": "Animals : an Open Access Journal from MDPI",
+  "published": "2025-05-31",
+  "kind": "publication",
+  "url": "https://doi.org/10.3390/ani15111626",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[4]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "CRA016186",
+      "taxon": "Bos taurus",
+      "count": 10,
+      "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA016186",
+      "unit": "individuals",
+      "depth": "15.43× mean for the combined 352-cattle analysis"
+    }
+  ],
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12153678.1/PMC12153678.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "b74b6f89d86a8028110d1eff465e88048f104ca89e1805b2750ce936de970b00"
+    }
+  ],
+  "projects": [
+    {
+      "project": "CRA016186",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3390/ani15111626",
+      "locator": "Study design, Table S1/S2 and GSA data statement. Count is the 10 Pinan animals, not the entire comparison panel."
+    },
+    {
+      "project": "CRA016186",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12153678.1/PMC12153678.1.xml",
+      "locator": "notes[4]"
+    }
+  ],
+  "versions": [],
+  "manifest": "95cdd8f57fbff46eb291ffb2-samples.tsv"
+}

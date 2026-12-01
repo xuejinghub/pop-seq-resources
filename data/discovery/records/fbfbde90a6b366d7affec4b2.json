@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "PRJNA750928",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA750928",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3390/plants10112514",
+      "relation": "data availability statement"
+    }
+  ]
+}

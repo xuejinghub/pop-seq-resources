@@ -1,0 +1,21 @@
+{
+  "type": "project",
+  "id": "SRP052017",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ebi.ac.uk/ena/browser/view/SRP052017",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/ncomms12950",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1038/ncomms12950",
+      "relation": "data availability statement"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/molbev/msaa248",
+  "doi": "10.1093/molbev/msaa248",
+  "pmid": "32986826",
+  "pmcid": "PMC7947840",
+  "title": "Population Genomics Reveals Incipient Speciation, Introgression, and Adaptation in the African Mona Monkey (Cercopithecus mona)",
+  "authors": "Adeola Oluwakemi Ayoola, Bao-Lin Zhang, Richard P Meisel, Lotanna M Nneji, Yong Shao, Olanrewaju B Morenikeji, Adeniyi C Adeola, Said I Ng’ang’a, Babafemi G Ogunjemite, Agboola O Okeyoyin, Christian Roos, Dong-Dong Wu, Rasmus Nielsen",
+  "journal": "Molecular Biology and Evolution",
+  "published": "2020-09-28",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/molbev/msaa248",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[29]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA595456",
+      "taxon": "Cercopithecus mitis; Cercopithecus mona",
+      "count": 15,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA595456",
+      "unit": "BioSamples",
+      "depth": "24.5× mean for the focal resequenced individuals (22–31×)"
+    }
+  ],
+  "sample_fact_rows": 6,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7947840.1/PMC7947840.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "299cfa29d6ca9e0d594e22a9197de74a568fb2982ae6c90b73fb483a72a16d50"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA595456",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/molbev/msaa248",
+      "locator": "Results, supplementary Table S4; archive also contains reference work. Count is the archive WGS sample count, not a study-wide individual count."
+    },
+    {
+      "project": "PRJNA595456",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7947840.1/PMC7947840.1.xml",
+      "locator": "sec[29]"
+    }
+  ],
+  "versions": [],
+  "manifest": "8c671e8cec6569a5692ab5a7-samples.tsv"
+}

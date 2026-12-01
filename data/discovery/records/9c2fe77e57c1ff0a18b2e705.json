@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA595456",
+  "title": "Population Genomics Reveals Incipient Speciation, Introgression, and Adaptation in the African Mona Monkey (Cercopithecus mona)",
+  "taxon": "Cercopithecus mitis; Cercopithecus mona",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA595456",
+  "origin": "reviewed cohort",
+  "runs": 25,
+  "biosamples": 15,
+  "biosamples_tsv": "9c2fe77e57c1ff0a18b2e705-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/molbev/msaa248",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1093/molbev/msaa248",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "9c2fe77e57c1ff0a18b2e705-runs.tsv"
+}

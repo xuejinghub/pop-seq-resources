@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1002/eap.3062",
+  "doi": "10.1002/eap.3062",
+  "pmid": "39611546",
+  "pmcid": "PMC11736093",
+  "title": "Genomics identifies koala populations at risk across eastern Australia",
+  "authors": "Elspeth A. McLennan, Toby G. L. Kovacs, Luke W. Silver, Zhiliang Chen, Frederick R. Jaya, Simon Y. W. Ho, Katherine Belov, Carolyn J. Hogg",
+  "journal": "Ecological Applications",
+  "published": "2024-11-29",
+  "kind": "publication",
+  "url": "https://doi.org/10.1002/eap.3062",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA940526",
+      "taxon": "Phascolarctos cinereus",
+      "count": 413,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA940526",
+      "unit": "individuals",
+      "depth": "32.18× mean across the 413 retained genomes (11.3–66.8×)"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA940526",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1002/eap.3062",
+      "locator": "Results: final cohort after QC; raw archive includes additional samples."
+    }
+  ],
+  "versions": []
+}

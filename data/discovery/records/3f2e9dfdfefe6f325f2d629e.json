@@ -1,0 +1,84 @@
+{
+  "type": "paper",
+  "id": "doi:10.1371/journal.pgen.1004830",
+  "doi": "10.1371/journal.pgen.1004830",
+  "pmid": "25474574",
+  "pmcid": "PMC4256280",
+  "title": "Extensive Copy-Number Variation of Young Genes across Stickleback Populations",
+  "authors": "Frédéric J. J. Chain, Philine G. D. Feulner, Mahesh Panchal, Christophe Eizaguirre, Irene E. Samonte, Martin Kalbe, Tobias L. Lenz, Monika Stoll, Erich Bornberg-Bauer, Manfred Milinski, Thorsten B. H. Reusch, Jianzhi Zhang",
+  "journal": "PLoS Genetics",
+  "published": "2014-12-04",
+  "kind": "publication",
+  "url": "https://doi.org/10.1371/journal.pgen.1004830",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[1]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJEB5198",
+      "taxon": "Gasterosteus aculeatus",
+      "count": 66,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB5198",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 16,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4256280.1/PMC4256280.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "61cdf6a80ee98485a13fe9732553abadbca4807ebfa177ad580b920d1415efc4"
+    }
+  ],
+  "projects": [
+    {
+      "project": "ERP004574",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4256280.1/PMC4256280.1.xml",
+      "locator": "body/p[32]"
+    },
+    {
+      "project": "ERP004574",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4256280.1/PMC4256280.1.xml",
+      "locator": "body/p[4]"
+    },
+    {
+      "project": "ERP004574",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4256280.1/PMC4256280.1.xml",
+      "locator": "custom-meta[18]"
+    },
+    {
+      "project": "ERP004574",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4256280.1/PMC4256280.1.xml",
+      "locator": "notes[1]"
+    },
+    {
+      "project": "PRJEB5198",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1371/journal.pgen.1004830",
+      "locator": "Abstract and Data availability: 11 populations; ENA PRJEB5198 / ERP004574."
+    },
+    {
+      "project": "PRJEB5198",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4256280.1/PMC4256280.1.xml",
+      "locator": "custom-meta[18]"
+    },
+    {
+      "project": "PRJEB5198",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4256280.1/PMC4256280.1.xml",
+      "locator": "notes[1]"
+    }
+  ],
+  "versions": [],
+  "manifest": "3f2e9dfdfefe6f325f2d629e-samples.tsv"
+}

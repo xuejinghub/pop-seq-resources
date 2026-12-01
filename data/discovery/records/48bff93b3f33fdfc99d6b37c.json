@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA887484",
+  "title": "A Genomic Evaluation of Six Selected Inbred Lines of the Naturalized Plants of Milk Thistle (Silybum marianum L. Gaertn.) in Korea",
+  "taxon": "Silybum marianum",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA887484",
+  "origin": "reviewed cohort",
+  "runs": 6,
+  "biosamples": 6,
+  "biosamples_tsv": "48bff93b3f33fdfc99d6b37c-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3390/plants12142702",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.3390/plants12142702",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "48bff93b3f33fdfc99d6b37c-runs.tsv"
+}

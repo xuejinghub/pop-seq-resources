@@ -1,0 +1,27 @@
+{
+  "type": "project",
+  "id": "PRJNA743944",
+  "title": "Genetic and genomic architecture in eight strains of the laboratory opossum Monodelphis domestica",
+  "taxon": "Monodelphis domestica",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA743944",
+  "origin": "reviewed cohort",
+  "runs": 9,
+  "biosamples": 9,
+  "biosamples_tsv": "76a3a0ee2dd222b71c2776ec-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/g3journal/jkab389",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1093/g3journal/jkab389",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1093/g3journal/jkab389",
+      "relation": "mentioned in full text"
+    }
+  ],
+  "manifest": "76a3a0ee2dd222b71c2776ec-runs.tsv"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJEB37295",
+  "title": "Chromosomal-level genome assembly of the scimitar-horned oryx: insights into diversity and demography of a species extinct in the wild",
+  "taxon": "Oryx dammah",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB37295",
+  "origin": "reviewed cohort",
+  "runs": 136,
+  "biosamples": 49,
+  "biosamples_tsv": "dff1d82fce4dd7ec910462a1-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/1755-0998.13181",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "dff1d82fce4dd7ec910462a1-runs.tsv"
+}

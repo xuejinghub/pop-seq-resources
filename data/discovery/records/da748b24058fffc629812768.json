@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA312014",
+  "title": "Mutation rate analysis via parent–progeny sequencing of the perennial peach. I. A low rate in woody perennials and a higher mutagenicity in hybrids",
+  "taxon": "Prunus persica, P. mira, P. davidiana × P. persica",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA312014",
+  "origin": "reviewed cohort",
+  "runs": 71,
+  "biosamples": 71,
+  "biosamples_tsv": "da748b24058fffc629812768-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1098/rspb.2016.1016",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "da748b24058fffc629812768-runs.tsv"
+}

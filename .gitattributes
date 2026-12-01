@@ -3,3 +3,5 @@ data/discovery/records/*.tsv whitespace=-blank-at-eol
 data/datasets/*.tsv whitespace=-blank-at-eol
 data/cohort-reviews.tsv whitespace=-blank-at-eol
 data/catalog*.tsv whitespace=-blank-at-eol
+data/datasets/context/*.tsv whitespace=-blank-at-eol
+data/search/*.tsv whitespace=-blank-at-eol

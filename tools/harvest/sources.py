@@ -224,7 +224,7 @@ def datacite(client, start, end, cursor, mode, cfg):
     return items, raw.get("links", {}).get("next") or ""
 
 
-RUN_FIELDS = "study_accession,study_title,run_accession,sample_accession,sample_alias,scientific_name,tax_id,library_strategy,instrument_platform,instrument_model,library_layout,experiment_accession,base_count,fastq_ftp,fastq_md5,fastq_bytes,sex,strain"
+RUN_FIELDS = "study_accession,study_title,run_accession,sample_accession,sample_alias,scientific_name,tax_id,library_strategy,instrument_platform,instrument_model,library_layout,experiment_accession,base_count,fastq_ftp,fastq_md5,fastq_bytes,sex,strain,country,location,lat,lon"
 VAR_FIELDS = "study_accession,study_title,analysis_accession,analysis_title,scientific_name,submitted_ftp"
 
 
@@ -355,13 +355,20 @@ def pubmed(client, start, end, cursor, mode, cfg):
         retstart=offset,
     )
     search = client.json(address(NCBI + "/esearch.fcgi", **params))["esearchresult"]
-    if search.get("errorlist"):
+    if any(search.get("errorlist",{}).values()):
         raise ValueError("PubMed rejected a search term")
     if int(search["count"]) > 9999:
         raise ValueError("PubMed window exceeds ESearch capacity; narrow the search")
     ids = search["idlist"]
     if not ids:
         return [], ""
+    items = pubmed_records(client, ids)
+    return items, str(offset + len(ids)) if offset + len(ids) < int(
+        search["count"]
+    ) else ""
+
+
+def pubmed_records(client, ids):
     root = xml(
         client.bytes(
             address(NCBI + "/efetch.fcgi", db="pubmed", id=",".join(ids), retmode="xml")
@@ -421,9 +428,7 @@ def pubmed(client, start, end, cursor, mode, cfg):
                 url="https://pubmed.ncbi.nlm.nih.gov/" + pmid + "/",
             )
         )
-    return items, str(offset + len(ids)) if offset + len(ids) < int(
-        search["count"]
-    ) else ""
+    return items
 
 
 SOURCES = {

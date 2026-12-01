@@ -144,7 +144,7 @@ def enrich(db, client, cfg, n, day, preferred=None):
                 preferred,
                 preferred,
             ]
-        sql += " ORDER BY attempts, CASE kind WHEN 'lookup' THEN 2 WHEN 'archive' THEN 3 ELSE 1 END, rowid LIMIT 1"
+        sql += " ORDER BY attempts, CASE kind WHEN 'screen_snapshot' THEN 0 WHEN 'lookup' THEN 2 WHEN 'archive' THEN 3 ELSE 1 END, rowid LIMIT 1"
         task = db.db.execute(sql, params).fetchone()
         if task is None:
             break
@@ -175,3 +175,43 @@ def enrich(db, client, cfg, n, day, preferred=None):
             db.db.commit()
             result.append((task["kind"], err))
     return result
+
+
+def schedule_snapshot(db, path, day, batch_size=40):
+    """Schedule at most two batches a day and keep the cursor with the queued work."""
+    import csv
+    import hashlib
+
+    if not path.is_file():
+        return
+    signature = hashlib.sha256(path.read_bytes()).hexdigest()
+    setting = "screening_cursor/" + signature
+    old = db.get("settings", setting)
+    state = json.loads(old["value"]) if old else {"offset": 0, "day": ""}
+    if state["day"] == day:
+        return
+    room = (
+        2
+        - db.db.execute(
+            "select count(*) from tasks where kind='screen_snapshot'"
+        ).fetchone()[0]
+    )
+    if room <= 0:
+        return
+    with path.open(encoding="utf-8-sig") as f:
+        ids = sorted(
+            {
+                r["pmid"]
+                for r in csv.DictReader(f, delimiter="\t")
+                if r["pmid"].isdigit()
+            },
+            key=key,
+        )
+    offset = state["offset"]
+    for _ in range(room):
+        batch = ids[offset : offset + batch_size]
+        if not batch:
+            break
+        db.queue("screen_snapshot", signature[:16] + "/" + str(offset), {"ids": batch})
+        offset += len(batch)
+    db.put("settings", id=setting, value=json.dumps({"offset": offset, "day": day}))

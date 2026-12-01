@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/gigascience/giae070",
+  "doi": "10.1093/gigascience/giae070",
+  "pmid": "39311762",
+  "pmcid": "PMC11417964",
+  "title": "Genomic insights into endangerment and conservation of the garlic-fruit tree (Malania oleifera), a plant species with extremely small populations",
+  "authors": "Yuanting Shen, Lidan Tao, Rengang Zhang, Gang Yao, Minjie Zhou, Weibang Sun, Yongpeng Ma",
+  "journal": "GigaScience",
+  "published": "2024-09-23",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/gigascience/giae070",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[35]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA978997",
+      "taxon": "Malania oleifera",
+      "count": 165,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA978997",
+      "unit": "samples",
+      "depth": "6.5× mean resequencing depth"
+    }
+  ],
+  "sample_fact_rows": 13,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11417964.1/PMC11417964.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "b895acfe8a614db65c4574bb78e4e812c79f8f26a5e83c9ed9ea2937774f58eb"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA978997",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/gigascience/giae070",
+      "locator": "Abstract, population resequencing and Data availability: 16 populations."
+    },
+    {
+      "project": "PRJNA978997",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11417964.1/PMC11417964.1.xml",
+      "locator": "sec[35]"
+    }
+  ],
+  "versions": [],
+  "manifest": "7e13f6da5f32efc5844bcebb-samples.tsv"
+}

@@ -468,6 +468,16 @@ def render(db, root):
                 "自动检索的论文、预印本及归档记录。样本字段附有原始证据，文章中提及某项目不代表全部样本均纳入研究。",
             ),
         )
+        snapshot = root / "data/search/search.json"
+        if snapshot.exists():
+            search = json.loads(snapshot.read_text())
+            hit = search["unique_tiab"]
+            ctrl = search["unique_title_control"]
+            body += f"""<section class="frame cohort-panel"><h2>{t("Literature screening", "文献初筛")}</h2>
+            <p>{t("Publication dates", "发表日期")} {esc(search["publication_from"])} – {esc(search["publication_to"])} · PubMed</p>
+            <p>{t("Sequencing and design terms in titles or abstracts", "题名或摘要匹配测序和研究设计词")} <b>{hit:,}</b> · {t("Title-only control", "相同词仅检索题名")} <b>{ctrl:,}</b></p>
+            <p>{t("Screening hits require confirmation of species, cohort size and a public archive.", "初筛命中须进一步核实物种、队列规模与公共归档，才能进入数据集目录。")}</p>
+            <div class="screening-links"><a href="{prefix}data/search/candidates.tsv">{t("Candidate PMIDs", "候选 PMID")} ↓</a><a href="{prefix}data/search/search.json">{t("Queries and counts", "检索式与计数")} ↓</a><a href="{prefix}data/search/screened.tsv">{t("Study review and release status", "论文核对与收录状态")} ↓</a></div></section>"""
         body += f'''<section class="frame catalog registry-list"><div class="catalog-heading"><h2>{t("Metadata registry", "元数据库")}</h2><a href="{prefix}data/datasets/articles.tsv">{t("Article evidence audit", "逐篇核对清单")} ↓</a><a href="{prefix}data/datasets/incomplete.tsv">{t("Incomplete cohorts", "待补全队列")} ↓</a><a href="{prefix}data/discovery/index.json">JSON ↓</a></div>
         <label>{t("Search", "搜索")} <input type="search" id="registry-query"></label>
         <select id="registry-type" aria-label="{t("Record type", "记录类型")}"><option value="">{t("All records", "全部记录")}</option>{"".join(f'<option value="{k}">{v}</option>' for k, v in labels.items())}</select>

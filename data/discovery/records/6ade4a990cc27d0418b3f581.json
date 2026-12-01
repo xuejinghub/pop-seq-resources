@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA526975",
+  "title": "Whole genomes and transcriptomes reveal adaptation and domestication of pistachio",
+  "taxon": "Pistacia spp.",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA526975",
+  "origin": "reviewed cohort",
+  "runs": 158,
+  "biosamples": 144,
+  "biosamples_tsv": "6ade4a990cc27d0418b3f581-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s13059-019-1686-3",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1186/s13059-019-1686-3",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "6ade4a990cc27d0418b3f581-runs.tsv"
+}

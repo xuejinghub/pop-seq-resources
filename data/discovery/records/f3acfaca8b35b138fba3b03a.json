@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJEB52016",
+  "title": "Development of a High-Density 665 K SNP Array for Rainbow Trout Genome-Wide Genotyping",
+  "taxon": "Oncorhynchus mykiss",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB52016",
+  "origin": "reviewed cohort",
+  "runs": 17,
+  "biosamples": 17,
+  "biosamples_tsv": "f3acfaca8b35b138fba3b03a-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3389/fgene.2022.941340",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.3389/fgene.2022.941340",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "f3acfaca8b35b138fba3b03a-runs.tsv"
+}

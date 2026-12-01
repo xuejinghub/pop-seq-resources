@@ -1,0 +1,78 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/g3journal/jkab389",
+  "doi": "10.1093/g3journal/jkab389",
+  "pmid": "34751383",
+  "pmcid": "PMC8728031",
+  "title": "Genetic and genomic architecture in eight strains of the laboratory opossum Monodelphis domestica",
+  "authors": "Xiao Xiong, Paul B Samollow, Wenqi Cao, Richard Metz, Chao Zhang, Ana C Leandro, John L VandeBerg, Xu Wang, A Rokas",
+  "journal": "G3: Genes|Genomes|Genetics",
+  "published": "2021-11-09",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/g3journal/jkab389",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[21]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA743944",
+      "taxon": "Monodelphis domestica",
+      "count": 9,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA743944",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 7,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8728031.1/PMC8728031.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "53abe4ac3aa406e729803e543063e81a12027e2b4d670cfa1cf829872b5225f1"
+    }
+  ],
+  "projects": [
+    {
+      "project": "GSE45211",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8728031.1/PMC8728031.1.xml",
+      "locator": "body/p[16]"
+    },
+    {
+      "project": "PRJNA743944",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/g3journal/jkab389",
+      "locator": "Data availability: WGS-only subset; the ddRAD-seq material is in PRJNA743991. Count is the archive WGS sample count, not a study-wide individual count."
+    },
+    {
+      "project": "PRJNA743944",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8728031.1/PMC8728031.1.xml",
+      "locator": "body/p[37]"
+    },
+    {
+      "project": "PRJNA743944",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8728031.1/PMC8728031.1.xml",
+      "locator": "sec[21]"
+    },
+    {
+      "project": "PRJNA743991",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8728031.1/PMC8728031.1.xml",
+      "locator": "body/p[37]"
+    },
+    {
+      "project": "PRJNA743991",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8728031.1/PMC8728031.1.xml",
+      "locator": "sec[21]"
+    }
+  ],
+  "versions": [],
+  "manifest": "1131b437fac841f62a8783a6-samples.tsv"
+}

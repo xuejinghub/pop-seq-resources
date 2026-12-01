@@ -116,6 +116,31 @@ def paper(db, item, cfg, force=False):
             "url",
         ],
     )
+    # Retain the discovery field without redistributing article abstracts.
+    for design, pattern in [
+        (
+            "pedigree",
+            r"parent.{0,3}(offspring|progeny)|pedigree|\btrios?\b|segregating (?:family|population)|recombinant inbred",
+        ),
+        (
+            "population",
+            r"population|resequenc|genetic diversity|genomic diversity|accessions|domestication|inbred lines|breed diversity",
+        ),
+    ]:
+        hit = next(
+            (
+                name
+                for name in ("title", "summary")
+                if re.search(pattern, item.get(name) or "", re.I)
+            ),
+            None,
+        )
+        if hit:
+            vals.update(
+                design_hint=design,
+                design_field="abstract" if hit == "summary" else "title",
+            )
+            break
     if old and item["source"] != "Europe PMC":
         vals = {k: v for k, v in vals.items() if not old[k]}
     if not old:
@@ -663,7 +688,39 @@ def process(db, task, client, cfg):
     k = task["kind"]
     target = task["target"]
     p = json.loads(task["payload"])
-    if k == "lookup":
+    if k == "screen_snapshot":
+        from .sources import pubmed_records
+
+        ids = p["ids"]
+        items = pubmed_records(client, ids)
+        found = set()
+        accepted = 0
+        for item in items:
+            if item["pmid"] not in ids:
+                raise ValueError("Unexpected PMID in screening batch")
+            found.add(item["pmid"])
+            if item["kind"] == "retracted publication" or re.search(
+                r"bacteri|microbiom|pathogen|virulen|viral|virom|virus|infections?|clinical|antimicrobial|outbreak|patients?",
+                item["title"],
+                re.I,
+            ):
+                continue
+            if paper(db, item, cfg):
+                accepted += 1
+        if not found:
+            raise ValueError("Empty PubMed screening batch")
+        db.put(
+            "settings",
+            id="screened/" + target,
+            value=dump(
+                {
+                    "retrieved": len(found),
+                    "retained": accepted,
+                    "unavailable": sorted(set(ids) - found),
+                }
+            ),
+        )
+    elif k == "lookup":
         lookup(db, target, p["doi"], client, cfg)
     elif k == "lookup_id":
         query = (

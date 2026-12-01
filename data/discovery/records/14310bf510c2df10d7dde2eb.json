@@ -1,0 +1,72 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/eva.13480",
+  "doi": "10.1111/eva.13480",
+  "pmid": "36426120",
+  "pmcid": "PMC9679240",
+  "title": "Whole‐genome resequencing reveals signature of local adaptation and divergence in wild soybean",
+  "authors": "Jiao Wang, Zhenbin Hu, Xiliang Liao, Zhiyu Wang, Wei Li, Peipei Zhang, Hao Cheng, Qing Wang, Javaid Akhter Bhat, Hui Wang, Biao Liu, Hengyou Zhang, Fang Huang, Deyue Yu",
+  "journal": "Evolutionary Applications",
+  "published": "2022-09-20",
+  "kind": "publication",
+  "url": "https://doi.org/10.1111/eva.13480",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[29]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA597660",
+      "taxon": "Glycine soja",
+      "count": 185,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA597660",
+      "unit": "accessions",
+      "depth": "12× mean across accessions"
+    }
+  ],
+  "sample_fact_rows": 741,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9679240.1/EVA-15-1820-s002.xlsx",
+      "kind": "supplement: EVA-15-1820-s002.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "cafb02e0efe7828e6142717ae73231a9ff1fe5a283eb01cc21a182ddaad6a376"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9679240.1/PMC9679240.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "53979ffdfe355bd03ad9dbc654bf57581d0fabff659e2a9bea0b801bde3c3328"
+    }
+  ],
+  "projects": [
+    {
+      "project": "GSE51007",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9679240.1/PMC9679240.1.xml",
+      "locator": "body/p[39]"
+    },
+    {
+      "project": "PRJNA597660",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/eva.13480",
+      "locator": "Results, resequencing and variant detection; Data availability."
+    },
+    {
+      "project": "PRJNA597660",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9679240.1/PMC9679240.1.xml",
+      "locator": "body/p[8]"
+    },
+    {
+      "project": "PRJNA597660",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9679240.1/PMC9679240.1.xml",
+      "locator": "sec[29]"
+    }
+  ],
+  "versions": [],
+  "manifest": "14310bf510c2df10d7dde2eb-samples.tsv"
+}

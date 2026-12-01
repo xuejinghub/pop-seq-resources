@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1016/j.isci.2026.115539",
+  "doi": "10.1016/j.isci.2026.115539",
+  "pmid": "42006376",
+  "pmcid": "PMC13091521",
+  "title": "The pangenome of Acanthopagrus provides genomic variation evidence for genetic diversity",
+  "authors": "Yan Hu, Wenhao Wang, Hao Wang, Zhanyuan Gao, Xinru Zhu, Yuchen Yang, Jianguo Lu",
+  "journal": "iScience",
+  "published": "2026-03-30",
+  "kind": "publication",
+  "url": "https://doi.org/10.1016/j.isci.2026.115539",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1380438",
+      "taxon": "Acanthopagrus latus",
+      "count": 80,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1380438",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA1380438",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1016/j.isci.2026.115539",
+      "locator": "Key resources table and Data availability: 80 resequenced genomes; Hi-C and transcriptome libraries excluded."
+    }
+  ],
+  "versions": []
+}

@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41588-020-00722-w",
+  "doi": "10.1038/s41588-020-00722-w",
+  "pmid": "33106631",
+  "pmcid": null,
+  "title": "Triticum population sequencing provides insights into wheat adaptation.",
+  "authors": "Zhou Y, Zhao X, Li Y, Xu J, Bi A, Kang L, Xu D, Chen H, Wang Y, Wang YG, Liu S, Jiao C, Lu H, Wang J, Yin C, Jiao Y, Lu F.",
+  "journal": "Nature genetics",
+  "published": "2020-10-26",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/33106631",
+  "license": null,
+  "fulltext": "open JATS unavailable",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA663409",
+      "taxon": "Triticum spp.; Aegilops tauschii",
+      "count": 414,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA663409",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA663409",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41588-020-00722-w",
+      "locator": "VMap 1.0; NCBI BioProject PRJNA663409 and NGDC GVM000082. The linked raw project covers a subset of the paper-wide panel."
+    }
+  ],
+  "versions": []
+}

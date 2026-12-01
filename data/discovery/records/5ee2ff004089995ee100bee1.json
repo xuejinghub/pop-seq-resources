@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA940526",
+  "title": "Genomics identifies koala populations at risk across eastern Australia",
+  "taxon": "Phascolarctos cinereus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA940526",
+  "origin": "reviewed cohort",
+  "runs": 430,
+  "biosamples": 430,
+  "biosamples_tsv": "5ee2ff004089995ee100bee1-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1002/eap.3062",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "5ee2ff004089995ee100bee1-runs.tsv"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "GSE51007",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE51007",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/eva.13480",
+      "relation": "mentioned in full text"
+    }
+  ]
+}

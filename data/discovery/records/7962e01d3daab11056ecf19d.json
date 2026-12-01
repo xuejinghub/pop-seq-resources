@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA484107",
+  "title": "Relaxed purifying selection in autopolyploids drives transposable element over-accumulation which provides variants for local adaptation",
+  "taxon": "Arabidopsis arenosa; Arabidopsis croatica",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA484107",
+  "origin": "reviewed cohort",
+  "runs": 291,
+  "biosamples": 291,
+  "biosamples_tsv": "7962e01d3daab11056ecf19d-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41467-019-13730-0",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1038/s41467-019-13730-0",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "7962e01d3daab11056ecf19d-runs.tsv"
+}

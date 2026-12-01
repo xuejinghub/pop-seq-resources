@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJEB30082",
+  "title": "Genome‐wide identification and analysis of heterotic loci in three maize hybrids",
+  "taxon": "Zea mays",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB30082",
+  "origin": "reviewed cohort",
+  "runs": 6,
+  "biosamples": 6,
+  "biosamples_tsv": "3a842289789342a206a00c6d-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/pbi.13186",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1111/pbi.13186",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "3a842289789342a206a00c6d-runs.tsv"
+}

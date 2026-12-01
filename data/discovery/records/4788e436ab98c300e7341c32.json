@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1371/journal.pbio.3000838",
+  "doi": "10.1371/journal.pbio.3000838",
+  "pmid": "32804933",
+  "pmcid": "PMC7467331",
+  "title": "A comparison of humans and baboons suggests germline mutation rates do not track cell divisions",
+  "authors": "Felix L. Wu, Alva I. Strand, Laura A. Cox, Carole Ober, Jeffrey D. Wall, Priya Moorjani, Molly Przeworski, Nick H. Barton",
+  "journal": "PLoS Biology",
+  "published": "2020-08-17",
+  "kind": "publication",
+  "url": "https://doi.org/10.1371/journal.pbio.3000838",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "pedigree",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA433868",
+      "taxon": "Papio anubis",
+      "count": 29,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA433868",
+      "unit": "individuals",
+      "depth": "45× mean for the baboon pedigrees"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA433868",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1371/journal.pbio.3000838",
+      "locator": "Results, Figure 1 and Data availability; only the two baboon pedigrees are listed."
+    }
+  ],
+  "versions": []
+}

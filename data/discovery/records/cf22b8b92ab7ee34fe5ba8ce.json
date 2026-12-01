@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/nbt.3096",
+  "doi": "10.1038/nbt.3096",
+  "pmid": "25643055",
+  "pmcid": null,
+  "title": "Resequencing 302 wild and cultivated accessions identifies genes related to domestication and improvement in soybean.",
+  "authors": "Zhou Z, Jiang Y, Wang Z, Gou Z, Lyu J, Li W, Yu Y, Shu L, Zhao Y, Ma Y, Fang C, Shen Y, Liu T, Li C, Li Q, Wu M, Wang M, Wu Y, Dong Y, Wan W, Wang X, Ding Z, Gao Y, Xiang H, Zhu B, Lee SH, Wang W, Tian Z.",
+  "journal": "Nature biotechnology",
+  "published": "2015-02-02",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/25643055",
+  "license": null,
+  "fulltext": "open JATS unavailable",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA257011",
+      "taxon": "Glycine max; Glycine soja",
+      "count": 302,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA257011",
+      "unit": "accessions",
+      "depth": ">11× as reported for the resequenced accessions"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA257011",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/nbt.3096",
+      "locator": "Abstract; SRA SRP045129 and linked BioProject."
+    }
+  ],
+  "versions": []
+}

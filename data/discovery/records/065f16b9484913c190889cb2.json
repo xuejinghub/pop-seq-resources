@@ -1,0 +1,132 @@
+{
+  "type": "paper",
+  "id": "doi:10.7554/elife.43606",
+  "doi": "10.7554/elife.43606",
+  "pmid": "30806624",
+  "pmcid": "PMC6426441",
+  "title": "Long-term balancing selection drives evolution of immunity genes in Capsella",
+  "authors": "Daniel Koenig, Jörg Hagmann, Rachel Li, Felix Bemm, Tanja Slotte, Barbara Neuffer, Stephen I Wright, Detlef Weigel, Molly Przeworski, Ian T Baldwin",
+  "journal": "eLife",
+  "published": "2019-02-26",
+  "kind": "publication",
+  "url": "https://doi.org/10.7554/elife.43606",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[29]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJEB6689",
+      "taxon": "Capsella orientalis; Capsella rubella",
+      "count": 68,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB6689",
+      "unit": "BioSamples",
+      "depth": "30–126× realised coverage in the reported sequencing methods"
+    }
+  ],
+  "sample_fact_rows": 324,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6426441.1/PMC6426441.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "8303882e12fdb3764e64c1fe84c5dcd49c11c8a06b6be804dabe6749ac0a84cb"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6426441.1/elife-43606-fig1-data1.xlsx",
+      "kind": "supplement: elife-43606-fig1-data1.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "9681d65f3c66c35233f423d4376837bc3b73cf7c56e0a16d65b6b65ba8aae636"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6426441.1/elife-43606-fig1-data2.xlsx",
+      "kind": "supplement: elife-43606-fig1-data2.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "dcbc8f21dcb06d2cd44df535a4a6d30647f295da1195be740506d50054999cc8"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6426441.1/elife-43606-fig2-data1.xlsx",
+      "kind": "supplement: elife-43606-fig2-data1.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "08e72f2d0d98e1d4d5d9dfdb0799a70b55eb0026fe06a01619d1b738ed0cbc74"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6426441.1/elife-43606-fig2-data2.xlsx",
+      "kind": "supplement: elife-43606-fig2-data2.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "8e1302094684438e8c1e8e450ff50b8cde7fd1eca37b9c0e071c1e5ecf0fbe0e"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6426441.1/elife-43606-fig4-data1.xlsx",
+      "kind": "supplement: elife-43606-fig4-data1.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "300537b012575d7df4918f3712f71d3b8fd4003ac3fc84c295035bcf812d8043"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6426441.1/elife-43606-fig4-data2.xlsx",
+      "kind": "supplement: elife-43606-fig4-data2.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "bf8c68564b914cdaf56e0f069060431f4920d2861aa42677c98f9cc032cf6d86"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6426441.1/elife-43606-fig5-data1.xlsx",
+      "kind": "supplement: elife-43606-fig5-data1.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "bf92f9aae00d93beb6d65d497ab62e5db3ac1f3475db38dc4945dbc25c05a44c"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6426441.1/elife-43606-supp1.csv",
+      "kind": "supplement: elife-43606-supp1.csv",
+      "license": "CC BY 4.0",
+      "sha256": "0b72881c968b6fc6e2d8db87cc82124e36bc5e0fcfa204277127dc95677684c8"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6426441.1/elife-43606-supp2.csv",
+      "kind": "supplement: elife-43606-supp2.csv",
+      "license": "CC BY 4.0",
+      "sha256": "f07219a07b9af491250cc8f1b1b7e629cba17089edf00d062d1161909246c715"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6426441.1/elife-43606-supp3.csv",
+      "kind": "supplement: elife-43606-supp3.csv",
+      "license": "CC BY 4.0",
+      "sha256": "5cf038140d3bfcb0b7bd36bfad5d8297c40e84debe2d2ac01fae7b567f88d55e"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6426441.1/elife-43606-supp4.csv",
+      "kind": "supplement: elife-43606-supp4.csv",
+      "license": "CC BY 4.0",
+      "sha256": "2564fe6014a9fbdee539fe9a66ec0444f47f47bfcac338c52d32b6860cae7674"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6426441.1/elife-43606-supp5.csv",
+      "kind": "supplement: elife-43606-supp5.csv",
+      "license": "CC BY 4.0",
+      "sha256": "0bfaa297d6132a7a5a59e4d732a19a979d656fce70cb95254bc3a24182b87ab8"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6426441.1/elife-43606-supp6.csv",
+      "kind": "supplement: elife-43606-supp6.csv",
+      "license": "CC BY 4.0",
+      "sha256": "f03aa8615a9f13129068df87be1276ed7a12ace04f1ec484f37aeeab4d49b633"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB6689",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.7554/elife.43606",
+      "locator": "Methods: plant material, genome resequencing; Figure 1 source data 1. Archive subset shown. Count is the archive WGS sample count, not a study-wide individual count."
+    },
+    {
+      "project": "PRJEB6689",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6426441.1/PMC6426441.1.xml",
+      "locator": "sec[29]"
+    }
+  ],
+  "versions": [],
+  "manifest": "065f16b9484913c190889cb2-samples.tsv"
+}

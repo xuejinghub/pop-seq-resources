@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/gigascience/giae029",
+  "doi": "10.1093/gigascience/giae029",
+  "pmid": "38869149",
+  "pmcid": "PMC11170218",
+  "title": "Exploring the role of polymorphic interspecies structural variants in reproductive isolation and adaptive divergence in Eucalyptus",
+  "authors": "Scott Ferguson, Ashley Jones, Kevin Murray, Rose L Andrew, Benjamin Schwessinger, Helen Bothwell, Justin Borevitz",
+  "journal": "GigaScience",
+  "published": "2024-06-13",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/gigascience/giae029",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[27]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA578806",
+      "taxon": "Eucalyptus spp.",
+      "count": 1188,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA578806",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 4,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11170218.1/PMC11170218.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "8a93f9df95a821cf55ad0f4e95ee79bf200537ce285d5ed300377ad7387c8b05"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA509734",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11170218.1/PMC11170218.1.xml",
+      "locator": "sec[27]"
+    },
+    {
+      "project": "PRJNA578806",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/gigascience/giae029",
+      "locator": "Data availability statement; public archive panel is broader than the two focal species used in the analysis. Count is the archive WGS sample count, not a study-wide individual count."
+    },
+    {
+      "project": "PRJNA578806",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11170218.1/PMC11170218.1.xml",
+      "locator": "sec[27]"
+    }
+  ],
+  "versions": [],
+  "manifest": "e19b70de77206b06d4ec59a7-samples.tsv"
+}

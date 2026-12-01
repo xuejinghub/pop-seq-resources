@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA1380438",
+  "title": "The pangenome of Acanthopagrus provides genomic variation evidence for genetic diversity",
+  "taxon": "Acanthopagrus latus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1380438",
+  "origin": "reviewed cohort",
+  "runs": 80,
+  "biosamples": 80,
+  "biosamples_tsv": "c2437da9837c7556bac4abee-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1016/j.isci.2026.115539",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "c2437da9837c7556bac4abee-runs.tsv"
+}

@@ -1,0 +1,66 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/gbe/evaa027",
+  "doi": "10.1093/gbe/evaa027",
+  "pmid": "32053199",
+  "pmcid": "PMC7144551",
+  "title": "Darwin’s Fancy Revised: An Updated Understanding of the Genomic Constitution of Pigeon Breeds",
+  "authors": "George Pacheco, Hein van Grouw, Michael D Shapiro, Marcus Thomas P Gilbert, Filipe Garrett Vieira, Jay Storz",
+  "journal": "Genome Biology and Evolution",
+  "published": "2020-04-06",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/gbe/evaa027",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "",
+  "availability_location": "",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA167554",
+      "taxon": "Columba livia",
+      "count": 52,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA167554",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 9,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7144551.1/PMC7144551.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "729ce82ffc077fec7476a59e774196a447df0698278be75f76fca59bf0c71c71"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA167554",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/gbe/evaa027",
+      "locator": "One publicly reused WGS project in the pigeon breed study. Archive count, not a new sequencing claim. Count is the archive WGS sample count, not a study-wide individual count."
+    },
+    {
+      "project": "PRJNA167554",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7144551.1/PMC7144551.1.xml",
+      "locator": "body/p[7]"
+    },
+    {
+      "project": "PRJNA284526",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7144551.1/PMC7144551.1.xml",
+      "locator": "body/p[7]"
+    },
+    {
+      "project": "PRJNA427400",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7144551.1/PMC7144551.1.xml",
+      "locator": "body/p[7]"
+    }
+  ],
+  "versions": [],
+  "manifest": "6d71adc19d813de60ed5247e-samples.tsv"
+}

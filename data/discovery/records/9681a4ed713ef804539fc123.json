@@ -1,0 +1,66 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fgene.2022.941340",
+  "doi": "10.3389/fgene.2022.941340",
+  "pmid": "35923696",
+  "pmcid": "PMC9340366",
+  "title": "Development of a High-Density 665 K SNP Array for Rainbow Trout Genome-Wide Genotyping",
+  "authors": "Maria Bernard, Audrey Dehaullon, Guangtu Gao, Katy Paul, Henri Lagarde, Mathieu Charles, Martin Prchal, Jeanne Danon, Lydia Jaffrelo, Charles Poncet, Pierre Patrice, Pierrick Haffray, Edwige Quillet, Mathilde Dupont-Nivet, Yniv Palti, Delphine Lallias, Florence Phocas",
+  "journal": "Frontiers in Genetics",
+  "published": "2022-07-18",
+  "kind": "publication",
+  "url": "https://doi.org/10.3389/fgene.2022.941340",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[17]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJEB52016",
+      "taxon": "Oncorhynchus mykiss",
+      "count": 17,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB52016",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 30,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9340366.1/PMC9340366.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "1bedbfe9b64b38da86b97b382f8b6ffdb937bba13343de7a43a94d9e1cdc52be"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB51847",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9340366.1/PMC9340366.1.xml",
+      "locator": "sec[17]"
+    },
+    {
+      "project": "PRJEB52016",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3389/fgene.2022.941340",
+      "locator": "One of two ENA sequence projects reported for French isogenic lines. SNP array sample totals not used. Count is the archive WGS sample count, not a study-wide individual count."
+    },
+    {
+      "project": "PRJEB52016",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9340366.1/PMC9340366.1.xml",
+      "locator": "sec[17]"
+    },
+    {
+      "project": "PRJNA681179",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9340366.1/PMC9340366.1.xml",
+      "locator": "body/p[9]"
+    }
+  ],
+  "versions": [],
+  "manifest": "9681a4ed713ef804539fc123-samples.tsv"
+}

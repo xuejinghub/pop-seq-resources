@@ -1,0 +1,27 @@
+{
+  "type": "project",
+  "id": "PRJNA272379",
+  "title": "Feralisation targets different genomic loci to domestication in the chicken",
+  "taxon": "Gallus gallus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA272379",
+  "origin": "reviewed cohort",
+  "runs": 24,
+  "biosamples": 24,
+  "biosamples_tsv": "075f9464572ccbdf978b1c36-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/ncomms12950",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1038/ncomms12950",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1038/ncomms12950",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "075f9464572ccbdf978b1c36-runs.tsv"
+}

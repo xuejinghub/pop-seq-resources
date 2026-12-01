@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.3390/plants12142702",
+  "doi": "10.3390/plants12142702",
+  "pmid": "37514316",
+  "pmcid": "PMC10384142",
+  "title": "A Genomic Evaluation of Six Selected Inbred Lines of the Naturalized Plants of Milk Thistle (Silybum marianum L. Gaertn.) in Korea",
+  "authors": "Jeehyoung Shim, Su Young Hong, Jae-Hyuk Han, Yeisoo Yu, Eunae Yoo, Jungsook Sung, Joong Hyoun Chin, O New Lee, Alex Troitsky",
+  "journal": "Plants",
+  "published": "2023-07-20",
+  "kind": "publication",
+  "url": "https://doi.org/10.3390/plants12142702",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[2]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA887484",
+      "taxon": "Silybum marianum",
+      "count": 6,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA887484",
+      "unit": "strains",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10384142.1/PMC10384142.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "3c97fce250a39b230b30b065b669991a48757897b8d8841fa2c2b80c25c978e2"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA887484",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3390/plants12142702",
+      "locator": "Title and Data availability: six inbred accessions, M01 through M06."
+    },
+    {
+      "project": "PRJNA887484",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10384142.1/PMC10384142.1.xml",
+      "locator": "notes[2]"
+    }
+  ],
+  "versions": [],
+  "manifest": "18929d8b9d104647a8b47de3-samples.tsv"
+}

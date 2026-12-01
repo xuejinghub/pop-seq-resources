@@ -1,0 +1,90 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41598-018-23984-1",
+  "doi": "10.1038/s41598-018-23984-1",
+  "pmid": "29618750",
+  "pmcid": "PMC5884791",
+  "title": "Evolution of Sex Determination Loci in Atlantic Salmon",
+  "authors": "James Kijas, Sean McWilliam, Marina Naval Sanchez, Peter Kube, Harry King, Bradley Evans, Torfinn Nome, Sigbjørn Lien, Klara Verbyla",
+  "journal": "Scientific Reports",
+  "published": "2018-04-04",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41598-018-23984-1",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "access conditions reported",
+  "availability_location": "sec[16]",
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [
+    {
+      "id": "PRJNA403334",
+      "taxon": "Salmo salar",
+      "count": 19,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA403334",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 26,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5884791.1/PMC5884791.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "2c79ad0d237fd6b7ee8ecf551c4b3d8ee84cdc83ef74efdaa88a2b21b03b7b7f"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB24419",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5884791.1/PMC5884791.1.xml",
+      "locator": "body/p[28]"
+    },
+    {
+      "project": "PRJEB24419",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5884791.1/PMC5884791.1.xml",
+      "locator": "sec[16]"
+    },
+    {
+      "project": "PRJNA403334",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41598-018-23984-1",
+      "locator": "Data availability: newly sequenced Tasmanian salmon subset."
+    },
+    {
+      "project": "PRJNA403334",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5884791.1/PMC5884791.1.xml",
+      "locator": "body/p[28]"
+    },
+    {
+      "project": "PRJNA403334",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5884791.1/PMC5884791.1.xml",
+      "locator": "sec[16]"
+    },
+    {
+      "project": "SRP059652",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5884791.1/PMC5884791.1.xml",
+      "locator": "body/p[24]"
+    },
+    {
+      "project": "SRP059652",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5884791.1/PMC5884791.1.xml",
+      "locator": "body/p[28]"
+    },
+    {
+      "project": "SRP059652",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5884791.1/PMC5884791.1.xml",
+      "locator": "sec[16]"
+    }
+  ],
+  "versions": [],
+  "manifest": "7e80b8d6c43175981d796aa8-samples.tsv"
+}

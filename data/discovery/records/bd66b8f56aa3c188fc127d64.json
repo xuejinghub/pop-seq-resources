@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "CRA000978",
+  "title": null,
+  "taxon": null,
+  "url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA000978",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s13059-019-1686-3",
+      "relation": "data availability statement"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA1227245",
+  "title": "Genomic Insights into Local Adaptation and Evolutionary Trajectories of Propylea japonica",
+  "taxon": "Propylea japonica",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1227245",
+  "origin": "reviewed cohort",
+  "runs": 163,
+  "biosamples": 163,
+  "biosamples_tsv": "4057242b8763872180f7c8d4-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3390/biom16030421",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.3390/biom16030421",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "4057242b8763872180f7c8d4-runs.tsv"
+}

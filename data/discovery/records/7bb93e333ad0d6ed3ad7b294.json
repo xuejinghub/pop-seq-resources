@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA532579",
+  "title": "Massive haplotypes underlie ecotypic differentiation in sunflowers",
+  "taxon": "Helianthus annuus; H. petiolaris; H. argophyllus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA532579",
+  "origin": "reviewed cohort",
+  "runs": 2184,
+  "biosamples": 1527,
+  "biosamples_tsv": "7bb93e333ad0d6ed3ad7b294-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41586-020-2467-6",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "7bb93e333ad0d6ed3ad7b294-runs.tsv"
+}

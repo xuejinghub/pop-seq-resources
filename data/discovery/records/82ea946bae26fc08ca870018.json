@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/mec.70598",
+  "doi": "10.1111/mec.70598",
+  "pmid": "42902923",
+  "pmcid": "PMC13684056",
+  "title": "When Hybrids Take an Intermediate Route: Genetic Ancestry Shapes Migration Across a Seabird Contact Zone",
+  "authors": "Beñat Garcia‐Urdangarin, Joan Ferrer Obiol, Josephine R. Paris, Ángel Sallent, Guillem Izquierdo‐Arànega, Marc Ragonnet, Isabel Afán, Manuela G. Forero, Joan Navarro, Pedro García, Jacob González‐Solís, Raül Ramos",
+  "journal": "Molecular Ecology",
+  "published": "2026-10-20",
+  "kind": "publication",
+  "url": "https://doi.org/10.1111/mec.70598",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJEB116008",
+      "taxon": "Calonectris spp.",
+      "count": 58,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB116008",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJEB116008",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/mec.70598",
+      "locator": "Study abstract and ENA Data availability: 58 birds with genomic data, including all 50 tracked birds."
+    }
+  ],
+  "versions": []
+}
