@@ -1,0 +1,94 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41586-018-0063-9",
+  "doi": "10.1038/s41586-018-0063-9",
+  "pmid": "29695866",
+  "pmcid": "PMC6784863",
+  "title": "Genomic variation in 3,010 diverse accessions of Asian cultivated rice",
+  "authors": "Wensheng Wang, Ramil Mauleon, Zhiqiang Hu, Dmytro Chebotarov, Shuaishuai Tai, Zhichao Wu, Min Li, Tianqing Zheng, Roven Rommel Fuentes, Fan Zhang, Locedie Mansueto, Dario Copetti, Millicent Sanciangco, Kevin Christian Palis, Jianlong Xu, Chen Sun, Binying Fu, Hongliang Zhang, Yongming Gao, Xiuqin Zhao, Fei Shen, Xiao Cui, Hong Yu, Zichao Li, Miaolin Chen, Jeffrey Detras, Yongli Zhou, Xinyuan Zhang, Yue Zhao, Dave Kudrna, Chunchao Wang, Rui Li, Ben Jia, Jinyuan Lu, Xianchang He, Zhaotong Dong, Jiabao Xu, Yanhong Li, Miao Wang, Jianxin Shi, Jing Li, Dabing Zhang, Seunghee Lee, Wushu Hu, Alexander Poliakov, Inna Dubchak, Victor Jun Ulat, Frances Nikki Borja, John Robert Mendoza, Jauhar Ali, Jing Li, Qiang Gao, Yongchao Niu, Zhen Yue, Ma. Elizabeth B. Naredo, Jayson Talag, Xueqiang Wang, Jinjie Li, Xiaodong Fang, Ye Yin, Jean-Christophe Glaszmann, Jianwei Zhang, Jiayang Li, Ruaraidh Sackville Hamilton, Rod A. Wing, Jue Ruan, Gengyun Zhang, Chaochun Wei, Nickolai Alexandrov, Kenneth L. McNally, Zhikang Li, Hei Leung",
+  "journal": "Nature",
+  "published": "2018-04-25",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41586-018-0063-9",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[31]",
+  "datasets": [
+    {
+      "id": "PRJEB6180",
+      "taxon": "Oryza sativa",
+      "count": 3010,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB6180",
+      "unit": "accessions",
+      "depth": "453-accession SV subset: sequencing depth >20× and mapping depth >15×"
+    }
+  ],
+  "sample_fact_rows": 6048,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6784863.1/41586_2018_63_MOESM3_ESM.xlsx",
+      "kind": "supplement: 41586_2018_63_MOESM3_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "146e70d4a85cac725bae86729f4b713a1cdebf1687d05261faf66520783049c4"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6784863.1/41586_2018_63_MOESM4_ESM.xlsx",
+      "kind": "supplement: 41586_2018_63_MOESM4_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "1fa9e4f7b5bd52c1114f1179b508d79fb6c71157af81675734911da844279dc4"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6784863.1/41586_2018_63_MOESM5_ESM.xlsx",
+      "kind": "supplement: 41586_2018_63_MOESM5_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "cb36cc0802b9fa66ab683cd3398f62f22ee644c37e58e3865ac0c058de924083"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6784863.1/41586_2018_63_MOESM6_ESM.xlsx",
+      "kind": "supplement: 41586_2018_63_MOESM6_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "1c541d02524846b3cb3652c268a1870ccf10e3e5f126d558a407bc825a5b76dd"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6784863.1/PMC6784863.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ac05b07e4fd767704dd1c896321498df489bf8815049037fb707adc879fe7ade"
+    }
+  ],
+  "projects": [
+    {
+      "project": "ERP005654",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6784863.1/PMC6784863.1.xml",
+      "locator": "body/p[56]"
+    },
+    {
+      "project": "ERP005654",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6784863.1/PMC6784863.1.xml",
+      "locator": "sec[31]"
+    },
+    {
+      "project": "PRJEB6180",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41586-018-0063-9",
+      "locator": "Genome mapping and size variation; Extended Data Fig. 4; Supplementary Data 1; Data availability."
+    },
+    {
+      "project": "PRJEB6180",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6784863.1/PMC6784863.1.xml",
+      "locator": "body/p[56]"
+    },
+    {
+      "project": "PRJEB6180",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6784863.1/PMC6784863.1.xml",
+      "locator": "sec[31]"
+    }
+  ],
+  "versions": [],
+  "manifest": "10cbf7b97a7caa12ef778a13-samples.tsv"
+}

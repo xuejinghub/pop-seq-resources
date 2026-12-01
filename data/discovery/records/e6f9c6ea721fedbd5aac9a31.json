@@ -1,0 +1,82 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-05999-2",
+  "doi": "10.1038/s41597-025-05999-2",
+  "pmid": "41168259",
+  "pmcid": "PMC12575873",
+  "title": "Whole genome sequencing data of 14 indigenous Greek goats",
+  "authors": "Antiopi Tsoureki, Sofia Michailidou, Sotiria Vouraki, Evridiki Boukouvala, Georgios Arsenos, Ioannis Sakaridis",
+  "journal": "Scientific Data",
+  "published": "2025-10-30",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41597-025-05999-2",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[8]",
+  "datasets": [
+    {
+      "id": "PRJNA1173400",
+      "taxon": "Capra hircus",
+      "count": 14,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1173400",
+      "unit": "individuals",
+      "depth": "Study-reported mean: 3.18×"
+    }
+  ],
+  "sample_fact_rows": 36,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12575873.1/PMC12575873.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "d35a0ef0d69be71d01ce674c86e7aea2f1980e2813ed3322ecda6fa1c629821a"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB95944",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12575873.1/PMC12575873.1.xml",
+      "locator": "body/p[15]"
+    },
+    {
+      "project": "PRJEB95944",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12575873.1/PMC12575873.1.xml",
+      "locator": "notes[2]"
+    },
+    {
+      "project": "PRJEB95944",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12575873.1/PMC12575873.1.xml",
+      "locator": "sec[8]"
+    },
+    {
+      "project": "PRJNA1173400",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41597-025-05999-2",
+      "locator": "Public study abstract; archived data identifiers."
+    },
+    {
+      "project": "PRJNA1173400",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12575873.1/PMC12575873.1.xml",
+      "locator": "body/p[15]"
+    },
+    {
+      "project": "PRJNA1173400",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12575873.1/PMC12575873.1.xml",
+      "locator": "notes[2]"
+    },
+    {
+      "project": "PRJNA1173400",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12575873.1/PMC12575873.1.xml",
+      "locator": "sec[8]"
+    }
+  ],
+  "versions": [],
+  "manifest": "e6f9c6ea721fedbd5aac9a31-samples.tsv"
+}

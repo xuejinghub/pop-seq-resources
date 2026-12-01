@@ -33,6 +33,21 @@ FIELDS = {
         "strain id",
         "biosample",
         "sample accession",
+        "sample no",
+        "accession id",
+        "sample code",
+        "animal",
+        "identifier",
+        "bird id",
+        "strain name",
+        "sample number",
+        "sampleid",
+        "individual name",
+        "accession name",
+        "ind",
+        "id in vcf",
+        "3k dna iris unique id",
+        "dna id",
     ],
     "biosample": ["biosample", "biosample accession", "sample accession", "biosam id"],
     "run": [
@@ -53,13 +68,43 @@ FIELDS = {
     "depth": [
         "depth",
         "mean depth",
-        "coverage",
         "average depth",
         "sequencing depth",
         "mean coverage",
         "average coverage",
         "effectiveautosomalmeancoverage",
+        "sequencing depth x",
+        "depth x",
+        "depth fold",
+        "average sequencing depth",
+        "mean sequencing depth",
+        "coverage x",
+        "sequencing coverage x",
+        "depth of coverage",
+        "average sequencing depth x",
+        "mean depth x",
+        "sequence depth",
+        "mean mapping depth",
+        "effective autosomal mean coverage",
+        "mapping coverage",
+        "meandp",
+        "resequencing depth",
+        "mapping depth",
     ],
+    "coverage (as labelled)": ["coverage"],
+    "collection locality": [
+        "location",
+        "sampling location",
+        "collection site",
+        "sampling site",
+        "country",
+        "country origin updated",
+        "country origin supplied",
+        "sampling place",
+    ],
+    "read pairs": ["read pairs", "number of read pairs"],
+    "sequenced bases": ["total bases", "clean bases", "number of bases"],
+    "platform": ["sequencing platform", "sequencer", "platform"],
     "assembly": ["assembly", "genome assembly", "reference genome"],
 }
 
@@ -76,6 +121,22 @@ def clean(text):
 
 def text(el):
     return clean("".join(el.itertext())) if el is not None else ""
+
+
+def accession_text(el):
+    # Inline reference numbers immediately following an accession are not part of its ID.
+    if el is None:
+        return ""
+    parts = [el.text or ""]
+    for child in el:
+        if child.tag == "xref" and child.get("ref-type") == "bibr":
+            parts.append(" ")
+        elif child.tag in ("td", "th", "tr", "table", "table-wrap", "p", "sup"):
+            parts.extend([" ", accession_text(child), " "])
+        else:
+            parts.append(accession_text(child))
+        parts.append(child.tail or "")
+    return "".join(parts)
 
 
 def shorttag(e):
@@ -119,7 +180,9 @@ def norm(s):
     return re.sub("[^a-z0-9]+", " ", clean(s).lower()).strip()
 
 
-def observation(db, paper, subject, attribute, value, source, locator, license):
+def observation(
+    db, paper, subject, attribute, value, source, locator, license, metric=None
+):
     subject = clean(subject)
     value = clean(value)
     if (
@@ -140,6 +203,7 @@ def observation(db, paper, subject, attribute, value, source, locator, license):
         source=source,
         locator=locator,
         license=license,
+        **({"metric": metric} if metric else {}),
     )
 
 
@@ -147,6 +211,7 @@ def table(db, paper, rows, source, locator, license):
     mapping = {}
     identity = None
     written = 0
+    depth_header = ""
     for pos, row in enumerate(rows, 1):
         if pos > MAX_ROWS:
             raise ValueError("Metadata table too long")
@@ -161,8 +226,15 @@ def table(db, paper, rows, source, locator, license):
             for attr, words in FIELDS.items():
                 for word in words:
                     if word in headers:
-                        mapping[attr] = headers.index(word)
+                        col = headers.index(word)
+                        if attr == "depth" and "%" in str(row[col]):
+                            continue
+                        mapping[attr] = col
                         break
+            if "depth" in mapping:
+                depth_header = clean(row[mapping["depth"]])
+            if "sample" not in mapping and "depth" in mapping and "id" in headers:
+                mapping["sample"] = headers.index("id")
             identity = mapping.get("sample")
             if identity is None or len(mapping) < 2:
                 identity = None
@@ -175,7 +247,21 @@ def table(db, paper, rows, source, locator, license):
         subject = clean(row[identity])
         if (
             not subject
-            or subject.lower() in ("na", "n/a", "unknown", "sample")
+            or subject.lower()
+            in (
+                "na",
+                "n/a",
+                "unknown",
+                "sample",
+                "mean",
+                "median",
+                "average",
+                "total",
+                "overall",
+                "sd",
+                "min",
+                "max",
+            )
             or len(subject) > 155
         ):
             continue
@@ -184,6 +270,10 @@ def table(db, paper, rows, source, locator, license):
                 attr == "sample"
                 or i >= len(row)
                 or clean(row[i]).lower() in ("", "na", "n/a", "unknown", ".")
+            ):
+                continue
+            if attr == "depth" and not re.fullmatch(
+                r"(?:[0-9]+(?:\.[0-9]+)?|\.[0-9]+)\s*[x×]?", clean(row[i]), re.I
             ):
                 continue
             written += observation(
@@ -195,6 +285,7 @@ def table(db, paper, rows, source, locator, license):
                 source,
                 f"{locator}:row {pos}:col {i + 1}",
                 license,
+                depth_header if attr == "depth" else None,
             )
     return written
 
@@ -225,7 +316,10 @@ def _spreadsheet(db, paper, data, name, source, locator, license):
         sha256=hashlib.sha256(data).hexdigest(),
     )
     if name.lower().endswith((".tsv", ".csv", ".txt")):
-        s = data.decode("utf-8-sig")
+        try:
+            s = data.decode("utf-8-sig")
+        except UnicodeDecodeError:
+            s = data.decode("cp1252")
         delim = "\t" if "\t" in s[:6000] else ","
         return table(
             db,
@@ -313,7 +407,16 @@ def _parse_jats(db, paper, data, url):
         raise ValueError("Full text DOI does not match")
     lic = article_license(root)
     if not lic:
-        db.put("papers", id=paper, fulltext="rights unconfirmed")
+        license_nodes = root.findall("./front/article-meta/permissions/license")
+        status = (
+            "licence outside extraction policy"
+            if any(
+                "creativecommons.org/" in (text(el) + " " + str(el.attrib)).lower()
+                for el in license_nodes
+            )
+            else "rights unconfirmed"
+        )
+        db.put("papers", id=paper, fulltext=status)
         return None
     db.put(
         "documents",
@@ -328,7 +431,7 @@ def _parse_jats(db, paper, data, url):
     if body is None:
         raise ValueError("Full text lacks JATS body")
     for i, para in enumerate(body.iter("p"), 1):
-        paragraph = text(para)
+        paragraph = accession_text(para)
         for assembly in set(re.findall(r"\bGC[AF]_\d{9}\.\d+\b", paragraph)):
             observation(
                 db,
@@ -386,13 +489,18 @@ def _parse_jats(db, paper, data, url):
                 f"body/p[{i}]",
                 lic,
             )
-        for acc in set(ACCESSION.findall(text(para))):
+        for acc in set(ACCESSION.findall(paragraph)):
             link(db, paper, acc.upper(), "mentioned in full text", url, f"body/p[{i}]")
     for i, wrap in enumerate(body.iter("table-wrap"), 1):
         # Third-party credits or a separate permission statement require separate clearance.
         if (
             wrap.find(".//permissions") is not None
             or wrap.find(".//attrib") is not None
+            or re.search(
+                r"variants discovered for (?:three |the )?\w*\s*breeds",
+                text(wrap.find("caption")),
+                re.I,
+            )
         ):
             continue
         rows = (
@@ -400,17 +508,49 @@ def _parse_jats(db, paper, data, url):
             for tr in wrap.iter("tr")
         )
         table(db, paper, rows, url, wrap.get("id") or f"table {i}", lic)
-    for i, sec in enumerate(root.findall("./back//sec"), 1):
-        if re.search(r"availability|data access", text(sec.find("title")), re.I):
-            for acc in set(ACCESSION.findall(text(sec))):
-                link(
-                    db,
-                    paper,
-                    acc.upper(),
-                    "data availability statement",
-                    url,
-                    f"back/sec[{i}]",
+    availability = ""
+    location_found = ""
+    for section_type in ("sec", "notes", "custom-meta"):
+        for i, sec in enumerate(root.iter(section_type), 1):
+            heading = " ".join(
+                [
+                    text(sec.find("title")),
+                    text(sec.find("meta-name")),
+                    sec.get("sec-type", ""),
+                    sec.get("notes-type", ""),
+                ]
+            ).replace("-", " ")
+            if not re.search(
+                r"data availability|availability of data|data access|data records|accessibility of data|data accessibility",
+                heading,
+                re.I,
+            ):
+                continue
+            statement = accession_text(sec)
+            locator = f"{section_type}[{i}]"
+            restricted = re.search(
+                r"(?:reasonable|upon) request|not publicly available|restrictions apply",
+                statement,
+                re.I,
+            )
+            accs = set(ACCESSION.findall(statement))
+            if restricted:
+                availability, location_found = "access conditions reported", locator
+            elif not availability:
+                availability, location_found = (
+                    "public archive cited" if accs else "statement located",
+                    locator,
                 )
+            for acc in accs:
+                link(
+                    db, paper, acc.upper(), "data availability statement", url, locator
+                )
+    db.put(
+        "papers",
+        id=paper,
+        availability=availability,
+        availability_location=location_found,
+    )
     db.put("papers", id=paper, license=lic, fulltext="open full text processed")
     return root
 

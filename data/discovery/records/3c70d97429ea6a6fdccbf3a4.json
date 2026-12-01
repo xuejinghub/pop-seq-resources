@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-05893-x",
+  "doi": "10.1038/s41597-025-05893-x",
+  "pmid": "41027921",
+  "pmcid": "PMC12484784",
+  "title": "Whole-genome sequencing and variants data of 304 indigenous goats from Southwest China",
+  "authors": "Jipan Zhang, Di Zhou, Rong Yang, Zhengang Guo, Xingzhou Tian, Yongju Zhao",
+  "journal": "Scientific Data",
+  "published": "2025-09-30",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41597-025-05893-x",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "datasets": [
+    {
+      "id": "CRA025744",
+      "taxon": "Capra hircus",
+      "count": 304,
+      "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA025744",
+      "unit": "individuals",
+      "depth": "Study-reported mean: 7.5×"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "CRA025744",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41597-025-05893-x",
+      "locator": "Public study abstract; archived data identifiers."
+    }
+  ],
+  "versions": []
+}

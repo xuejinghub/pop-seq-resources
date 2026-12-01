@@ -1,0 +1,51 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/sdata.2018.79",
+  "doi": "10.1038/sdata.2018.79",
+  "pmid": "29718005",
+  "pmcid": "PMC5931083",
+  "title": "Novel sequences, structural variations and gene presence variations of Asian cultivated rice",
+  "authors": "Zhiqiang Hu, Wensheng Wang, Zhichao Wu, Chen Sun, Min Li, Jinyuan Lu, Binying Fu, Jianxin Shi, Jianlong Xu, Jue Ruan, Chaochun Wei, Zhikang Li",
+  "journal": "Scientific Data",
+  "published": "2018-05-02",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/sdata.2018.79",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[8]",
+  "datasets": [
+    {
+      "id": "PRJEB6180",
+      "taxon": "Oryza sativa",
+      "count": 3010,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB6180",
+      "unit": "accessions",
+      "depth": "453-accession SV subset: sequencing depth >20× and mapping depth >15×"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5931083.1/PMC5931083.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "78cb940f6cd19187053e3d89e5f809956040947d3cf53d76c784a165b6a60959"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB6180",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5931083.1/PMC5931083.1.xml",
+      "locator": "body/p[15]"
+    },
+    {
+      "project": "PRJEB6180",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5931083.1/PMC5931083.1.xml",
+      "locator": "sec[8]"
+    }
+  ],
+  "versions": []
+}

@@ -78,7 +78,7 @@
   }
   get('export').addEventListener('click', event => {
     event.preventDefault();
-    const fields = ['id','common','taxon','group','title','count','unit','design','vcf','reference','depth','sources'];
+    const fields = ['id','common','taxon','group','title','count','unit','design','vcf','reference','depth','sources','archive_url','article_dois'];
     const escapeCell = cell => {
       const text = String(cell ?? '');
       return /[\t\n\r"]/.test(text) ? '"' + text.replaceAll('"','""') + '"' : text;

@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "CRA024483",
+  "title": null,
+  "taxon": null,
+  "url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA024483",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41597-025-05650-0",
+      "relation": "reviewed cohort"
+    }
+  ]
+}

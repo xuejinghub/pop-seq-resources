@@ -1,0 +1,27 @@
+{
+  "type": "project",
+  "id": "PRJNA1196793",
+  "title": "PRJNA1196793",
+  "taxon": "Leptinotarsa decemlineata",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1196793",
+  "origin": "ENA",
+  "runs": 30,
+  "biosamples": 30,
+  "biosamples_tsv": "e85780ee294597bac5fb7fd6-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/gbe/evag027",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1093/gbe/evag027",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1093/gbe/evag027",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "e85780ee294597bac5fb7fd6-runs.tsv"
+}

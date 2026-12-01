@@ -1,0 +1,52 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/molbev/msad192",
+  "doi": "10.1093/molbev/msad192",
+  "pmid": "37648662",
+  "pmcid": "PMC10503787",
+  "title": "De Novo Mutation Rates in Sticklebacks",
+  "authors": "Chaowei Zhang, Kerry Reid, Arthur F Sands, Antoine Fraimout, Mikkel Heide Schierup, Juha Merilä, Anne Yoder",
+  "journal": "Molecular Biology and Evolution",
+  "published": "2023-08-30",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/molbev/msad192",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[17]",
+  "datasets": [
+    {
+      "id": "PRJEB60682",
+      "taxon": "Pungitius pungitius",
+      "count": 128,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB60682",
+      "unit": "individuals",
+      "depth": "50× sequencing target"
+    }
+  ],
+  "sample_fact_rows": 8,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10503787.1/PMC10503787.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "86ec316d5337f4e0a7c90e7935aa048c1b4a8d77a76cef672bbcc0cf1dafe041"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB60682",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/molbev/msad192",
+      "locator": "Study design and sequencing methods, paragraphs 5 and 9; Data availability. ENA BioSample count shown separately."
+    },
+    {
+      "project": "PRJEB60682",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10503787.1/PMC10503787.1.xml",
+      "locator": "sec[17]"
+    }
+  ],
+  "versions": [],
+  "manifest": "a27a100768ff7af494513ff0-samples.tsv"
+}

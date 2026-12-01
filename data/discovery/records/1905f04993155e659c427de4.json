@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-05734-x",
+  "doi": "10.1038/s41597-025-05734-x",
+  "pmid": "40770274",
+  "pmcid": "PMC12328574",
+  "title": "Whole genome sequencing and structural variations provide insights into the body size traits of Hu sheep",
+  "authors": "Xin Xiang, Yujiao Guo, Liran Zhao, Wei Gao, Mao Li, Pengju Zhao, Zhengguang Wang",
+  "journal": "Scientific Data",
+  "published": "2025-08-06",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41597-025-05734-x",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "datasets": [
+    {
+      "id": "CRA017832",
+      "taxon": "Ovis aries",
+      "count": 300,
+      "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA017832",
+      "unit": "individuals",
+      "depth": "Study-reported mean: 16.51×"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "CRA017832",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41597-025-05734-x",
+      "locator": "Public study abstract; archived data identifiers."
+    }
+  ],
+  "versions": []
+}

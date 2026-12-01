@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "SRP056687",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ebi.ac.uk/ena/browser/view/SRP056687",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "pmcid:PMC4949382",
+      "relation": "mentioned in full text"
+    }
+  ]
+}

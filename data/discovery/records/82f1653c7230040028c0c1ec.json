@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/genetics/iyaf177",
+  "doi": "10.1093/genetics/iyaf177",
+  "pmid": "40888037",
+  "pmcid": "PMC12456103",
+  "title": "Low mutation rate but high male-bias in the germline of a short-lived opossum",
+  "authors": "Yadira Peña-Garcia, Richard J. Wang, Muthuswamy Raveendran, R. Alan Harris, Paul B. Samollow, Jeffrey Rogers, Matthew W. Hahn",
+  "journal": "Genetics",
+  "published": "2025-11-12",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/genetics/iyaf177",
+  "license": null,
+  "fulltext": "rights unconfirmed",
+  "availability": null,
+  "availability_location": null,
+  "datasets": [
+    {
+      "id": "PRJNA1139788",
+      "taxon": "Monodelphis domestica",
+      "count": 34,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1139788",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA1139788",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/genetics/iyaf177",
+      "locator": "ENA WGS filereport (distinct BioSample accessions); published abstract reports 22 trios."
+    }
+  ],
+  "versions": []
+}

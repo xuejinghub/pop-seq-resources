@@ -10,10 +10,21 @@
   "published": "2026-11-19",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43087644/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "statement located",
+  "availability_location": "notes[4]",
+  "datasets": [],
+  "sample_fact_rows": 14,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13798881.1/PMC13798881.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "0beb002c68a282466a74d6767830334de77aa80fe4c8372cce4f4c363589079f"
+    }
+  ],
   "projects": [],
-  "versions": []
+  "versions": [],
+  "manifest": "e3d6d14a506aeb9ea358fe44-samples.tsv"
 }

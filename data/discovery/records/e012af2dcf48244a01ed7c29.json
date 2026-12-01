@@ -1,0 +1,250 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-06124-z",
+  "doi": "10.1038/s41597-025-06124-z",
+  "pmid": "41261097",
+  "pmcid": "PMC12630759",
+  "title": "A curated dataset of great ape genome diversity",
+  "authors": "Sojung Han, Sepand Riyahi, Xin Huang, Martin Kuhlwilm",
+  "journal": "Scientific Data",
+  "published": "2025-11-19",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41597-025-06124-z",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[6]",
+  "datasets": [
+    {
+      "id": "PRJEB97324",
+      "taxon": "Pan spp., Gorilla spp., Pongo spp.",
+      "count": 332,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB97324",
+      "unit": "individuals",
+      "depth": "23× median; retained individuals ≥12×, maximum 141×"
+    }
+  ],
+  "sample_fact_rows": 10,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/41597_2025_6124_MOESM2_ESM.xlsx",
+      "kind": "supplement: 41597_2025_6124_MOESM2_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "dcfa77b89eed7dcc6b97795087a3003c94a05d9b5a42d0b47969b6148e21ee35"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/41597_2025_6124_MOESM3_ESM.xlsx",
+      "kind": "supplement: 41597_2025_6124_MOESM3_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "71e4b4501da40548adb15fd72be0b8f028fbff4e86449806a66b09ba3a9da11a"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/41597_2025_6124_MOESM4_ESM.xlsx",
+      "kind": "supplement: 41597_2025_6124_MOESM4_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "c1a28099224e40410b91cdf3439fd788f1a45730685e982ffca03db64610485c"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/41597_2025_6124_MOESM5_ESM.xlsx",
+      "kind": "supplement: 41597_2025_6124_MOESM5_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "e1f2a21d4f5056b747d9f3df312a225f6975bc517243f120a78f4b162739a8ac"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/41597_2025_6124_MOESM6_ESM.xlsx",
+      "kind": "supplement: 41597_2025_6124_MOESM6_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "ce9bed195e89d2729241989d443cf4fae0698d5c793059ace9d521c202f55718"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/41597_2025_6124_MOESM7_ESM.xlsx",
+      "kind": "supplement: 41597_2025_6124_MOESM7_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "50c6c408896bdbc1097a16bc454b19d691da608fc88278dd6a7f322dd9b2fc49"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/41597_2025_6124_MOESM8_ESM.xlsx",
+      "kind": "supplement: 41597_2025_6124_MOESM8_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "feb5d6fb6ad991fbcf021eaab4fa1b8dea562fae0cb467dfd03d407335b2c4aa"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "a7dfcb006bc4af3168408517947ff6ff3d17f07cc76b1cba9f5c1b5aa9971af2"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJDB3537",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJEB12821",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJEB15086",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJEB1675",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJEB19688",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJEB21589",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJEB29710",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJEB3220",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJEB5937",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJEB59576",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJEB60463",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJEB97324",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41597-025-06124-z",
+      "locator": "Data Records and Technical Validation; Tables S1 and S4. Joint call set; raw inputs overlap older studies."
+    },
+    {
+      "project": "PRJEB97324",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[16]"
+    },
+    {
+      "project": "PRJEB97324",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "notes[2]"
+    },
+    {
+      "project": "PRJEB97324",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "sec[6]"
+    },
+    {
+      "project": "PRJNA189439",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJNA369439",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJNA526933",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJNA563344",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJNA602326",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJNA635393",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJNA785018",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJNA856315",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJNA976699",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJNA976700",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJNA976701",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJNA986878",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJNA986879",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630759.1/PMC12630759.1.xml",
+      "locator": "body/p[6]"
+    }
+  ],
+  "versions": [],
+  "manifest": "e012af2dcf48244a01ed7c29-samples.tsv"
+}

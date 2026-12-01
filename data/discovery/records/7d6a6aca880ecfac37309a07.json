@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-05650-0",
+  "doi": "10.1038/s41597-025-05650-0",
+  "pmid": "40760128",
+  "pmcid": "PMC12322261",
+  "title": "Whole-genome sequencing resources of 301 indigenous Tibetan sheep from the Himalayan region",
+  "authors": "Jipan Zhang, Yangshen Zhang, Mengying Wang, Gesang Luobu, Zhaxi Duoji, Ciren Pubu, Jikang Zheng, Hong Miao, Yongju Zhao",
+  "journal": "Scientific Data",
+  "published": "2025-08-04",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41597-025-05650-0",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "datasets": [
+    {
+      "id": "CRA024483",
+      "taxon": "Ovis aries",
+      "count": 301,
+      "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA024483",
+      "unit": "individuals",
+      "depth": "Study-reported mean: 13.8×"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "CRA024483",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41597-025-05650-0",
+      "locator": "Public study abstract; archived data identifiers."
+    }
+  ],
+  "versions": []
+}

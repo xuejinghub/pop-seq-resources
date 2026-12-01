@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-06302-z",
+  "doi": "10.1038/s41597-025-06302-z",
+  "pmid": null,
+  "pmcid": "PMC12748549",
+  "title": "Whole-genome sequencing of 56 Yunling goats and 21 Nubian goats",
+  "authors": "Kun-Jiang Feng, Ling-Yue Wen, Zong-You Huang, Pei-Xia Yu, Han You, Mei Yang, Chun-Qing Li, Shanyuan Chen",
+  "journal": "Scientific Data",
+  "published": "2025-12-16",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41597-025-06302-z",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "datasets": [
+    {
+      "id": "SRP620567",
+      "taxon": "Capra hircus",
+      "count": 77,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/SRP620567",
+      "unit": "individuals",
+      "depth": "Study-reported mean: 22×"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "SRP620567",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41597-025-06302-z",
+      "locator": "Public study abstract; archived data identifiers. 56 Yunling and 21 Nubian goats."
+    }
+  ],
+  "versions": []
+}

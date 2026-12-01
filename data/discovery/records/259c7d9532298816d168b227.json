@@ -1,0 +1,172 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12711-021-00659-6",
+  "doi": "10.1186/s12711-021-00659-6",
+  "pmid": "34749642",
+  "pmcid": "PMC8573910",
+  "title": "VarGoats project: a dataset of 1159 whole-genome sequences to dissect Capra hircus global diversity",
+  "authors": "Laure Denoyelle, Estelle Talouarn, Philippe Bardou, Licia Colli, Adriana Alberti, Coralie Danchin, Marcello Del Corvo, Stéfan Engelen, Céline Orvain, Isabelle Palhière, Rachel Rupp, Julien Sarry, Mazdak Salavati, Marcel Amills, Emily Clark, Paola Crepaldi, Thomas Faraut, Clet Wandui Masiga, François Pompanon, Benjamin D. Rosen, Alessandra Stella, Curtis P. Van Tassell, Gwenola Tosser-Klopp",
+  "journal": "Genetics, Selection, Evolution : GSE",
+  "published": "2021-11-08",
+  "kind": "publication",
+  "url": "https://doi.org/10.1186/s12711-021-00659-6",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "datasets": [
+    {
+      "id": "PRJEB37507",
+      "taxon": "Capra hircus and wild Capra spp.",
+      "count": 1159,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB37507",
+      "unit": "genomes",
+      "depth": "15× protocol target for HiSeq X Ten libraries"
+    }
+  ],
+  "sample_fact_rows": 3485,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/12711_2021_659_MOESM1_ESM.xlsx",
+      "kind": "supplement: 12711_2021_659_MOESM1_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "d796815b5943a1295128a9652ec1e9764de149c02ba716be7ce9195b35b24ad7"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/12711_2021_659_MOESM2_ESM.xlsx",
+      "kind": "supplement: 12711_2021_659_MOESM2_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "7a5d343ad98035e0f78a92725afa9c0e0079ee76728c3ecd3ec5cc831eccd6ea"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/12711_2021_659_MOESM7_ESM.txt",
+      "kind": "supplement: 12711_2021_659_MOESM7_ESM.txt",
+      "license": "CC BY 4.0",
+      "sha256": "cf0ca35dc767b57e30c1bd44a61ec56bc610d53bc9e7a2ccc27ade41e7973f24"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/12711_2021_659_MOESM8_ESM.txt",
+      "kind": "supplement: 12711_2021_659_MOESM8_ESM.txt",
+      "license": "CC BY 4.0",
+      "sha256": "5b7cad2953059eadcecf858dd5d5a05a19c8aa4d655635f661fc5c71abd4af5f"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/PMC8573910.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "cc1c5db6a8772ee77b9e04ea08bc3c9649fb85dac66a2b8f0e26944c8a9ecfff"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB3134",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/PMC8573910.1.xml",
+      "locator": "body/p[4]"
+    },
+    {
+      "project": "PRJEB3134",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/PMC8573910.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJEB3135",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/PMC8573910.1.xml",
+      "locator": "body/p[4]"
+    },
+    {
+      "project": "PRJEB3135",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/PMC8573910.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJEB3136",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/PMC8573910.1.xml",
+      "locator": "body/p[4]"
+    },
+    {
+      "project": "PRJEB3136",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/PMC8573910.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJEB31857",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/PMC8573910.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJEB37122",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/PMC8573910.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJEB37208",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/PMC8573910.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJEB37276",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/PMC8573910.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJEB37507",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s12711-021-00659-6",
+      "locator": "Findings; sequencing methods; Additional file 2 Table S2 (MeanDP); Data availability. 652 newly sequenced and 507 reused; see consortium terms."
+    },
+    {
+      "project": "PRJEB37507",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/PMC8573910.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJEB4371",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/PMC8573910.1.xml",
+      "locator": "body/p[4]"
+    },
+    {
+      "project": "PRJEB4371",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/PMC8573910.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJEB5166",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/PMC8573910.1.xml",
+      "locator": "body/p[4]"
+    },
+    {
+      "project": "PRJEB5166",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/PMC8573910.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJEB5900",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/PMC8573910.1.xml",
+      "locator": "body/p[4]"
+    },
+    {
+      "project": "PRJEB5900",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8573910.1/PMC8573910.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "259c7d9532298816d168b227-samples.tsv"
+}

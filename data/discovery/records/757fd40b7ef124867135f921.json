@@ -11,7 +11,19 @@
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/23823723",
   "license": null,
-  "fulltext": "pending metadata",
+  "fulltext": "rights unconfirmed",
+  "availability": null,
+  "availability_location": null,
+  "datasets": [
+    {
+      "id": "PRJNA189439",
+      "taxon": "Pan · Gorilla · Pongo",
+      "count": 79,
+      "archive_url": "https://eichlerlab.gs.washington.edu/greatape/data.html",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
   "sample_fact_rows": 0,
   "evidence_documents": [],
   "projects": [

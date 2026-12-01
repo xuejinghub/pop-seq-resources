@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-05805-z",
+  "doi": "10.1038/s41597-025-05805-z",
+  "pmid": "41173846",
+  "pmcid": "PMC12578823",
+  "title": "Genome assembly and whole-genome resequencing study of Butuo Black sheep (Ovis aries)",
+  "authors": "Changsheng Zhong, Lianting Zhang, Weijia Song, Yingang Guo, Jinwang Liu, Zhangjia Baqian, Jinkang Wang, Ran Li, Jianmin Su",
+  "journal": "Scientific Data",
+  "published": "2025-10-31",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41597-025-05805-z",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "datasets": [
+    {
+      "id": "PRJNA1194142",
+      "taxon": "Ovis aries",
+      "count": 50,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1194142",
+      "unit": "individuals",
+      "depth": "Study-reported mean: 10.36×"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA1194142",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41597-025-05805-z",
+      "locator": "Public study abstract; archived data identifiers. 50 shotgun genomes; assembly sample reported separately."
+    }
+  ],
+  "versions": []
+}

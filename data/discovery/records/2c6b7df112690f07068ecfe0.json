@@ -10,17 +10,103 @@
   "published": "2024-02-05",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/38316816",
-  "license": null,
-  "fulltext": "pending metadata",
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[11]",
+  "datasets": [
+    {
+      "id": "PRJNA942350",
+      "taxon": "Gallus gallus",
+      "count": 209,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA942350",
+      "unit": "individuals",
+      "depth": "14.38–53.09× across 209 sample rows (Supplementary Table S3)"
+    }
+  ],
+  "sample_fact_rows": 1048,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10844214.1/41597_2024_2995_MOESM1_ESM.xlsx",
+      "kind": "supplement: 41597_2024_2995_MOESM1_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "a04c036ac87b5b6dcc2f52d7a5b0b7a03ceb34293446a5cde37b8ded62d269cc"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10844214.1/41597_2024_2995_MOESM2_ESM.xlsx",
+      "kind": "supplement: 41597_2024_2995_MOESM2_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "eb68c1e7d2fc8f92fcf249762191365cd3513bc3fc354b1a525185010c1bd08c"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10844214.1/41597_2024_2995_MOESM3_ESM.xlsx",
+      "kind": "supplement: 41597_2024_2995_MOESM3_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "6650f440d1caf1b08c6aa6404100f3a540ea9ace7a71f2155cb34436ae7e989c"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10844214.1/41597_2024_2995_MOESM4_ESM.xlsx",
+      "kind": "supplement: 41597_2024_2995_MOESM4_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "ff6e145396c1872109992200fbf978b2dba2a80f9a1c1197d8e9f3fbfdc6f228"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10844214/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "7b1e6eaf3609f268534c1045442526252cd1bcea862068ac00e4e125a1aaa181"
+    }
+  ],
   "projects": [
+    {
+      "project": "PRJEB71347",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10844214/fullTextXML",
+      "locator": "body/p[12]"
+    },
+    {
+      "project": "PRJEB71347",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10844214/fullTextXML",
+      "locator": "sec[11]"
+    },
+    {
+      "project": "PRJNA942350",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41597-024-02995-w",
+      "locator": "Supplementary Tables S2 (IDs) and S3 (individual depth)."
+    },
+    {
+      "project": "PRJNA942350",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10844214/fullTextXML",
+      "locator": "body/p[12]"
+    },
+    {
+      "project": "PRJNA942350",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10844214/fullTextXML",
+      "locator": "sec[11]"
+    },
     {
       "project": "PRJNA942350",
       "relation": "curated",
       "source": "https://doi.org/10.1038/s41597-024-02995-w",
       "locator": "v0 catalogue"
+    },
+    {
+      "project": "SRP426730",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10844214/fullTextXML",
+      "locator": "body/p[12]"
+    },
+    {
+      "project": "SRP426730",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10844214/fullTextXML",
+      "locator": "sec[11]"
     }
   ],
-  "versions": []
+  "versions": [],
+  "manifest": "2c6b7df112690f07068ecfe0-samples.tsv"
 }

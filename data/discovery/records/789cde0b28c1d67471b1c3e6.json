@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA1177205",
+  "title": "PRJNA1177205",
+  "taxon": "Ovis aries",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1177205",
+  "origin": "ENA",
+  "runs": 302,
+  "biosamples": 302,
+  "biosamples_tsv": "789cde0b28c1d67471b1c3e6-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41597-025-05448-0",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "789cde0b28c1d67471b1c3e6-runs.tsv"
+}

@@ -1,0 +1,36 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12711-025-00967-1",
+  "doi": "10.1186/s12711-025-00967-1",
+  "pmid": "40229661",
+  "pmcid": "PMC11995543",
+  "title": "Estimating mutation rate and characterising single nucleotide de novo mutations in pigs",
+  "authors": "Christina M. Rochus, Marije J. Steensma, Marco C. A. M. Bink, Abe E. Huisman, Barbara Harlizius, Martijn F. L. Derks, Richard P. M. A. Crooijmans, Bart J. Ducro, Piter Bijma, Martien A. M. Groenen, Han A. Mulder",
+  "journal": "Genetics, Selection, Evolution : GSE",
+  "published": "2025-04-14",
+  "kind": "publication",
+  "url": "https://doi.org/10.1186/s12711-025-00967-1",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "access conditions reported",
+  "availability_location": "notes[3]",
+  "datasets": [],
+  "sample_fact_rows": 11,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11995543.1/12711_2025_967_MOESM1_ESM.xlsx",
+      "kind": "supplement: 12711_2025_967_MOESM1_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "5864ebfa8588e92044f682a311da1c710c365471237e5417cde22893451a1a8c"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11995543.1/PMC11995543.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "1a63be81d0ebd4ac0bcf6d5deda5e194b62646d25b6f700e71860fcd25e4feb6"
+    }
+  ],
+  "projects": [],
+  "versions": [],
+  "manifest": "9589f5d82ebbc7d70dc3c096-samples.tsv"
+}

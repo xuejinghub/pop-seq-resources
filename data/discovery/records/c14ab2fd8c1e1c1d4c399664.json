@@ -11,6 +11,14 @@
   "articles": [
     {
       "paper": "doi:10.1186/s12864-020-06933-z",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1186/s12864-020-06933-z",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1186/s12864-020-06933-z",
       "relation": "curated"
     }
   ],

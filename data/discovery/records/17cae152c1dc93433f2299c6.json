@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJEB37208",
+  "title": "PRJEB37208",
+  "taxon": "Capra hircus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB37208",
+  "origin": "ENA",
+  "runs": 20,
+  "biosamples": 20,
+  "biosamples_tsv": "17cae152c1dc93433f2299c6-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s12711-021-00659-6",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "17cae152c1dc93433f2299c6-runs.tsv"
+}

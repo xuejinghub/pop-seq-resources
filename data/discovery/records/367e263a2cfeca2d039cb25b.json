@@ -1,0 +1,58 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12859-019-3164-z",
+  "doi": "10.1186/s12859-019-3164-z",
+  "pmid": "31703550",
+  "pmcid": "PMC6839175",
+  "title": "Optimal sequencing depth design for whole genome re-sequencing in pigs",
+  "authors": "Yifan Jiang, Yao Jiang, Sheng Wang, Qin Zhang, Xiangdong Ding",
+  "journal": "BMC Bioinformatics",
+  "published": "2019-11-08",
+  "kind": "publication",
+  "url": "https://doi.org/10.1186/s12859-019-3164-z",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "access conditions reported",
+  "availability_location": "notes[3]",
+  "datasets": [
+    {
+      "id": "PRJNA343658",
+      "taxon": "Sus scrofa",
+      "count": 6,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA343658",
+      "unit": "individuals",
+      "depth": "Approximately 20× per animal in the public subset"
+    }
+  ],
+  "sample_fact_rows": 61,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6839175.1/PMC6839175.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "a0c17ea769f9c5ff224230e89f89254f16ddbaeaed9c90cd7a4e6786b3ec7f26"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA343658",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s12859-019-3164-z",
+      "locator": "Abstract, Table 1, Availability of data and materials. Three Yorkshire boars in the same paper are on request."
+    },
+    {
+      "project": "PRJNA343658",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6839175.1/PMC6839175.1.xml",
+      "locator": "body/p[19]"
+    },
+    {
+      "project": "PRJNA343658",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6839175.1/PMC6839175.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "367e263a2cfeca2d039cb25b-samples.tsv"
+}

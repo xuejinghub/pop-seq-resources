@@ -9,13 +9,14 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 GROUPS = {
+    '多个类群': ('multiple', 'Multiple groups'),
     '哺乳类': ('mammals', 'Mammals'), '鸟类': ('birds', 'Birds'), '鱼类': ('fish', 'Fish'),
     '头索动物': ('lancelets', 'Lancelets'), '昆虫': ('insects', 'Insects'), '植物': ('plants', 'Plants'),
     '线虫': ('nematodes', 'Nematodes'), '软体动物': ('molluscs', 'Molluscs'),
 }
-FIELDS = ['id','common','taxon','group','title','count','unit','design','vcf','reference','depth','sources']
-NAV = [('index.html','Directory','资源目录'),('population.html','Populations','群体数据'),
-       ('pedigree.html','Pedigrees','家系数据'),('lab.html','The lab','课题组'),('discoveries.html','Literature &amp; sequencing','文献与测序')]
+FIELDS = ['id','common','taxon','group','title','count','unit','design','vcf','reference','depth','sources','archive_url','article_dois']
+NAV = [('index.html','Dataset directory','数据集目录'),('population.html','Populations','群体数据'),
+       ('pedigree.html','Pedigrees','家系数据'),('discoveries.html','Literature &amp; sequencing','文献与测序')]
 def e(value):
     return escape(str(value), quote=True)
 def load(name):
@@ -58,7 +59,7 @@ class Edition:
         v = self.local(r)
         return [r['id'],v['common'],v['taxon'],self.taxgroup(r),v['title'],r['count'],v['unit'],
                 self.design(r),self.t('Public VCF','公开 VCF') if r['vcf'] else self.t('Sequence data','测序数据'),
-                v['reference'],v['depth'],' | '.join(u for _,u in r['sources'])]
+                v['reference'],v['depth'],' | '.join(u for _,u in r['sources']),r.get('archive_url',''),' | '.join(r.get('paper_dois',[]))]
 
     def shell(self, path, title, body, section='', listing=False):
         t=self.t
@@ -85,7 +86,7 @@ class Edition:
 <link rel="stylesheet" href="{asset('assets/style.css')}">{js}</head><body>
 <a class="skip" href="#main">{t('Skip to content','跳至正文')}</a>
 <header><div class="frame top">{brand}<nav aria-label="{t('Main navigation','主导航')}">{nav}</nav><div class="utilities">{languages}<a class="download" href="{asset(self.tsv)}" download><span aria-hidden="true">↓</span> {t('Download TSV','下载目录')}</a></div></div></header>
-<main id="main">{body}</main><footer><div class="frame foot">{brand}<span>{t('Cai Li Lab · Sun Yat-sen University','中山大学 · 李彩课题组')}</span><a href="{link('credits.html')}">{t('Photography','图片来源')}</a><a href="https://caililab.org/">{t('Lab website','课题组官网')} ↗</a></div></footer></body></html>'''
+<main id="main">{body}</main><footer><div class="frame foot">{brand}<a href="{link('credits.html')}">{t('Photography','图片来源')}</a></div></footer></body></html>'''
         write(self.root/physical,html)
 
     def hero(self):
@@ -100,7 +101,7 @@ class Edition:
                (sum('家系' in r['design'] for r in self.records),t('pedigree datasets','家系资源集'))]
         figures=''.join(f'<div><dt>{label}</dt><dd>{value}</dd></div>' for value,label in stats)
         return f'''<section class="hero"><div class="frame hero-grid"><div class="hero-copy">
-<p class="labline">{t('Cai Li Lab / Sun Yat-sen University','中山大学 / 李彩课题组')}</p>
+
 <h1>{t('Population &amp; pedigree<br><em>sequencing atlas.</em>','跨物种群体与家系<br><em>测序资源图谱</em>')}</h1>
 <p class="intro">{t('Find sequencing cohorts across species, from family-based studies to population-wide variant panels.','按物种查找家系测序队列和群体变异面板，获取数据、样本清单及原始研究。')}</p>
 <dl class="stats">{figures}</dl></div><div class="mosaic" data-count="{len(pics)}">{''.join(pics)}</div></div></section>'''
@@ -110,15 +111,18 @@ class Edition:
 
     def row(self,r):
         t=self.t; v=self.local(r); url='studies/'+r['id']+'.html'
-        words=[r['id'],r['group'],r.get('aliases',''),*r['archive_ids'],GROUPS[r['group']][1]]
+        words=[r['id'],r['group'],r.get('aliases',''),*r.get('paper_dois',[]),*r['archive_ids'],GROUPS[r['group']][1]]
         for ver in [r,r['en']]:
             words.extend(ver[k] for k in ['common','taxon','title','summary','reference'])
+        storage=r.get('archive_url','')
+        repository=f'<a class="archive-link" href="{e(storage)}">{e(urlsplit(storage).hostname or storage)} ↗</a>' if storage else ''
+        depth=e(v['depth']) if v['depth'] else t('Depth not established','深度待核实')
         style='has-vcf' if r['vcf'] else 'reads'
         label=t('Public VCF','公开 VCF') if r['vcf'] else t('Sequence data','测序数据')
         return f'''<tr data-group="{GROUPS[r['group']][0]}" data-type="{'vcf' if r['vcf'] else 'reads'}" data-search="{e(' '.join(words))}" data-export="{e(json.dumps(self.fmt(r),ensure_ascii=False))}">
 <td><a class="species" href="{url}">{e(v['common'])}</a><small class="latin">{e(v['taxon'])}</small></td>
 <td><a class="study-title" href="{url}">{e(v['title'])}</a><small class="accession">{e(r['id'])} <span>· {e(self.design(r))}</span></small></td>
-<td class="num">{self.size(r)}<small>{e(v['unit'])}</small></td><td><span class="pill {style}"><i></i>{label}</span></td>
+<td class="num">{self.size(r)}<small>{e(v['unit'])}</small><small class="depth-summary">{depth}</small></td><td><span class="pill {style}"><i></i>{label}</span>{repository}</td>
 <td class="open-cell"><a class="row-open" href="{url}" aria-label="{e(v['title'])}">↗</a></td></tr>'''
 
     def browse(self,path,title,subtitle,items,home=False):
@@ -134,8 +138,8 @@ class Edition:
         heading=t('Dataset directory','资源目录') if home else t('Datasets','资源清单')
         opening=self.hero() if home else self.pagehead(title,subtitle)
         search=t('Search species, study or accession','搜索物种、研究或项目编号')
-        columns=(t('Species','物种'),t('Study / accession','研究 / 编号'),t('Cohort size','研究规模'),t('Availability','可用数据'))
-        body=f'''{opening}<section class="frame catalog" id="catalog"><div class="catalog-heading"><h2>{heading}</h2><p>{t('Updated','更新于')} <time datetime="2026-11-18">{t('18 Nov 2026','2026-11-18')}</time></p></div>
+        columns=(t('Species','物种'),t('Study / accession','研究 / 编号'),t('Samples / depth','样本数 / 深度'),t('Data archive','数据存储'))
+        body=f'''{opening}<section class="frame catalog" id="catalog"><div class="catalog-heading"><h2>{heading}</h2><p>{t('Counts use the unit shown for each dataset.','样本数按每条记录所列单位统计。')}</p></div>
 <div class="catalog-grid"><aside id="filters"><div class="side-title"><h3>{t('Filters','筛选')}</h3><button class="reset" id="reset">{t('Reset','重置')}</button></div>
 <fieldset><legend>{t('Taxonomic group','生物类群')}</legend>{taxa}</fieldset><fieldset><legend>{t('Data availability','数据可用性')}</legend>{avail}</fieldset></aside>
 <div class="results"><form id="search-form" role="search"><span class="glass" aria-hidden="true"></span><input id="search" type="search" placeholder="{search}" aria-label="{search}" autocomplete="off"><button type="submit">{t('Search','检索')}</button></form>
@@ -152,7 +156,8 @@ class Edition:
         facts=[(t('Study design','研究设计'),self.design(r)),(t('Taxonomic group','生物类群'),self.taxgroup(r)),
                (t('Cohort size','研究规模'),f"{self.size(r)} {v['unit']}".strip()),(t('Public VCF','现成 VCF'),availability)]
         if v['reference']:facts.append((t('Reference genome','参考基因组'),v['reference']))
-        if v['depth']:facts.append((t('Sequencing depth','测序深度'),v['depth']))
+        facts.append((t('Sequencing depth','测序深度'),v['depth'] or t('Not established','待核实')))
+        if r.get('locator'):facts.append((t('Evidence location','证据位置'),r['locator']))
         if r['runs']:
             facts.extend([(t('Runs in manifest','清单中的 Run'),f"{r['runs']:,}"),(t('BioSamples in manifest','清单中的 BioSample'),f"{r['biosamples']:,}")])
         facts=''.join(f'<div><dt>{e(label)}</dt><dd>{e(value)}</dd></div>' for label,value in facts)
@@ -162,6 +167,9 @@ class Edition:
             if n:
                 href=url_to(f'data/files/{id}-{suffix}.tsv',self.prefix+'studies')
                 files.append(f'<a class="file-link" href="{href}" download>{desc} <small>{n:,} · TSV ↓</small></a>')
+        for label,url in r.get('evidence_links',[]):
+            url=url.replace('{assets}', '../' if self.en else '../../')
+            files.append(f'<a class="file-link" href="{e(url)}">{e(label)}</a>')
         links=[]
         for i,(label,url) in enumerate(r['sources']):
             name=v['source_labels'][i] if self.en else label
@@ -212,7 +220,7 @@ class Edition:
             ('pedigree.html',t('Pedigree datasets','家系数据'),t('Sequenced families with documented parents, offspring or multigenerational pedigrees.','检索具有明确亲子关系或多代系谱的家系测序数据。'),'家系')]:
             self.browse(path,title,desc,[r for r in self.records if tag in r['design']])
         for r in self.records:self.detail(r)
-        self.lab()
+        if not (self.root/self.prefix/'lab.html').exists(): self.lab()
         self.credits()
         with (ROOT/self.tsv).open('w',encoding='utf-8-sig',newline='') as f:
             w=csv.writer(f,delimiter='\t',lineterminator='\n')

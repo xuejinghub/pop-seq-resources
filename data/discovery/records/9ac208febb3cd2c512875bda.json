@@ -1,0 +1,88 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41597-026-06610-y",
+  "doi": "10.1038/s41597-026-06610-y",
+  "pmid": "41559084",
+  "pmcid": "PMC12921218",
+  "title": "Whole-genome resequencing and genetic diversity of five indigenous cattle breeds from China",
+  "authors": "Wei Wang, Linxiang Li, Ying Chen, Xiaoqin Ma, Yueda Aguo, Jia Gan, Donghui Fang, Xiaodong Deng, Xiaoyun Chen, Fang He, Yi Shi, Changfeng Wu, Zhixin Yi, Yihui Chen, Maozhong Fu, Jun Yi",
+  "journal": "Scientific Data",
+  "published": "2026-01-21",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41597-026-06610-y",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[2]",
+  "datasets": [
+    {
+      "id": "PRJNA1369724",
+      "taxon": "Bos taurus",
+      "count": 56,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1369724",
+      "unit": "individuals",
+      "depth": "12.98× mean for the 56 newly sequenced cattle"
+    }
+  ],
+  "sample_fact_rows": 210,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12921218.1/41597_2026_6610_MOESM1_ESM.xlsx",
+      "kind": "supplement: 41597_2026_6610_MOESM1_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "9a9d3c5b8e0d4663e543e7654aa9a94fe7ca4a0fb2cd3e1353589bfefda74e7d"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12921218.1/PMC12921218.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "aaa4e809af26e933765bf63f7b5765df5f87c39540d22014f2373b542aed581c"
+    }
+  ],
+  "projects": [
+    {
+      "project": "CNP0007552",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12921218.1/PMC12921218.1.xml",
+      "locator": "body/p[15]"
+    },
+    {
+      "project": "CNP0007552",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12921218.1/PMC12921218.1.xml",
+      "locator": "notes[2]"
+    },
+    {
+      "project": "PRJNA1369724",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41597-026-06610-y",
+      "locator": "Technical Validation, paragraph 16 and Supplementary Table 3; Data records. The broader analysis includes 10 public animals."
+    },
+    {
+      "project": "PRJNA1369724",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12921218.1/PMC12921218.1.xml",
+      "locator": "notes[2]"
+    },
+    {
+      "project": "PRJNA483376",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12921218.1/PMC12921218.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "SRP655464",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12921218.1/PMC12921218.1.xml",
+      "locator": "body/p[15]"
+    },
+    {
+      "project": "SRP655464",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12921218.1/PMC12921218.1.xml",
+      "locator": "notes[2]"
+    }
+  ],
+  "versions": [],
+  "manifest": "9ac208febb3cd2c512875bda-samples.tsv"
+}

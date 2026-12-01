@@ -11,6 +11,14 @@
   "articles": [
     {
       "paper": "doi:10.1038/s41467-022-33366-x",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1038/s41467-022-33366-x",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1038/s41467-022-33366-x",
       "relation": "curated"
     }
   ]

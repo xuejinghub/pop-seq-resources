@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41597-026-07458-y",
+  "doi": "10.1038/s41597-026-07458-y",
+  "pmid": "42156402",
+  "pmcid": "PMC13279788",
+  "title": "Whole-genome sequences of 240 indigenous African cattle from Egypt, Uganda, and South Africa",
+  "authors": "Njabulo Dlamini, Junxin Gao, Catarina Ginja, Juha Kantanen, Nasser Ghanem, Donald R. Kugonza, Mahlako Makgahlela, Ahmed Elnahas, Avhashoni Zwane, Barbara Mugwanya Zawedde, Christine Nakkazi, Generous Behabura, Khaniysani Nxumalo, Maano Malima, Mohamed Ali Radwan, Mohamed Hamada Elsawy, Morris Agaba, Nadia Hamdi Fahim, Rana Atef Khfagy, Rania Agamy, Rodney Okwasiimire, Sarah Waibi, Simon Lashmar, Richard P. M. A. Crooijmans",
+  "journal": "Scientific Data",
+  "published": "2026-05-19",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41597-026-07458-y",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "datasets": [
+    {
+      "id": "PRJEB90914",
+      "taxon": "Bos taurus",
+      "count": 240,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB90914",
+      "unit": "individuals",
+      "depth": "Study-reported mean: ~10×"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJEB90914",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41597-026-07458-y",
+      "locator": "Public study abstract; archived data identifiers."
+    }
+  ],
+  "versions": []
+}

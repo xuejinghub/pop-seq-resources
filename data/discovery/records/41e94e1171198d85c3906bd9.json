@@ -9,6 +9,11 @@
   "biosamples": 63,
   "biosamples_tsv": "41e94e1171198d85c3906bd9-biosamples.tsv",
   "biosample_relationships": [],
-  "articles": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/genetics/iyae190",
+      "relation": "data availability statement"
+    }
+  ],
   "manifest": "41e94e1171198d85c3906bd9-runs.tsv"
 }

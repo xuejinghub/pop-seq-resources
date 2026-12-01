@@ -10,17 +10,133 @@
   "published": "2022-09-24",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/36153338",
-  "license": null,
-  "fulltext": "pending metadata",
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "datasets": [
+    {
+      "id": "CNP0002456",
+      "taxon": "Bombyx mori · B. mandarina",
+      "count": 1082,
+      "archive_url": "https://db.cngb.org/search/project/CNP0002456/",
+      "unit": "genomes",
+      "depth": "Approximately 65× short-read sequencing (1,078 samples; Supplementary Data 1)"
+    }
+  ],
+  "sample_fact_rows": 2263,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9509368.1/41467_2022_33366_MOESM10_ESM.xlsx",
+      "kind": "supplement: 41467_2022_33366_MOESM10_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "9a9ec050ec248da3abbba0f64d2473b7b9ce01b8d15e27e21b3f8c01ac8173ff"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9509368.1/41467_2022_33366_MOESM11_ESM.xlsx",
+      "kind": "supplement: 41467_2022_33366_MOESM11_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "791bfe3f50d9793828fc3df29731285430cfbb227e0115f0b43d713a50631411"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9509368.1/41467_2022_33366_MOESM12_ESM.xlsx",
+      "kind": "supplement: 41467_2022_33366_MOESM12_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "c68a5c557e45be1728fb0cd68d1875b8547680ad73dc19ed4bb700f2305d1acc"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9509368.1/41467_2022_33366_MOESM4_ESM.xlsx",
+      "kind": "supplement: 41467_2022_33366_MOESM4_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "d72dd7fc34dee6c566d47fb0d73001b57772d4a28b30b590ef40ac562d1e3c1b"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9509368.1/41467_2022_33366_MOESM5_ESM.xlsx",
+      "kind": "supplement: 41467_2022_33366_MOESM5_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "eb8152bda0699de8e5997f5be497506a0142afd28a2804732acf0390b93b0835"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9509368.1/41467_2022_33366_MOESM6_ESM.xlsx",
+      "kind": "supplement: 41467_2022_33366_MOESM6_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "9771b98b722910b7276796a37976e4d4094c667e9a6937c6d7246bb54b00789c"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9509368.1/41467_2022_33366_MOESM8_ESM.xlsx",
+      "kind": "supplement: 41467_2022_33366_MOESM8_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "deca6f16a8ee54a6a60a18fd6b233f61b714897b963a04df54be00acbb10bae0"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9509368.1/41467_2022_33366_MOESM9_ESM.xlsx",
+      "kind": "supplement: 41467_2022_33366_MOESM9_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "d2b88cdeadaf60a1cbf30e0e598795b995d4c14d21c63994032c092e76f55df2"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9509368.1/PMC9509368.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "edeaa1fd7c4d963724d84de6a39d51cf37ab8c2c4d9608784894c6668386e698"
+    }
+  ],
   "projects": [
+    {
+      "project": "CNP0001815",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9509368.1/PMC9509368.1.xml",
+      "locator": "body/p[47]"
+    },
+    {
+      "project": "CNP0001815",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9509368.1/PMC9509368.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "CNP0002456",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41467-022-33366-x",
+      "locator": "Results and Supplementary Data 1. Long-read assembly depth is reported separately."
+    },
+    {
+      "project": "CNP0002456",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9509368.1/PMC9509368.1.xml",
+      "locator": "notes[3]"
+    },
     {
       "project": "CNP0002456",
       "relation": "curated",
       "source": "https://doi.org/10.1038/s41467-022-33366-x",
       "locator": "v0 catalogue"
+    },
+    {
+      "project": "CRA007878",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9509368.1/PMC9509368.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJNA262539",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9509368.1/PMC9509368.1.xml",
+      "locator": "body/p[47]"
+    },
+    {
+      "project": "PRJNA264587",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9509368.1/PMC9509368.1.xml",
+      "locator": "body/p[47]"
+    },
+    {
+      "project": "PRJNA407019",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9509368.1/PMC9509368.1.xml",
+      "locator": "body/p[47]"
     }
   ],
-  "versions": []
+  "versions": [],
+  "manifest": "e0854189ac84b4bc1f094c88-samples.tsv"
 }

@@ -1,0 +1,100 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41597-024-03342-9",
+  "doi": "10.1038/s41597-024-03342-9",
+  "pmid": "38839789",
+  "pmcid": "PMC11153504",
+  "title": "Whole genome sequences of 70 indigenous Ethiopian cattle",
+  "authors": "Wondossen Ayalew, Wu Xiaoyun, Getinet Mekuriaw Tarekegn, Rakan Naboulsi, Tesfaye Sisay Tessema, Renaud Van Damme, Erik Bongcam-Rudloff, Min Chu, Chunnian Liang, Zewdu Edea, Solomon Enquahone, Yan Ping",
+  "journal": "Scientific Data",
+  "published": "2024-06-05",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41597-024-03342-9",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[8]",
+  "datasets": [
+    {
+      "id": "PRJEB75238",
+      "taxon": "Bos taurus (Ethiopian indigenous cattle)",
+      "count": 70,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB75238",
+      "unit": "individuals",
+      "depth": "Study-reported mean: 14×"
+    }
+  ],
+  "sample_fact_rows": 71,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11153504.1/41597_2024_3342_MOESM1_ESM.xlsx",
+      "kind": "supplement: 41597_2024_3342_MOESM1_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "f917dfd9d89b51a612c6d5365a14cc9f9d3edb5af276129135369b6849fe44f1"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11153504.1/PMC11153504.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "cb9738b0da71f21d1ea57a2dce2cbbbbee3855de41436a2088eb1b5ad99e6cef"
+    }
+  ],
+  "projects": [
+    {
+      "project": "ERP159827",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11153504.1/PMC11153504.1.xml",
+      "locator": "body/p[12]"
+    },
+    {
+      "project": "ERP159827",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11153504.1/PMC11153504.1.xml",
+      "locator": "sec[8]"
+    },
+    {
+      "project": "PRJEB75238",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41597-024-03342-9",
+      "locator": "Public study abstract; archived data identifiers. Raw reads are split between SRP478348 and SRP480803. Directory accession is the joint variant archive."
+    },
+    {
+      "project": "PRJEB75238",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11153504.1/PMC11153504.1.xml",
+      "locator": "body/p[12]"
+    },
+    {
+      "project": "PRJEB75238",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11153504.1/PMC11153504.1.xml",
+      "locator": "sec[8]"
+    },
+    {
+      "project": "SRP478348",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11153504.1/PMC11153504.1.xml",
+      "locator": "body/p[12]"
+    },
+    {
+      "project": "SRP478348",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11153504.1/PMC11153504.1.xml",
+      "locator": "sec[8]"
+    },
+    {
+      "project": "SRP480803",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11153504.1/PMC11153504.1.xml",
+      "locator": "body/p[12]"
+    },
+    {
+      "project": "SRP480803",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11153504.1/PMC11153504.1.xml",
+      "locator": "sec[8]"
+    }
+  ],
+  "versions": [],
+  "manifest": "8c721235aec93a3016446410-samples.tsv"
+}

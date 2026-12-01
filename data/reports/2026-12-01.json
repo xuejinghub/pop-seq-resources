@@ -1,0 +1,518 @@
+{
+  "date_utc": "2026-12-01",
+  "changes": [
+    {
+      "entity": "documents",
+      "action": "added",
+      "n": 109
+    },
+    {
+      "entity": "links",
+      "action": "added",
+      "n": 227
+    },
+    {
+      "entity": "observations",
+      "action": "added",
+      "n": 26529
+    },
+    {
+      "entity": "observations",
+      "action": "updated",
+      "n": 404
+    },
+    {
+      "entity": "papers",
+      "action": "added",
+      "n": 35
+    },
+    {
+      "entity": "papers",
+      "action": "updated",
+      "n": 32
+    },
+    {
+      "entity": "projects",
+      "action": "added",
+      "n": 122
+    },
+    {
+      "entity": "runs",
+      "action": "added",
+      "n": 28310
+    },
+    {
+      "entity": "samples",
+      "action": "added",
+      "n": 5291
+    },
+    {
+      "entity": "samples",
+      "action": "updated",
+      "n": 48
+    }
+  ],
+  "sources": [],
+  "papers": [
+    {
+      "id": "doi:10.1038/nature12228",
+      "title": "Great ape genetic diversity and population history.",
+      "url": "https://europepmc.org/article/MED/23823723",
+      "fulltext": "rights unconfirmed"
+    },
+    {
+      "id": "doi:10.1038/s41437-025-00767-9",
+      "title": "Rate of de novo mutations in the three-spined stickleback.",
+      "url": "https://europepmc.org/article/MED/40506496",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41467-022-33366-x",
+      "title": "High-resolution silkworm pan-genome provides genetic insights into artificial selection and ecological adaptation.",
+      "url": "https://europepmc.org/article/MED/36153338",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41467-023-40434-3",
+      "title": "Accurate haplotype construction and detection of selection signatures enabled by high quality pig genome sequences.",
+      "url": "https://europepmc.org/article/MED/37612277",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41586-018-0063-9",
+      "title": "Genomic variation in 3,010 diverse accessions of Asian cultivated rice",
+      "url": "https://doi.org/10.1038/s41586-018-0063-9",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41586-023-05752-y",
+      "title": "Evolution of the germline mutation rate across vertebrates",
+      "url": "https://doi.org/10.1038/s41586-023-05752-y",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41597-022-01129-4",
+      "title": "Whole genome sequences of 234 indigenous African chickens from Ethiopia.",
+      "url": "https://europepmc.org/article/MED/35165296",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41597-023-02097-z",
+      "title": "AmelHap: Leveraging drone whole-genome sequence data to create a honey bee HapMap.",
+      "url": "https://europepmc.org/article/MED/37037860",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41597-023-02730-x",
+      "title": "Chromosome genome assembly and whole genome sequencing of 110 individuals of Conogethes punctiferalis (Guenée).",
+      "url": "https://europepmc.org/article/MED/37973925",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41597-024-02973-2",
+      "title": "Whole-genome resource sequences of 57 indigenous Ethiopian goats",
+      "url": "https://doi.org/10.1038/s41597-024-02973-2",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41597-024-02995-w",
+      "title": "Whole-genome variants dataset of 209 local chickens from China.",
+      "url": "https://europepmc.org/article/MED/38316816",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41597-024-03342-9",
+      "title": "Whole genome sequences of 70 indigenous Ethiopian cattle",
+      "url": "https://doi.org/10.1038/s41597-024-03342-9",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41597-024-04291-z",
+      "title": "Whole genome sequencing of three native chicken varieties (Common Deshi, Hilly and Naked Neck) of Bangladesh",
+      "url": "https://doi.org/10.1038/s41597-024-04291-z",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41597-025-04400-6",
+      "title": "Chromosome-level genome assembly, annotation, and population genomic resource of argali (Ovis ammon)",
+      "url": "https://doi.org/10.1038/s41597-025-04400-6",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1038/s41597-025-04880-6",
+      "title": "Whole-genome variants resource of 298 Saanen dairy goats",
+      "url": "https://doi.org/10.1038/s41597-025-04880-6",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1038/s41597-025-05429-3",
+      "title": "Whole-Genome Sequencing of 54 Dengchuan Cattle (Bos taurus) from Southwest China",
+      "url": "https://doi.org/10.1038/s41597-025-05429-3",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1038/s41597-025-05448-0",
+      "title": "Whole genome sequences of 297 Duolang sheep for litter size",
+      "url": "https://doi.org/10.1038/s41597-025-05448-0",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1038/s41597-025-05650-0",
+      "title": "Whole-genome sequencing resources of 301 indigenous Tibetan sheep from the Himalayan region",
+      "url": "https://doi.org/10.1038/s41597-025-05650-0",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1038/s41597-025-05734-x",
+      "title": "Whole genome sequencing and structural variations provide insights into the body size traits of Hu sheep",
+      "url": "https://doi.org/10.1038/s41597-025-05734-x",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1038/s41597-025-05805-z",
+      "title": "Genome assembly and whole-genome resequencing study of Butuo Black sheep (Ovis aries)",
+      "url": "https://doi.org/10.1038/s41597-025-05805-z",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1038/s41597-025-05893-x",
+      "title": "Whole-genome sequencing and variants data of 304 indigenous goats from Southwest China",
+      "url": "https://doi.org/10.1038/s41597-025-05893-x",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1038/s41597-025-05999-2",
+      "title": "Whole genome sequencing data of 14 indigenous Greek goats",
+      "url": "https://doi.org/10.1038/s41597-025-05999-2",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41597-025-06124-z",
+      "title": "A curated dataset of great ape genome diversity",
+      "url": "https://doi.org/10.1038/s41597-025-06124-z",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41597-025-06188-x",
+      "title": "Whole genome sequences of 289 native cattle from Finland, the Netherlands, and Portugal",
+      "url": "https://doi.org/10.1038/s41597-025-06188-x",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1038/s41597-025-06302-z",
+      "title": "Whole-genome sequencing of 56 Yunling goats and 21 Nubian goats",
+      "url": "https://doi.org/10.1038/s41597-025-06302-z",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1038/s41597-025-06360-3",
+      "title": "Whole-genome variant of 220 Tibetan sheep from the Qinghai-Tibetan Plateau",
+      "url": "https://doi.org/10.1038/s41597-025-06360-3",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1038/s41597-026-06610-y",
+      "title": "Whole-genome resequencing and genetic diversity of five indigenous cattle breeds from China",
+      "url": "https://doi.org/10.1038/s41597-026-06610-y",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41597-026-07458-y",
+      "title": "Whole-genome sequences of 240 indigenous African cattle from Egypt, Uganda, and South Africa",
+      "url": "https://doi.org/10.1038/s41597-026-07458-y",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1038/s41597-026-07727-w",
+      "title": "Whole-Genome Variants Resource of 144 Oryza rufipogon Accessions",
+      "url": "https://doi.org/10.1038/s41597-026-07727-w",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1038/s41598-022-09427-y",
+      "title": "Recovery of mitogenomes from whole genome sequences to infer maternal diversity in 1883 modern taurine and indicine cattle.",
+      "url": "https://europepmc.org/article/MED/35379858",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41598-022-25420-x",
+      "title": "Taxonomic assessment of two wild house mouse subspecies using whole-genome sequencing.",
+      "url": "https://europepmc.org/article/MED/36460842",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41598-024-57872-8",
+      "title": "Predicted genetic burden and frequency of phenotype-associated variants in the horse.",
+      "url": "https://europepmc.org/article/MED/38600096",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/sdata.2016.75",
+      "title": "Genomic resources for wild populations of the house mouse, Mus musculus and its close relative Mus spretus.",
+      "url": "https://europepmc.org/article/MED/27622383",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/sdata.2018.79",
+      "title": "Novel sequences, structural variations and gene presence variations of Asian cultivated rice",
+      "url": "https://doi.org/10.1038/sdata.2018.79",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1073/pnas.2519649123",
+      "title": "Controlling for life-history traits in vertebrates reveals that effective population size does not affect mutation rate or genome size",
+      "url": "https://doi.org/10.1073/pnas.2519649123",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1093/g3journal/jkag210",
+      "title": "A population genomic resource for Drosophila pseudoobscura",
+      "url": "https://doi.org/10.1093/g3journal/jkag210",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/gbe/evag027",
+      "title": "Trio-sequencing Reveals High Germline Mutation Rates in the Colorado Potato Beetle (Leptinotarsa decemlineata)",
+      "url": "https://doi.org/10.1093/gbe/evag027",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/genetics/iyae190",
+      "title": "The recombination landscape of the barn owl, from families to populations.",
+      "url": "https://europepmc.org/article/MED/39545468",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/genetics/iyaf177",
+      "title": "Low mutation rate but high male-bias in the germline of a short-lived opossum",
+      "url": "https://doi.org/10.1093/genetics/iyaf177",
+      "fulltext": "rights unconfirmed"
+    },
+    {
+      "id": "doi:10.1093/jme/tjag187",
+      "title": "Molecular genetics of Aedes aegypti: historical advances and oversights.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43097721/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/molbev/msad105",
+      "title": "Low Spontaneous Mutation Rate in Complex Multicellular Eukaryotes with a Haploid–Diploid Life Cycle",
+      "url": "https://doi.org/10.1093/molbev/msad105",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/molbev/msad192",
+      "title": "De Novo Mutation Rates in Sticklebacks",
+      "url": "https://doi.org/10.1093/molbev/msad192",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/molbev/msag017",
+      "title": "Germline de novo mutation rate of the highly heterozygous amphioxus genome.",
+      "url": "https://europepmc.org/article/MED/41530943",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1101/gr.276015.121",
+      "title": "Long-read sequencing of 111 rice genomes reveals significantly larger pan-genomes.",
+      "url": "https://europepmc.org/article/MED/35396275",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1111/mec.16651",
+      "title": "Complex population history affects admixture analyses in nine-spined sticklebacks.",
+      "url": "https://europepmc.org/article/MED/35962788",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1186/s12711-016-0204-2",
+      "title": "A decade of pig genome sequencing: a window on pig domestication and evolution.",
+      "url": "https://europepmc.org/article/MED/27025270",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s12711-021-00659-6",
+      "title": "VarGoats project: a dataset of 1159 whole-genome sequences to dissect Capra hircus global diversity",
+      "url": "https://doi.org/10.1186/s12711-021-00659-6",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s12711-025-00967-1",
+      "title": "Estimating mutation rate and characterising single nucleotide de novo mutations in pigs",
+      "url": "https://doi.org/10.1186/s12711-025-00967-1",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s12859-019-3164-z",
+      "title": "Optimal sequencing depth design for whole genome re-sequencing in pigs",
+      "url": "https://doi.org/10.1186/s12859-019-3164-z",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s12864-020-06933-z",
+      "title": "Population analysis of the Korean native duck using whole-genome sequencing data.",
+      "url": "https://europepmc.org/article/MED/32787779",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s12864-022-08598-2",
+      "title": "Galbase: a comprehensive repository for integrating chicken multi-omics data.",
+      "url": "https://europepmc.org/article/MED/35549894",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s12864-026-13113-y",
+      "title": "SorghumHub: featuring the next phase for the KBCommons web portal with new molecular biology features",
+      "url": "https://doi.org/10.1186/s12864-026-13113-y",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s12917-026-05889-8",
+      "title": "Genome-wide diversity of Chinese Sinan and Xiangxi beef cattle populations based on whole-genome resequencing.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104474/",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1186/s13059-020-1938-2",
+      "title": "Nanopore sequencing-based genome assembly and evolutionary genomics of circum-basmati rice.",
+      "url": "https://europepmc.org/article/MED/32019604",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s13059-025-03804-2",
+      "title": "Determinants of de novo mutations in extended pedigrees of 43 dog breeds",
+      "url": "https://doi.org/10.1186/s13059-025-03804-2",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1371/journal.pgen.1011661",
+      "title": "Germline mutation rates and fine-scale recombination parameters in zebra finch",
+      "url": "https://doi.org/10.1371/journal.pgen.1011661",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1534/g3.119.400871",
+      "title": "<i>De novo</i> Genome Assembly of the <i>indica</i> Rice Variety IR64 Using Linked-Read Sequencing and Nanopore Sequencing.",
+      "url": "https://europepmc.org/article/MED/32184372",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1534/genetics.115.174664",
+      "title": "The Drosophila Genome Nexus: A Population Genomic Resource of 623 Drosophila melanogaster Genomes, Including 197 from a Single Ancestral Range Population",
+      "url": "https://doi.org/10.1534/genetics.115.174664",
+      "fulltext": "rights unconfirmed"
+    },
+    {
+      "id": "doi:10.3389/fgene.2021.758366",
+      "title": "Genetic Variation and the Distribution of Variant Types in the Horse.",
+      "url": "https://europepmc.org/article/MED/34925451",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3390/ani16223629",
+      "title": "Large-Scale Resequencing Identifies Novel Genetic Loci Associated with Weaning-to-Estrus Interval in Primiparous Sows.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43087593/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3390/ani16223680",
+      "title": "Genome-Wide Analysis in Equine Genomics: Population Genomics, Genetic Variation, and Functional Traits.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43087644/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3390/biology15222137",
+      "title": "Whole-Genome Resequencing Reveals Population Structure and Differentiated Genomic Regions in Five Large-Bodied Indigenous Pig Breeds from Yunnan.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43088777/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3390/genes17111422",
+      "title": "Genomic Diversity and Genome-Wide Association Analysis of Growth Traits in a Chongming White Goat Conservation Population.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43089418/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3390/vetsci13111242",
+      "title": "A Pilot Whole-Genome Sequencing Study of Candidate Genes for Myxomatous Mitral Valve Disease in Maltese Dogs.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43094028/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "pmcid:PMC10426128",
+      "title": "Genome sequencing of 2000 canids by the Dog10K consortium advances the understanding of demography, genome function and architecture",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426128/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "pmcid:PMC4949382",
+      "title": "1,135 Genomes Reveal the Global Pattern of Polymorphism in Arabidopsis thaliana",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4949382/",
+      "fulltext": "open full text processed"
+    }
+  ],
+  "queue": [
+    {
+      "kind": "archive",
+      "n": 156
+    },
+    {
+      "kind": "fulltext",
+      "n": 28
+    },
+    {
+      "kind": "lookup",
+      "n": 67
+    },
+    {
+      "kind": "lookup_id",
+      "n": 2
+    },
+    {
+      "kind": "ngdc",
+      "n": 16
+    },
+    {
+      "kind": "pdf",
+      "n": 1
+    },
+    {
+      "kind": "repository",
+      "n": 2
+    },
+    {
+      "kind": "study_refs",
+      "n": 21
+    }
+  ],
+  "retry_examples": [
+    {
+      "kind": "ngdc",
+      "target": "CRA004356",
+      "attempts": 1,
+      "next_try": "2026-12-01",
+      "error": "Public file links unavailable at NGDC landing page"
+    }
+  ],
+  "totals": {
+    "archive_census": 29,
+    "papers": 70,
+    "identifiers": 104,
+    "versions": 1,
+    "projects": 187,
+    "samples": 11047,
+    "documents": 109,
+    "sample_relations": 0,
+    "runs": 35455,
+    "links": 251,
+    "files": 515,
+    "observations": 28949,
+    "deposits": 5,
+    "deposit_files": 0,
+    "events": 63963,
+    "completed": 1,
+    "tasks": 293,
+    "windows": 16,
+    "settings": 11
+  }
+}

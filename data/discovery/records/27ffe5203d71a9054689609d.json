@@ -1,0 +1,70 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41597-024-04291-z",
+  "doi": "10.1038/s41597-024-04291-z",
+  "pmid": "39719437",
+  "pmcid": "PMC11668823",
+  "title": "Whole genome sequencing of three native chicken varieties (Common Deshi, Hilly and Naked Neck) of Bangladesh",
+  "authors": "Md Ataul Goni Rabbani, Adriana Vallejo-Trujillo, Zhou Wu, Katarzyna Miedzinska, Shakila Faruque, Kellie A. Watson, Jacqueline Smith",
+  "journal": "Scientific Data",
+  "published": "2024-12-24",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41597-024-04291-z",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[10]",
+  "datasets": [
+    {
+      "id": "PRJNA1027325",
+      "taxon": "Gallus gallus",
+      "count": 96,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1027325",
+      "unit": "individuals",
+      "depth": "Study-reported mean: ~23× (20–25×)"
+    }
+  ],
+  "sample_fact_rows": 6,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11668823.1/PMC11668823.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "dbf484f5989305a9495cf286bdcfa420584393e0a0da43ab145ea7469fda00cd"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB78357",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11668823.1/PMC11668823.1.xml",
+      "locator": "body/p[22]"
+    },
+    {
+      "project": "PRJEB78357",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11668823.1/PMC11668823.1.xml",
+      "locator": "sec[10]"
+    },
+    {
+      "project": "PRJNA1027325",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41597-024-04291-z",
+      "locator": "Public study abstract; archived data identifiers. 96 sequenced birds selected from 390 sampled birds."
+    },
+    {
+      "project": "PRJNA1027325",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11668823.1/PMC11668823.1.xml",
+      "locator": "body/p[22]"
+    },
+    {
+      "project": "PRJNA1027325",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11668823.1/PMC11668823.1.xml",
+      "locator": "sec[10]"
+    }
+  ],
+  "versions": [],
+  "manifest": "27ffe5203d71a9054689609d-samples.tsv"
+}

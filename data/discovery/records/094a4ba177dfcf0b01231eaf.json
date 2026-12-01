@@ -1,0 +1,118 @@
+{
+  "type": "paper",
+  "id": "doi:10.1371/journal.pgen.1011661",
+  "doi": "10.1371/journal.pgen.1011661",
+  "pmid": "40233115",
+  "pmcid": "PMC12047795",
+  "title": "Germline mutation rates and fine-scale recombination parameters in zebra finch",
+  "authors": "Djivan Prentout, Daria Bykova, Carla Hoge, Daniel M. Hooper, Callum S. McDiarmid, Felix Wu, Simon C. Griffith, Marc de Manuel, Molly Przeworski, Bret Payseur",
+  "journal": "PLOS Genetics",
+  "published": "2025-04-15",
+  "kind": "publication",
+  "url": "https://doi.org/10.1371/journal.pgen.1011661",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[1]",
+  "datasets": [
+    {
+      "id": "PRJNA1152924",
+      "taxon": "Taeniopygia castanotis",
+      "count": 74,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1152924",
+      "unit": "individuals",
+      "depth": "25× mean across 74 birds"
+    }
+  ],
+  "sample_fact_rows": 188,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12047795.1/PMC12047795.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "04f8fed0221c738b95602697453d68c6c62b14bc9eec0d02ccd0cf9f05f8e979"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12047795.1/pgen.1011661.s027.xlsx",
+      "kind": "supplement: pgen.1011661.s027.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "d9c82d64d0366b356b250457fbfeb8ee98cfbd0a5128231a01ed6af18f386055"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12047795.1/pgen.1011661.s028.xlsx",
+      "kind": "supplement: pgen.1011661.s028.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "f0143143a4099afb62a7bef25bd079cfb4fb754c4de521dee91ee18282a6eca1"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12047795.1/pgen.1011661.s029.xlsx",
+      "kind": "supplement: pgen.1011661.s029.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "61f96d180189cf0821e6427f7d5090a9a28a2d9f4439269af323b249b78af6a0"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12047795.1/pgen.1011661.s030.xlsx",
+      "kind": "supplement: pgen.1011661.s030.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "7a7cfae6910bbffa23b0898395ecdbb3415698ca4e44ba1116f0bc261974a213"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12047795.1/pgen.1011661.s031.xlsx",
+      "kind": "supplement: pgen.1011661.s031.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "8ad554fc2fc6447f0ec064c70f92afe75d44c64196a41d26b3a6553864921754"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12047795.1/pgen.1011661.s032.xlsx",
+      "kind": "supplement: pgen.1011661.s032.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "681aa753a015251dc508369b1c1fb07da409210ce8d16633d28d5a73116b5ab2"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12047795.1/pgen.1011661.s033.xlsx",
+      "kind": "supplement: pgen.1011661.s033.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "54c97d183dbdc9c153f31538b6aa1cc8754f3c40f3adf145c0e48d6fc1359054"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12047795.1/pgen.1011661.s034.xlsx",
+      "kind": "supplement: pgen.1011661.s034.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "ee0f3a28ecbc47cca8dc942a6af37250796d5417ff966e3dcc32e25ddd17e295"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1152924",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1371/journal.pgen.1011661",
+      "locator": "Results, Fig. 1A; S1 Table; Data Availability. WGS accession only."
+    },
+    {
+      "project": "PRJNA1152924",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12047795.1/PMC12047795.1.xml",
+      "locator": "custom-meta[18]"
+    },
+    {
+      "project": "PRJNA1152924",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12047795.1/PMC12047795.1.xml",
+      "locator": "notes[1]"
+    },
+    {
+      "project": "PRJNA1152957",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12047795.1/PMC12047795.1.xml",
+      "locator": "custom-meta[18]"
+    },
+    {
+      "project": "PRJNA1152957",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12047795.1/PMC12047795.1.xml",
+      "locator": "notes[1]"
+    }
+  ],
+  "versions": [],
+  "manifest": "094a4ba177dfcf0b01231eaf-samples.tsv"
+}

@@ -10,17 +10,49 @@
   "published": "2023-11-16",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/37973925",
-  "license": null,
-  "fulltext": "pending metadata",
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[7]",
+  "datasets": [
+    {
+      "id": "PRJEB66288",
+      "taxon": "Conogethes punctiferalis",
+      "count": 110,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/SRP451679",
+      "unit": "individuals",
+      "depth": "18.4× mean coverage across 110 individuals (study estimate)"
+    }
+  ],
+  "sample_fact_rows": 14,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10654572/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "1da861489e515009412c3728105a22713d28d0bbd6f64bc9e2ed4bfa81a46ae4"
+    }
+  ],
   "projects": [
     {
       "project": "PRJEB66288",
       "relation": "curated",
       "source": "https://doi.org/10.1038/s41597-023-02730-x",
       "locator": "v0 catalogue"
+    },
+    {
+      "project": "SRP451679",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10654572/fullTextXML",
+      "locator": "body/p[13]"
+    },
+    {
+      "project": "SRP451679",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10654572/fullTextXML",
+      "locator": "sec[7]"
     }
   ],
-  "versions": []
+  "versions": [],
+  "manifest": "79bb23dcabffd8345530ca71-samples.tsv"
 }

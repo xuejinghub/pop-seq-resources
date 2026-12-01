@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-06188-x",
+  "doi": "10.1038/s41597-025-06188-x",
+  "pmid": "41339347",
+  "pmcid": "PMC12675749",
+  "title": "Whole genome sequences of 289 native cattle from Finland, the Netherlands, and Portugal",
+  "authors": "Catarina Ginja, Junxin Gao, Juha Kantanen, Nasser Ghanem, Donald Kugonza, Mahlako Makgahlela, Ana Elisabete Pires, Anabel Usié, Bert Dibbits, Carolina Bruno de Sousa, Daniel Gaspar, Daniil Ruvinskiy, Etske Bijl, Hauke Smidt, Heli Lindeberg, Henk Bovenhuis, Kimberley Laport, Kisun Pokharel, Ludmilla Blaschikoff, Melak Weldenegodguad, Rayner Gonzalez Prendes, Rodney Okwasiimire, Silvia Guimarães, Ying Lui, Richard P. M. A. Crooijmans",
+  "journal": "Scientific Data",
+  "published": "2025-12-03",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41597-025-06188-x",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "datasets": [
+    {
+      "id": "PRJEB90816",
+      "taxon": "Bos taurus",
+      "count": 274,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB90816",
+      "unit": "individuals",
+      "depth": "Study-reported mean: ~10× (289-animal study)"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJEB90816",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41597-025-06188-x",
+      "locator": "Public study abstract; archived data identifiers. 274 indigenous cattle in this accession; the study includes 15 additional Holstein-Friesians."
+    }
+  ],
+  "versions": []
+}

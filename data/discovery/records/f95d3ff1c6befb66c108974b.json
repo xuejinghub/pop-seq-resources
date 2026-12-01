@@ -1,0 +1,38 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41597-025-04880-6",
+  "doi": "10.1038/s41597-025-04880-6",
+  "pmid": "40157930",
+  "pmcid": "PMC11954942",
+  "title": "Whole-genome variants resource of 298 Saanen dairy goats",
+  "authors": "Kai Zhang, Jianqing Zhao, Shirong Mi, Jiqiang Liu, Jun Luo, Jianxin Liu, Hengbo Shi",
+  "journal": "Scientific Data",
+  "published": "2025-03-29",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41597-025-04880-6",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "datasets": [
+    {
+      "id": "PRJNA1085880",
+      "taxon": "Capra hircus",
+      "count": 298,
+      "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA017705",
+      "unit": "individuals",
+      "depth": "14.6× mean sequencing depth"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA1085880",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41597-025-04880-6",
+      "locator": "Public article title and abstract; SRA BioProject and GSA CRA017705."
+    }
+  ],
+  "versions": []
+}

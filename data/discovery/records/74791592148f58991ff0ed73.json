@@ -1,0 +1,58 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41586-023-05752-y",
+  "doi": "10.1038/s41586-023-05752-y",
+  "pmid": "36859541",
+  "pmcid": "PMC9995274",
+  "title": "Evolution of the germline mutation rate across vertebrates",
+  "authors": "Lucie A. Bergeron, Søren Besenbacher, Jiao Zheng, Panyi Li, Mads Frost Bertelsen, Benoit Quintard, Joseph I. Hoffman, Zhipeng Li, Judy St. Leger, Changwei Shao, Josefin Stiller, M. Thomas P. Gilbert, Mikkel H. Schierup, Guojie Zhang",
+  "journal": "Nature",
+  "published": "2023-03-01",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41586-023-05752-y",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "datasets": [
+    {
+      "id": "PRJNA767781",
+      "taxon": "Vertebrata (see species manifest)",
+      "count": 316,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA767781",
+      "unit": "BioSamples",
+      "depth": "Paper-wide mean >67× for 323 individuals; includes samples outside this archive"
+    }
+  ],
+  "sample_fact_rows": 1409,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9995274.1/41586_2023_5752_MOESM5_ESM.xlsx",
+      "kind": "supplement: 41586_2023_5752_MOESM5_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "5bb7ed865ad7ef1510473828227f85bab5100ff444563d85501c521fc1775b56"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9995274/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "b4a27f2bed1ddf410c475d83af5e4ada0b90f54ba1cee2bdffe406de59eda604"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA767781",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41586-023-05752-y",
+      "locator": "Data availability and Supplementary Table 1. Count refers to public nonhuman WGS BioSamples in the ENA run manifest."
+    },
+    {
+      "project": "PRJNA767781",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9995274/fullTextXML",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "74791592148f58991ff0ed73-samples.tsv"
+}

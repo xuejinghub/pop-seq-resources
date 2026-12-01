@@ -10,11 +10,42 @@
   "published": "2025-06-12",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/40506496",
-  "license": null,
-  "fulltext": "pending metadata",
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "datasets": [
+    {
+      "id": "PRJEB82216",
+      "taxon": "Gasterosteus aculeatus",
+      "count": 48,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB82216",
+      "unit": "individuals",
+      "depth": "Approximately 45×"
+    }
+  ],
+  "sample_fact_rows": 713,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12218844.1/41437_2025_767_MOESM2_ESM.xlsx",
+      "kind": "supplement: 41437_2025_767_MOESM2_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "0c8f924b5264e8ba31a7d744c1f730de360476a91ee7f67fe1acdb11677a27d7"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12218844.1/PMC12218844.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ac1edcf92edeb60ffae0269d5f6843986d0572341175f4a56bbf8fc9f23b6907"
+    }
+  ],
   "projects": [
+    {
+      "project": "PRJEB82216",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12218844.1/PMC12218844.1.xml",
+      "locator": "notes[3]"
+    },
     {
       "project": "PRJEB82216",
       "relation": "curated",
@@ -22,5 +53,6 @@
       "locator": "v0 catalogue"
     }
   ],
-  "versions": []
+  "versions": [],
+  "manifest": "ec0a6238a558f87434859515-samples.tsv"
 }

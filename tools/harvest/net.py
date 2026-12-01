@@ -7,6 +7,7 @@ import urllib.parse
 import urllib.request
 
 HOSTS = {
+    "pmc-oa-opendata.s3.amazonaws.com",
     "www.ebi.ac.uk",
     "europepmc.org",
     "api.crossref.org",

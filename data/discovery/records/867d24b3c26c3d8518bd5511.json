@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJEB60682",
+  "title": "PRJEB60682",
+  "taxon": "Pungitius pungitius pungitius",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB60682",
+  "origin": "ENA",
+  "runs": 127,
+  "biosamples": 127,
+  "biosamples_tsv": "867d24b3c26c3d8518bd5511-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/molbev/msad192",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1093/molbev/msad192",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "867d24b3c26c3d8518bd5511-runs.tsv"
+}

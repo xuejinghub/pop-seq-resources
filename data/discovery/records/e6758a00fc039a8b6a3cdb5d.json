@@ -10,11 +10,42 @@
   "published": "2022-04-04",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/35379858",
-  "license": null,
-  "fulltext": "pending metadata",
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "datasets": [
+    {
+      "id": "PRJEB42783",
+      "taxon": "Bos taurus 等",
+      "count": 1832,
+      "archive_url": "https://agdatacommons.nal.usda.gov/articles/dataset/Run8_The_1000_Bull_Genomes_Project/25088234",
+      "unit": "reported individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 4,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8980051.1/41598_2022_9427_MOESM6_ESM.txt",
+      "kind": "supplement: 41598_2022_9427_MOESM6_ESM.txt",
+      "license": "CC BY 4.0",
+      "sha256": "87eb00b4734c9b3dccdaa7b7c085fa34438bbf42a6cc8d1cafc5ad37b52eb237"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8980051.1/PMC8980051.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "406d308216775f4cc4f82e3a8fa6e3b9c72c805616eb37804ffd20dd74db8c7d"
+    }
+  ],
   "projects": [
+    {
+      "project": "PRJEB42783",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8980051.1/PMC8980051.1.xml",
+      "locator": "notes[3]"
+    },
     {
       "project": "PRJEB42783",
       "relation": "curated",
@@ -22,5 +53,6 @@
       "locator": "v0 catalogue"
     }
   ],
-  "versions": []
+  "versions": [],
+  "manifest": "e6758a00fc039a8b6a3cdb5d-samples.tsv"
 }
