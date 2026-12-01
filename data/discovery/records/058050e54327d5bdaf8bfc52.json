@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA171718",
+  "title": "A genomic variation map provides insights into the genetic basis of cucumber domestication and diversity",
+  "taxon": "Cucumis sativus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA171718",
+  "origin": "reviewed cohort",
+  "runs": 115,
+  "biosamples": 115,
+  "biosamples_tsv": "058050e54327d5bdaf8bfc52-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/ng.2801",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "058050e54327d5bdaf8bfc52-runs.tsv"
+}

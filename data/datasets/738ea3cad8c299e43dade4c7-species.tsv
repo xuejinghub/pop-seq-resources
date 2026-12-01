@@ -1,0 +1,3 @@
+﻿species	biosamples	source
+Capsella orientalis	16	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJEB6689&result=read_run&fields=study_accession,secondary_study_accession,run_accession,sample_accession,sample_alias,scientific_name,library_strategy,library_source,instrument_platform,base_count,fastq_ftp,fastq_md5,country,location,lat,lon&format=tsv&limit=0
+Capsella rubella	52	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJEB6689&result=read_run&fields=study_accession,secondary_study_accession,run_accession,sample_accession,sample_alias,scientific_name,library_strategy,library_source,instrument_platform,base_count,fastq_ftp,fastq_md5,country,location,lat,lon&format=tsv&limit=0

@@ -406,6 +406,10 @@ def main():
             selected = args.sources or cfg["sources"]
             if not selected:
                 raise ValueError("At least one source required")
+            if mode == "daily" and args.jobs and "pubmed" in selected:
+                from harvest.runner import schedule_snapshot
+
+                schedule_snapshot(db, ROOT / "data/search/candidates.tsv", day)
             schedule(
                 db,
                 mode,

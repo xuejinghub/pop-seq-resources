@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA1204366",
+  "title": "Little millet genome reveals evolutionary insights into tetraploid structure and genetic basis of micronutrient density",
+  "taxon": "Panicum sumatrense",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1204366",
+  "origin": "reviewed cohort",
+  "runs": 300,
+  "biosamples": 300,
+  "biosamples_tsv": "c969d230e7ff66ceac697b2a-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41467-025-66716-6",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1038/s41467-025-66716-6",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "c969d230e7ff66ceac697b2a-runs.tsv"
+}

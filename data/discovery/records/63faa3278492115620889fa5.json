@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/gigascience/giac090",
+  "doi": "10.1093/gigascience/giac090",
+  "pmid": "36251273",
+  "pmcid": "PMC9553416",
+  "title": "Chromosome-level genome assembly for the Aldabra giant tortoise enables insights into the genetic health of a threatened population",
+  "authors": "F Gözde Çilingir, Luke A'Bear, Dennis Hansen, Leyla R Davis, Nancy Bunbury, Arpat Ozgul, Daniel Croll, Christine Grossen",
+  "journal": "GigaScience",
+  "published": "2022-10-12",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/gigascience/giac090",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[22]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA822095",
+      "taxon": "Aldabrachelys gigantea",
+      "count": 32,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA822095",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 16,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9553416.1/PMC9553416.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "6006e03578cd336ba50a41249ac7b1f883f5e801d007c50b80297fb826cdef04"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA822095",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/gigascience/giac090",
+      "locator": "Abstract and Data availability: resequencing of 30 wild individuals and two zoo animals."
+    },
+    {
+      "project": "PRJNA822095",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9553416.1/PMC9553416.1.xml",
+      "locator": "body/p[38]"
+    },
+    {
+      "project": "PRJNA822095",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9553416.1/PMC9553416.1.xml",
+      "locator": "sec[22]"
+    }
+  ],
+  "versions": [],
+  "manifest": "63faa3278492115620889fa5-samples.tsv"
+}

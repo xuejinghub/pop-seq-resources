@@ -1,0 +1,84 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/ncomms12950",
+  "doi": "10.1038/ncomms12950",
+  "pmid": "27686863",
+  "pmcid": "PMC5056458",
+  "title": "Feralisation targets different genomic loci to domestication in the chicken",
+  "authors": "M. Johnsson, E. Gering, P. Willis, S. Lopez, L. Van Dorp, G. Hellenthal, R. Henriksen, U. Friberg, D. Wright",
+  "journal": "Nature Communications",
+  "published": "2016-09-30",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/ncomms12950",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "access conditions reported",
+  "availability_location": "sec[21]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA272379",
+      "taxon": "Gallus gallus",
+      "count": 24,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA272379",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5056458.1/PMC5056458.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "9c40ff8832cab724b88d6e5b7b59d7bfca9ac8f7b79b6fadc9fff1f6de4e8444"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA272379",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/ncomms12950",
+      "locator": "Sequence-data deposit PRJNA272379 / SRP052017; array and intercross phenotypes excluded. Count is the archive WGS sample count, not a study-wide individual count."
+    },
+    {
+      "project": "PRJNA272379",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5056458.1/PMC5056458.1.xml",
+      "locator": "body/p[21]"
+    },
+    {
+      "project": "PRJNA272379",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5056458.1/PMC5056458.1.xml",
+      "locator": "body/p[35]"
+    },
+    {
+      "project": "PRJNA272379",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5056458.1/PMC5056458.1.xml",
+      "locator": "sec[21]"
+    },
+    {
+      "project": "SRP052017",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5056458.1/PMC5056458.1.xml",
+      "locator": "body/p[21]"
+    },
+    {
+      "project": "SRP052017",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5056458.1/PMC5056458.1.xml",
+      "locator": "body/p[35]"
+    },
+    {
+      "project": "SRP052017",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5056458.1/PMC5056458.1.xml",
+      "locator": "sec[21]"
+    }
+  ],
+  "versions": [],
+  "manifest": "065cbc6abe97322831430108-samples.tsv"
+}

@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41598-017-15516-0",
+  "doi": "10.1038/s41598-017-15516-0",
+  "pmid": "29123196",
+  "pmcid": "PMC5680388",
+  "title": "Identification of selection signals by large-scale whole-genome resequencing of cashmere goats",
+  "authors": "Xiaokai Li, Rui Su, Wenting Wan, Wenguang Zhang, Huaizhi Jiang, Xian Qiao, Yixing Fan, Yanjun Zhang, Ruijun Wang, Zhihong Liu, Zhiying Wang, Bin Liu, Yuehui Ma, Hongping Zhang, Qianjun Zhao, Tao Zhong, Ran Di, Yu Jiang, Wei Chen, Wen Wang, Yang Dong, Jinquan Li",
+  "journal": "Scientific Reports",
+  "published": "2017-11-09",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41598-017-15516-0",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "",
+  "availability_location": "",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA338022",
+      "taxon": "Capra hircus",
+      "count": 80,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA338022",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5680388.1/PMC5680388.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "3be00a60f740e4780707f77ec6aeed632fb8323e21f3a78258083440eb8b2f6e"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA338022",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41598-017-15516-0",
+      "locator": "Data availability and project WGS manifest. Count is the archive WGS sample count, not a study-wide individual count."
+    },
+    {
+      "project": "SRP082615",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5680388.1/PMC5680388.1.xml",
+      "locator": "body/p[31]"
+    }
+  ],
+  "versions": [],
+  "manifest": "c748f37ecd01b427fdf6ed03-samples.tsv"
+}

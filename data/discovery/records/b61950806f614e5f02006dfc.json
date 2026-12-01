@@ -1,0 +1,27 @@
+{
+  "type": "project",
+  "id": "PRJNA403334",
+  "title": "Evolution of Sex Determination Loci in Atlantic Salmon",
+  "taxon": "Salmo salar",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA403334",
+  "origin": "reviewed cohort",
+  "runs": 19,
+  "biosamples": 19,
+  "biosamples_tsv": "b61950806f614e5f02006dfc-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41598-018-23984-1",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1038/s41598-018-23984-1",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1038/s41598-018-23984-1",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "b61950806f614e5f02006dfc-runs.tsv"
+}

@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/ng.3117",
+  "doi": "10.1038/ng.3117",
+  "pmid": "25305757",
+  "pmcid": null,
+  "title": "Genomic analyses provide insights into the history of tomato breeding.",
+  "authors": "Lin T, Zhu G, Zhang J, Xu X, Yu Q, Zheng Z, Zhang Z, Lun Y, Li S, Wang X, Huang Z, Li J, Zhang C, Wang T, Zhang Y, Wang A, Zhang Y, Lin K, Li C, Xiong G, Xue Y, Mazzucato A, Causse M, Fei Z, Giovannoni JJ, Chetelat RT, Zamir D, Städler T, Li J, Ye Z, Du Y, Huang S.",
+  "journal": "Nature genetics",
+  "published": "2014-10-12",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/25305757",
+  "license": null,
+  "fulltext": "open JATS unavailable",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA259308",
+      "taxon": "Solanum spp. (tomato clade)",
+      "count": 360,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA259308",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA259308",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/ng.3117",
+      "locator": "Study abstract, NCBI BioProject and Sol Genomics Network Tomato 360 download manifest."
+    }
+  ],
+  "versions": []
+}

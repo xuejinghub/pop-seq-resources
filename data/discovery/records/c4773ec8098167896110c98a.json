@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA1015027",
+  "title": "Comprehensive sequencing of the genome and transcriptome of the Xishuangbanna game fowl",
+  "taxon": "Gallus gallus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1015027",
+  "origin": "reviewed cohort",
+  "runs": 66,
+  "biosamples": 65,
+  "biosamples_tsv": "c4773ec8098167896110c98a-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41597-024-04014-4",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "c4773ec8098167896110c98a-runs.tsv"
+}

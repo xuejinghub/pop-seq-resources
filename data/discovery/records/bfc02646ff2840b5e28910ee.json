@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fgene.2026.1956014",
+  "doi": "10.3389/fgene.2026.1956014",
+  "pmid": "43041378",
+  "pmcid": "PMC13770842",
+  "title": "Genome-wide association study of growth-related traits in mandarin fish (Siniperca chuatsi): identification of cross-trait associated loci and candidate genes using single-trait and multivariate linear mixed models",
+  "authors": "Tao Yang, Quratulain Hanif, Xiaoli Yao, Jingran Cheng, Sofia Shehzad, Xin Zhang, Ran Cui",
+  "journal": "Frontiers in Genetics",
+  "published": "2026-11-02",
+  "kind": "publication",
+  "url": "https://doi.org/10.3389/fgene.2026.1956014",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[26]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA1477287",
+      "taxon": "Siniperca chuatsi",
+      "count": 98,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1477287",
+      "unit": "BioSamples",
+      "depth": "Target ≥10× per individual"
+    }
+  ],
+  "sample_fact_rows": 11,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13770842.1/PMC13770842.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "4ec4d905e6356efc80da6ebf31703cfd70830659df6ca0736c9c642cec0dbe99"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1477287",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3389/fgene.2026.1956014",
+      "locator": "Library preparation and Data availability; target and realised depth are distinct. Count is the archive WGS sample count, not a study-wide individual count."
+    },
+    {
+      "project": "PRJNA1477287",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13770842.1/PMC13770842.1.xml",
+      "locator": "sec[26]"
+    }
+  ],
+  "versions": [],
+  "manifest": "bfc02646ff2840b5e28910ee-samples.tsv"
+}

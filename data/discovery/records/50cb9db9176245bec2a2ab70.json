@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA1327819",
+  "title": "The genomic architecture of local adaptation in two connected populations of three-spined stickleback",
+  "taxon": "Gasterosteus aculeatus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1327819",
+  "origin": "reviewed cohort",
+  "runs": 454,
+  "biosamples": 454,
+  "biosamples_tsv": "50cb9db9176245bec2a2ab70-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/g3journal/jkag086",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1093/g3journal/jkag086",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "50cb9db9176245bec2a2ab70-runs.tsv"
+}

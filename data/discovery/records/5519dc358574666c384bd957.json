@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA796024",
+  "title": "Demographic History and Inbreeding in Two Declining Sea Duck Species Inferred From Whole‐Genome Sequence Data",
+  "taxon": "Melanitta fusca; Clangula hyemalis",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA796024",
+  "origin": "reviewed cohort",
+  "runs": 30,
+  "biosamples": 30,
+  "biosamples_tsv": "5519dc358574666c384bd957-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1111/eva.70008",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1111/eva.70008",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "5519dc358574666c384bd957-runs.tsv"
+}

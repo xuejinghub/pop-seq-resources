@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/1755-0998.13181",
+  "doi": "10.1111/1755-0998.13181",
+  "pmid": "32365406",
+  "pmcid": "PMC10332132",
+  "title": "Chromosomal-level genome assembly of the scimitar-horned oryx: insights into diversity and demography of a species extinct in the wild",
+  "authors": "Emily Humble, Pavel Dobrynin, Helen Senn, Justin Chuven, Alan F. Scott, David W. Mohr, Olga Dudchenko, Arina D. Omer, Zane Colaric, Erez Lieberman Aiden, Shaikha Salem Al Dhaheri, David Wildt, Shireen Oliaji, Gaik Tamazian, Budhan Pukazhenthi, Rob Ogden, Klaus-Peter Koepfli",
+  "journal": "Molecular ecology resources",
+  "published": "2020-06-07",
+  "kind": "publication",
+  "url": "https://doi.org/10.1111/1755-0998.13181",
+  "license": null,
+  "fulltext": "rights unconfirmed",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJEB37295",
+      "taxon": "Oryx dammah",
+      "count": 6,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB37295",
+      "unit": "individuals",
+      "depth": "18.9× mean for six focal animals (15.5–27.2×)"
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJEB37295",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/1755-0998.13181",
+      "locator": "Focal resequencing panel in Results; archive contains more animals."
+    }
+  ],
+  "versions": []
+}

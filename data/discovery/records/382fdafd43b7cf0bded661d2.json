@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/jhered/esaf090",
+  "doi": "10.1093/jhered/esaf090",
+  "pmid": "41182241",
+  "pmcid": "PMC13539450",
+  "title": "Bridging the gap between legacy polymerase chain reaction-based microsatellite data with high-throughput sequencing data for conservation genomics",
+  "authors": "Dalya Salih, Ellie E Armstrong, Charles T Robbins, Lisette P Waits, Joanna L Kelley",
+  "journal": "Journal of Heredity",
+  "published": "2025-11-03",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/jhered/esaf090",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA613079",
+      "taxon": "Ursus arctos horribilis",
+      "count": 11,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA613079",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA613079",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/jhered/esaf090",
+      "locator": "Data availability and project WGS manifest. Count is the archive WGS sample count, not a study-wide individual count."
+    }
+  ],
+  "versions": []
+}

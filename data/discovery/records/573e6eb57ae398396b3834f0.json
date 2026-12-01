@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/dnares/dsw013",
+  "doi": "10.1093/dnares/dsw013",
+  "pmid": "27085184",
+  "pmcid": "PMC4909312",
+  "title": "Diversity and population-genetic properties of copy number variations and multicopy genes in cattle",
+  "authors": "Derek M. Bickhart, Lingyang Xu, Jana L. Hutchison, John B. Cole, Daniel J. Null, Steven G. Schroeder, Jiuzhou Song, Jose Fernando Garcia, Tad S. Sonstegard, Curtis P. Van Tassell, Robert D. Schnabel, Jeremy F. Taylor, Harris A. Lewin, George E. Liu",
+  "journal": "DNA Research: An International Journal for Rapid Publication of Reports on Genes and Genomes",
+  "published": "2016-04-15",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/dnares/dsw013",
+  "license": null,
+  "fulltext": "rights unconfirmed",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA277147",
+      "taxon": "Bos taurus",
+      "count": 8,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA277147",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA277147",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/dnares/dsw013",
+      "locator": "Public raw-read subset of a larger 75-genome cattle analysis; array CGH excluded. Count is the archive WGS sample count, not a study-wide individual count."
+    }
+  ],
+  "versions": []
+}

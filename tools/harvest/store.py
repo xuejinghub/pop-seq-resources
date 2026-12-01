@@ -14,8 +14,9 @@ import sqlite3
 import tempfile
 
 SCHEMA = {
+    "sampling_places": "id TEXT PRIMARY KEY,project TEXT REFERENCES projects(id),sample TEXT,locality TEXT,latitude REAL,longitude REAL",
     "archive_census": "id TEXT PRIMARY KEY,samples INTEGER,runs INTEGER,taxa TEXT,source TEXT,sample_groups TEXT",
-    "papers": "id TEXT PRIMARY KEY,doi TEXT,pmid TEXT,pmcid TEXT,title TEXT,authors TEXT,journal TEXT,published TEXT,kind TEXT,url TEXT,license TEXT,fulltext TEXT,availability TEXT,availability_location TEXT",
+    "papers": "id TEXT PRIMARY KEY,doi TEXT,pmid TEXT,pmcid TEXT,title TEXT,authors TEXT,journal TEXT,published TEXT,kind TEXT,url TEXT,license TEXT,fulltext TEXT,availability TEXT,availability_location TEXT,design_hint TEXT,design_field TEXT",
     "identifiers": "id TEXT PRIMARY KEY,paper TEXT REFERENCES papers(id),source TEXT,url TEXT",
     "versions": "id TEXT PRIMARY KEY,paper TEXT REFERENCES papers(id),relation TEXT,target TEXT",
     "projects": "id TEXT PRIMARY KEY,title TEXT,taxon TEXT,url TEXT,origin TEXT",
@@ -250,8 +251,9 @@ def link(db, pid, acc, rel, source, locator):
 
 
 def seed(db, root):
-    if (root/"data/cohort-reviews.tsv").exists():
+    if (root / "data/cohort-reviews.tsv").exists():
         from .directory import register_reviews
+
         register_reviews(db, root)
     digest = hashlib.sha256()
     for p in [root / "data/catalog.json", *sorted((root / "data/files").glob("*.tsv"))]:
@@ -318,7 +320,9 @@ def seed(db, root):
                         related=study,
                     )
                 continue
-            existing = db.db.execute("SELECT id FROM papers WHERE doi=? LIMIT 1",(d,)).fetchone()
+            existing = db.db.execute(
+                "SELECT id FROM papers WHERE doi=? LIMIT 1", (d,)
+            ).fetchone()
             pid = existing[0] if existing else "doi:" + d
             if not db.get("papers", pid):
                 db.put(

@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA657888",
+  "title": "A chickpea genetic variation map based on the sequencing of 3,366 genomes",
+  "taxon": "Cicer arietinum and seven wild Cicer species",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA657888",
+  "origin": "reviewed cohort",
+  "runs": 3366,
+  "biosamples": 3366,
+  "biosamples_tsv": "10df032171a375700806b319-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41586-021-04066-1",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1038/s41586-021-04066-1",
+      "relation": "data availability statement"
+    }
+  ],
+  "manifest": "10df032171a375700806b319-runs.tsv"
+}

@@ -11,6 +11,7 @@ from .store import key, accession_url, atomic, link
 
 GROUP_GENERA = {
     "哺乳类": "Sus Bos Capra Ovis Canis Felis Oryctolagus Mus Rattus Monodelphis Macaca Pan Gorilla Pongo Equus Phascolarctos",
+    "爬行类": "Aldabrachelys Testudo Anolis",
     "鸟类": "Taeniopygia Tyto Gallus Anas Anser Pygoscelis",
     "鱼类": "Pungitius Gasterosteus Salmo Tautogolabrus",
     "昆虫": "Apis Leptinotarsa Drosophila Bombyx Conogethes",
@@ -29,6 +30,9 @@ STRONG = (
 
 def census(db, accession, rows, url):
     """Count unique BioSamples only from a complete project-specific WGS response."""
+    from .context import save_places
+
+    save_places(db, accession, rows, url)
     sample_ids = set()
     run_ids = set()
     taxa = set()
@@ -266,17 +270,17 @@ def render_directory(db, root):
                 or any(v["doi"] == p["doi"] for v in manual.values())
             ):
                 continue
-            if not re.search(
-                r"population|resequenc|genetic diversity|pedigree|parent.offspring|\btrios?\b|inbred",
-                p["title"],
-                re.I,
-            ):
+            hint = p.get("design_hint")
+            if not hint:
+                if re.search(r"pedigree|parent.offspring|\btrios?\b", p["title"], re.I):
+                    hint = "pedigree"
+                elif re.search(
+                    r"population|resequenc|genetic diversity|inbred", p["title"], re.I
+                ):
+                    hint = "population"
+            if not hint:
                 continue
-            design = (
-                "家系"
-                if re.search(r"pedigree|parent.offspring|\btrios?\b", p["title"], re.I)
-                else "群体"
-            )
+            design = "家系" if hint == "pedigree" else "群体"
             row = new_record(
                 dict(
                     id=project,
@@ -305,7 +309,11 @@ def render_directory(db, root):
         else set()
     )
     assigned = defaultdict(list)
+    from .context import collection_context, study_context
+
+    context_index = collection_context(db, root)
     directory = []
+    current_context_files = set()
     for r in records:
         v = manual.get(r["id"], {})
         r["archive_url"] = v.get("archive") or archive_for(r)
@@ -330,6 +338,77 @@ def render_directory(db, root):
             | ({v["doi"]} if v.get("doi") else set())
         )
         r["paper_ids"] = sorted(pidset)
+        primary = {
+            p
+            for p in pidset
+            if any(
+                (papers[p]["doi"] and papers[p]["doi"] in u.lower())
+                or (papers[p]["pmcid"] and papers[p]["pmcid"] in u)
+                for _, u in r["sources"]
+            )
+        }
+        r["context"] = study_context(context_index, r, primary)
+
+        context_dir = folder / "context"
+        stem = key("dataset", r["id"])[:24]
+        locations = [
+            dict(
+                source=g["source"],
+                table=g["table"],
+                locality=p["name"],
+                latitude=p["lat"],
+                longitude=p["lon"],
+                count=p["n"],
+            )
+            for g in r["context"]["geography"]
+            for p in g["places"]
+        ]
+        if locations:
+            filename = stem + "-geography.tsv"
+            current_context_files.add(filename)
+            rows_tsv(
+                context_dir / filename,
+                locations,
+                ["source", "table", "locality", "latitude", "longitude", "count"],
+            )
+            r["evidence_links"].append(
+                [
+                    "Sampling locations · TSV",
+                    "{assets}data/datasets/context/" + filename,
+                ]
+            )
+        edges = [
+            dict(
+                source=" | ".join(f.get("evidence_urls", [f["source"]])),
+                table=f["table"],
+                family=f["family"],
+                sire=f["sire"],
+                dam=f["dam"],
+                other_parents=" | ".join(f.get("parents", [])),
+                offspring=child,
+            )
+            for f in r["context"]["pedigree"]
+            for child in f["children"]
+        ]
+        if edges:
+            filename = stem + "-pedigree.tsv"
+            current_context_files.add(filename)
+            rows_tsv(
+                context_dir / filename,
+                edges,
+                [
+                    "source",
+                    "table",
+                    "family",
+                    "sire",
+                    "dam",
+                    "other_parents",
+                    "offspring",
+                ],
+            )
+            r["evidence_links"].append(
+                ["Pedigree · TSV", "{assets}data/datasets/context/" + filename]
+            )
         r["locator"] = v.get("evidence", "")
         if c and c.get("sample_groups"):
             r["species_counts"] = json.loads(c["sample_groups"])
@@ -381,6 +460,13 @@ def render_directory(db, root):
                 assigned[pid].append(r["id"])
         if eligible:
             directory.append(r)
+    for prior in (folder / "context").glob("*.tsv"):
+        if (
+            re.fullmatch(r"[0-9a-f]{24}-(geography|pedigree)\.tsv", prior.name)
+            and prior.name not in current_context_files
+            and not prior.is_symlink()
+        ):
+            prior.unlink()
     dataset_by_id = {r["id"]: r for r in directory}
     reviewrows = []
     for pid, p in sorted(papers.items()):
@@ -469,6 +555,12 @@ def render_directory(db, root):
             articles=r["paper_dois"],
             evidence=r["locator"],
             archive_species_counts=r.get("species_counts", {}),
+            geography=bool(r["context"]["geography"]),
+            pedigree_view="sample links"
+            if r["context"]["pedigree"]
+            else "study design"
+            if r["context"]["design"]
+            else "",
         )
         for r in directory
     ]

@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12864-015-1977-3",
+  "doi": "10.1186/s12864-015-1977-3",
+  "pmid": "26452642",
+  "pmcid": "PMC4600213",
+  "title": "Runs of homozygosity reveal signatures of positive selection for reproduction traits in breed and non-breed horses",
+  "authors": "Julia Metzger, Matthias Karwath, Raul Tonda, Sergi Beltran, Lídia Águeda, Marta Gut, Ivo Glynne Gut, Ottmar Distl",
+  "journal": "BMC Genomics",
+  "published": "2015-10-09",
+  "kind": "publication",
+  "url": "https://doi.org/10.1186/s12864-015-1977-3",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "",
+  "availability_location": "",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA291776",
+      "taxon": "Equus caballus",
+      "count": 4,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA291776",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 5,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4600213.1/PMC4600213.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "70efca5ccfaed974c49042815c807cb5c5869bcb67d0ef3a660bb40297fc027e"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA291776",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s12864-015-1977-3",
+      "locator": "Archive WGS BioSamples. The paper also describes a larger ten-horse VCF. Count is the archive WGS sample count, not a study-wide individual count."
+    },
+    {
+      "project": "PRJNA291776",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4600213.1/PMC4600213.1.xml",
+      "locator": "body/p[40]"
+    }
+  ],
+  "versions": [],
+  "manifest": "eba746b7fe0cca6634372aa7-samples.tsv"
+}

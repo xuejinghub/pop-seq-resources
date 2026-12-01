@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1002/ece3.7878",
+  "doi": "10.1002/ece3.7878",
+  "pmid": "34367604",
+  "pmcid": "PMC8328444",
+  "title": "Low‐coverage whole‐genome sequencing reveals molecular markers for spawning season and sex identification in Gulf of Maine Atlantic cod (Gadus morhua, Linnaeus 1758)",
+  "authors": "Timothy P. O’Donnell, Timothy J. Sullivan",
+  "journal": "Ecology and Evolution",
+  "published": "2021-07-14",
+  "kind": "publication",
+  "url": "https://doi.org/10.1002/ece3.7878",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[17]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA669394",
+      "taxon": "Gadus morhua",
+      "count": 222,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA669394",
+      "unit": "BioSamples",
+      "depth": "Design target 1–4× per individual"
+    }
+  ],
+  "sample_fact_rows": 3,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8328444.1/PMC8328444.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "e935a2f8e357aad08be55fd363c10c1271f074814ac436e7dcf2b30b7104e96d"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA669394",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1002/ece3.7878",
+      "locator": "Library construction and resequencing; project WGS samples. Count is the archive WGS sample count, not a study-wide individual count."
+    },
+    {
+      "project": "PRJNA669394",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8328444.1/PMC8328444.1.xml",
+      "locator": "sec[17]"
+    }
+  ],
+  "versions": [],
+  "manifest": "c77add098de1124c1b0f4c39-samples.tsv"
+}

@@ -1,0 +1,48 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41467-017-02292-8",
+  "doi": "10.1038/s41467-017-02292-8",
+  "pmid": "29259172",
+  "pmcid": "PMC5736591",
+  "title": "Extensive gene content variation in the Brachypodium distachyon pan-genome correlates with population structure",
+  "authors": "Sean P. Gordon, Bruno Contreras-Moreira, Daniel P. Woods, David L. Des Marais, Diane Burgess, Shengqiang Shu, Christoph Stritt, Anne C. Roulin, Wendy Schackwitz, Ludmila Tyler, Joel Martin, Anna Lipzen, Niklas Dochy, Jeremy Phillips, Kerrie Barry, Koen Geuten, Hikmet Budak, Thomas E. Juenger, Richard Amasino, Ana L. Caicedo, David Goodstein, Patrick Davidson, Luis A. J. Mur, Melania Figueroa, Michael Freeling, Pilar Catalan, John P. Vogel",
+  "journal": "Nature Communications",
+  "published": "2017-12-19",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41467-017-02292-8",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "statement located",
+  "availability_location": "sec[19]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "BrachyPan54",
+      "taxon": "Brachypodium distachyon",
+      "count": 54,
+      "archive_url": "https://brachypan.jgi.doe.gov/",
+      "unit": "strains",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5736591.1/PMC5736591.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "87d49d5896cef80af1cb777e39bada8c476f66dc4c7dcb3b21be4ad3939d7d60"
+    }
+  ],
+  "projects": [
+    {
+      "project": "BrachyPan54",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41467-017-02292-8",
+      "locator": "Abstract and Supplementary Table 1 (SRA and GOLD IDs for the individual inbred lines)."
+    }
+  ],
+  "versions": [],
+  "manifest": "8955d12c95a9df8d45d897d4-samples.tsv"
+}

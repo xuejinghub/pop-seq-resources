@@ -1,0 +1,2 @@
+﻿source	table	locality	latitude	longitude	count
+https://www.ebi.ac.uk/ena/portal/api/filereport?result=read_run&accession=PRJNA513227&format=tsv&limit=0&fields=run_accession,study_accession,secondary_study_accession,sample_accession,scientific_name,library_strategy,library_source,base_count,fastq_ftp,country,lat,lon	ENA · BioSample	India			14

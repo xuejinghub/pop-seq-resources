@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA669394",
+  "title": "Low‐coverage whole‐genome sequencing reveals molecular markers for spawning season and sex identification in Gulf of Maine Atlantic cod (Gadus morhua, Linnaeus 1758)",
+  "taxon": "Gadus morhua",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA669394",
+  "origin": "reviewed cohort",
+  "runs": 222,
+  "biosamples": 222,
+  "biosamples_tsv": "a50ece983a17dcddaa3bc6eb-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1002/ece3.7878",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1002/ece3.7878",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "a50ece983a17dcddaa3bc6eb-runs.tsv"
+}

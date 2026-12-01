@@ -1,0 +1,21 @@
+{
+  "type": "project",
+  "id": "PRJCA028669",
+  "title": "Comparative Whole-Genome Analysis of Production Traits and Genetic Structure in Baiyu and Chuanzhong Black Goats",
+  "taxon": "Capra hircus",
+  "url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA028669",
+  "origin": "reviewed cohort",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3390/ani14243616",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.3390/ani14243616",
+      "relation": "data availability statement"
+    }
+  ]
+}

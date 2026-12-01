@@ -4,17 +4,17 @@
     {
       "entity": "documents",
       "action": "added",
-      "n": 109
+      "n": 192
     },
     {
       "entity": "links",
       "action": "added",
-      "n": 227
+      "n": 359
     },
     {
       "entity": "observations",
       "action": "added",
-      "n": 26529
+      "n": 28449
     },
     {
       "entity": "observations",
@@ -24,7 +24,7 @@
     {
       "entity": "papers",
       "action": "added",
-      "n": 35
+      "n": 93
     },
     {
       "entity": "papers",
@@ -34,17 +34,17 @@
     {
       "entity": "projects",
       "action": "added",
-      "n": 122
+      "n": 200
     },
     {
       "entity": "runs",
       "action": "added",
-      "n": 28310
+      "n": 43019
     },
     {
       "entity": "samples",
       "action": "added",
-      "n": 5291
+      "n": 17029
     },
     {
       "entity": "samples",
@@ -55,15 +55,69 @@
   "sources": [],
   "papers": [
     {
+      "id": "doi:10.1002/eap.3062",
+      "title": "Genomics identifies koala populations at risk across eastern Australia",
+      "url": "https://doi.org/10.1002/eap.3062",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1002/ece3.7878",
+      "title": "Low‐coverage whole‐genome sequencing reveals molecular markers for spawning season and sex identification in Gulf of Maine Atlantic cod (Gadus morhua, Linnaeus 1758)",
+      "url": "https://doi.org/10.1002/ece3.7878",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1016/j.isci.2026.115539",
+      "title": "The pangenome of Acanthopagrus provides genomic variation evidence for genetic diversity",
+      "url": "https://doi.org/10.1016/j.isci.2026.115539",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
       "id": "doi:10.1038/nature12228",
       "title": "Great ape genetic diversity and population history.",
       "url": "https://europepmc.org/article/MED/23823723",
       "fulltext": "rights unconfirmed"
     },
     {
+      "id": "doi:10.1038/nbt.3096",
+      "title": "Resequencing 302 wild and cultivated accessions identifies genes related to domestication and improvement in soybean.",
+      "url": "https://europepmc.org/article/MED/25643055",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1038/ncomms12950",
+      "title": "Feralisation targets different genomic loci to domestication in the chicken",
+      "url": "https://doi.org/10.1038/ncomms12950",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/ng.2801",
+      "title": "A genomic variation map provides insights into the genetic basis of cucumber domestication and diversity",
+      "url": "https://doi.org/10.1038/ng.2801",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1038/ng.3117",
+      "title": "Genomic analyses provide insights into the history of tomato breeding.",
+      "url": "https://europepmc.org/article/MED/25305757",
+      "fulltext": "open JATS unavailable"
+    },
+    {
       "id": "doi:10.1038/s41437-025-00767-9",
       "title": "Rate of de novo mutations in the three-spined stickleback.",
       "url": "https://europepmc.org/article/MED/40506496",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41467-017-02292-8",
+      "title": "Extensive gene content variation in the Brachypodium distachyon pan-genome correlates with population structure",
+      "url": "https://doi.org/10.1038/s41467-017-02292-8",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41467-019-13730-0",
+      "title": "Relaxed purifying selection in autopolyploids drives transposable element over-accumulation which provides variants for local adaptation",
+      "url": "https://doi.org/10.1038/s41467-019-13730-0",
       "fulltext": "open full text processed"
     },
     {
@@ -79,9 +133,27 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1038/s41467-025-66716-6",
+      "title": "Little millet genome reveals evolutionary insights into tetraploid structure and genetic basis of micronutrient density",
+      "url": "https://doi.org/10.1038/s41467-025-66716-6",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1038/s41586-018-0063-9",
       "title": "Genomic variation in 3,010 diverse accessions of Asian cultivated rice",
       "url": "https://doi.org/10.1038/s41586-018-0063-9",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41586-020-2467-6",
+      "title": "Massive haplotypes underlie ecotypic differentiation in sunflowers.",
+      "url": "https://europepmc.org/article/MED/32641831",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1038/s41586-021-04066-1",
+      "title": "A chickpea genetic variation map based on the sequencing of 3,366 genomes",
+      "url": "https://doi.org/10.1038/s41586-021-04066-1",
       "fulltext": "open full text processed"
     },
     {
@@ -89,6 +161,12 @@
       "title": "Evolution of the germline mutation rate across vertebrates",
       "url": "https://doi.org/10.1038/s41586-023-05752-y",
       "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41588-020-00722-w",
+      "title": "Triticum population sequencing provides insights into wheat adaptation.",
+      "url": "https://europepmc.org/article/MED/33106631",
+      "fulltext": "open JATS unavailable"
     },
     {
       "id": "doi:10.1038/s41597-022-01129-4",
@@ -125,6 +203,12 @@
       "title": "Whole genome sequences of 70 indigenous Ethiopian cattle",
       "url": "https://doi.org/10.1038/s41597-024-03342-9",
       "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41597-024-04014-4",
+      "title": "Comprehensive sequencing of the genome and transcriptome of the Xishuangbanna game fowl",
+      "url": "https://doi.org/10.1038/s41597-024-04014-4",
+      "fulltext": "licence outside extraction policy"
     },
     {
       "id": "doi:10.1038/s41597-024-04291-z",
@@ -229,6 +313,24 @@
       "fulltext": "licence outside extraction policy"
     },
     {
+      "id": "doi:10.1038/s41598-017-15516-0",
+      "title": "Identification of selection signals by large-scale whole-genome resequencing of cashmere goats",
+      "url": "https://doi.org/10.1038/s41598-017-15516-0",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41598-018-23984-1",
+      "title": "Evolution of Sex Determination Loci in Atlantic Salmon",
+      "url": "https://doi.org/10.1038/s41598-018-23984-1",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s41598-019-39967-9",
+      "title": "Development and validation of an SNP genotyping array and construction of a high-density linkage map in castor",
+      "url": "https://doi.org/10.1038/s41598-019-39967-9",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1038/s41598-022-09427-y",
       "title": "Recovery of mitogenomes from whole genome sequences to infer maternal diversity in 1883 modern taurine and indicine cattle.",
       "url": "https://europepmc.org/article/MED/35379858",
@@ -245,6 +347,12 @@
       "title": "Predicted genetic burden and frequency of phenotype-associated variants in the horse.",
       "url": "https://europepmc.org/article/MED/38600096",
       "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1038/s42003-025-08120-w",
+      "title": "Standing genetic variation and introgression shape the cryptic radiation of Aquilegia in the mountains of Southwest China",
+      "url": "https://doi.org/10.1038/s42003-025-08120-w",
+      "fulltext": "licence outside extraction policy"
     },
     {
       "id": "doi:10.1038/sdata.2016.75",
@@ -265,9 +373,33 @@
       "fulltext": "licence outside extraction policy"
     },
     {
+      "id": "doi:10.1093/dnares/dsw013",
+      "title": "Diversity and population-genetic properties of copy number variations and multicopy genes in cattle",
+      "url": "https://doi.org/10.1093/dnares/dsw013",
+      "fulltext": "rights unconfirmed"
+    },
+    {
+      "id": "doi:10.1093/g3journal/jkab389",
+      "title": "Genetic and genomic architecture in eight strains of the laboratory opossum Monodelphis domestica",
+      "url": "https://doi.org/10.1093/g3journal/jkab389",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/g3journal/jkag086",
+      "title": "The genomic architecture of local adaptation in two connected populations of three-spined stickleback",
+      "url": "https://doi.org/10.1093/g3journal/jkag086",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1093/g3journal/jkag210",
       "title": "A population genomic resource for Drosophila pseudoobscura",
       "url": "https://doi.org/10.1093/g3journal/jkag210",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/gbe/evaa027",
+      "title": "Darwin’s Fancy Revised: An Updated Understanding of the Genomic Constitution of Pigeon Breeds",
+      "url": "https://doi.org/10.1093/gbe/evaa027",
       "fulltext": "open full text processed"
     },
     {
@@ -289,9 +421,45 @@
       "fulltext": "rights unconfirmed"
     },
     {
+      "id": "doi:10.1093/gigascience/giac090",
+      "title": "Chromosome-level genome assembly for the Aldabra giant tortoise enables insights into the genetic health of a threatened population",
+      "url": "https://doi.org/10.1093/gigascience/giac090",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/gigascience/giae029",
+      "title": "Exploring the role of polymorphic interspecies structural variants in reproductive isolation and adaptive divergence in Eucalyptus",
+      "url": "https://doi.org/10.1093/gigascience/giae029",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/gigascience/giae070",
+      "title": "Genomic insights into endangerment and conservation of the garlic-fruit tree (Malania oleifera), a plant species with extremely small populations",
+      "url": "https://doi.org/10.1093/gigascience/giae070",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/hr/uhaf001",
+      "title": "Haplotype-resolved and chromosome-level reference genome assembly of Diospyros deyangensis provides insights into the evolution and juvenile growth of persimmon",
+      "url": "https://doi.org/10.1093/hr/uhaf001",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/jhered/esaf090",
+      "title": "Bridging the gap between legacy polymerase chain reaction-based microsatellite data with high-throughput sequencing data for conservation genomics",
+      "url": "https://doi.org/10.1093/jhered/esaf090",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
       "id": "doi:10.1093/jme/tjag187",
       "title": "Molecular genetics of Aedes aegypti: historical advances and oversights.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43097721/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/molbev/msaa248",
+      "title": "Population Genomics Reveals Incipient Speciation, Introgression, and Adaptation in the African Mona Monkey (Cercopithecus mona)",
+      "url": "https://doi.org/10.1093/molbev/msaa248",
       "fulltext": "open full text processed"
     },
     {
@@ -307,10 +475,28 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1093/molbev/msaf123",
+      "title": "Sex-biased Migration and Demographic History of the Big European Firefly Lampyris noctiluca",
+      "url": "https://doi.org/10.1093/molbev/msaf123",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
       "id": "doi:10.1093/molbev/msag017",
       "title": "Germline de novo mutation rate of the highly heterozygous amphioxus genome.",
       "url": "https://europepmc.org/article/MED/41530943",
       "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1098/rspb.2016.1016",
+      "title": "Mutation rate analysis via parent–progeny sequencing of the perennial peach. I. A low rate in woody perennials and a higher mutagenicity in hybrids",
+      "url": "https://doi.org/10.1098/rspb.2016.1016",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1101/gr.159426.113",
+      "title": "Genome-wide evidence for speciation with gene flow in Heliconius butterflies",
+      "url": "https://doi.org/10.1101/gr.159426.113",
+      "fulltext": "licence outside extraction policy"
     },
     {
       "id": "doi:10.1101/gr.276015.121",
@@ -319,10 +505,46 @@
       "fulltext": "licence outside extraction policy"
     },
     {
+      "id": "doi:10.1111/1755-0998.13181",
+      "title": "Chromosomal-level genome assembly of the scimitar-horned oryx: insights into diversity and demography of a species extinct in the wild",
+      "url": "https://doi.org/10.1111/1755-0998.13181",
+      "fulltext": "rights unconfirmed"
+    },
+    {
+      "id": "doi:10.1111/eva.13480",
+      "title": "Whole‐genome resequencing reveals signature of local adaptation and divergence in wild soybean",
+      "url": "https://doi.org/10.1111/eva.13480",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/eva.70008",
+      "title": "Demographic History and Inbreeding in Two Declining Sea Duck Species Inferred From Whole‐Genome Sequence Data",
+      "url": "https://doi.org/10.1111/eva.70008",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1111/mec.16651",
       "title": "Complex population history affects admixture analyses in nine-spined sticklebacks.",
       "url": "https://europepmc.org/article/MED/35962788",
       "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1111/mec.70598",
+      "title": "When Hybrids Take an Intermediate Route: Genetic Ancestry Shapes Migration Across a Seabird Contact Zone",
+      "url": "https://doi.org/10.1111/mec.70598",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1111/pbi.13186",
+      "title": "Genome‐wide identification and analysis of heterotic loci in three maize hybrids",
+      "url": "https://doi.org/10.1111/pbi.13186",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s12284-016-0130-5",
+      "title": "Genetic Diversity and Population Structure of Rice Varieties Cultivated in Temperate Regions",
+      "url": "https://doi.org/10.1186/s12284-016-0130-5",
+      "fulltext": "open full text processed"
     },
     {
       "id": "doi:10.1186/s12711-016-0204-2",
@@ -349,6 +571,18 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1186/s12862-026-02556-2",
+      "title": "Whole-genome analyses reveal the phylogenetic history of Japanese and Ryukyu wild boars",
+      "url": "https://doi.org/10.1186/s12862-026-02556-2",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1186/s12864-015-1977-3",
+      "title": "Runs of homozygosity reveal signatures of positive selection for reproduction traits in breed and non-breed horses",
+      "url": "https://doi.org/10.1186/s12864-015-1977-3",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1186/s12864-020-06933-z",
       "title": "Population analysis of the Korean native duck using whole-genome sequencing data.",
       "url": "https://europepmc.org/article/MED/32787779",
@@ -359,6 +593,12 @@
       "title": "Galbase: a comprehensive repository for integrating chicken multi-omics data.",
       "url": "https://europepmc.org/article/MED/35549894",
       "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s12864-024-10924-9",
+      "title": "Identifying low-density, ancestry-informative SNP markers through whole genome resequencing in Indian, Chinese, and wild yak",
+      "url": "https://doi.org/10.1186/s12864-024-10924-9",
+      "fulltext": "licence outside extraction policy"
     },
     {
       "id": "doi:10.1186/s12864-026-13113-y",
@@ -373,6 +613,12 @@
       "fulltext": "licence outside extraction policy"
     },
     {
+      "id": "doi:10.1186/s13059-019-1686-3",
+      "title": "Whole genomes and transcriptomes reveal adaptation and domestication of pistachio",
+      "url": "https://doi.org/10.1186/s13059-019-1686-3",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1186/s13059-020-1938-2",
       "title": "Nanopore sequencing-based genome assembly and evolutionary genomics of circum-basmati rice.",
       "url": "https://europepmc.org/article/MED/32019604",
@@ -385,9 +631,39 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.1371/journal.pbio.2006288",
+      "title": "Recombination rate variation shapes barriers to introgression across butterfly genomes",
+      "url": "https://doi.org/10.1371/journal.pbio.2006288",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1371/journal.pbio.3000838",
+      "title": "A comparison of humans and baboons suggests germline mutation rates do not track cell divisions",
+      "url": "https://doi.org/10.1371/journal.pbio.3000838",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1371/journal.pgen.1004830",
+      "title": "Extensive Copy-Number Variation of Young Genes across Stickleback Populations",
+      "url": "https://doi.org/10.1371/journal.pgen.1004830",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1371/journal.pgen.1009987",
+      "title": "Demography and selection analysis of the incipient adaptive radiation of a Hawaiian woody species",
+      "url": "https://doi.org/10.1371/journal.pgen.1009987",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.1371/journal.pgen.1011661",
       "title": "Germline mutation rates and fine-scale recombination parameters in zebra finch",
       "url": "https://doi.org/10.1371/journal.pgen.1011661",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1534/g3.118.200865",
+      "title": "Draft Genome Assembly and Population Genetics of an Agricultural Pollinator, the Solitary Alkali Bee (Halictidae: Nomia melanderi)",
+      "url": "https://doi.org/10.1534/g3.118.200865",
       "fulltext": "open full text processed"
     },
     {
@@ -403,9 +679,51 @@
       "fulltext": "rights unconfirmed"
     },
     {
+      "id": "doi:10.24272/j.issn.2095-8137.2023.270",
+      "title": "Deciphering the population structure and genetic basis of growth traits from whole-genome resequencing of the leopard coral grouper (Plectropomus leopardus)",
+      "url": "https://doi.org/10.24272/j.issn.2095-8137.2023.270",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
       "id": "doi:10.3389/fgene.2021.758366",
       "title": "Genetic Variation and the Distribution of Variant Types in the Horse.",
       "url": "https://europepmc.org/article/MED/34925451",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3389/fgene.2022.941340",
+      "title": "Development of a High-Density 665 K SNP Array for Rainbow Trout Genome-Wide Genotyping",
+      "url": "https://doi.org/10.3389/fgene.2022.941340",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3389/fgene.2025.1692544",
+      "title": "Development and application of an updated haplotype reference panel for association analysis of spontaneous sex reversal in XX rainbow trout",
+      "url": "https://doi.org/10.3389/fgene.2025.1692544",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3389/fgene.2026.1956014",
+      "title": "Genome-wide association study of growth-related traits in mandarin fish (Siniperca chuatsi): identification of cross-trait associated loci and candidate genes using single-trait and multivariate linear mixed models",
+      "url": "https://doi.org/10.3389/fgene.2026.1956014",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3389/fvets.2024.1409282",
+      "title": "Whole-genome resequencing of native and imported dairy goat identifies genes associated with productivity and immunity",
+      "url": "https://doi.org/10.3389/fvets.2024.1409282",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3390/ani14243616",
+      "title": "Comparative Whole-Genome Analysis of Production Traits and Genetic Structure in Baiyu and Chuanzhong Black Goats",
+      "url": "https://doi.org/10.3390/ani14243616",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3390/ani15111626",
+      "title": "Global Whole-Genome Resequencing of Beef Cattle Reveals Characteristic Traits Related Genes in Pinan Cattle",
+      "url": "https://doi.org/10.3390/ani15111626",
       "fulltext": "open full text processed"
     },
     {
@@ -427,15 +745,45 @@
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.3390/biom16030421",
+      "title": "Genomic Insights into Local Adaptation and Evolutionary Trajectories of Propylea japonica",
+      "url": "https://doi.org/10.3390/biom16030421",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.3390/genes17111422",
       "title": "Genomic Diversity and Genome-Wide Association Analysis of Growth Traits in a Chongming White Goat Conservation Population.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43089418/",
       "fulltext": "open full text processed"
     },
     {
+      "id": "doi:10.3390/plants10112514",
+      "title": "Comparative Analysis of Genotyping by Sequencing and Whole-Genome Sequencing Methods in Diversity Studies of Olea europaea L.",
+      "url": "https://doi.org/10.3390/plants10112514",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3390/plants12142702",
+      "title": "A Genomic Evaluation of Six Selected Inbred Lines of the Naturalized Plants of Milk Thistle (Silybum marianum L. Gaertn.) in Korea",
+      "url": "https://doi.org/10.3390/plants12142702",
+      "fulltext": "open full text processed"
+    },
+    {
       "id": "doi:10.3390/vetsci13111242",
       "title": "A Pilot Whole-Genome Sequencing Study of Candidate Genes for Myxomatous Mitral Valve Disease in Maltese Dogs.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43094028/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.48130/forres-0026-0016",
+      "title": "Spatiotemporal genomic patterns of Quercus gilva: decoupling historical isolation from contemporary environmental adaptation",
+      "url": "https://doi.org/10.48130/forres-0026-0016",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.7554/elife.43606",
+      "title": "Long-term balancing selection drives evolution of immunity genes in Capsella",
+      "url": "https://doi.org/10.7554/elife.43606",
       "fulltext": "open full text processed"
     },
     {
@@ -454,7 +802,7 @@
   "queue": [
     {
       "kind": "archive",
-      "n": 156
+      "n": 258
     },
     {
       "kind": "fulltext",
@@ -462,7 +810,7 @@
     },
     {
       "kind": "lookup",
-      "n": 67
+      "n": 125
     },
     {
       "kind": "lookup_id",
@@ -470,7 +818,7 @@
     },
     {
       "kind": "ngdc",
-      "n": 16
+      "n": 19
     },
     {
       "kind": "pdf",
@@ -495,23 +843,24 @@
     }
   ],
   "totals": {
-    "archive_census": 29,
-    "papers": 70,
-    "identifiers": 104,
+    "sampling_places": 11581,
+    "archive_census": 100,
+    "papers": 128,
+    "identifiers": 161,
     "versions": 1,
-    "projects": 187,
-    "samples": 11047,
-    "documents": 109,
+    "projects": 265,
+    "samples": 22785,
+    "documents": 192,
     "sample_relations": 0,
-    "runs": 35455,
-    "links": 251,
+    "runs": 50164,
+    "links": 383,
     "files": 515,
-    "observations": 28949,
+    "observations": 30869,
     "deposits": 5,
     "deposit_files": 0,
-    "events": 63963,
+    "events": 92681,
     "completed": 1,
-    "tasks": 293,
+    "tasks": 456,
     "windows": 16,
     "settings": 11
   }

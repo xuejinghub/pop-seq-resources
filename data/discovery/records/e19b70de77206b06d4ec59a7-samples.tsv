@@ -1,0 +1,5 @@
+﻿subject	attribute	value	source	locator	license
+cohort mention	reported populations	2	https://pmc-oa-opendata.s3.amazonaws.com/PMC11170218.1/PMC11170218.1.xml	body/p[11]	CC BY 4.0
+cohort mention	reported samples	15	https://pmc-oa-opendata.s3.amazonaws.com/PMC11170218.1/PMC11170218.1.xml	body/p[14]	CC BY 4.0
+cohort mention	reported samples	563	https://pmc-oa-opendata.s3.amazonaws.com/PMC11170218.1/PMC11170218.1.xml	body/p[45]	CC BY 4.0
+cohort mention	reported depth (x)	71.14	https://pmc-oa-opendata.s3.amazonaws.com/PMC11170218.1/PMC11170218.1.xml	body/p[6]	CC BY 4.0

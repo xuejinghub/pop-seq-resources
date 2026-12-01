@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA803425",
+  "title": "Identifying low-density, ancestry-informative SNP markers through whole genome resequencing in Indian, Chinese, and wild yak",
+  "taxon": "Bos grunniens",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA803425",
+  "origin": "reviewed cohort",
+  "runs": 30,
+  "biosamples": 30,
+  "biosamples_tsv": "c7e7f6581905ff8113e9fcc7-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s12864-024-10924-9",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "c7e7f6581905ff8113e9fcc7-runs.tsv"
+}

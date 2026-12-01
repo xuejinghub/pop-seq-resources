@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/hr/uhaf001",
+  "doi": "10.1093/hr/uhaf001",
+  "pmid": "40078717",
+  "pmcid": "PMC11896977",
+  "title": "Haplotype-resolved and chromosome-level reference genome assembly of Diospyros deyangensis provides insights into the evolution and juvenile growth of persimmon",
+  "authors": "Changfei Guan, Yunxiao Liu, Zhongxing Li, Yangxin Zhang, Zhiguang Liu, Qinggang Zhu, Pingxian Zhang, Xiaoxia Shen, Jing Fang, Jiayan Li, Qingling Zhang, Qingmei Guan, Zhengrong Luo, Yong Yang, Tao Zhao",
+  "journal": "Horticulture Research",
+  "published": "2025-01-08",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/hr/uhaf001",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[26]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA861725",
+      "taxon": "Diospyros spp.",
+      "count": 79,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA861725",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 7,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11896977.1/PMC11896977.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "fc0c3c63225acb2d75ea805d052c22189bd748fd8069aa7abe9c23a8c7068fdc"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA861725",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/hr/uhaf001",
+      "locator": "Deposited resequencing reads; count covers archive BioSamples, not just the 63 in the clustering analysis. Count is the archive WGS sample count, not a study-wide individual count."
+    },
+    {
+      "project": "PRJNA861725",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11896977.1/PMC11896977.1.xml",
+      "locator": "sec[26]"
+    }
+  ],
+  "versions": [],
+  "manifest": "c9dbdd4cb06b8b54ed2e7e44-samples.tsv"
+}

@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1101/gr.159426.113",
+  "doi": "10.1101/gr.159426.113",
+  "pmid": "24045163",
+  "pmcid": "PMC3814882",
+  "title": "Genome-wide evidence for speciation with gene flow in Heliconius butterflies",
+  "authors": "Simon H. Martin, Kanchon K. Dasmahapatra, Nicola J. Nadeau, Camilo Salazar, James R. Walters, Fraser Simpson, Mark Blaxter, Andrea Manica, James Mallet, Chris D. Jiggins",
+  "journal": "Genome Research",
+  "published": "2013-11",
+  "kind": "publication",
+  "url": "https://doi.org/10.1101/gr.159426.113",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJEB1749",
+      "taxon": "Heliconius spp.",
+      "count": 31,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB1749",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJEB1749",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1101/gr.159426.113",
+      "locator": "Abstract and ENA submission ERP002440; cohort size is the number reported by the paper."
+    }
+  ],
+  "versions": []
+}

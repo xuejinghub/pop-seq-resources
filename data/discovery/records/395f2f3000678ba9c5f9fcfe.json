@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA613079",
+  "title": "Bridging the gap between legacy polymerase chain reaction-based microsatellite data with high-throughput sequencing data for conservation genomics",
+  "taxon": "Ursus arctos horribilis",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA613079",
+  "origin": "reviewed cohort",
+  "runs": 11,
+  "biosamples": 11,
+  "biosamples_tsv": "395f2f3000678ba9c5f9fcfe-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/jhered/esaf090",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "395f2f3000678ba9c5f9fcfe-runs.tsv"
+}

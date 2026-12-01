@@ -15,7 +15,9 @@
       "10.1093/molbev/msag017"
     ],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": "study design"
   },
   {
     "id": "PRJEB82216",
@@ -35,7 +37,9 @@
     "evidence": "",
     "archive_species_counts": {
       "Gasterosteus aculeatus": 48
-    }
+    },
+    "geography": true,
+    "pedigree_view": "study design"
   },
   {
     "id": "GVM001075",
@@ -53,7 +57,9 @@
       "10.1186/s13059-025-03804-2"
     ],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": "sample links"
   },
   {
     "id": "PRJNA1172395",
@@ -71,7 +77,11 @@
       "10.1093/genetics/iyae190"
     ],
     "evidence": "Methods, pedigree sequencing paragraph 10; Zenodo 13982583, Supplemental samples table.",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Tyto alba": 326
+    },
+    "geography": true,
+    "pedigree_view": "study design"
   },
   {
     "id": "PRJEB59912",
@@ -89,7 +99,9 @@
       "10.1038/s41597-023-02097-z"
     ],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB62420",
@@ -107,7 +119,9 @@
       "10.1186/s13059-023-03023-7"
     ],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA982083",
@@ -123,7 +137,11 @@
     "reference": "",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Tautogolabrus adspersus": 808
+    },
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "1001G-v3.1",
@@ -141,7 +159,9 @@
       "10.1016/j.cell.2016.05.063"
     ],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB66288",
@@ -159,7 +179,9 @@
       "10.1038/s41597-023-02730-x"
     ],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB34846",
@@ -177,7 +199,9 @@
       "10.1186/s12864-020-06933-z"
     ],
     "evidence": "Results, paragraph 6; Additional file 2 Table S2.",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB55239",
@@ -195,7 +219,9 @@
       "10.1111/age.13293"
     ],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB39599",
@@ -213,7 +239,12 @@
       "10.1111/mec.16651"
     ],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Pungitius pungitius": 869,
+      "Pungitius tymensis": 1
+    },
+    "geography": true,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA1047030",
@@ -229,7 +260,11 @@
     "reference": "",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Pygoscelis papua": 129
+    },
+    "geography": true,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB14685",
@@ -245,7 +280,9 @@
     "reference": "Oar_v3.1",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB22989",
@@ -261,7 +298,9 @@
     "reference": "Chlorocebus_sabeus 1.1",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA942350",
@@ -279,7 +318,9 @@
       "10.1038/s41597-024-02995-w"
     ],
     "evidence": "Supplementary Tables S2 (IDs) and S3 (individual depth).",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB39275",
@@ -297,7 +338,11 @@
       "10.1038/s41597-022-01129-4"
     ],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Gallus gallus": 234
+    },
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "GVM000479",
@@ -316,7 +361,9 @@
       "10.1038/s41467-023-40434-3"
     ],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": "sample links"
   },
   {
     "id": "GVM000310",
@@ -332,7 +379,9 @@
     "reference": "Sscrofa11.1",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "Ce-20231213",
@@ -348,7 +397,9 @@
     "reference": "WS283",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "Cb-20240129",
@@ -364,7 +415,9 @@
     "reference": "QX1410_nanopore Feb2020",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "CNP0002456",
@@ -382,7 +435,9 @@
       "10.1038/s41467-022-33366-x"
     ],
     "evidence": "Results and Supplementary Data 1. Long-read assembly depth is reported separately.",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "mGAP-v2.5",
@@ -398,7 +453,9 @@
     "reference": "Mmul_10",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "Zenodo-5592452",
@@ -414,7 +471,9 @@
     "reference": "Amel_HAv3.1",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB34225",
@@ -430,7 +489,9 @@
     "reference": "",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJDB11027",
@@ -446,7 +507,11 @@
     "reference": "",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Mus musculus": 98
+    },
+    "geography": true,
+    "pedigree_view": ""
   },
   {
     "id": "PRJDB11969",
@@ -462,7 +527,11 @@
     "reference": "",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Mus musculus": 5
+    },
+    "geography": true,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB11742",
@@ -480,7 +549,12 @@
       "10.1038/sdata.2016.75"
     ],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Mus musculus musculus": 16,
+      "Mus spretus": 8
+    },
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB2176",
@@ -498,7 +572,13 @@
       "10.1038/sdata.2016.75"
     ],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Mus famulus": 1,
+      "Mus musculus": 9,
+      "Mus musculus castaneus": 23
+    },
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB2922",
@@ -514,7 +594,12 @@
     "reference": "",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Rattus norvegicus": 12,
+      "Rattus rattus": 1
+    },
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB9450",
@@ -532,13 +617,17 @@
       "10.1038/sdata.2016.75"
     ],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Mus musculus": 27
+    },
+    "geography": true,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA293011",
     "species": "Rattus norvegicus",
     "title": "Genomes and DNA methylation in rats from northern and southern China",
-    "count": 18,
+    "count": 9,
     "unit": "BioSamples",
     "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA293011",
     "design": [
@@ -548,13 +637,17 @@
     "reference": "",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Rattus norvegicus": 9
+    },
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA344413",
     "species": "Rattus norvegicus · R. rattus",
     "title": "Global phylogeography of the brown rat",
-    "count": 447,
+    "count": 10,
     "unit": "BioSamples",
     "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA344413",
     "design": [
@@ -564,7 +657,11 @@
     "reference": "",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Rattus norvegicus": 10
+    },
+    "geography": true,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA487943",
@@ -580,7 +677,11 @@
     "reference": "",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Rattus norvegicus": 8
+    },
+    "geography": true,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA587779",
@@ -596,7 +697,11 @@
     "reference": "",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Mus musculus domesticus": 16
+    },
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA678815",
@@ -612,7 +717,12 @@
     "reference": "",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Anser anser": 12,
+      "Anser cygnoides": 827
+    },
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA700797",
@@ -630,7 +740,11 @@
       "10.1093/genetics/iyae190"
     ],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Tyto alba": 63
+    },
+    "geography": true,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA727977",
@@ -648,7 +762,11 @@
       "10.1093/genetics/iyae190"
     ],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Tyto alba": 61
+    },
+    "geography": true,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA774943",
@@ -666,7 +784,11 @@
       "10.1093/genetics/iyae190"
     ],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Tyto alba": 14
+    },
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA851025",
@@ -684,7 +806,11 @@
       "10.1038/s41598-022-25420-x"
     ],
     "evidence": "Methods, museum specimens; Data availability.",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Mus musculus castaneus": 14
+    },
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA925445",
@@ -702,13 +828,17 @@
       "10.1093/genetics/iyae190"
     ],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Tyto alba": 20
+    },
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB65290",
     "species": "Fringilla spp. and other taxa",
     "title": "Finch diversification in Macaronesia",
-    "count": 479,
+    "count": 213,
     "unit": "BioSamples",
     "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB65290",
     "design": [
@@ -718,7 +848,21 @@
     "reference": "",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Fringilla coelebs bakeri": 11,
+      "Fringilla coelebs canariensis": 22,
+      "Fringilla coelebs coelebs": 13,
+      "Fringilla coelebs maderensis": 13,
+      "Fringilla coelebs moreletti": 88,
+      "Fringilla coelebs ombriosa": 12,
+      "Fringilla coelebs palmae": 11,
+      "Fringilla coelebs spodiogenys": 21,
+      "Fringilla montifringilla": 1,
+      "Fringilla polatzeki": 12,
+      "Fringilla teydea": 9
+    },
+    "geography": true,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB47918",
@@ -737,7 +881,9 @@
       "10.3389/fgene.2021.758366"
     ],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA189439",
@@ -755,7 +901,21 @@
       "10.1038/nature12228"
     ],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {
+      "Gorilla beringei graueri": 3,
+      "Gorilla gorilla diehli": 1,
+      "Gorilla gorilla gorilla": 27,
+      "Pan paniscus": 13,
+      "Pan troglodytes ellioti": 10,
+      "Pan troglodytes schweinfurthii": 5,
+      "Pan troglodytes troglodytes": 4,
+      "Pan troglodytes verus": 4,
+      "Pan troglodytes verus x troglodytes": 1,
+      "Pongo abelii": 5,
+      "Pongo pygmaeus": 5
+    },
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "Galbase-928",
@@ -773,7 +933,9 @@
       "10.1186/s12864-022-08598-2"
     ],
     "evidence": "Additional file 1, Table S1: sample ID, depth and subspecies for the WGS collection.",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": true,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB42783",
@@ -791,7 +953,9 @@
       "10.1038/s41598-022-09427-y"
     ],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "GVM-Bos-taurus",
@@ -807,7 +971,9 @@
     "reference": "UMD_3.1",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "GVM-Felis-catus",
@@ -823,7 +989,9 @@
     "reference": "Felis_catus_9.0",
     "articles": [],
     "evidence": "",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA1196793",
@@ -843,7 +1011,9 @@
     "evidence": "Results, first paragraph and Table S1; Data availability. Two parental pairs and 16 offspring; the larger archive also contains other samples.",
     "archive_species_counts": {
       "Leptinotarsa decemlineata": 30
-    }
+    },
+    "geography": false,
+    "pedigree_view": "study design"
   },
   {
     "id": "PRJEB60682",
@@ -863,7 +1033,9 @@
     "evidence": "Study design and sequencing methods, paragraphs 5 and 9; Data availability. ENA BioSample count shown separately.",
     "archive_species_counts": {
       "Pungitius pungitius pungitius": 127
-    }
+    },
+    "geography": false,
+    "pedigree_view": "study design"
   },
   {
     "id": "PRJNA1152924",
@@ -883,7 +1055,9 @@
     "evidence": "Results, Fig. 1A; S1 Table; Data Availability. WGS accession only.",
     "archive_species_counts": {
       "Taeniopygia castanotis": 74
-    }
+    },
+    "geography": true,
+    "pedigree_view": "sample links"
   },
   {
     "id": "PRJNA1413398",
@@ -903,7 +1077,9 @@
     "evidence": "Results, first paragraph; Supplementary Fig. 1; Data availability.",
     "archive_species_counts": {
       "Drosophila pseudoobscura": 64
-    }
+    },
+    "geography": true,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB37507",
@@ -921,7 +1097,9 @@
       "10.1186/s12711-021-00659-6"
     ],
     "evidence": "Findings; sequencing methods; Additional file 2 Table S2 (MeanDP); Data availability. 652 newly sequenced and 507 reused; see consortium terms.",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": true,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA1369724",
@@ -941,7 +1119,9 @@
     "evidence": "Technical Validation, paragraph 16 and Supplementary Table 3; Data records. The broader analysis includes 10 public animals.",
     "archive_species_counts": {
       "Bos taurus": 56
-    }
+    },
+    "geography": true,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB6180",
@@ -962,7 +1142,9 @@
     "evidence": "Genome mapping and size variation; Extended Data Fig. 4; Supplementary Data 1; Data availability.",
     "archive_species_counts": {
       "Oryza sativa": 3024
-    }
+    },
+    "geography": true,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB97324",
@@ -980,7 +1162,9 @@
       "10.1038/s41597-025-06124-z"
     ],
     "evidence": "Data Records and Technical Validation; Tables S1 and S4. Joint call set; raw inputs overlap older studies.",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "Sbicolor988v5.1",
@@ -998,7 +1182,9 @@
       "10.1186/s12864-026-13113-y"
     ],
     "evidence": "Methods, Datasets; allele catalog Sbicolor988v5.1; Availability of data and materials.",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA1139788",
@@ -1018,7 +1204,9 @@
     "evidence": "ENA WGS filereport (distinct BioSample accessions); published abstract reports 22 trios.",
     "archive_species_counts": {
       "Monodelphis domestica": 34
-    }
+    },
+    "geography": false,
+    "pedigree_view": "study design"
   },
   {
     "id": "PRJNA1085880",
@@ -1036,7 +1224,9 @@
       "10.1038/s41597-025-04880-6"
     ],
     "evidence": "Public article title and abstract; SRA BioProject and GSA CRA017705.",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "CRA017503",
@@ -1054,7 +1244,9 @@
       "10.1038/s41597-025-04400-6"
     ],
     "evidence": "Public article abstract (32 resequenced animals); Genome Sequence Archive project.",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA1279604",
@@ -1074,7 +1266,9 @@
     "evidence": "Public title and abstract; NCBI SRA project (SRP593153).",
     "archive_species_counts": {
       "Oryza rufipogon": 144
-    }
+    },
+    "geography": true,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA343658",
@@ -1094,7 +1288,9 @@
     "evidence": "Abstract, Table 1, Availability of data and materials. Three Yorkshire boars in the same paper are on request.",
     "archive_species_counts": {
       "Sus scrofa": 72
-    }
+    },
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA767781",
@@ -1179,7 +1375,9 @@
       "Tursiops truncatus": 3,
       "Vicugna pacos": 3,
       "Vulpes vulpes": 3
-    }
+    },
+    "geography": false,
+    "pedigree_view": "study design"
   },
   {
     "id": "PRJEB90914",
@@ -1197,7 +1395,9 @@
       "10.1038/s41597-026-07458-y"
     ],
     "evidence": "Public study abstract; archived data identifiers.",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA1138910",
@@ -1217,7 +1417,9 @@
     "evidence": "Public study abstract; archived data identifiers.",
     "archive_species_counts": {
       "Ovis aries": 220
-    }
+    },
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "SRP620567",
@@ -1235,7 +1437,9 @@
       "10.1038/s41597-025-06302-z"
     ],
     "evidence": "Public study abstract; archived data identifiers. 56 Yunling and 21 Nubian goats.",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB90816",
@@ -1253,7 +1457,9 @@
       "10.1038/s41597-025-06188-x"
     ],
     "evidence": "Public study abstract; archived data identifiers. 274 indigenous cattle in this accession; the study includes 15 additional Holstein-Friesians.",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA1194142",
@@ -1273,7 +1479,9 @@
     "evidence": "Public study abstract; archived data identifiers. 50 shotgun genomes; assembly sample reported separately.",
     "archive_species_counts": {
       "Ovis aries": 50
-    }
+    },
+    "geography": true,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA1173400",
@@ -1293,7 +1501,9 @@
     "evidence": "Public study abstract; archived data identifiers.",
     "archive_species_counts": {
       "Capra hircus": 14
-    }
+    },
+    "geography": true,
+    "pedigree_view": ""
   },
   {
     "id": "CRA025744",
@@ -1311,7 +1521,9 @@
       "10.1038/s41597-025-05893-x"
     ],
     "evidence": "Public study abstract; archived data identifiers.",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "CRA017832",
@@ -1329,7 +1541,9 @@
       "10.1038/s41597-025-05734-x"
     ],
     "evidence": "Public study abstract; archived data identifiers.",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "CRA024483",
@@ -1347,7 +1561,9 @@
       "10.1038/s41597-025-05650-0"
     ],
     "evidence": "Public study abstract; archived data identifiers.",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "SRP552063",
@@ -1365,7 +1581,9 @@
       "10.1038/s41597-025-05429-3"
     ],
     "evidence": "Public study abstract; archived data identifiers.",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA1177205",
@@ -1385,7 +1603,9 @@
     "evidence": "Public study abstract; archived data identifiers.",
     "archive_species_counts": {
       "Ovis aries": 302
-    }
+    },
+    "geography": true,
+    "pedigree_view": ""
   },
   {
     "id": "PRJNA1027325",
@@ -1405,7 +1625,9 @@
     "evidence": "Public study abstract; archived data identifiers. 96 sequenced birds selected from 390 sampled birds.",
     "archive_species_counts": {
       "Gallus gallus": 96
-    }
+    },
+    "geography": true,
+    "pedigree_view": ""
   },
   {
     "id": "PRJEB75238",
@@ -1423,7 +1645,9 @@
       "10.1038/s41597-024-03342-9"
     ],
     "evidence": "Public study abstract; archived data identifiers. Raw reads are split between SRP478348 and SRP480803. Directory accession is the joint variant archive.",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
   },
   {
     "id": "SRP464279",
@@ -1441,7 +1665,1349 @@
       "10.1038/s41597-024-02973-2"
     ],
     "evidence": "Public study abstract; archived data identifiers.",
-    "archive_species_counts": {}
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA312014",
+    "species": "Prunus persica, P. mira, P. davidiana × P. persica",
+    "title": "Mutation rate analysis via parent–progeny sequencing of the perennial peach. I. A low rate in woody perennials and a higher mutagenicity in hybrids",
+    "count": 70,
+    "unit": "samples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA312014",
+    "design": [
+      "家系"
+    ],
+    "depth": "At least 40× for each sequenced sample",
+    "reference": "",
+    "articles": [
+      "10.1098/rspb.2016.1016"
+    ],
+    "evidence": "Methods, sampling and sequencing; Table 1. Four ancestral parents, three F1 parents and 63 selfed F2 offspring.",
+    "archive_species_counts": {
+      "Prunus": 31,
+      "Prunus davidiana": 1,
+      "Prunus mira": 11,
+      "Prunus persica": 28
+    },
+    "geography": true,
+    "pedigree_view": "study design"
+  },
+  {
+    "id": "PRJNA657888",
+    "species": "Cicer arietinum and seven wild Cicer species",
+    "title": "A chickpea genetic variation map based on the sequencing of 3,366 genomes",
+    "count": 3366,
+    "unit": "accessions",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA657888",
+    "design": [
+      "群体"
+    ],
+    "depth": "Approximately 12× mean across the panel",
+    "reference": "CDC Frontier",
+    "articles": [
+      "10.1038/s41586-021-04066-1"
+    ],
+    "evidence": "Results, Methods and Data availability. 3,171 cultivated and 195 wild accessions.",
+    "archive_species_counts": {
+      "Cicer arietinum": 3171,
+      "Cicer bijugum": 41,
+      "Cicer cuneatum": 4,
+      "Cicer echinospermum": 9,
+      "Cicer judaicum": 68,
+      "Cicer pinnatifidum": 39,
+      "Cicer reticulatum": 28,
+      "Cicer yamashitae": 6
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA597660",
+    "species": "Glycine soja",
+    "title": "Whole‐genome resequencing reveals signature of local adaptation and divergence in wild soybean",
+    "count": 185,
+    "unit": "accessions",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA597660",
+    "design": [
+      "群体"
+    ],
+    "depth": "12× mean across accessions",
+    "reference": "",
+    "articles": [
+      "10.1111/eva.13480"
+    ],
+    "evidence": "Results, resequencing and variant detection; Data availability.",
+    "archive_species_counts": {
+      "Glycine soja": 185
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA257011",
+    "species": "Glycine max; Glycine soja",
+    "title": "Resequencing 302 wild and cultivated accessions identifies genes related to domestication and improvement in soybean",
+    "count": 302,
+    "unit": "accessions",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA257011",
+    "design": [
+      "群体"
+    ],
+    "depth": ">11× as reported for the resequenced accessions",
+    "reference": "",
+    "articles": [
+      "10.1038/nbt.3096"
+    ],
+    "evidence": "Abstract; SRA SRP045129 and linked BioProject.",
+    "archive_species_counts": {
+      "Glycine max": 240,
+      "Glycine soja": 62
+    },
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA171718",
+    "species": "Cucumis sativus",
+    "title": "A genomic variation map provides insights into the genetic basis of cucumber domestication and diversity",
+    "count": 115,
+    "unit": "accessions",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA171718",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1038/ng.2801"
+    ],
+    "evidence": "Abstract: 115 lines selected from a collection of 3,342. PubMed associated SRA submission SRA056480.",
+    "archive_species_counts": {
+      "Cucumis sativus": 115
+    },
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA259308",
+    "species": "Solanum spp. (tomato clade)",
+    "title": "Genomic analyses provide insights into the history of tomato breeding",
+    "count": 360,
+    "unit": "accessions",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA259308",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "SL2.50 for the linked VCF",
+    "articles": [
+      "10.1038/ng.3117"
+    ],
+    "evidence": "Study abstract, NCBI BioProject and Sol Genomics Network Tomato 360 download manifest.",
+    "archive_species_counts": {
+      "Solanum lycopersicum": 360
+    },
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA532579",
+    "species": "Helianthus annuus; H. petiolaris; H. argophyllus",
+    "title": "Massive haplotypes underlie ecotypic differentiation in sunflowers",
+    "count": 1506,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA532579",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1038/s41586-020-2467-6"
+    ],
+    "evidence": "Abstract and Data availability. Paper-wide resequencing cohort; three archive accessions named by authors.",
+    "archive_species_counts": {
+      "Helianthus annuus": 613,
+      "Helianthus anomalus": 128,
+      "Helianthus argophyllus": 299,
+      "Helianthus debilis subsp. cucumerifolius": 3,
+      "Helianthus debilis subsp. silvestris": 5,
+      "Helianthus decapetalus": 1,
+      "Helianthus divaricatus": 1,
+      "Helianthus giganteus": 1,
+      "Helianthus grosseserratus": 1,
+      "Helianthus niveus subsp. canescens": 85,
+      "Helianthus petiolaris": 1,
+      "Helianthus petiolaris subsp. fallax": 221,
+      "Helianthus petiolaris subsp. petiolaris": 168
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA663409",
+    "species": "Triticum spp.; Aegilops tauschii",
+    "title": "Triticum population sequencing provides insights into wheat adaptation",
+    "count": 414,
+    "unit": "accessions",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA663409",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1038/s41588-020-00722-w"
+    ],
+    "evidence": "VMap 1.0; NCBI BioProject PRJNA663409 and NGDC GVM000082. The linked raw project covers a subset of the paper-wide panel.",
+    "archive_species_counts": {
+      "Aegilops tauschii": 30,
+      "Triticum aestivum": 44,
+      "Triticum aestivum var. vavilovii": 5,
+      "Triticum ispahanicum": 7,
+      "Triticum monococcum": 60,
+      "Triticum monococcum subsp. sinskajae": 1,
+      "Triticum petropavlovskyi": 4,
+      "Triticum turgidum": 111,
+      "Triticum turgidum subsp. georgicum": 3,
+      "Triticum urartu": 30
+    },
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "BrachyPan54",
+    "species": "Brachypodium distachyon",
+    "title": "Extensive gene content variation in the Brachypodium distachyon pan-genome correlates with population structure",
+    "count": 54,
+    "unit": "strains",
+    "archive_url": "https://brachypan.jgi.doe.gov/",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1038/s41467-017-02292-8"
+    ],
+    "evidence": "Abstract and Supplementary Table 1 (SRA and GOLD IDs for the individual inbred lines).",
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJEB6689",
+    "species": "Capsella orientalis; Capsella rubella",
+    "title": "Long-term balancing selection drives evolution of immunity genes in Capsella",
+    "count": 68,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB6689",
+    "design": [
+      "群体"
+    ],
+    "depth": "30–126× realised coverage in the reported sequencing methods",
+    "reference": "Capsella rubella reference",
+    "articles": [
+      "10.7554/elife.43606"
+    ],
+    "evidence": "Methods: plant material, genome resequencing; Figure 1 source data 1. Archive subset shown. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Capsella orientalis": 16,
+      "Capsella rubella": 52
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA887484",
+    "species": "Silybum marianum",
+    "title": "A Genomic Evaluation of Six Selected Inbred Lines of the Naturalized Plants of Milk Thistle (Silybum marianum L. Gaertn.) in Korea",
+    "count": 6,
+    "unit": "strains",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA887484",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.3390/plants12142702"
+    ],
+    "evidence": "Title and Data availability: six inbred accessions, M01 through M06.",
+    "archive_species_counts": {
+      "Asteraceae": 6
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA978997",
+    "species": "Malania oleifera",
+    "title": "Genomic insights into endangerment and conservation of the garlic-fruit tree (Malania oleifera), a plant species with extremely small populations",
+    "count": 165,
+    "unit": "samples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA978997",
+    "design": [
+      "群体"
+    ],
+    "depth": "6.5× mean resequencing depth",
+    "reference": "",
+    "articles": [
+      "10.1093/gigascience/giae070"
+    ],
+    "evidence": "Abstract, population resequencing and Data availability: 16 populations.",
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA1204366",
+    "species": "Panicum sumatrense",
+    "title": "Little millet genome reveals evolutionary insights into tetraploid structure and genetic basis of micronutrient density",
+    "count": 300,
+    "unit": "accessions",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1204366",
+    "design": [
+      "群体"
+    ],
+    "depth": "8.44× mean mapped depth for the resequencing panel",
+    "reference": "JK-8",
+    "articles": [
+      "10.1038/s41467-025-66716-6"
+    ],
+    "evidence": "Results: 300 accessions; population resequencing, Supplementary Table; data availability.",
+    "archive_species_counts": {
+      "Panicum sumatrense": 300
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "CRA016850",
+    "species": "Aquilegia spp.",
+    "title": "Standing genetic variation and introgression shape the cryptic radiation of Aquilegia in the mountains of Southwest China",
+    "count": 158,
+    "unit": "individuals",
+    "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA016850",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1038/s42003-025-08120-w"
+    ],
+    "evidence": "Abstract, 23 natural populations; data availability, GSA CRA016850 and associated Science Data release.",
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "CRA028865",
+    "species": "Quercus gilva",
+    "title": "Spatiotemporal genomic patterns of Quercus gilva: decoupling historical isolation from contemporary environmental adaptation",
+    "count": 171,
+    "unit": "individuals",
+    "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA028865",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.48130/forres-0026-0016"
+    ],
+    "evidence": "Abstract: 35 populations; Data availability statement links to GSA.",
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA578806",
+    "species": "Eucalyptus spp.",
+    "title": "Exploring the role of polymorphic interspecies structural variants in reproductive isolation and adaptive divergence in Eucalyptus",
+    "count": 1188,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA578806",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1093/gigascience/giae029"
+    ],
+    "evidence": "Data availability statement; public archive panel is broader than the two focal species used in the analysis. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Eucalyptus aff. magnificata KM-2019": 35,
+      "Eucalyptus albens": 222,
+      "Eucalyptus albens x Eucalyptus microcarpa": 1,
+      "Eucalyptus caleyi": 9,
+      "Eucalyptus conica": 17,
+      "Eucalyptus crebra": 10,
+      "Eucalyptus fibrosa": 10,
+      "Eucalyptus globulus": 3,
+      "Eucalyptus grandis": 9,
+      "Eucalyptus leucoxylon": 8,
+      "Eucalyptus magnificata": 12,
+      "Eucalyptus melliodora": 471,
+      "Eucalyptus microcarpa": 13,
+      "Eucalyptus moluccana": 10,
+      "Eucalyptus odorata": 6,
+      "Eucalyptus polyanthemos": 10,
+      "Eucalyptus populnea": 1,
+      "Eucalyptus porosa": 8,
+      "Eucalyptus sideroxylon": 322,
+      "Eucalyptus sideroxylon x Eucalyptus melliodora": 2,
+      "Eucalyptus sideroxylon x Eucalyptus microcarpa": 1,
+      "Eucalyptus sideroxylon x Eucalyptus moluccana": 1,
+      "Eucalyptus sp. GH1": 1,
+      "Eucalyptus sp. GH2": 1,
+      "Eucalyptus tricarpa": 1,
+      "Eucalyptus woollsiana": 4
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA861725",
+    "species": "Diospyros spp.",
+    "title": "Haplotype-resolved and chromosome-level reference genome assembly of Diospyros deyangensis provides insights into the evolution and juvenile growth of persimmon",
+    "count": 79,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA861725",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1093/hr/uhaf001"
+    ],
+    "evidence": "Deposited resequencing reads; count covers archive BioSamples, not just the 63 in the clustering analysis. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Diospyros": 64,
+      "Diospyros cathayensis": 1,
+      "Diospyros glaucifolia": 1,
+      "Diospyros kaki": 1,
+      "Diospyros kaki var. silvestris": 1,
+      "Diospyros lotus": 1,
+      "Diospyros oleifera": 2,
+      "Diospyros rhombifolia": 1,
+      "Diospyros sp. 'deyangshi'": 1,
+      "Diospyros sp. 'jinzaoshi'": 1,
+      "Diospyros virginiana": 1
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJEB13328",
+    "species": "Oryza sativa Japonica Group",
+    "title": "Genetic Diversity and Population Structure of Rice Varieties Cultivated in Temperate Regions",
+    "count": 42,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB13328",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1186/s12284-016-0130-5"
+    ],
+    "evidence": "Data availability and project WGS manifest. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Oryza sativa Japonica Group": 42
+    },
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA513227",
+    "species": "Ricinus communis",
+    "title": "Development and validation of an SNP genotyping array and construction of a high-density linkage map in castor",
+    "count": 14,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA513227",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1038/s41598-019-39967-9"
+    ],
+    "evidence": "SNP discovery by whole-genome sequencing; separate array and linkage-map cohorts. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Ricinus communis": 14
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA526975",
+    "species": "Pistacia spp.",
+    "title": "Whole genomes and transcriptomes reveal adaptation and domestication of pistachio",
+    "count": 144,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA526975",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1186/s13059-019-1686-3"
+    ],
+    "evidence": "Data availability and project WGS manifest. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Pistacia atlantica subsp. mutica": 13,
+      "Pistacia integerrima": 4,
+      "Pistacia khinjuk": 13,
+      "Pistacia terebinthus subsp. palaestina": 5,
+      "Pistacia vera": 109
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA484107",
+    "species": "Arabidopsis arenosa; Arabidopsis croatica",
+    "title": "Relaxed purifying selection in autopolyploids drives transposable element over-accumulation which provides variants for local adaptation",
+    "count": 291,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA484107",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1038/s41467-019-13730-0"
+    ],
+    "evidence": "Data availability and project WGS manifest. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Arabidopsis arenosa": 287,
+      "Arabidopsis croatica": 4
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA556567",
+    "species": "Olea europaea",
+    "title": "Comparative Analysis of Genotyping by Sequencing and Whole-Genome Sequencing Methods in Diversity Studies of Olea europaea L.",
+    "count": 51,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA556567",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.3390/plants10112514"
+    ],
+    "evidence": "Data availability: WGS archive only; GBS libraries are a separate deposit. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Olea europaea": 1,
+      "Olea europaea subsp. europaea": 40,
+      "Olea europaea var. sylvestris": 10
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJEB37295",
+    "species": "Oryx dammah",
+    "title": "Chromosomal-level genome assembly of the scimitar-horned oryx: insights into diversity and demography of a species extinct in the wild",
+    "count": 6,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB37295",
+    "design": [
+      "群体"
+    ],
+    "depth": "18.9× mean for six focal animals (15.5–27.2×)",
+    "reference": "",
+    "articles": [
+      "10.1111/1755-0998.13181"
+    ],
+    "evidence": "Focal resequencing panel in Results; archive contains more animals.",
+    "archive_species_counts": {
+      "Oryx dammah": 49
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA1127047",
+    "species": "Capra hircus",
+    "title": "Whole-genome resequencing of native and imported dairy goat identifies genes associated with productivity and immunity",
+    "count": 50,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1127047",
+    "design": [
+      "群体"
+    ],
+    "depth": "17.01× for the 50 newly sequenced animals",
+    "reference": "",
+    "articles": [
+      "10.3389/fvets.2024.1409282"
+    ],
+    "evidence": "Methods, local dairy goat sequencing; broader analysis includes 134 animals.",
+    "archive_species_counts": {
+      "Capra hircus": 50
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA796024",
+    "species": "Melanitta fusca; Clangula hyemalis",
+    "title": "Demographic History and Inbreeding in Two Declining Sea Duck Species Inferred From Whole‐Genome Sequence Data",
+    "count": 30,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA796024",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "GCA_029620185.1; GCA_029619115.1",
+    "articles": [
+      "10.1111/eva.70008"
+    ],
+    "evidence": "Abstract: 15 resequenced birds per species; Data availability.",
+    "archive_species_counts": {
+      "Clangula hyemalis": 15,
+      "Melanitta fusca": 15
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA955737",
+    "species": "Plectropomus leopardus",
+    "title": "Deciphering the population structure and genetic basis of growth traits from whole-genome resequencing of the leopard coral grouper (Plectropomus leopardus)",
+    "count": 326,
+    "unit": "individuals",
+    "archive_url": "https://doi.org/10.57760/sciencedb.14280",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.24272/j.issn.2095-8137.2023.270"
+    ],
+    "evidence": "Abstract: 326 individuals across six groups. Multiple data access routes in the deposit statement.",
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA1015027",
+    "species": "Gallus gallus",
+    "title": "Comprehensive sequencing of the genome and transcriptome of the Xishuangbanna game fowl",
+    "count": 62,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1015027",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1038/s41597-024-04014-4"
+    ],
+    "evidence": "Abstract: 62 birds resequenced beyond the reference work. Data records also include other assays.",
+    "archive_species_counts": {
+      "Gallus gallus": 65
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA803425",
+    "species": "Bos grunniens",
+    "title": "Identifying low-density, ancestry-informative SNP markers through whole genome resequencing in Indian, Chinese, and wild yak",
+    "count": 30,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA803425",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1186/s12864-024-10924-9"
+    ],
+    "evidence": "One of the two publicly reused yak projects; count is specific to this archive. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Bos grunniens": 30
+    },
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA1297171",
+    "species": "Oncorhynchus mykiss",
+    "title": "Development and application of an updated haplotype reference panel for association analysis of spontaneous sex reversal in XX rainbow trout",
+    "count": 390,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1297171",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.3389/fgene.2025.1692544"
+    ],
+    "evidence": "New sequence reads in the SRA. The 410-sample imputation panel is wider than this archive. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Oncorhynchus mykiss": 390
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA1227245",
+    "species": "Propylea japonica",
+    "title": "Genomic Insights into Local Adaptation and Evolutionary Trajectories of Propylea japonica",
+    "count": 163,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1227245",
+    "design": [
+      "群体"
+    ],
+    "depth": "Study-wide: 164 genomes at 5–10× and two at about 20×",
+    "reference": "",
+    "articles": [
+      "10.3390/biom16030421"
+    ],
+    "evidence": "Methods and Data availability. The archive contains fewer samples than the combined 166-genome panel. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Propylea japonica": 163
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA1380438",
+    "species": "Acanthopagrus latus",
+    "title": "The pangenome of Acanthopagrus provides genomic variation evidence for genetic diversity",
+    "count": 80,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1380438",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1016/j.isci.2026.115539"
+    ],
+    "evidence": "Key resources table and Data availability: 80 resequenced genomes; Hi-C and transcriptome libraries excluded.",
+    "archive_species_counts": {
+      "Acanthopagrus latus": 80
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA613079",
+    "species": "Ursus arctos horribilis",
+    "title": "Bridging the gap between legacy polymerase chain reaction-based microsatellite data with high-throughput sequencing data for conservation genomics",
+    "count": 11,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA613079",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1093/jhered/esaf090"
+    ],
+    "evidence": "Data availability and project WGS manifest. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Ursus arctos horribilis": 11
+    },
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA1477287",
+    "species": "Siniperca chuatsi",
+    "title": "Genome-wide association study of growth-related traits in mandarin fish (Siniperca chuatsi): identification of cross-trait associated loci and candidate genes using single-trait and multivariate linear mixed models",
+    "count": 98,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1477287",
+    "design": [
+      "群体"
+    ],
+    "depth": "Target ≥10× per individual",
+    "reference": "",
+    "articles": [
+      "10.3389/fgene.2026.1956014"
+    ],
+    "evidence": "Library preparation and Data availability; target and realised depth are distinct. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Siniperca chuatsi": 98
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJEB1749",
+    "species": "Heliconius spp.",
+    "title": "Genome-wide evidence for speciation with gene flow in Heliconius butterflies",
+    "count": 31,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB1749",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1101/gr.159426.113"
+    ],
+    "evidence": "Abstract and ENA submission ERP002440; cohort size is the number reported by the paper.",
+    "archive_species_counts": {
+      "Heliconius cydno chioneus": 4,
+      "Heliconius ethilla aerotome": 1,
+      "Heliconius hecale felix": 1,
+      "Heliconius melpomene aglaope": 4,
+      "Heliconius melpomene amaryllis": 4,
+      "Heliconius melpomene melpomene": 6,
+      "Heliconius melpomene rosina": 4,
+      "Heliconius pardalinus": 1,
+      "Heliconius pardalinus sergestus": 1,
+      "Heliconius timareta": 4
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJEB5198",
+    "species": "Gasterosteus aculeatus",
+    "title": "Extensive Copy-Number Variation of Young Genes across Stickleback Populations",
+    "count": 66,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB5198",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1371/journal.pgen.1004830"
+    ],
+    "evidence": "Abstract and Data availability: 11 populations; ENA PRJEB5198 / ERP004574.",
+    "archive_species_counts": {
+      "Gasterosteus aculeatus": 66
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA403334",
+    "species": "Salmo salar",
+    "title": "Evolution of Sex Determination Loci in Atlantic Salmon",
+    "count": 19,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA403334",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1038/s41598-018-23984-1"
+    ],
+    "evidence": "Data availability: newly sequenced Tasmanian salmon subset.",
+    "archive_species_counts": {
+      "Salmo salar": 19
+    },
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA495036",
+    "species": "Nomia melanderi",
+    "title": "Draft Genome Assembly and Population Genetics of an Agricultural Pollinator, the Solitary Alkali Bee (Halictidae: Nomia melanderi)",
+    "count": 19,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA495036",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1534/g3.118.200865"
+    ],
+    "evidence": "Population-resequencing panel (19 bees); separate reference assembly deposit.",
+    "archive_species_counts": {
+      "Nomia melanderi": 19
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA167554",
+    "species": "Columba livia",
+    "title": "Darwin’s Fancy Revised: An Updated Understanding of the Genomic Constitution of Pigeon Breeds",
+    "count": 52,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA167554",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1093/gbe/evaa027"
+    ],
+    "evidence": "One publicly reused WGS project in the pigeon breed study. Archive count, not a new sequencing claim. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Columba livia": 52
+    },
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA433868",
+    "species": "Papio anubis",
+    "title": "A comparison of humans and baboons suggests germline mutation rates do not track cell divisions",
+    "count": 29,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA433868",
+    "design": [
+      "家系"
+    ],
+    "depth": "45× mean for the baboon pedigrees",
+    "reference": "",
+    "articles": [
+      "10.1371/journal.pbio.3000838"
+    ],
+    "evidence": "Results, Figure 1 and Data availability; only the two baboon pedigrees are listed.",
+    "archive_species_counts": {
+      "Papio anubis": 873,
+      "Papio anubis x Papio cynocephalus": 2,
+      "Papio cynocephalus": 9
+    },
+    "geography": false,
+    "pedigree_view": "study design"
+  },
+  {
+    "id": "PRJNA595456",
+    "species": "Cercopithecus mitis; Cercopithecus mona",
+    "title": "Population Genomics Reveals Incipient Speciation, Introgression, and Adaptation in the African Mona Monkey (Cercopithecus mona)",
+    "count": 15,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA595456",
+    "design": [
+      "群体"
+    ],
+    "depth": "24.5× mean for the focal resequenced individuals (22–31×)",
+    "reference": "",
+    "articles": [
+      "10.1093/molbev/msaa248"
+    ],
+    "evidence": "Results, supplementary Table S4; archive also contains reference work. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Cercopithecus mitis": 1,
+      "Cercopithecus mona": 14
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA669394",
+    "species": "Gadus morhua",
+    "title": "Low‐coverage whole‐genome sequencing reveals molecular markers for spawning season and sex identification in Gulf of Maine Atlantic cod (Gadus morhua, Linnaeus 1758)",
+    "count": 222,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA669394",
+    "design": [
+      "群体"
+    ],
+    "depth": "Design target 1–4× per individual",
+    "reference": "",
+    "articles": [
+      "10.1002/ece3.7878"
+    ],
+    "evidence": "Library construction and resequencing; project WGS samples. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Gadus morhua": 222
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA743944",
+    "species": "Monodelphis domestica",
+    "title": "Genetic and genomic architecture in eight strains of the laboratory opossum Monodelphis domestica",
+    "count": 9,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA743944",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1093/g3journal/jkab389"
+    ],
+    "evidence": "Data availability: WGS-only subset; the ddRAD-seq material is in PRJNA743991. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Monodelphis domestica": 9
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJEB52016",
+    "species": "Oncorhynchus mykiss",
+    "title": "Development of a High-Density 665 K SNP Array for Rainbow Trout Genome-Wide Genotyping",
+    "count": 17,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB52016",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.3389/fgene.2022.941340"
+    ],
+    "evidence": "One of two ENA sequence projects reported for French isogenic lines. SNP array sample totals not used. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Oncorhynchus mykiss": 17
+    },
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA822095",
+    "species": "Aldabrachelys gigantea",
+    "title": "Chromosome-level genome assembly for the Aldabra giant tortoise enables insights into the genetic health of a threatened population",
+    "count": 32,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA822095",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1093/gigascience/giac090"
+    ],
+    "evidence": "Abstract and Data availability: resequencing of 30 wild individuals and two zoo animals.",
+    "archive_species_counts": {
+      "Aldabrachelys gigantea": 33
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA291776",
+    "species": "Equus caballus",
+    "title": "Runs of homozygosity reveal signatures of positive selection for reproduction traits in breed and non-breed horses",
+    "count": 4,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA291776",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1186/s12864-015-1977-3"
+    ],
+    "evidence": "Archive WGS BioSamples. The paper also describes a larger ten-horse VCF. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Equus caballus": 4
+    },
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA277147",
+    "species": "Bos taurus",
+    "title": "Diversity and population-genetic properties of copy number variations and multicopy genes in cattle",
+    "count": 8,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA277147",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1093/dnares/dsw013"
+    ],
+    "evidence": "Public raw-read subset of a larger 75-genome cattle analysis; array CGH excluded. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Bos taurus": 8
+    },
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA272379",
+    "species": "Gallus gallus",
+    "title": "Feralisation targets different genomic loci to domestication in the chicken",
+    "count": 24,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA272379",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1038/ncomms12950"
+    ],
+    "evidence": "Sequence-data deposit PRJNA272379 / SRP052017; array and intercross phenotypes excluded. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Gallus gallus": 24
+    },
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA338022",
+    "species": "Capra hircus",
+    "title": "Identification of selection signals by large-scale whole-genome resequencing of cashmere goats",
+    "count": 80,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA338022",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1038/s41598-017-15516-0"
+    ],
+    "evidence": "Data availability and project WGS manifest. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Capra hircus": 80
+    },
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA940526",
+    "species": "Phascolarctos cinereus",
+    "title": "Genomics identifies koala populations at risk across eastern Australia",
+    "count": 413,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA940526",
+    "design": [
+      "群体"
+    ],
+    "depth": "32.18× mean across the 413 retained genomes (11.3–66.8×)",
+    "reference": "",
+    "articles": [
+      "10.1002/eap.3062"
+    ],
+    "evidence": "Results: final cohort after QC; raw archive includes additional samples.",
+    "archive_species_counts": {
+      "Phascolarctos cinereus": 430
+    },
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA1327819",
+    "species": "Gasterosteus aculeatus",
+    "title": "The genomic architecture of local adaptation in two connected populations of three-spined stickleback",
+    "count": 454,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1327819",
+    "design": [
+      "群体"
+    ],
+    "depth": "Target approximately 15× per individual",
+    "reference": "",
+    "articles": [
+      "10.1093/g3journal/jkag086"
+    ],
+    "evidence": "Methods and Data availability. Archived read samples and separately deposited SV/SNP VCFs. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {
+      "Gasterosteus aculeatus": 454
+    },
+    "geography": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJDB40278",
+    "species": "Sus scrofa",
+    "title": "Whole-genome analyses reveal the phylogenetic history of Japanese and Ryukyu wild boars",
+    "count": 7,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJDB40278",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1186/s12862-026-02556-2"
+    ],
+    "evidence": "Data availability and project WGS manifest. Count is the archive WGS sample count, not a study-wide individual count.",
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJCA028669",
+    "species": "Capra hircus",
+    "title": "Comparative Whole-Genome Analysis of Production Traits and Genetic Structure in Baiyu and Chuanzhong Black Goats",
+    "count": 30,
+    "unit": "individuals",
+    "archive_url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA028669",
+    "design": [
+      "群体"
+    ],
+    "depth": "8.16× mean for the 30 Baiyu goats",
+    "reference": "",
+    "articles": [
+      "10.3390/ani14243616"
+    ],
+    "evidence": "Methods and Results: 30 newly sampled Baiyu goats. The paper integrates additional breeds from public projects.",
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "CRA016186",
+    "species": "Bos taurus",
+    "title": "Global Whole-Genome Resequencing of Beef Cattle Reveals Characteristic Traits Related Genes in Pinan Cattle",
+    "count": 10,
+    "unit": "individuals",
+    "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA016186",
+    "design": [
+      "群体"
+    ],
+    "depth": "15.43× mean for the combined 352-cattle analysis",
+    "reference": "",
+    "articles": [
+      "10.3390/ani15111626"
+    ],
+    "evidence": "Study design, Table S1/S2 and GSA data statement. Count is the 10 Pinan animals, not the entire comparison panel.",
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "Heliconius92-Dryad",
+    "species": "Heliconius spp.",
+    "title": "Recombination rate variation shapes barriers to introgression across butterfly genomes",
+    "count": 92,
+    "unit": "individuals",
+    "archive_url": "https://doi.org/10.5061/dryad.sk2pd88",
+    "design": [
+      "群体"
+    ],
+    "depth": "29.22× mean across 92 samples",
+    "reference": "H. melpomene v2",
+    "articles": [
+      "10.1371/journal.pbio.2006288"
+    ],
+    "evidence": "Methods, variant calling and Table S1: nine populations and three species; published VCF is a reanalysis of previously sequenced individuals.",
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJEB116008",
+    "species": "Calonectris spp.",
+    "title": "When Hybrids Take an Intermediate Route: Genetic Ancestry Shapes Migration Across a Seabird Contact Zone",
+    "count": 58,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB116008",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1111/mec.70598"
+    ],
+    "evidence": "Study abstract and ENA Data availability: 58 birds with genomic data, including all 50 tracked birds.",
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA1238231",
+    "species": "Lampyris noctiluca",
+    "title": "Sex-biased Migration and Demographic History of the Big European Firefly Lampyris noctiluca",
+    "count": 115,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1238231",
+    "design": [
+      "群体"
+    ],
+    "depth": "15× target for population libraries; reference individual sequenced more deeply",
+    "reference": "",
+    "articles": [
+      "10.1093/molbev/msaf123"
+    ],
+    "evidence": "Study design and Methods; Table S6 holds the individual short-read identifiers. The project entry also describes the genome assembly.",
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "DRA011715",
+    "species": "Metrosideros polymorpha",
+    "title": "Demography and selection analysis of the incipient adaptive radiation of a Hawaiian woody species",
+    "count": 70,
+    "unit": "samples",
+    "archive_url": "https://ddbj.nig.ac.jp/resource/sra-submission/DRA011715",
+    "design": [
+      "群体"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1371/journal.pgen.1009987"
+    ],
+    "evidence": "Population sampling: 70 samples from 55 localities; Data availability links DDBJ submission DRA011715.",
+    "archive_species_counts": {},
+    "geography": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJEB30082",
+    "species": "Zea mays",
+    "title": "Genome‐wide identification and analysis of heterotic loci in three maize hybrids",
+    "count": 6,
+    "unit": "strains",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB30082",
+    "design": [
+      "家系"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1111/pbi.13186"
+    ],
+    "evidence": "Data statement explicitly assigns this archive to six parental lines. The reported 5,360 F2 offspring are outside this archive count.",
+    "archive_species_counts": {
+      "Zea mays": 6
+    },
+    "geography": false,
+    "pedigree_view": "study design"
   },
   {
     "id": "PRJEB14167",
@@ -1461,6 +3027,8 @@
     "evidence": "",
     "archive_species_counts": {
       "Mus musculus musculus": 6
-    }
+    },
+    "geography": false,
+    "pedigree_view": ""
   }
 ]

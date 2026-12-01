@@ -1,0 +1,150 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41467-025-66716-6",
+  "doi": "10.1038/s41467-025-66716-6",
+  "pmid": "41318649",
+  "pmcid": "PMC12769566",
+  "title": "Little millet genome reveals evolutionary insights into tetraploid structure and genetic basis of micronutrient density",
+  "authors": "Krishna Kishore Gali, Kevin C. Koh, Tara Chellapilla Satyavathi, Ganapathy Kuyyamudi Nanaiah, K. B. Palanna, Morgan W. Kirzinger, Sandeep Nanjundappa, Sampath Perumal, Deekshitha Bomireddy, H. B. Mahesh, Harshal Eknath Patil, Raju Chaudhary, Loveleen Kaur Dhillon, Venkat Bandi, V. B. Reddy Lachagari, Surya Teja Veeramachaneni, Renuka Malipatil, Peng Gao, Shankar Pahari, Andrew G. Sharpe, Thomas D. Warkentin, Raju Soolanayakanahally, M. K. Prasannakumar, Nepolean Thirunavukkarasu, Sateesh Kagale",
+  "journal": "Nature Communications",
+  "published": "2025-11-29",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41467-025-66716-6",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA1204366",
+      "taxon": "Panicum sumatrense",
+      "count": 300,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1204366",
+      "unit": "accessions",
+      "depth": "8.44× mean mapped depth for the resequencing panel"
+    }
+  ],
+  "sample_fact_rows": 600,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM10_ESM.xlsx",
+      "kind": "supplement: 41467_2025_66716_MOESM10_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "986b4ddd599ce4c9053e2fb842bf87d1e0828592803aa780363f9f55e89d422d"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM11_ESM.xlsx",
+      "kind": "supplement: 41467_2025_66716_MOESM11_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "21a1870ddd2e31a2f7ff3ce80e9844c863631dedf63304fd86c0c5bcec415757"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM12_ESM.xlsx",
+      "kind": "supplement: 41467_2025_66716_MOESM12_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "647efed97c455a66912bd9853dcb65e580b57ccdc3a9837a8fd33bf4dfbced8b"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM13_ESM.xlsx",
+      "kind": "supplement: 41467_2025_66716_MOESM13_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "2dee8a7d7eff8529e9e695da251565da2bab7efe3b8f5dcc30e6aacce1ae972b"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM14_ESM.xlsx",
+      "kind": "supplement: 41467_2025_66716_MOESM14_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "642d4d47dcdd390502af18ec80323fe8c5c8b926b48d7992f3a5d88a1f3e5521"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM15_ESM.csv",
+      "kind": "supplement: 41467_2025_66716_MOESM15_ESM.csv",
+      "license": "CC BY 4.0",
+      "sha256": "5fa95929b34e2fc89aa98ceb7cf49476f5ade78e0d294553fcf2a2367b116e9d"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM16_ESM.xlsx",
+      "kind": "supplement: 41467_2025_66716_MOESM16_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "dd9310b2fb3ad4db0c85a07d37687c92316245143b6ed62b72cf4fb260d506b0"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM17_ESM.xlsx",
+      "kind": "supplement: 41467_2025_66716_MOESM17_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "7bb330ebfce6e5e09929d0911f2789bb27af7cf3fb4aac471d3f316b1d700730"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM18_ESM.xlsx",
+      "kind": "supplement: 41467_2025_66716_MOESM18_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "dcfdc091e8dbaf5834d76a412d51078be0c31adbe6239d2f377855ad95bd9a4b"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM19_ESM.xlsx",
+      "kind": "supplement: 41467_2025_66716_MOESM19_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "8be3a7689ecff0d590982c5121fd2bdc6c48f21c78409f560b9f2bed2c00daf5"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM20_ESM.xlsx",
+      "kind": "supplement: 41467_2025_66716_MOESM20_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "037ba12b3cd3e52578018c964ffe291deb5f5115bf8983b9d2750471e722a382"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM21_ESM.xlsx",
+      "kind": "supplement: 41467_2025_66716_MOESM21_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "df43518fafe28a81bca4be7432744f1d92332b2a2ec12e275e982ef9638d344d"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM22_ESM.xlsx",
+      "kind": "supplement: 41467_2025_66716_MOESM22_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "aff5584855a2fa837084975040c213ea0ec74d00f4632e0235b18ae9bb24fa81"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM23_ESM.xlsx",
+      "kind": "supplement: 41467_2025_66716_MOESM23_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "966173ddf33e33e81351bbfb2da9e580ae86b45ab5b514f88a482675c2c5bae4"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM24_ESM.xlsx",
+      "kind": "supplement: 41467_2025_66716_MOESM24_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "f81881d7136ecfe1cd9978d8bd4acb1abfd07b2bd2b5cd24a26b3c31f738dc7e"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM26_ESM.xlsx",
+      "kind": "supplement: 41467_2025_66716_MOESM26_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "e688021ee7440def444fb246d99c81ce6d4e086dd0228c7c7da0fdf31dae3667"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/PMC12769566.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "c13b9f1a37e00b55c47ca70a1c67d1928dfa87beb37dc7f1e28d8c3c0204d0db"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1204366",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41467-025-66716-6",
+      "locator": "Results: 300 accessions; population resequencing, Supplementary Table; data availability."
+    },
+    {
+      "project": "PRJNA1204366",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/PMC12769566.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "9fd3e926363b5990212d0df1-samples.tsv"
+}

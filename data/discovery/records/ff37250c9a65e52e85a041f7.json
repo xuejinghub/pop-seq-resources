@@ -1,0 +1,53 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12284-016-0130-5",
+  "doi": "10.1186/s12284-016-0130-5",
+  "pmid": "27766601",
+  "pmcid": "PMC5073090",
+  "title": "Genetic Diversity and Population Structure of Rice Varieties Cultivated in Temperate Regions",
+  "authors": "Juan L. Reig-Valiente, Juan Viruel, Ester Sales, Luis Marqués, Javier Terol, Marta Gut, Sophia Derdak, Manuel Talón, Concha Domingo",
+  "journal": "Rice",
+  "published": "2016-10-20",
+  "kind": "publication",
+  "url": "https://doi.org/10.1186/s12284-016-0130-5",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "",
+  "availability_location": "",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJEB13328",
+      "taxon": "Oryza sativa Japonica Group",
+      "count": 42,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB13328",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5073090.1/PMC5073090.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "7dcfe326215adbb456312f6da6d5d2045d960b163fe362e38dc58812b67c4c65"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB13328",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s12284-016-0130-5",
+      "locator": "Data availability and project WGS manifest. Count is the archive WGS sample count, not a study-wide individual count."
+    },
+    {
+      "project": "PRJEB13328",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5073090.1/PMC5073090.1.xml",
+      "locator": "body/p[36]"
+    }
+  ],
+  "versions": []
+}

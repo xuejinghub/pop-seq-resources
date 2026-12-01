@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/ng.2801",
+  "doi": "10.1038/ng.2801",
+  "pmid": null,
+  "pmcid": null,
+  "title": "A genomic variation map provides insights into the genetic basis of cucumber domestication and diversity",
+  "authors": null,
+  "journal": null,
+  "published": null,
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/ng.2801",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [
+    {
+      "id": "PRJNA171718",
+      "taxon": "Cucumis sativus",
+      "count": 115,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA171718",
+      "unit": "accessions",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA171718",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/ng.2801",
+      "locator": "Abstract: 115 lines selected from a collection of 3,342. PubMed associated SRA submission SRA056480."
+    }
+  ],
+  "versions": []
+}

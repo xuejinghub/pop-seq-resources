@@ -1,0 +1,27 @@
+{
+  "type": "project",
+  "id": "PRJNA556567",
+  "title": "Comparative Analysis of Genotyping by Sequencing and Whole-Genome Sequencing Methods in Diversity Studies of Olea europaea L.",
+  "taxon": "Olea europaea",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA556567",
+  "origin": "reviewed cohort",
+  "runs": 56,
+  "biosamples": 51,
+  "biosamples_tsv": "9ef5c39faebe45251e472a24-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3390/plants10112514",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.3390/plants10112514",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.3390/plants10112514",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "9ef5c39faebe45251e472a24-runs.tsv"
+}

@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12862-026-02556-2",
+  "doi": "10.1186/s12862-026-02556-2",
+  "pmid": "42436379",
+  "pmcid": "PMC13647638",
+  "title": "Whole-genome analyses reveal the phylogenetic history of Japanese and Ryukyu wild boars",
+  "authors": "Rikako Itoi, David Gamarra, Yohey Terai, Jun Gojobori, Masaaki Taniguchi",
+  "journal": "BMC Ecology and Evolution",
+  "published": "2026-07-11",
+  "kind": "publication",
+  "url": "https://doi.org/10.1186/s12862-026-02556-2",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJDB40278",
+      "taxon": "Sus scrofa",
+      "count": 7,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJDB40278",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJDB40278",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s12862-026-02556-2",
+      "locator": "Data availability and project WGS manifest. Count is the archive WGS sample count, not a study-wide individual count."
+    }
+  ],
+  "versions": []
+}

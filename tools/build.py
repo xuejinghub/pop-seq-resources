@@ -9,6 +9,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 GROUPS = {
+    '爬行类': ('reptiles', 'Reptiles'),
     '多个类群': ('multiple', 'Multiple groups'),
     '哺乳类': ('mammals', 'Mammals'), '鸟类': ('birds', 'Birds'), '鱼类': ('fish', 'Fish'),
     '头索动物': ('lancelets', 'Lancelets'), '昆虫': ('insects', 'Insects'), '植物': ('plants', 'Plants'),
@@ -116,12 +117,16 @@ class Edition:
             words.extend(ver[k] for k in ['common','taxon','title','summary','reference'])
         storage=r.get('archive_url','')
         repository=f'<a class="archive-link" href="{e(storage)}">{e(urlsplit(storage).hostname or storage)} ↗</a>' if storage else ''
+        ctx=r.get('context',{}); badges=[]
+        if ctx.get('geography'): badges.append(('geography','sampling',t('Sampling distribution','采样分布')))
+        if ctx.get('pedigree') or ctx.get('design'): badges.append(('pedigree','pedigree',t('Pedigree structure','家系结构')))
+        extra=' '.join(f'<a class="study-context-link" href="{url}#{anchor}">{text}</a>' for _,anchor,text in badges)
         depth=e(v['depth']) if v['depth'] else t('Depth not established','深度待核实')
         style='has-vcf' if r['vcf'] else 'reads'
         label=t('Public VCF','公开 VCF') if r['vcf'] else t('Sequence data','测序数据')
-        return f'''<tr data-group="{GROUPS[r['group']][0]}" data-type="{'vcf' if r['vcf'] else 'reads'}" data-search="{e(' '.join(words))}" data-export="{e(json.dumps(self.fmt(r),ensure_ascii=False))}">
+        return f'''<tr data-evidence="{' '.join(b[0] for b in badges)}" data-group="{GROUPS[r['group']][0]}" data-type="{'vcf' if r['vcf'] else 'reads'}" data-search="{e(' '.join(words))}" data-export="{e(json.dumps(self.fmt(r),ensure_ascii=False))}">
 <td><a class="species" href="{url}">{e(v['common'])}</a><small class="latin">{e(v['taxon'])}</small></td>
-<td><a class="study-title" href="{url}">{e(v['title'])}</a><small class="accession">{e(r['id'])} <span>· {e(self.design(r))}</span></small></td>
+<td><a class="study-title" href="{url}">{e(v['title'])}</a><small class="accession">{e(r['id'])} <span>· {e(self.design(r))}</span></small>{extra}</td>
 <td class="num">{self.size(r)}<small>{e(v['unit'])}</small><small class="depth-summary">{depth}</small></td><td><span class="pill {style}"><i></i>{label}</span>{repository}</td>
 <td class="open-cell"><a class="row-open" href="{url}" aria-label="{e(v['title'])}">↗</a></td></tr>'''
 
@@ -135,13 +140,17 @@ class Edition:
         taxa+=''.join(option('group',slug,t(name,k),counts[k]) for k,(slug,name) in GROUPS.items() if counts[k])
         vcf=sum(r['vcf'] for r in items)
         avail=option('type','',t('All records','全部数据'),len(items))+option('type','vcf',t('Public VCF','有公开 VCF'),vcf)+option('type','reads',t('Sequence data only','仅收录测序入口'),len(items)-vcf)
+        contexts=[r.get('context',{}) for r in items]
+        visual=option('view','',t('All datasets','全部数据集'),len(items))
+        visual+=option('view','geography',t('Sampling distribution','有采样分布'),sum(bool(c.get('geography')) for c in contexts))
+        visual+=option('view','pedigree',t('Pedigree structure','有家系图'),sum(bool(c.get('pedigree') or c.get('design')) for c in contexts))
         heading=t('Dataset directory','资源目录') if home else t('Datasets','资源清单')
         opening=self.hero() if home else self.pagehead(title,subtitle)
         search=t('Search species, study or accession','搜索物种、研究或项目编号')
         columns=(t('Species','物种'),t('Study / accession','研究 / 编号'),t('Samples / depth','样本数 / 深度'),t('Data archive','数据存储'))
         body=f'''{opening}<section class="frame catalog" id="catalog"><div class="catalog-heading"><h2>{heading}</h2><p>{t('Counts use the unit shown for each dataset.','样本数按每条记录所列单位统计。')}</p></div>
 <div class="catalog-grid"><aside id="filters"><div class="side-title"><h3>{t('Filters','筛选')}</h3><button class="reset" id="reset">{t('Reset','重置')}</button></div>
-<fieldset><legend>{t('Taxonomic group','生物类群')}</legend>{taxa}</fieldset><fieldset><legend>{t('Data availability','数据可用性')}</legend>{avail}</fieldset></aside>
+<fieldset><legend>{t('Taxonomic group','生物类群')}</legend>{taxa}</fieldset><fieldset><legend>{t('Data availability','数据可用性')}</legend>{avail}</fieldset><fieldset><legend>{t('Study views','数据展示')}</legend>{visual}</fieldset></aside>
 <div class="results"><form id="search-form" role="search"><span class="glass" aria-hidden="true"></span><input id="search" type="search" placeholder="{search}" aria-label="{search}" autocomplete="off"><button type="submit">{t('Search','检索')}</button></form>
 <div class="result-line"><span id="count" role="status" aria-live="polite">{len(items)} {t('datasets','条资源')}</span><button type="button" class="filter-toggle" aria-controls="filters" aria-expanded="false">{t('Filters','筛选条件')}</button><a href="{url_to(self.tsv,self.prefix)}" id="export" download>{t('Export results','导出结果')} ↓</a></div>
 <table id="catalog-table"><thead><tr>{''.join(f'<th scope="col">{c}</th>' for c in columns)}<th scope="col"><span class="sr-only">{t('Details','详情')}</span></th></tr></thead><tbody>{''.join(self.row(r) for r in items)}</tbody></table>
@@ -177,7 +186,8 @@ class Edition:
         header=self.pagehead(v['title'],v['common']+'  ·  '+v['taxon'],'../index.html')
         body=f'''{header}<div class="frame detail-grid"><article><p class="study-id">{e(id)}</p><h2>{t('Study overview','研究概况')}</h2><p class="abstract">{e(v['summary'])}</p><dl class="facts">{facts}</dl></article>
 <aside class="sources"><h2>{t('Data & sources','数据与来源')}</h2>{''.join(files)}<ul>{''.join(links)}</ul></aside></div>'''
-        self.shell(f'studies/{id}.html',v['title'],body)
+        from harvest.context import section
+        self.shell(f'studies/{id}.html',v['title'],body+section(self,r))
 
     def lab(self):
         t=self.t

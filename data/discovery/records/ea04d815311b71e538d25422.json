@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s42003-025-08120-w",
+  "doi": "10.1038/s42003-025-08120-w",
+  "pmid": "40307563",
+  "pmcid": "PMC12043930",
+  "title": "Standing genetic variation and introgression shape the cryptic radiation of Aquilegia in the mountains of Southwest China",
+  "authors": "Jun-Chu Peng, Ziwen He, Zhi-Qiang Zhang",
+  "journal": "Communications Biology",
+  "published": "2025-04-30",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s42003-025-08120-w",
+  "license": null,
+  "fulltext": "licence outside extraction policy",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "CRA016850",
+      "taxon": "Aquilegia spp.",
+      "count": 158,
+      "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA016850",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "CRA016850",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s42003-025-08120-w",
+      "locator": "Abstract, 23 natural populations; data availability, GSA CRA016850 and associated Science Data release."
+    }
+  ],
+  "versions": []
+}

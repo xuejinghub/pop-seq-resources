@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJEB13328",
+  "title": "Genetic Diversity and Population Structure of Rice Varieties Cultivated in Temperate Regions",
+  "taxon": "Oryza sativa Japonica Group",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB13328",
+  "origin": "reviewed cohort",
+  "runs": 42,
+  "biosamples": 42,
+  "biosamples_tsv": "d8dfa91ce8c83ca6d9c631c1-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s12284-016-0130-5",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1186/s12284-016-0130-5",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "d8dfa91ce8c83ca6d9c631c1-runs.tsv"
+}

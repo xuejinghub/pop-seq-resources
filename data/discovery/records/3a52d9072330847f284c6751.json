@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.48130/forres-0026-0016",
+  "doi": "10.48130/forres-0026-0016",
+  "pmid": "42180149",
+  "pmcid": "PMC13195491",
+  "title": "Spatiotemporal genomic patterns of Quercus gilva: decoupling historical isolation from contemporary environmental adaptation",
+  "authors": "Shan-Shan Wang, Tian-Rui Wang, Ling-Ling Wang, Pei-Han Huang, Si-Di Liang, Si-Si Zheng, Liang-Hai Yang, Yu Li, Hong-Hu Meng, Xin Zhong, Xiao-Chen Li, Bin-Jie Ge, Zi-Jia Lu, Yi-Xin Kang, Quan Yuan, Dong-Mei Jin, Xin Ning, Gregor Kozlowski, Young-Jong Jang, Jin Xu, Jung-Hyun Lee, Yi-Gang Song",
+  "journal": "Forestry Research",
+  "published": "2026",
+  "kind": "publication",
+  "url": "https://doi.org/10.48130/forres-0026-0016",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[30]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "CRA028865",
+      "taxon": "Quercus gilva",
+      "count": 171,
+      "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA028865",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 4,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13195491.1/PMC13195491.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "d19aecde2b22fb2b861319f23dbb2a014e51eb26d4f29722afab541aadea6df0"
+    }
+  ],
+  "projects": [
+    {
+      "project": "CRA028865",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.48130/forres-0026-0016",
+      "locator": "Abstract: 35 populations; Data availability statement links to GSA."
+    },
+    {
+      "project": "CRA028865",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13195491.1/PMC13195491.1.xml",
+      "locator": "sec[30]"
+    }
+  ],
+  "versions": [],
+  "manifest": "3a52d9072330847f284c6751-samples.tsv"
+}

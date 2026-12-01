@@ -1,0 +1,27 @@
+{
+  "type": "project",
+  "id": "PRJNA822095",
+  "title": "Chromosome-level genome assembly for the Aldabra giant tortoise enables insights into the genetic health of a threatened population",
+  "taxon": "Aldabrachelys gigantea",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA822095",
+  "origin": "reviewed cohort",
+  "runs": 33,
+  "biosamples": 33,
+  "biosamples_tsv": "d079ac0c02de98b68f3eb6c4-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/gigascience/giac090",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1093/gigascience/giac090",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1093/gigascience/giac090",
+      "relation": "mentioned in full text"
+    }
+  ],
+  "manifest": "d079ac0c02de98b68f3eb6c4-runs.tsv"
+}

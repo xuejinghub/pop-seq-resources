@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/g3journal/jkag086",
+  "doi": "10.1093/g3journal/jkag086",
+  "pmid": "41920887",
+  "pmcid": "PMC13232512",
+  "title": "The genomic architecture of local adaptation in two connected populations of three-spined stickleback",
+  "authors": "Sann Delaive, Nicolas Derôme, Sam Yeaman, A Whitehead",
+  "journal": "G3: Genes | Genomes | Genetics",
+  "published": "2026-04-01",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/g3journal/jkag086",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[22]",
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [
+    {
+      "id": "PRJNA1327819",
+      "taxon": "Gasterosteus aculeatus",
+      "count": 454,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1327819",
+      "unit": "BioSamples",
+      "depth": "Target approximately 15× per individual"
+    }
+  ],
+  "sample_fact_rows": 5,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13232512.1/PMC13232512.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "02b407690b0c21c3ea916e03a777c23952c2f7d4bb21573c2e753c383de59758"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1327819",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/g3journal/jkag086",
+      "locator": "Methods and Data availability. Archived read samples and separately deposited SV/SNP VCFs. Count is the archive WGS sample count, not a study-wide individual count."
+    },
+    {
+      "project": "PRJNA1327819",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13232512.1/PMC13232512.1.xml",
+      "locator": "sec[22]"
+    }
+  ],
+  "versions": [],
+  "manifest": "6b21fe96a69e1a3fb9abcc99-samples.tsv"
+}

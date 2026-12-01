@@ -1,0 +1,13 @@
+﻿source	table	locality	latitude	longitude	count
+https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA1204366&result=read_run&fields=study_accession,secondary_study_accession,run_accession,sample_accession,sample_alias,scientific_name,library_strategy,library_source,instrument_platform,base_count,fastq_ftp,fastq_md5,country,location,lat,lon&format=tsv&limit=0	ENA · BioSample	India			300
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM13_ESM.xlsx	41467_2025_66716_MOESM13_ESM.xlsx/Data10	Gujarat			89
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM13_ESM.xlsx	41467_2025_66716_MOESM13_ESM.xlsx/Data10	Karnataka			47
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM13_ESM.xlsx	41467_2025_66716_MOESM13_ESM.xlsx/Data10	Madhya Pradesh			43
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM13_ESM.xlsx	41467_2025_66716_MOESM13_ESM.xlsx/Data10	Maharashtra			27
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM13_ESM.xlsx	41467_2025_66716_MOESM13_ESM.xlsx/Data10	Andhra Pradesh			24
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM13_ESM.xlsx	41467_2025_66716_MOESM13_ESM.xlsx/Data10	Tamil Nadu			21
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM13_ESM.xlsx	41467_2025_66716_MOESM13_ESM.xlsx/Data10	Odisha			19
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM13_ESM.xlsx	41467_2025_66716_MOESM13_ESM.xlsx/Data10	Telangana			17
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM13_ESM.xlsx	41467_2025_66716_MOESM13_ESM.xlsx/Data10	Bihar			5
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM13_ESM.xlsx	41467_2025_66716_MOESM13_ESM.xlsx/Data10	Chattisgarh			4
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12769566.1/41467_2025_66716_MOESM13_ESM.xlsx	41467_2025_66716_MOESM13_ESM.xlsx/Data10	Uttara Pradesh			2

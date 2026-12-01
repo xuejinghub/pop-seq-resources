@@ -23,9 +23,11 @@
     const terms = normalize(search.value).split(/\s+/).filter(Boolean);
     const group = chosen('group');
     const type = chosen('type');
+    const view = chosen('view');
     controls.forEach(ctrl => ctrl.parentElement.classList.toggle('selected',ctrl.checked));
     matches = rows.filter(row =>
       (!group || row.dataset.group === group) && (!type || row.dataset.type === type) &&
+      (!view || row.dataset.evidence.split(' ').includes(view)) &&
       terms.every(term => keywords.get(row).includes(term))
     );
     const totalPages = Math.max(1, Math.ceil(matches.length / pageSize));
@@ -41,7 +43,7 @@
     get('next').disabled = page === totalPages;
     {
       const url = new URL(location.href);
-      for (const [name,value] of Object.entries({q:search.value.trim(),group,type,page:page>1?String(page):''})) {
+      for (const [name,value] of Object.entries({q:search.value.trim(),group,type,view,page:page>1?String(page):''})) {
         if (value) url.searchParams.set(name,value);
         else url.searchParams.delete(name);
       }
@@ -54,12 +56,13 @@
     search.value = params.get('q') || '';
     setChoice('group', params.get('group') || '');
     setChoice('type', params.get('type') || '');
+    setChoice('view', params.get('view') || '');
     page = parseInt(params.get('page'),10) || 1;
     render(false);
   }
   function reset() {
     search.value = '';
-    setChoice('group',''); setChoice('type',''); page=1; render();
+    setChoice('group',''); setChoice('type',''); setChoice('view',''); page=1; render();
   }
   get('search-form').addEventListener('submit', event => {event.preventDefault();page=1;render();});
   search.addEventListener('input', () => {page=1;render();});

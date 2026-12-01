@@ -1,0 +1,27 @@
+{
+  "type": "project",
+  "id": "PRJNA1127047",
+  "title": "Whole-genome resequencing of native and imported dairy goat identifies genes associated with productivity and immunity",
+  "taxon": "Capra hircus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1127047",
+  "origin": "reviewed cohort",
+  "runs": 50,
+  "biosamples": 50,
+  "biosamples_tsv": "3350653a87cdea768786548f-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3389/fvets.2024.1409282",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.3389/fvets.2024.1409282",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.3389/fvets.2024.1409282",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "3350653a87cdea768786548f-runs.tsv"
+}

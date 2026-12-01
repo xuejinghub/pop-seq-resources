@@ -1,0 +1,66 @@
+{
+  "type": "paper",
+  "id": "doi:10.3390/plants10112514",
+  "doi": "10.3390/plants10112514",
+  "pmid": "34834877",
+  "pmcid": "PMC8622120",
+  "title": "Comparative Analysis of Genotyping by Sequencing and Whole-Genome Sequencing Methods in Diversity Studies of Olea europaea L.",
+  "authors": "James Friel, Aureliano Bombarely, Carmen Dorca Fornell, Francisco Luque, Ana Maria Fernández-Ocaña, Luis Rallo, Fernando Pliego Alfaro, Pilar Rallo, Concepción Muñoz Díez, Carlos Trapero",
+  "journal": "Plants",
+  "published": "2021-11-19",
+  "kind": "publication",
+  "url": "https://doi.org/10.3390/plants10112514",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[5]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA556567",
+      "taxon": "Olea europaea",
+      "count": 51,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA556567",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 8,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8622120.1/PMC8622120.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "f5c39bdd189704b35b984ae72e58a0d88ee8f6b99121963f300f69381a2cf13d"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA556567",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3390/plants10112514",
+      "locator": "Data availability: WGS archive only; GBS libraries are a separate deposit. Count is the archive WGS sample count, not a study-wide individual count."
+    },
+    {
+      "project": "PRJNA556567",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8622120.1/PMC8622120.1.xml",
+      "locator": "body/p[36]"
+    },
+    {
+      "project": "PRJNA556567",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8622120.1/PMC8622120.1.xml",
+      "locator": "notes[5]"
+    },
+    {
+      "project": "PRJNA750928",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8622120.1/PMC8622120.1.xml",
+      "locator": "notes[5]"
+    }
+  ],
+  "versions": [],
+  "manifest": "ea882b1843d3cc6197576944-samples.tsv"
+}

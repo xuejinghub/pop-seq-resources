@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.3390/biom16030421",
+  "doi": "10.3390/biom16030421",
+  "pmid": "41897357",
+  "pmcid": "PMC13023841",
+  "title": "Genomic Insights into Local Adaptation and Evolutionary Trajectories of Propylea japonica",
+  "authors": "Lijuan Zhang, Yan Shi, Mengqi Wang, Yang Xu, Xiaojie Yang, Man Zhao, Weizheng Li, Xianru Guo, Chenchen Zhao, Yuqiang Xi, Kouji Hirota",
+  "journal": "Biomolecules",
+  "published": "2026-03-12",
+  "kind": "publication",
+  "url": "https://doi.org/10.3390/biom16030421",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[4]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA1227245",
+      "taxon": "Propylea japonica",
+      "count": 163,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1227245",
+      "unit": "BioSamples",
+      "depth": "Study-wide: 164 genomes at 5–10× and two at about 20×"
+    }
+  ],
+  "sample_fact_rows": 6,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13023841.1/PMC13023841.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "bc4a8e19cc4c8899e581e97e9ba63905a9d6b2577213802627ca67d92a477a97"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1227245",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3390/biom16030421",
+      "locator": "Methods and Data availability. The archive contains fewer samples than the combined 166-genome panel. Count is the archive WGS sample count, not a study-wide individual count."
+    },
+    {
+      "project": "PRJNA1227245",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13023841.1/PMC13023841.1.xml",
+      "locator": "notes[4]"
+    }
+  ],
+  "versions": [],
+  "manifest": "e6c0e52e3bf016d8e92e92ed-samples.tsv"
+}

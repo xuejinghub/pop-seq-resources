@@ -1,0 +1,40 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41586-020-2467-6",
+  "doi": "10.1038/s41586-020-2467-6",
+  "pmid": "32641831",
+  "pmcid": null,
+  "title": "Massive haplotypes underlie ecotypic differentiation in sunflowers.",
+  "authors": "Todesco M, Owens GL, Bercovich N, Légaré JS, Soudi S, Burge DO, Huang K, Ostevik KL, Drummond EBM, Imerovski I, Lande K, Pascual-Robles MA, Nanavati M, Jahani M, Cheung W, Staton SE, Muños S, Nielsen R, Donovan LA, Burke JM, Yeaman S, Rieseberg LH.",
+  "journal": "Nature",
+  "published": "2020-07-08",
+  "kind": "publication",
+  "url": "https://europepmc.org/article/MED/32641831",
+  "license": null,
+  "fulltext": "open JATS unavailable",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA532579",
+      "taxon": "Helianthus annuus; H. petiolaris; H. argophyllus",
+      "count": 1506,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA532579",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [
+    {
+      "project": "PRJNA532579",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41586-020-2467-6",
+      "locator": "Abstract and Data availability. Paper-wide resequencing cohort; three archive accessions named by authors."
+    }
+  ],
+  "versions": []
+}

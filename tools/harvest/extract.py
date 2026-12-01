@@ -47,6 +47,8 @@ FIELDS = {
         "ind",
         "id in vcf",
         "3k dna iris unique id",
+        "accession",
+        "individual code",
         "dna id",
     ],
     "biosample": ["biosample", "biosample accession", "sample accession", "biosam id"],
@@ -92,6 +94,20 @@ FIELDS = {
         "mapping depth",
     ],
     "coverage (as labelled)": ["coverage"],
+    "latitude": [
+        "latitude",
+        "sampling latitude",
+        "latitude animal",
+        "latitude of collection",
+        "latitude n",
+    ],
+    "longitude": [
+        "longitude",
+        "sampling longitude",
+        "longitude animal",
+        "longitude of collection",
+        "longitude e",
+    ],
     "collection locality": [
         "location",
         "sampling location",
@@ -101,6 +117,9 @@ FIELDS = {
         "country origin updated",
         "country origin supplied",
         "sampling place",
+        "geographic origin",
+        "country of origin",
+        "sampling site name",
     ],
     "read pairs": ["read pairs", "number of read pairs"],
     "sequenced bases": ["total bases", "clean bases", "number of bases"],
@@ -212,11 +231,15 @@ def table(db, paper, rows, source, locator, license):
     identity = None
     written = 0
     depth_header = ""
+    geographic_table = False
     for pos, row in enumerate(rows, 1):
         if pos > MAX_ROWS:
             raise ValueError("Metadata table too long")
         if identity is None:
             headers = [norm(x) for x in row]
+            geographic_table |= any(
+                "geograph" in h or "sampling location" in h for h in headers
+            )
             # Pick the first subject column by preference and the first depth
             # column only. Further depth columns may describe parents, not the proband.
             if ("position" in headers or "pos" in headers) and any(
@@ -230,6 +253,13 @@ def table(db, paper, rows, source, locator, license):
                         if attr == "depth" and "%" in str(row[col]):
                             continue
                         mapping[attr] = col
+                        break
+            if "collection locality" not in mapping and (
+                geographic_table or {"latitude", "longitude"} <= mapping.keys()
+            ):
+                for name in ("origin", "state"):
+                    if name in headers:
+                        mapping["collection locality"] = headers.index(name)
                         break
             if "depth" in mapping:
                 depth_header = clean(row[mapping["depth"]])

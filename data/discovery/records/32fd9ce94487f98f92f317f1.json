@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJNA338022",
+  "title": "Identification of selection signals by large-scale whole-genome resequencing of cashmere goats",
+  "taxon": "Capra hircus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA338022",
+  "origin": "reviewed cohort",
+  "runs": 161,
+  "biosamples": 80,
+  "biosamples_tsv": "32fd9ce94487f98f92f317f1-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/s41598-017-15516-0",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "32fd9ce94487f98f92f317f1-runs.tsv"
+}

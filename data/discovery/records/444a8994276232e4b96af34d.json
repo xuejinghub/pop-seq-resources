@@ -1,0 +1,48 @@
+{
+  "type": "paper",
+  "id": "doi:10.1371/journal.pgen.1009987",
+  "doi": "10.1371/journal.pgen.1009987",
+  "pmid": "35061669",
+  "pmcid": "PMC8782371",
+  "title": "Demography and selection analysis of the incipient adaptive radiation of a Hawaiian woody species",
+  "authors": "Ayako Izuno, Yusuke Onoda, Gaku Amada, Keito Kobayashi, Mana Mukai, Yuji Isagi, Kentaro K. Shimizu, Juliette de Meaux",
+  "journal": "PLoS Genetics",
+  "published": "2022-01-21",
+  "kind": "publication",
+  "url": "https://doi.org/10.1371/journal.pgen.1009987",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "statement located",
+  "availability_location": "notes[1]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "DRA011715",
+      "taxon": "Metrosideros polymorpha",
+      "count": 70,
+      "archive_url": "https://ddbj.nig.ac.jp/resource/sra-submission/DRA011715",
+      "unit": "samples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 8,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8782371.1/PMC8782371.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "7b3a8df3d81420307d7da7d1a70a6700c4c52c232dbfda4819738a09152c476c"
+    }
+  ],
+  "projects": [
+    {
+      "project": "DRA011715",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1371/journal.pgen.1009987",
+      "locator": "Population sampling: 70 samples from 55 localities; Data availability links DDBJ submission DRA011715."
+    }
+  ],
+  "versions": [],
+  "manifest": "444a8994276232e4b96af34d-samples.tsv"
+}

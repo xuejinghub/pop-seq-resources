@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/eva.70008",
+  "doi": "10.1111/eva.70008",
+  "pmid": "39257569",
+  "pmcid": "PMC11386304",
+  "title": "Demographic History and Inbreeding in Two Declining Sea Duck Species Inferred From Whole‐Genome Sequence Data",
+  "authors": "María I. Cádiz, Aja Noersgaard Buur Tengstedt, Iben Hove Sørensen, Emma Skindbjerg Pedersen, Anthony David Fox, Michael M. Hansen",
+  "journal": "Evolutionary Applications",
+  "published": "2024-09-10",
+  "kind": "publication",
+  "url": "https://doi.org/10.1111/eva.70008",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[24]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA796024",
+      "taxon": "Melanitta fusca; Clangula hyemalis",
+      "count": 30,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA796024",
+      "unit": "individuals",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 17,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11386304.1/PMC11386304.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "c576c6bf762fc2c4c97b833e1fe8dacd0bfad30733f04acad591201d57b33450"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA796024",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1111/eva.70008",
+      "locator": "Abstract: 15 resequenced birds per species; Data availability."
+    },
+    {
+      "project": "PRJNA796024",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11386304.1/PMC11386304.1.xml",
+      "locator": "sec[24]"
+    }
+  ],
+  "versions": [],
+  "manifest": "62a55ac01e917f145d43ed68-samples.tsv"
+}

@@ -1,0 +1,23 @@
+{
+  "type": "project",
+  "id": "PRJNA861725",
+  "title": "Haplotype-resolved and chromosome-level reference genome assembly of Diospyros deyangensis provides insights into the evolution and juvenile growth of persimmon",
+  "taxon": "Diospyros spp.",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA861725",
+  "origin": "reviewed cohort",
+  "runs": 134,
+  "biosamples": 75,
+  "biosamples_tsv": "e019c406d41e88cafcda1bd5-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1093/hr/uhaf001",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1093/hr/uhaf001",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "e019c406d41e88cafcda1bd5-runs.tsv"
+}

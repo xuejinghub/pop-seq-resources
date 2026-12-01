@@ -1,0 +1,19 @@
+{
+  "type": "project",
+  "id": "PRJEB1749",
+  "title": "Genome-wide evidence for speciation with gene flow in Heliconius butterflies",
+  "taxon": "Heliconius spp.",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB1749",
+  "origin": "reviewed cohort",
+  "runs": 30,
+  "biosamples": 30,
+  "biosamples_tsv": "67a9aa50cf1797f718498fe6-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1101/gr.159426.113",
+      "relation": "reviewed cohort"
+    }
+  ],
+  "manifest": "67a9aa50cf1797f718498fe6-runs.tsv"
+}

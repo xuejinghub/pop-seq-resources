@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41467-019-13730-0",
+  "doi": "10.1038/s41467-019-13730-0",
+  "pmid": "31862875",
+  "pmcid": "PMC6925279",
+  "title": "Relaxed purifying selection in autopolyploids drives transposable element over-accumulation which provides variants for local adaptation",
+  "authors": "Pierre Baduel, Leandro Quadrana, Ben Hunter, Kirsten Bomblies, Vincent Colot",
+  "journal": "Nature Communications",
+  "published": "2019-12-20",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41467-019-13730-0",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "access conditions reported",
+  "availability_location": "notes[2]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA484107",
+      "taxon": "Arabidopsis arenosa; Arabidopsis croatica",
+      "count": 291,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA484107",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 7,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6925279.1/PMC6925279.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "79a4fd76b60a1330e5c5dbda106e7bd106297cd534a3a937b032db6c734ee5ec"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA472485",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6925279.1/PMC6925279.1.xml",
+      "locator": "notes[2]"
+    },
+    {
+      "project": "PRJNA484107",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41467-019-13730-0",
+      "locator": "Data availability and project WGS manifest. Count is the archive WGS sample count, not a study-wide individual count."
+    },
+    {
+      "project": "PRJNA484107",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6925279.1/PMC6925279.1.xml",
+      "locator": "notes[2]"
+    }
+  ],
+  "versions": [],
+  "manifest": "3ff8266ba0f60d3fd79a0b59-samples.tsv"
+}

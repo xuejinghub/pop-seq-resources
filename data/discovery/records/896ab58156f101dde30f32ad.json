@@ -1,0 +1,66 @@
+{
+  "type": "paper",
+  "id": "doi:10.3390/ani14243616",
+  "doi": "10.3390/ani14243616",
+  "pmid": "39765520",
+  "pmcid": "PMC11672699",
+  "title": "Comparative Whole-Genome Analysis of Production Traits and Genetic Structure in Baiyu and Chuanzhong Black Goats",
+  "authors": "Jing Luo, Qi Min, Xueliang Sun, Xinyu Guo, Meijun Song, Xuehui Zeng, Jiazhong Guo, Hongping Zhang, Yanguo Han, Li Li, Maria Luisa Dettori",
+  "journal": "Animals : an Open Access Journal from MDPI",
+  "published": "2024-12-15",
+  "kind": "publication",
+  "url": "https://doi.org/10.3390/ani14243616",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[4]",
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJCA028669",
+      "taxon": "Capra hircus",
+      "count": 30,
+      "archive_url": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA028669",
+      "unit": "individuals",
+      "depth": "8.16× mean for the 30 Baiyu goats"
+    }
+  ],
+  "sample_fact_rows": 4,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11672699.1/PMC11672699.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "081ca21b844e98834e6c8ebfa9848703dad1021880c0d440d98631d3f085ffdb"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJCA028669",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.3390/ani14243616",
+      "locator": "Methods and Results: 30 newly sampled Baiyu goats. The paper integrates additional breeds from public projects."
+    },
+    {
+      "project": "PRJCA028669",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11672699.1/PMC11672699.1.xml",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "PRJNA548681",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11672699.1/PMC11672699.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJNA734084",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11672699.1/PMC11672699.1.xml",
+      "locator": "body/p[6]"
+    }
+  ],
+  "versions": [],
+  "manifest": "896ab58156f101dde30f32ad-samples.tsv"
+}

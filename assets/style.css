@@ -91,3 +91,11 @@ body.enhanced #filters:not(.shown){display:none}body.enhanced .filter-toggle{dis
 
 .archive-link{display:block;margin-top:.5rem;color:var(--blue);font-size:12px;overflow-wrap:anywhere}
 .num .depth-summary{color:var(--text);line-height:1.45;margin-top:.45rem}
+
+.cohort-context{display:grid;gap:1.4rem;padding-bottom:2rem}.cohort-panel{border-top:1px solid var(--line);padding:1.4rem 0}.cohort-panel h2{margin:0 0 .45em}.cohort-panel h3{font-size:1.05rem;margin:1rem 0 .5rem}.cohort-panel p,.cohort-panel summary{font-size:.93rem}.cohort-panel a{color:var(--blue)}.sampling-map{width:100%;max-width:840px;display:block;border:1px solid var(--line);border-radius:7px;background:#e7f3f5}.geo-source{margin:1rem 0}.geo-source summary{cursor:pointer;padding:.5rem 0}.geo-table{max-height:18rem;max-width:42rem;overflow:auto}.geo-table table th:last-child{width:20%}.ped-parents,.ped-children{display:flex;justify-content:center;gap:.45rem;flex-wrap:wrap}.ped-design,.ped-view{max-width:840px}.ped-design{display:flex;flex-direction:column;align-items:center;gap:.3rem}.ped-design span,.ped-parents span,.ped-children span{background:#eaf1ed;border:1px solid #b7cfc3;padding:.4rem .7rem;border-radius:4px;overflow-wrap:anywhere}.ped-parents span{background:#deecef;border-color:#abc9d1}.ped-line,.ped-design .ped-step{text-align:center;color:#54767d;background:none;border:0;padding:0}.ped-view select{max-width:100%;font:inherit}.ped-view label{display:block;margin:.65rem 0 1rem}
+
+.region-bars{display:grid;gap:.3rem;max-width:50rem}.region-bars>div{display:grid;grid-template-columns:minmax(100px,1.75fr) 1fr auto;gap:.7rem;align-items:center}.region-bars span,.geo-source a,.ped-cite a{overflow-wrap:anywhere}.region-bars meter{width:100%}.sampling-map circle:hover{stroke:#142f36;stroke-width:2}
+
+.study-context-link{display:inline-block;color:var(--blue);font-size:12px;text-decoration:underline;margin:.35rem .65rem 0 0}.screening-links{display:flex;gap:1rem;flex-wrap:wrap}.screening-links a{color:var(--blue)}
+
+.geo-picker{display:block;margin:.5rem 0}.geo-picker select{font:inherit;max-width:100%}.sampling-map .geo-muted{opacity:.12}.sampling-map circle{cursor:crosshair}

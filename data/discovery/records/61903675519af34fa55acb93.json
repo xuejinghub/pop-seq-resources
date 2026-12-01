@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41598-019-39967-9",
+  "doi": "10.1038/s41598-019-39967-9",
+  "pmid": "30816245",
+  "pmcid": "PMC6395776",
+  "title": "Development and validation of an SNP genotyping array and construction of a high-density linkage map in castor",
+  "authors": "S. Senthilvel, Arpita Ghosh, Mobeen Shaik, Ranjan K. Shaw, Prashanth G. Bagali",
+  "journal": "Scientific Reports",
+  "published": "2019-02-28",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41598-019-39967-9",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[2]",
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [
+    {
+      "id": "PRJNA513227",
+      "taxon": "Ricinus communis",
+      "count": 14,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA513227",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6395776.1/PMC6395776.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "6a27a863c6665e1cba63dd4fde29136abce1eab42cc6057d1f28e4aa8903d0d8"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA513227",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41598-019-39967-9",
+      "locator": "SNP discovery by whole-genome sequencing; separate array and linkage-map cohorts. Count is the archive WGS sample count, not a study-wide individual count."
+    },
+    {
+      "project": "PRJNA513227",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6395776.1/PMC6395776.1.xml",
+      "locator": "notes[2]"
+    }
+  ],
+  "versions": [],
+  "manifest": "61903675519af34fa55acb93-samples.tsv"
+}
