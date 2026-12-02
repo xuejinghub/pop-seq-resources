@@ -13,7 +13,7 @@
   "license": "CC BY 4.0",
   "fulltext": "open full text processed",
   "availability": "public archive cited",
-  "availability_location": "sec[15]",
+  "availability_location": "sec[17]",
   "design_hint": "population",
   "design_field": "title",
   "datasets": [
@@ -26,13 +26,19 @@
       "depth": ""
     }
   ],
-  "sample_fact_rows": 2,
+  "sample_fact_rows": 4,
   "evidence_documents": [
     {
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8664444.1/PMC8664444.1.xml",
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "64097f8d93bc46bb8fac3334ce7baffaab3840c62378b2164a9b141b6318920f"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8664444/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "971a8bc4de4fc4d8750e81a466ccb894b8575625581fd3e6a669a104fe067ae2"
     }
   ],
   "projects": [
@@ -50,9 +56,33 @@
     },
     {
       "project": "PRJNA705744",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8664444/fullTextXML",
+      "locator": "body/p[36]"
+    },
+    {
+      "project": "PRJNA705744",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8664444/fullTextXML",
+      "locator": "body/p[41]"
+    },
+    {
+      "project": "PRJNA705744",
       "relation": "data availability statement",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8664444.1/PMC8664444.1.xml",
       "locator": "sec[15]"
+    },
+    {
+      "project": "PRJNA705744",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8664444/fullTextXML",
+      "locator": "sec[17]"
+    },
+    {
+      "project": "PRJNA705744",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8664444/fullTextXML",
+      "locator": "sec[24]"
     }
   ],
   "versions": [],

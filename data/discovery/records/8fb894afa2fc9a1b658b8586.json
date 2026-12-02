@@ -1,0 +1,33 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fgeed.2023.1265103",
+  "doi": "10.3389/fgeed.2023.1265103",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Diversity of transgene integration and gene-editing events in wheat (Triticum aestivum L.) transgenic plants generated using Agrobacterium-mediated transformation",
+  "authors": "Louie Cris Lopos, Natalia V. Bykova, Janeen Robinson, Susan Brown, Kerry Ward, Andriy Bilichak",
+  "journal": "Frontiers in Genome Editing",
+  "published": "2023-12-19",
+  "kind": "publication",
+  "url": "https://doi.org/10.3389/fgeed.2023.1265103",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgeed.2023.1265103.s001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgeed.2023.1265103.s002"
+    }
+  ]
+}

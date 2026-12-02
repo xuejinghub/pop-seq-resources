@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1534/genetics.118.301803",
+  "doi": "10.1534/genetics.118.301803",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Long-Term Population Studies Uncover the Genome Structure and Genetic Basis of Xenobiotic and Host Plant Adaptation in the Herbivore\n                    <i>Tetranychus urticae</i>",
+  "authors": "Nicky Wybouw, Olivia Kosterlitz, Andre H Kurlovs, Sabina Bajda, Robert Greenhalgh, Simon Snoeck, Huyen Bui, Astrid Bryon, Wannes Dermauw, Thomas Van Leeuwen, Richard M Clark",
+  "journal": "Genetics",
+  "published": "2019-02-11",
+  "kind": "publication",
+  "url": "https://doi.org/10.1534/genetics.118.301803",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/474064"
+    }
+  ]
+}

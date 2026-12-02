@@ -1,0 +1,33 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s40168-021-01015-y",
+  "doi": "10.1186/s40168-021-01015-y",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Accurate and sensitive detection of microbial eukaryotes from whole metagenome shotgun sequencing",
+  "authors": "Abigail L. Lind, Katherine S. Pollard",
+  "journal": "Microbiome",
+  "published": "2021-03-03",
+  "kind": "publication",
+  "url": "https://doi.org/10.1186/s40168-021-01015-y",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/2020.07.22.216580"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.21203/rs.3.rs-318782/v1"
+    }
+  ]
+}

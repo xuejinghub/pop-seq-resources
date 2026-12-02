@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s13059-015-0620-6",
+  "doi": "10.1186/s13059-015-0620-6",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Characterization of the immunophenotypes and antigenomes of colorectal cancers reveals distinct tumor escape mechanisms and novel targets for immunotherapy",
+  "authors": "Mihaela Angelova, Pornpimol Charoentong, Hubert Hackl, Maria L Fischer, Rene Snajder, Anne M Krogsdam, Maximilian J Waldner, Gabriela Bindea, Bernhard Mlecnik, Jerome Galon, Zlatko Trajanoski",
+  "journal": "Genome Biology",
+  "published": "2015-03-31",
+  "kind": "publication",
+  "url": "https://doi.org/10.1186/s13059-015-0620-6",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-review",
+      "target": "10.3410/f.725426928.793528157"
+    }
+  ]
+}

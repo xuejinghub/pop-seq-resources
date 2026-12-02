@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41559-019-0807-4",
+  "doi": "10.1038/s41559-019-0807-4",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Pervasive population genomic consequences of genome duplication in Arabidopsis arenosa",
+  "authors": "Patrick Monnahan, Filip Kolář, Pierre Baduel, Christian Sailer, Jordan Koch, Robert Horvath, Benjamin Laenen, Roswitha Schmickl, Pirita Paajanen, Gabriela Šrámková, Magdalena Bohutínská, Brian Arnold, Caroline M. Weisman, Karol Marhold, Tanja Slotte, Kirsten Bomblies, Levi Yant",
+  "journal": "Nature Ecology &amp; Evolution",
+  "published": "2019-02-25",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41559-019-0807-4",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/411041"
+    }
+  ]
+}

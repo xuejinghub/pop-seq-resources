@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1101/gr.093138.109",
+  "doi": "10.1101/gr.093138.109",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Relaxation of selective constraints on avian mitochondrial DNA following the degeneration of flight ability",
+  "authors": "Yong-Yi Shen, Peng Shi, Yan-Bo Sun, Ya-Ping Zhang",
+  "journal": "Genome Research",
+  "published": "2009-07-17",
+  "kind": "publication",
+  "url": "https://doi.org/10.1101/gr.093138.109",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-review",
+      "target": "10.3410/f.1165266.628214"
+    }
+  ]
+}

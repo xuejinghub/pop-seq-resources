@@ -1,0 +1,14 @@
+{
+  "type": "project",
+  "id": "PRJEB53235",
+  "title": "Population_genomics_of_hookworm_parasites",
+  "taxon": "Necator americanus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB53235",
+  "origin": "NCBI SRA",
+  "runs": 2,
+  "biosamples": 2,
+  "biosamples_tsv": "493a38fe56f6bd05f129e85f-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [],
+  "manifest": "493a38fe56f6bd05f129e85f-runs.tsv"
+}

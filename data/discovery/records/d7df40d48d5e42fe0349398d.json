@@ -1,0 +1,33 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fgene.2022.974787",
+  "doi": "10.3389/fgene.2022.974787",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Favored single nucleotide variants identified using whole genome Re-sequencing of Austrian and Chinese cattle breeds",
+  "authors": "Maulana M. Naji, Yifan Jiang, Yuri T. Utsunomiya, Benjamin D. Rosen, Johann Sölkner, Chuduan Wang, Li Jiang, Qin Zhang, Yi Zhang, Xiangdong Ding, Gábor Mészáros",
+  "journal": "Frontiers in Genetics",
+  "published": "2022-09-27",
+  "kind": "publication",
+  "url": "https://doi.org/10.3389/fgene.2022.974787",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.974787.s001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.974787.s002"
+    }
+  ]
+}

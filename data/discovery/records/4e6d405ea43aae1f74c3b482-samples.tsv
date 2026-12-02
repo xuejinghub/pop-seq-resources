@@ -1,5 +1,9 @@
 ﻿subject	attribute	value	source	locator	license
+cohort mention	reported samples	30	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810085/fullTextXML	body/p[39]	CC BY 4.0
 cohort mention	reported samples	30	https://pmc-oa-opendata.s3.amazonaws.com/PMC12810085.1/PMC12810085.1.xml	body/p[40]	CC BY 4.0
+cohort mention	reported individuals	50	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810085/fullTextXML	body/p[49]	CC BY 4.0
 cohort mention	reported individuals	50	https://pmc-oa-opendata.s3.amazonaws.com/PMC12810085.1/PMC12810085.1.xml	body/p[50]	CC BY 4.0
+cohort mention	reported samples	30	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810085/fullTextXML	body/p[68]	CC BY 4.0
 cohort mention	reported samples	30	https://pmc-oa-opendata.s3.amazonaws.com/PMC12810085.1/PMC12810085.1.xml	body/p[69]	CC BY 4.0
+cohort mention	reported samples	35	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810085/fullTextXML	body/p[69]	CC BY 4.0
 cohort mention	reported samples	35	https://pmc-oa-opendata.s3.amazonaws.com/PMC12810085.1/PMC12810085.1.xml	body/p[70]	CC BY 4.0

@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1101/gr.5560806",
+  "doi": "10.1101/gr.5560806",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Flexibility and constraint in the nucleosome core landscape of\n                    <i>Caenorhabditis elegans</i>\n                    chromatin",
+  "authors": "Steven M. Johnson, Frederick J. Tan, Heather L. McCullough, Daniel P. Riordan, Andrew Z. Fire",
+  "journal": "Genome Research",
+  "published": "2006-10-12",
+  "kind": "publication",
+  "url": "https://doi.org/10.1101/gr.5560806",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-review",
+      "target": "10.3410/f.1046740.496747"
+    }
+  ]
+}

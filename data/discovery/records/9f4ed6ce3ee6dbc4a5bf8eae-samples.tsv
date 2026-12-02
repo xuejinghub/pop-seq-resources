@@ -1,12 +1,23 @@
 ﻿subject	attribute	value	source	locator	license
 assembly mention	assembly accession	GCA_000004015.2	https://pmc-oa-opendata.s3.amazonaws.com/PMC13811625.1/PMC13811625.1.xml	body/p[37]	CC BY 4.0
 assembly mention	assembly accession	GCA_000004015.3	https://pmc-oa-opendata.s3.amazonaws.com/PMC13811625.1/PMC13811625.1.xml	body/p[37]	CC BY 4.0
+assembly mention	assembly accession	GCA_000004015.2	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13811625/fullTextXML	body/p[37]	CC BY 4.0
+assembly mention	assembly accession	GCA_000004015.3	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13811625/fullTextXML	body/p[37]	CC BY 4.0
 cohort mention	reported populations	34	https://pmc-oa-opendata.s3.amazonaws.com/PMC13811625.1/PMC13811625.1.xml	body/p[16]	CC BY 4.0
 cohort mention	reported populations	21	https://pmc-oa-opendata.s3.amazonaws.com/PMC13811625.1/PMC13811625.1.xml	body/p[16]	CC BY 4.0
 cohort mention	reported populations	4	https://pmc-oa-opendata.s3.amazonaws.com/PMC13811625.1/PMC13811625.1.xml	body/p[16]	CC BY 4.0
 cohort mention	reported populations	9	https://pmc-oa-opendata.s3.amazonaws.com/PMC13811625.1/PMC13811625.1.xml	body/p[16]	CC BY 4.0
+cohort mention	reported populations	34	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13811625/fullTextXML	body/p[16]	CC BY 4.0
+cohort mention	reported populations	21	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13811625/fullTextXML	body/p[16]	CC BY 4.0
+cohort mention	reported populations	9	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13811625/fullTextXML	body/p[16]	CC BY 4.0
+cohort mention	reported populations	4	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13811625/fullTextXML	body/p[16]	CC BY 4.0
 cohort mention	reported populations	11	https://pmc-oa-opendata.s3.amazonaws.com/PMC13811625.1/PMC13811625.1.xml	body/p[26]	CC BY 4.0
+cohort mention	reported populations	11	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13811625/fullTextXML	body/p[26]	CC BY 4.0
 cohort mention	reported populations	23	https://pmc-oa-opendata.s3.amazonaws.com/PMC13811625.1/PMC13811625.1.xml	body/p[42]	CC BY 4.0
+cohort mention	reported populations	23	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13811625/fullTextXML	body/p[42]	CC BY 4.0
 cohort mention	reported samples	96	https://pmc-oa-opendata.s3.amazonaws.com/PMC13811625.1/PMC13811625.1.xml	body/p[42]	CC BY 4.0
+cohort mention	reported samples	96	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13811625/fullTextXML	body/p[42]	CC BY 4.0
 cohort mention	reported individuals	46	https://pmc-oa-opendata.s3.amazonaws.com/PMC13811625.1/PMC13811625.1.xml	body/p[56]	CC BY 4.0
+cohort mention	reported individuals	46	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13811625/fullTextXML	body/p[56]	CC BY 4.0
 cohort mention	reported individuals	21	https://pmc-oa-opendata.s3.amazonaws.com/PMC13811625.1/PMC13811625.1.xml	body/p[64]	CC BY 4.0
+cohort mention	reported individuals	21	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13811625/fullTextXML	body/p[64]	CC BY 4.0

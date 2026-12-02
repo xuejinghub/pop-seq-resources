@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/gigascience/giaa123",
+  "doi": "10.1093/gigascience/giaa123",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Comparison of the two up-to-date sequencing technologies for genome assembly: HiFi reads of Pacific Biosciences Sequel II system and ultralong reads of Oxford Nanopore",
+  "authors": "Dandan Lang, Shilai Zhang, Pingping Ren, Fan Liang, Zongyi Sun, Guanliang Meng, Yuntao Tan, Xiaokang Li, Qihua Lai, Lingling Han, Depeng Wang, Fengyi Hu, Wen Wang, Shanlin Liu",
+  "journal": "GigaScience",
+  "published": "2020-12",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/gigascience/giaa123",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/2020.02.13.948489"
+    }
+  ]
+}

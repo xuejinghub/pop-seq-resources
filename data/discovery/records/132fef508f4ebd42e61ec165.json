@@ -10,10 +10,10 @@
   "published": "2020-09-07",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/32895382",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[2]",
   "design_hint": "population",
   "design_field": "title",
   "datasets": [
@@ -26,15 +26,41 @@
       "depth": ""
     }
   ],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7477583/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "5843ff23fc74cf6febc671a4c9f13792f92e44f728d78107e59ec04eff1a7154"
+    }
+  ],
   "projects": [
+    {
+      "project": "PRJCA001158",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7477583/fullTextXML",
+      "locator": "notes[2]"
+    },
+    {
+      "project": "PRJEB39502",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7477583/fullTextXML",
+      "locator": "notes[2]"
+    },
     {
       "project": "PRJNA646044",
       "relation": "reviewed cohort",
       "source": "https://doi.org/10.1038/s41467-020-18228-8",
       "locator": "Abstract and Data availability: 139 resequenced tea accessions; the Longjing 43 reference assembly uses a separate accession. Article: https://doi.org/10.1038/s41467-020-18228-8 The current ENA snapshot for this specific project lists 140 distinct genomic WGS BioSamples; the stated sample count has the paper's scope."
+    },
+    {
+      "project": "PRJNA646044",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7477583/fullTextXML",
+      "locator": "notes[2]"
     }
   ],
-  "versions": []
+  "versions": [],
+  "manifest": "132fef508f4ebd42e61ec165-samples.tsv"
 }

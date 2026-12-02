@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1101/gr.279080.124",
+  "doi": "10.1101/gr.279080.124",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Contiguous and complete assemblies of\n                    <i>Blastocystis</i>\n                    gut microbiome–associated protists reveal evolutionary diversification to host ecology",
+  "authors": "Abigail L. Lind, Nathan A. McDonald, Elias R. Gerrick, Ami S. Bhatt, Katherine S. Pollard",
+  "journal": "Genome Research",
+  "published": "2025-04-22",
+  "kind": "publication",
+  "url": "https://doi.org/10.1101/gr.279080.124",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/2023.11.20.567959"
+    }
+  ]
+}

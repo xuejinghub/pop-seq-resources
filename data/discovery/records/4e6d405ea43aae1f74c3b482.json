@@ -13,7 +13,7 @@
   "license": "CC BY 4.0",
   "fulltext": "open full text processed",
   "availability": "public archive cited",
-  "availability_location": "sec[15]",
+  "availability_location": "sec[16]",
   "design_hint": "population",
   "design_field": "title",
   "datasets": [
@@ -26,13 +26,19 @@
       "depth": ""
     }
   ],
-  "sample_fact_rows": 4,
+  "sample_fact_rows": 8,
   "evidence_documents": [
     {
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12810085.1/PMC12810085.1.xml",
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "ae6c8c18edb64600e917126aa2e7d8623b077bea83ce0c0c648def4f05976ebc"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810085/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "3c8888e8545267c1a1ab006bc8e2f5152dab3452c0c467f1ed534db76a47ca1b"
     }
   ],
   "projects": [
@@ -45,6 +51,18 @@
     {
       "project": "PRJEB18671",
       "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810085/fullTextXML",
+      "locator": "body/p[136]"
+    },
+    {
+      "project": "PRJEB18671",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810085/fullTextXML",
+      "locator": "body/p[44]"
+    },
+    {
+      "project": "PRJEB18671",
+      "relation": "mentioned in full text",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12810085.1/PMC12810085.1.xml",
       "locator": "body/p[45]"
     },
@@ -55,6 +73,30 @@
       "locator": "sec[15]"
     },
     {
+      "project": "PRJEB18671",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810085/fullTextXML",
+      "locator": "sec[16]"
+    },
+    {
+      "project": "PRJEB18671",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810085/fullTextXML",
+      "locator": "sec[40]"
+    },
+    {
+      "project": "PRJNA294602",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810085/fullTextXML",
+      "locator": "body/p[136]"
+    },
+    {
+      "project": "PRJNA294602",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810085/fullTextXML",
+      "locator": "body/p[44]"
+    },
+    {
       "project": "PRJNA294602",
       "relation": "mentioned in full text",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12810085.1/PMC12810085.1.xml",
@@ -67,6 +109,30 @@
       "locator": "sec[15]"
     },
     {
+      "project": "PRJNA294602",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810085/fullTextXML",
+      "locator": "sec[16]"
+    },
+    {
+      "project": "PRJNA294602",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810085/fullTextXML",
+      "locator": "sec[40]"
+    },
+    {
+      "project": "PRJNA354243",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810085/fullTextXML",
+      "locator": "body/p[136]"
+    },
+    {
+      "project": "PRJNA354243",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810085/fullTextXML",
+      "locator": "body/p[44]"
+    },
+    {
       "project": "PRJNA354243",
       "relation": "mentioned in full text",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12810085.1/PMC12810085.1.xml",
@@ -77,6 +143,18 @@
       "relation": "data availability statement",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12810085.1/PMC12810085.1.xml",
       "locator": "sec[15]"
+    },
+    {
+      "project": "PRJNA354243",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810085/fullTextXML",
+      "locator": "sec[16]"
+    },
+    {
+      "project": "PRJNA354243",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810085/fullTextXML",
+      "locator": "sec[40]"
     }
   ],
   "versions": [],

@@ -13,7 +13,7 @@
   "license": "CC BY 4.0",
   "fulltext": "open full text processed",
   "availability": "public archive cited",
-  "availability_location": "sec[29]",
+  "availability_location": "sec[33]",
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [
@@ -33,6 +33,12 @@
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "3cfc1a6f8596cb8ef9da9debc75f033308bf0f5070be3e4897c26e49f78ccc42"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12807029/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "382aba07b9b54f62373e97ac9569da9aeb4e831016933654b87bd1803bf416fb"
     }
   ],
   "projects": [
@@ -44,9 +50,33 @@
     },
     {
       "project": "PRJNA575817",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12807029/fullTextXML",
+      "locator": "body/p[116]"
+    },
+    {
+      "project": "PRJNA575817",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12807029/fullTextXML",
+      "locator": "body/p[93]"
+    },
+    {
+      "project": "PRJNA575817",
       "relation": "data availability statement",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12807029.1/PMC12807029.1.xml",
       "locator": "sec[29]"
+    },
+    {
+      "project": "PRJNA575817",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12807029/fullTextXML",
+      "locator": "sec[33]"
+    },
+    {
+      "project": "PRJNA575817",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12807029/fullTextXML",
+      "locator": "sec[38]"
     }
   ],
   "versions": []

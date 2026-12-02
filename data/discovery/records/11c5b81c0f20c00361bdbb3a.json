@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41467-024-55391-8",
+  "doi": "10.1038/s41467-024-55391-8",
+  "pmid": null,
+  "pmcid": null,
+  "title": "A Y chromosome-linked genome editor for efficient population suppression in the malaria vector Anopheles gambiae",
+  "authors": "Ignacio Tolosana, Katie Willis, Matthew Gribble, Lee Phillimore, Austin Burt, Tony Nolan, Andrea Crisanti, Federica Bernardini",
+  "journal": "Nature Communications",
+  "published": "2025-01-02",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41467-024-55391-8",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/2024.05.14.594116"
+    }
+  ]
+}

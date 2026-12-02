@@ -1,0 +1,33 @@
+{
+  "type": "paper",
+  "id": "doi:10.1101/gr.093302.109",
+  "doi": "10.1101/gr.093302.109",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Genome-wide mapping of alternative splicing in\n                    <i>Arabidopsis thaliana</i>",
+  "authors": "Sergei A. Filichkin, Henry D. Priest, Scott A. Givan, Rongkun Shen, Douglas W. Bryant, Samuel E. Fox, Weng-Keen Wong, Todd C. Mockler",
+  "journal": "Genome Research",
+  "published": "2009-10-26",
+  "kind": "publication",
+  "url": "https://doi.org/10.1101/gr.093302.109",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-review",
+      "target": "10.3410/f.2020956.3593054"
+    },
+    {
+      "relation": "has-review",
+      "target": "10.3410/f.2020956.1593054"
+    }
+  ]
+}

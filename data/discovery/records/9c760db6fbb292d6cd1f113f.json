@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1159/000354832",
+  "doi": "10.1159/000354832",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Twenty Years of Physical Mapping of Major Ribosomal RNA Genes across the Teleosts: A Review of Research",
+  "authors": "E. Gornung",
+  "journal": "Cytogenetic and Genome Research",
+  "published": "2013",
+  "kind": "publication",
+  "url": "https://doi.org/10.1159/000354832",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "is-supplemented-by",
+      "target": "10.6084/m9.figshare.5125552"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/1755-0998.13183",
+  "doi": "10.1111/1755-0998.13183",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Chromosome‐level genome assembly of the greenfin horse‐faced filefish (\n                    <i>Thamnaconus septentrionalis</i>\n                    ) using Oxford Nanopore PromethION sequencing and Hi‐C technology",
+  "authors": "Li Bian, Fenghui Li, Jianlong Ge, Pengfei Wang, Qing Chang, Shengnong Zhang, Jie Li, Changlin Liu, Kun Liu, Xintian Liu, Xuming Li, Hongju Chen, Siqing Chen, Changwei Shao, Zhishu Lin",
+  "journal": "Molecular Ecology Resources",
+  "published": "2020-07",
+  "kind": "publication",
+  "url": "https://doi.org/10.1111/1755-0998.13183",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/798744"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fgene.2022.830393",
+  "doi": "10.3389/fgene.2022.830393",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Population Genomic Sequencing Delineates Global Landscape of Copy Number Variations that Drive Domestication and Breed Formation of in Chicken",
+  "authors": "Xia Chen, Xue Bai, Huagui Liu, Binbin Zhao, Zhixun Yan, Yali Hou, Qin Chu",
+  "journal": "Frontiers in Genetics",
+  "published": "2022-03-22",
+  "kind": "publication",
+  "url": "https://doi.org/10.3389/fgene.2022.830393",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.830393.s001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.830393.s002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.830393.s003"
+    }
+  ]
+}

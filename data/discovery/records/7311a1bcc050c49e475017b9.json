@@ -1,0 +1,14 @@
+{
+  "type": "project",
+  "id": "PRJNA1301553",
+  "title": "Gallus gallus murghi breed:Indian Red Junglefowl Genome sequencing",
+  "taxon": "Gallus gallus murghi",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1301553",
+  "origin": "NCBI SRA",
+  "runs": 2,
+  "biosamples": 1,
+  "biosamples_tsv": "7311a1bcc050c49e475017b9-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [],
+  "manifest": "7311a1bcc050c49e475017b9-runs.tsv"
+}

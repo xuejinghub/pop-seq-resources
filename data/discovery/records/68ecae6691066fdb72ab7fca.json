@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1002/tpg2.20467",
+  "doi": "10.1002/tpg2.20467",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Evolutionary computing to assemble standing genetic diversity and achieve long‐term genetic gain",
+  "authors": "Kira Villiers, Kai P. Voss‐Fels, Eric Dinglasan, Bertus Jacobs, Lee Hickey, Ben J. Hayes",
+  "journal": "The Plant Genome",
+  "published": "2024-05-30",
+  "kind": "publication",
+  "url": "https://doi.org/10.1002/tpg2.20467",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/2023.05.05.539510"
+    }
+  ]
+}

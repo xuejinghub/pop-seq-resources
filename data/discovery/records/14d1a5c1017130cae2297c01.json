@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/1755-0998.13838",
+  "doi": "10.1111/1755-0998.13838",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Origin matters: Using a local reference genome improves measures in population genomics",
+  "authors": "Doko‐Miles J. Thorburn, Kostas Sagonas, Mahesh Binzer‐Panchal, Frederic J. J. Chain, Philine G. D. Feulner, Erich Bornberg‐Bauer, Thorsten B. H. Reusch, Irene E. Samonte‐Padilla, Manfred Milinski, Tobias L. Lenz, Christophe Eizaguirre",
+  "journal": "Molecular Ecology Resources",
+  "published": "2023-07-25",
+  "kind": "publication",
+  "url": "https://doi.org/10.1111/1755-0998.13838",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/2023.01.10.523267"
+    }
+  ]
+}

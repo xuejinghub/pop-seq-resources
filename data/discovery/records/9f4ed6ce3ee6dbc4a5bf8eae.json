@@ -5,25 +5,31 @@
   "pmid": "43097721",
   "pmcid": "PMC13811625",
   "title": "Molecular genetics of Aedes aegypti: historical advances and oversights.",
-  "authors": "Moshe E Jasper, Thomas L Schmidt, Ary A Hoffmann",
+  "authors": "Jasper ME, Schmidt TL, Hoffmann AA.",
   "journal": "Journal of medical entomology",
-  "published": "2026-Nov-06",
+  "published": "2026-11-01",
   "kind": "publication",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43097721/",
+  "url": "https://europepmc.org/article/MED/43097721",
   "license": "CC BY 4.0",
   "fulltext": "open full text processed",
   "availability": "",
   "availability_location": "",
-  "design_hint": null,
-  "design_field": null,
+  "design_hint": "population",
+  "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 11,
+  "sample_fact_rows": 22,
   "evidence_documents": [
     {
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13811625.1/PMC13811625.1.xml",
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "89c40d4701aa4fed34723e03303b507c85ceb28c92a7d74b354500e29c55b16e"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13811625/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "eeab158cd4f5c1ceb28a0fc46d6c60603682860e30e0a63c29f3888bbeb9da71"
     }
   ],
   "projects": [],

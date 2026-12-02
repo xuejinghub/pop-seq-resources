@@ -26,13 +26,19 @@
       "depth": "16× mean sequencing depth across six genomes"
     }
   ],
-  "sample_fact_rows": 11,
+  "sample_fact_rows": 22,
   "evidence_documents": [
     {
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7057629.1/PMC7057629.1.xml",
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "ddab869237f0149c1b08b86eb3fd2cd517b3bbc04bed9dd93788f9f0ddcc651e"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7057629/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "f6d0fb69abf930d55b4445f61fc13217ca47d638273489ff7fcb68f7ec597e8c"
     }
   ],
   "projects": [
@@ -46,6 +52,12 @@
       "project": "CRA001324",
       "relation": "data availability statement",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7057629.1/PMC7057629.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "CRA001324",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7057629/fullTextXML",
       "locator": "notes[3]"
     }
   ],
