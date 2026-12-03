@@ -97,3 +97,9 @@ body.enhanced #filters:not(.shown){display:none}body.enhanced .filter-toggle{dis
 .ped-cite a{overflow-wrap:anywhere}
 
 .study-context-link{display:inline-block;color:var(--blue);font-size:12px;text-decoration:underline;margin:.35rem .65rem 0 0}.screening-links{display:flex;gap:1rem;flex-wrap:wrap}.screening-links a{color:var(--blue)}
+
+.related-explorers{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1rem}
+.related-explorers a{font-size:.92rem;color:var(--blue);text-decoration:underline;text-underline-offset:.17em}
+@media(min-width:1366px){.top{gap:clamp(12px,2vw,34px)}.top nav{gap:clamp(12px,1.5vw,28px)}}
+@media(min-width:741px) and (max-width:1365px){.top{flex-wrap:wrap;gap:0 1rem;padding-top:12px}.top .utilities{margin-left:auto}.top nav{order:3;flex:1 0 100%;gap:0 1.15rem;margin-left:0;flex-wrap:wrap}.top nav a{padding:.6rem 0}.top nav a[aria-current]:after{bottom:1px}}
+@media(max-width:740px){.top nav{flex-wrap:wrap;column-gap:1rem;row-gap:0}.top nav a{min-height:34px}.top .utilities{margin-left:auto}}

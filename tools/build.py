@@ -17,7 +17,8 @@ GROUPS = {
 }
 FIELDS = ['id','common','taxon','group','title','count','unit','design','vcf','reference','depth','sources','archive_url','article_dois']
 NAV = [('index.html','Dataset directory','数据集目录'),('population.html','Populations','群体数据'),
-       ('pedigree.html','Pedigrees','家系数据'),('discoveries.html','Literature &amp; sequencing','文献与测序')]
+       ('pedigree.html','Pedigrees','家系数据'),('discoveries.html','Literature &amp; sequencing','文献与测序'),
+       ('sampling.html','Sampling atlas','样点地图'),('species-tree.html','Species tree','物种树')]
 def e(value):
     return escape(str(value), quote=True)
 def load(name):
@@ -62,7 +63,11 @@ class Edition:
                 self.design(r),self.t('Public VCF','公开 VCF') if r['vcf'] else self.t('Sequence data','测序数据'),
                 v['reference'],v['depth'],' | '.join(u for _,u in r['sources']),r.get('archive_url',''),' | '.join(r.get('paper_dois',[]))]
 
-    def shell(self, path, title, body, section='', listing=False):
+    def navigation(self, path, section=''):
+        directory=posixpath.dirname(self.prefix+path)
+        return ''.join(f'<a href="{url_to(self.prefix+p,directory)}"'+(' aria-current="page"' if p==section else '')+f'>{self.t(en,zh)}</a>' for p,en,zh in NAV)
+
+    def shell(self, path, title, body, section='', listing=False, styles=(), scripts=()):
         t=self.t
         physical=self.prefix+path
         directory=posixpath.dirname(physical)
@@ -70,7 +75,7 @@ class Edition:
         link=lambda f: url_to(self.prefix+f,directory)
         alternate=url_to(('zh/' if self.en else '')+path,directory)
         altlang=t('zh-CN','en')
-        nav=''.join(f'<a href="{link(p)}"'+(' aria-current="page"' if p==section else '')+f'>{t(en,zh)}</a>' for p,en,zh in NAV)
+        nav=self.navigation(path,section)
         brand=f'<a class="brand" href="{link("index.html")}">{mark()}<span>PopSeq <em>Atlas</em></span></a>'
         langlinks=[]
         for en,lang,label in [(True,'en','EN'),(False,'zh-CN','中文')]:
@@ -80,11 +85,13 @@ class Edition:
                 langlinks.append(f'<a class="lang-link" href="{alternate}" hreflang="{lang}" lang="{lang}" aria-label="{t("Switch to Chinese","Switch to English")}">{label}</a>')
         languages='<div class="languages" role="group" aria-label="'+t('Language','语言')+'">'+''.join(langlinks)+'</div>'
         js=f'<script defer src="{asset("assets/catalog.js")}"></script>' if listing else ''
+        extras=''.join(f'<link rel="stylesheet" href="{asset("assets/"+f)}">' for f in styles)
+        extras+=''.join(f'<script defer src="{asset(f)}"></script>' for f in scripts)
         html=f'''<!DOCTYPE html>
 <html lang="{t('en','zh-CN')}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} · PopSeq Atlas</title><meta name="description" content="{t('Public population and pedigree sequencing resources with file manifests and study provenance.','检索公开的群体与家系测序资源、文件清单和研究来源。')}">
 <link rel="alternate" hreflang="{altlang}" href="{alternate}"><link rel="icon" href="{asset('assets/favicon.png')}">
-<link rel="stylesheet" href="{asset('assets/style.css')}">{js}</head><body>
+<link rel="stylesheet" href="{asset('assets/style.css')}">{js}{extras}</head><body>
 <a class="skip" href="#main">{t('Skip to content','跳至正文')}</a>
 <header><div class="frame top">{brand}<nav aria-label="{t('Main navigation','主导航')}">{nav}</nav><div class="utilities">{languages}<a class="download" href="{asset(self.tsv)}" download><span aria-hidden="true">↓</span> {t('Download TSV','下载目录')}</a></div></div></header>
 <main id="main">{body}</main><footer><div class="frame foot">{brand}<a href="{link('credits.html')}">{t('Photography','图片来源')}</a></div></footer></body></html>'''
@@ -181,8 +188,16 @@ class Edition:
         for i,(label,url) in enumerate(r['sources']):
             name=v['source_labels'][i] if self.en else label
             links.append(f'<li><a href="{e(url)}">{e(name)}<small>{e(urlsplit(url).hostname)} ↗</small></a></li>')
+        explore=''
+        if r.get('count') and r.get('archive_url') and r.get('taxon'):
+            from urllib.parse import urlencode
+            query=urlencode({'cohort':id})
+            views=[('species-tree.html',t('Find in species tree','在物种树中查看'))]
+            if r.get('context',{}).get('geography'):
+                views.insert(0,('sampling.html',t('View sampling records','查看采样记录')))
+            explore='<div class="related-explorers">'+''.join(f'<a href="../{pg}?{e(query)}">{label}</a>' for pg,label in views)+'</div>'
         header=self.pagehead(v['title'],v['common']+'  ·  '+v['taxon'],'../index.html')
-        body=f'''{header}<div class="frame detail-grid"><article><p class="study-id">{e(id)}</p><h2>{t('Study overview','研究概况')}</h2><p class="abstract">{e(v['summary'])}</p><dl class="facts">{facts}</dl></article>
+        body=f'''{header}<div class="frame detail-grid"><article><p class="study-id">{e(id)}</p><h2>{t('Study overview','研究概况')}</h2><p class="abstract">{e(v['summary'])}</p><dl class="facts">{facts}</dl>{explore}</article>
 <aside class="sources"><h2>{t('Data & sources','数据与来源')}</h2>{''.join(files)}<ul>{''.join(links)}</ul></aside></div>'''
         from harvest.context import section
         self.shell(f'studies/{id}.html',v['title'],body+section(self,r))

@@ -41,8 +41,12 @@ def tsv(path, rows):
 
 
 def navigation(root):
+    from build import Edition, NAV
+
+    sections = {entry[0] for entry in NAV}
     for lang in ("", "zh"):
         base = root / lang
+        ed = Edition("zh" if lang else "en", [], [], root=root)
         files = [
             base / (p + ".html")
             for p in ["index", "pedigree", "population", "credits", "lab"]
@@ -74,23 +78,17 @@ def navigation(root):
                 data,
                 flags=re.S,
             )
-            if original != data:
-                write(path, data.encode())
-            href = ("../" if path.parent.name == "studies" else "") + "discoveries.html"
-            if re.search(
-                r'<nav\b[^>]*>.*?href="(?:\.\./)?discoveries\.html".*?</nav>',
+            route = path.relative_to(base).as_posix()
+            active = route if route in sections else ""
+            updated = re.sub(
+                r"(<nav\b[^>]*>).*?(</nav>)",
+                lambda match: match[1] + ed.navigation(route, active) + match[2],
                 data,
-                re.S,
-            ):
-                continue
-            tag = (
-                f'<a href="{href}">'
-                + ("文献与测序" if lang else "Literature &amp; sequencing")
-                + "</a>"
+                count=1,
+                flags=re.S,
             )
-            data, count = re.subn(r"</nav>", tag + "</nav>", data, count=1)
-            if count:
-                write(path, data.encode())
+            if updated != original:
+                write(path, updated.encode())
 
 
 def render(db, root):
@@ -493,3 +491,7 @@ def render(db, root):
         <p id="registry-count" aria-live="polite">{len(entries)}</p><table><thead><tr>{"".join("<th>" + s + "</th>" for s in (t("Record type", "类型"), t("Title / ID", "名称 / 编号"), t("Taxon / type", "类群 / 文献类型"), t("Published", "发表日期")))}</tr></thead><tbody id="registry-rows">{rows}</tbody></table></section>
         <script defer src="{prefix}assets/registry.js"></script>'''
         ed.shell("discoveries.html", title, body, section="discoveries.html")
+
+    from .explorer import render_explorers
+
+    render_explorers(root)
