@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1128/jvi.01056-23",
+  "doi": "10.1128/jvi.01056-23",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Accumulated metagenomic studies reveal recent migration, whole genome evolution, and undiscovered diversity of orthomyxoviruses",
+  "authors": "Gytis Dudas, Joshua Batson",
+  "journal": "Journal of Virology",
+  "published": "2023-10-31",
+  "kind": "publication",
+  "url": "https://doi.org/10.1128/jvi.01056-23",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/2022.08.31.505987"
+    }
+  ]
+}

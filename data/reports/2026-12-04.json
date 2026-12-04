@@ -19,22 +19,22 @@
     {
       "entity": "documents",
       "action": "added",
-      "n": 18
+      "n": 22
     },
     {
       "entity": "links",
       "action": "added",
-      "n": 45
+      "n": 54
     },
     {
       "entity": "observations",
       "action": "added",
-      "n": 71
+      "n": 85
     },
     {
       "entity": "papers",
       "action": "added",
-      "n": 107
+      "n": 119
     },
     {
       "entity": "papers",
@@ -44,22 +44,22 @@
     {
       "entity": "projects",
       "action": "added",
-      "n": 11
+      "n": 14
     },
     {
       "entity": "runs",
       "action": "added",
-      "n": 72
+      "n": 77
     },
     {
       "entity": "samples",
       "action": "added",
-      "n": 71
+      "n": 76
     },
     {
       "entity": "versions",
       "action": "added",
-      "n": 10
+      "n": 12
     }
   ],
   "sources": [
@@ -90,8 +90,8 @@
     {
       "mode": "daily",
       "source": "biorxiv",
-      "pages": 12,
-      "inspected": 342,
+      "pages": 14,
+      "inspected": 402,
       "pending_windows": 4,
       "error": ""
     },
@@ -106,16 +106,16 @@
     {
       "mode": "daily",
       "source": "sra",
-      "pages": 12,
-      "inspected": 498,
+      "pages": 14,
+      "inspected": 578,
       "pending_windows": 3,
       "error": ""
     },
     {
       "mode": "daily",
       "source": "crossref",
-      "pages": 12,
-      "inspected": 1108,
+      "pages": 14,
+      "inspected": 1303,
       "pending_windows": 5,
       "error": ""
     },
@@ -130,8 +130,8 @@
     {
       "mode": "daily",
       "source": "medrxiv",
-      "pages": 12,
-      "inspected": 338,
+      "pages": 14,
+      "inspected": 398,
       "pending_windows": 1,
       "error": ""
     },
@@ -178,9 +178,9 @@
     {
       "mode": "history",
       "source": "sra",
-      "pages": 12,
-      "inspected": 480,
-      "pending_windows": 1,
+      "pages": 14,
+      "inspected": 558,
+      "pending_windows": 0,
       "error": ""
     },
     {
@@ -226,6 +226,12 @@
       "title": "Recurrent Inversion Harbouring Exon 2 of the EDA Gene in Dogs With X-Linked Hypohidrotic Ectodermal Dysplasia.",
       "url": "https://europepmc.org/article/MED/43130416",
       "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1002/biot.202100545",
+      "title": "Genome Editing‐accelerated Re‐Domestication (GEaReD) – A new major direction in plant breeding",
+      "url": "https://doi.org/10.1002/biot.202100545",
+      "fulltext": "pending metadata"
     },
     {
       "id": "doi:10.1002/ece3.10571",
@@ -309,7 +315,7 @@
       "id": "doi:10.1016/j.dib.2019.104546",
       "title": "Whole genome sequencing data of Oryza sativa L. cv. Takanari.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/31673576/",
-      "fulltext": "pending metadata"
+      "fulltext": "open full text processed"
     },
     {
       "id": "doi:10.1016/j.ijfoodmicro.2026.112037",
@@ -321,7 +327,7 @@
       "id": "doi:10.1016/j.psj.2026.107099",
       "title": "Integrative genomic and transcriptomic analysis to identify potential candidate genes influencing plumage color variation in mule ducks.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42335776/",
-      "fulltext": "pending metadata"
+      "fulltext": "licence outside extraction policy"
     },
     {
       "id": "doi:10.1016/j.scitotenv.2024.175475",
@@ -375,6 +381,12 @@
       "id": "doi:10.1038/s41559-018-0668-2",
       "title": "Divergence and plasticity shape adaptive potential of the Pacific oyster.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/30250157/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1038/s41597-026-07632-2",
+      "title": "Chromosome-level genome assembly of tea cultivar Fuding Dahao",
+      "url": "https://doi.org/10.1038/s41597-026-07632-2",
       "fulltext": "pending metadata"
     },
     {
@@ -480,6 +492,12 @@
       "fulltext": "licence outside extraction policy"
     },
     {
+      "id": "doi:10.1099/jgv.0.001983",
+      "title": "Haplotype determination of the Bombyx mori nucleopolyhedrovirus by Nanopore sequencing and linkage of single nucleotide variants",
+      "url": "https://doi.org/10.1099/jgv.0.001983",
+      "fulltext": "pending metadata"
+    },
+    {
       "id": "doi:10.1099/mgen.0.000484",
       "title": "Genomic diversity of Escherichia coli isolates from backyard chickens and guinea fowl in the Gambia.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33253086/",
@@ -516,6 +534,12 @@
       "fulltext": "pending metadata"
     },
     {
+      "id": "doi:10.1105/tpc.009308",
+      "title": "Genome-Wide Analysis of NBS-LRR–Encoding Genes in Arabidopsis[W]",
+      "url": "https://doi.org/10.1105/tpc.009308",
+      "fulltext": "pending metadata"
+    },
+    {
       "id": "doi:10.1111/age.12030",
       "title": "Swine liver methylomes of Berkshire, Duroc and Landrace breeds by MeDIPS.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23441856/",
@@ -531,6 +555,12 @@
       "id": "doi:10.1111/eva.12026",
       "title": "Genomic islands of divergence and their consequences for the resolution of spatial structure in an exploited marine fish.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23745137/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1111/j.1365-294x.2005.02597.x",
+      "title": "Conservation genetics and population history of the threatened European mink <i>Mustela lutreola</i>, with an emphasis on the west European population",
+      "url": "https://doi.org/10.1111/j.1365-294x.2005.02597.x",
       "fulltext": "pending metadata"
     },
     {
@@ -550,6 +580,12 @@
       "title": "Land Use and Temperature Shape Genomic Diversity and Connectivity in a Widespread Bumble Bee.",
       "url": "https://europepmc.org/article/MED/43114680",
       "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/nph.19288",
+      "title": "Stochastic organelle genome segregation through <i>Arabidopsis</i> development and reproduction",
+      "url": "https://doi.org/10.1111/nph.19288",
+      "fulltext": "pending metadata"
     },
     {
       "id": "doi:10.1111/nph.71095",
@@ -580,6 +616,12 @@
       "title": "Short tandem repeats facilitate local adaptation in bumblebee.",
       "url": "https://europepmc.org/article/MED/43124193",
       "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1128/jvi.01056-23",
+      "title": "Accumulated metagenomic studies reveal recent migration, whole genome evolution, and undiscovered diversity of orthomyxoviruses",
+      "url": "https://doi.org/10.1128/jvi.01056-23",
+      "fulltext": "pending metadata"
     },
     {
       "id": "doi:10.1128/spectrum.00204-26",
@@ -663,6 +705,12 @@
       "id": "doi:10.1186/s12864-021-07548-8",
       "title": "Identification of a major-effect QTL associated with pre-harvest sprouting in cucumber (Cucumis sativus L.) using the QTL-seq method.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33827431/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1186/s12864-021-07787-9",
+      "title": "The CCCH zinc finger family of soybean (Glycine max L.): genome-wide identification, expression, domestication, GWAS and haplotype analysis",
+      "url": "https://doi.org/10.1186/s12864-021-07787-9",
       "fulltext": "pending metadata"
     },
     {
@@ -753,6 +801,12 @@
       "id": "doi:10.1371/journal.pone.0221604",
       "title": "Analysis of the lineage of Phytophthora infestans isolates using mating type assay, traditional markers, and next generation sequencing technologies.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/31961875/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1534/genetics.116.198861",
+      "title": "Inferring Individual Inbreeding and Demographic History from Segments of Identity by Descent in\n                    <i>Ficedula</i>\n                    Flycatcher Genome Sequences",
+      "url": "https://doi.org/10.1534/genetics.116.198861",
       "fulltext": "pending metadata"
     },
     {
@@ -855,12 +909,24 @@
       "id": "doi:10.3389/fvets.2025.1714397",
       "title": "Molecular characterization of mcr-1.1-harboring multidrug-resistant Escherichia coli isolates from chicken in the United Arab Emirates: implications for one health surveillance.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41640947/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3390/agriculture14122317",
+      "title": "Mean Normalization Improved Genome-Wide Association Detection Power of Wheat (Triticum aestivum) Grain and Flour Quality Traits with Year-to-Year Variation",
+      "url": "https://doi.org/10.3390/agriculture14122317",
       "fulltext": "pending metadata"
     },
     {
       "id": "doi:10.3390/agronomy11030456",
       "title": "The Pros and Cons of Rye Chromatin Introgression into Wheat Genome",
       "url": "https://doi.org/10.3390/agronomy11030456",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.3390/ani12111399",
+      "title": "Genome-Wide DNA Methylation Patterns of Muscle and Tail-Fat in DairyMeade Sheep and Mongolian Sheep",
+      "url": "https://doi.org/10.3390/ani12111399",
       "fulltext": "pending metadata"
     },
     {
@@ -897,7 +963,7 @@
       "id": "doi:10.3390/ijms272110027",
       "title": "A Novel 26-bp Insertion in the PpMYB10.1 Promoter Is Associated with Anthocyanin Deficiency in Peach (Prunus persica) Fruit Skin.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43028273/",
-      "fulltext": "pending metadata"
+      "fulltext": "open full text processed"
     },
     {
       "id": "doi:10.3390/insects13030264",
@@ -921,6 +987,12 @@
       "id": "doi:10.3390/plants10030426",
       "title": "Genome-Wide Association Mapping Unravels the Genetic Control of Seed Vigor under Low-Temperature Conditions in Rapeseed (Brassica napus L.).",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33668258/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.3390/v9090250",
+      "title": "Using Next Generation Sequencing to Identify and Quantify the Genetic Composition of Resistance-Breaking Commercial Isolates of Cydia pomonella Granulovirus",
+      "url": "https://doi.org/10.3390/v9090250",
       "fulltext": "pending metadata"
     },
     {
@@ -1005,15 +1077,15 @@
   "queue": [
     {
       "kind": "archive",
-      "n": 610
+      "n": 616
     },
     {
       "kind": "fulltext",
-      "n": 257
+      "n": 253
     },
     {
       "kind": "lookup",
-      "n": 533
+      "n": 545
     },
     {
       "kind": "lookup_id",
@@ -1033,7 +1105,7 @@
     },
     {
       "kind": "samplefile",
-      "n": 24
+      "n": 23
     },
     {
       "kind": "study_refs",
@@ -1091,22 +1163,22 @@
   "totals": {
     "sampling_places": 29452,
     "archive_census": 224,
-    "papers": 662,
-    "identifiers": 913,
-    "versions": 74,
-    "projects": 564,
-    "samples": 48676,
-    "documents": 340,
+    "papers": 674,
+    "identifiers": 925,
+    "versions": 76,
+    "projects": 567,
+    "samples": 48681,
+    "documents": 344,
     "sample_relations": 0,
-    "runs": 81615,
-    "links": 959,
+    "runs": 81620,
+    "links": 968,
     "files": 515,
-    "observations": 31783,
+    "observations": 31797,
     "deposits": 55,
     "deposit_files": 264,
-    "events": 152931,
-    "completed": 76,
-    "tasks": 1522,
+    "events": 152985,
+    "completed": 81,
+    "tasks": 1535,
     "windows": 52,
     "settings": 16
   }

@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41597-026-07632-2",
+  "doi": "10.1038/s41597-026-07632-2",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Chromosome-level genome assembly of tea cultivar Fuding Dahao",
+  "authors": "Yang Chen, Lizhong Wang, Dengfeng Shen, Minghua Lou, Bin Wei, Bili Dong, Yameng Ren, Jianhong Zhang",
+  "journal": "Scientific Data",
+  "published": "2026-08-08",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41597-026-07632-2",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "references",
+      "target": "10.6084/m9.figshare.29906402.v2"
+    }
+  ]
+}

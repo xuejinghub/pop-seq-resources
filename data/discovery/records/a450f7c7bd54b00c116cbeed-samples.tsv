@@ -1,0 +1,12 @@
+﻿subject	attribute	value	source	locator	license
+ERR7460208	accession mentioned	ERR7460208	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12866622/fullTextXML	body/p[35]	CC BY 4.0
+ERR7528871	accession mentioned	ERR7528871	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12866622/fullTextXML	body/p[24]	CC BY 4.0
+ERR7528871	accession mentioned	ERR7528871	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12866622/fullTextXML	body/p[35]	CC BY 4.0
+ERR7528886	accession mentioned	ERR7528886	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12866622/fullTextXML	body/p[24]	CC BY 4.0
+ERR7528889	accession mentioned	ERR7528889	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12866622/fullTextXML	body/p[24]	CC BY 4.0
+assembly mention	assembly accession	GCA_025437255.1	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12866622/fullTextXML	body/p[24]	CC BY 4.0
+assembly mention	assembly accession	GCA_013361265.1	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12866622/fullTextXML	body/p[24]	CC BY 4.0
+assembly mention	assembly accession	GCA_025818295.1	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12866622/fullTextXML	body/p[24]	CC BY 4.0
+assembly mention	assembly accession	GCA_025437255.1	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12866622/fullTextXML	body/p[35]	CC BY 4.0
+assembly mention	assembly accession	GCA_025818295.1	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12866622/fullTextXML	body/p[35]	CC BY 4.0
+cohort mention	reported samples	77	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12866622/fullTextXML	body/p[4]	CC BY 4.0

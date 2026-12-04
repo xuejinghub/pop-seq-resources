@@ -622,7 +622,7 @@
   "title": "A Novel 26-bp Insertion in the PpMYB10.1 Promoter Is Associated with Anthocyanin Deficiency in Peach (Prunus persica) Fruit Skin.",
   "taxon": "",
   "published": "2026-11-09",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/43028273/"
  },
@@ -1133,6 +1133,17 @@
   "sources": "https://doi.org/10.1002/tpg2.70285"
  },
  {
+  "slug": "919649f0d3b654f40714a981",
+  "type": "paper",
+  "id": "doi:10.1038/s41597-026-07632-2",
+  "title": "Chromosome-level genome assembly of tea cultivar Fuding Dahao",
+  "taxon": "",
+  "published": "2026-08-08",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1038/s41597-026-07632-2"
+ },
+ {
   "slug": "77604270ef50626291315e01",
   "type": "paper",
   "id": "doi:10.1111/mec.70513",
@@ -1326,7 +1337,7 @@
   "title": "Integrative genomic and transcriptomic analysis to identify potential candidate genes influencing plumage color variation in mule ducks.",
   "taxon": "",
   "published": "2026-05-07",
-  "stage": "pending metadata",
+  "stage": "licence outside extraction policy",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/42335776/"
  },
@@ -1634,7 +1645,7 @@
   "title": "Molecular characterization of mcr-1.1-harboring multidrug-resistant Escherichia coli isolates from chicken in the United Arab Emirates: implications for one health surveillance.",
   "taxon": "",
   "published": "2026-01-20",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/41640947/"
  },
@@ -2805,6 +2816,17 @@
   "sources": "https://europepmc.org/article/MED/39703673"
  },
  {
+  "slug": "5b5ee9f94eb166155d9a1546",
+  "type": "paper",
+  "id": "doi:10.3390/agriculture14122317",
+  "title": "Mean Normalization Improved Genome-Wide Association Detection Power of Wheat (Triticum aestivum) Grain and Flour Quality Traits with Year-to-Year Variation",
+  "taxon": "",
+  "published": "2024-12-17",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://doi.org/10.3390/agriculture14122317"
+ },
+ {
   "slug": "af6182aa633c2d9b91eba72a",
   "type": "paper",
   "id": "doi:10.1111/mec.17619",
@@ -3289,6 +3311,17 @@
   "sources": "https://doi.org/10.1002/tpg2.20467"
  },
  {
+  "slug": "b28ced6e3b31186dbed1b5ae",
+  "type": "paper",
+  "id": "doi:10.1099/jgv.0.001983",
+  "title": "Haplotype determination of the Bombyx mori nucleopolyhedrovirus by Nanopore sequencing and linkage of single nucleotide variants",
+  "taxon": "",
+  "published": "2024-05-20",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1099/jgv.0.001983"
+ },
+ {
   "slug": "2b42764e5f296b9f3ba84818",
   "type": "paper",
   "id": "doi:10.1093/sysbio/syad062",
@@ -3628,6 +3661,28 @@
   "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/37973925"
+ },
+ {
+  "slug": "45fc05d3a85a4d4f97717b94",
+  "type": "paper",
+  "id": "doi:10.1111/nph.19288",
+  "title": "Stochastic organelle genome segregation through <i>Arabidopsis</i> development and reproduction",
+  "taxon": "",
+  "published": "2023-11-05",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1111/nph.19288"
+ },
+ {
+  "slug": "f2a77e39c833cb326d87c04b",
+  "type": "paper",
+  "id": "doi:10.1128/jvi.01056-23",
+  "title": "Accumulated metagenomic studies reveal recent migration, whole genome evolution, and undiscovered diversity of orthomyxoviruses",
+  "taxon": "",
+  "published": "2023-10-31",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1128/jvi.01056-23"
  },
  {
   "slug": "7761a4c059e34a7b7097f9f3",
@@ -4400,6 +4455,17 @@
   "sources": "https://doi.org/10.1002/ece3.8993"
  },
  {
+  "slug": "a1da7122506613b52def6fb8",
+  "type": "paper",
+  "id": "doi:10.3390/ani12111399",
+  "title": "Genome-Wide DNA Methylation Patterns of Muscle and Tail-Fat in DairyMeade Sheep and Mongolian Sheep",
+  "taxon": "",
+  "published": "2022-05-29",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://doi.org/10.3390/ani12111399"
+ },
+ {
   "slug": "addfbfd6e879b1d9a6d7ec98",
   "type": "paper",
   "id": "doi:10.1002/tpg2.20219",
@@ -4640,6 +4706,17 @@
   "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/35222958"
+ },
+ {
+  "slug": "d648154de300da42412bc791",
+  "type": "paper",
+  "id": "doi:10.1002/biot.202100545",
+  "title": "Genome Editing‐accelerated Re‐Domestication (GEaReD) – A new major direction in plant breeding",
+  "taxon": "",
+  "published": "2022-02-13",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1002/biot.202100545"
  },
  {
   "slug": "b36213726993b5deb04eee61",
@@ -4937,6 +5014,17 @@
   "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://doi.org/10.1002/ece3.7878"
+ },
+ {
+  "slug": "45260c1952fcb6b1f55dcd7a",
+  "type": "paper",
+  "id": "doi:10.1186/s12864-021-07787-9",
+  "title": "The CCCH zinc finger family of soybean (Glycine max L.): genome-wide identification, expression, domestication, GWAS and haplotype analysis",
+  "taxon": "",
+  "published": "2021-07-07",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1186/s12864-021-07787-9"
  },
  {
   "slug": "530b4f8b4af913d4334486a2",
@@ -5770,7 +5858,7 @@
   "title": "Whole genome sequencing data of Oryza sativa L. cv. Takanari.",
   "taxon": "",
   "published": "2019-09-20",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/31673576/"
  },
@@ -6292,6 +6380,17 @@
   "sources": "https://pubmed.ncbi.nlm.nih.gov/28802073/"
  },
  {
+  "slug": "0f814da92e51f6de76f18e3c",
+  "type": "paper",
+  "id": "doi:10.3390/v9090250",
+  "title": "Using Next Generation Sequencing to Identify and Quantify the Genetic Composition of Resistance-Breaking Commercial Isolates of Cydia pomonella Granulovirus",
+  "taxon": "",
+  "published": "2017-09-04",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://doi.org/10.3390/v9090250"
+ },
+ {
   "slug": "028c8ab13bc14f226cc67797",
   "type": "paper",
   "id": "doi:10.1038/s41467-017-00336-7",
@@ -6334,6 +6433,17 @@
   "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/28220980"
+ },
+ {
+  "slug": "75157a64d4fb878ced9eea7e",
+  "type": "paper",
+  "id": "doi:10.1534/genetics.116.198861",
+  "title": "Inferring Individual Inbreeding and Demographic History from Segments of Identity by Descent in\n                    <i>Ficedula</i>\n                    Flycatcher Genome Sequences",
+  "taxon": "",
+  "published": "2017-03-01",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1534/genetics.116.198861"
  },
  {
   "slug": "639f5a4c399fa9de034a502c",
@@ -7073,6 +7183,17 @@
   "sources": "https://doi.org/10.1111/j.1365-313x.2005.02561.x"
  },
  {
+  "slug": "6e172476e55a120c5f7df727",
+  "type": "paper",
+  "id": "doi:10.1111/j.1365-294x.2005.02597.x",
+  "title": "Conservation genetics and population history of the threatened European mink <i>Mustela lutreola</i>, with an emphasis on the west European population",
+  "taxon": "",
+  "published": "2005-05-13",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1111/j.1365-294x.2005.02597.x"
+ },
+ {
   "slug": "de7e8b36914df49379d5b62a",
   "type": "paper",
   "id": "doi:10.1101/gr.2722704",
@@ -7115,6 +7236,17 @@
   "stage": "pending metadata",
   "kind": "publication",
   "sources": "https://doi.org/10.1101/gr.841703"
+ },
+ {
+  "slug": "47d7f9e3de4dba7c42e74398",
+  "type": "paper",
+  "id": "doi:10.1105/tpc.009308",
+  "title": "Genome-Wide Analysis of NBS-LRR–Encoding Genes in Arabidopsis[W]",
+  "taxon": "",
+  "published": "2003-04-01",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://doi.org/10.1105/tpc.009308"
  },
  {
   "slug": "f58607bcc17d88df56244169",
@@ -10384,6 +10516,17 @@
   "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1224223"
  },
  {
+  "slug": "153d7fc1caf2abec0d3b37c2",
+  "type": "project",
+  "id": "PRJNA1221085",
+  "title": "PRJNA1221085",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1221085"
+ },
+ {
   "slug": "c969d230e7ff66ceac697b2a",
   "type": "project",
   "id": "PRJNA1204366",
@@ -10448,6 +10591,28 @@
   "stage": "reviewed cohort",
   "kind": "",
   "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1178355"
+ },
+ {
+  "slug": "9e7babf53715d326b6c90dae",
+  "type": "project",
+  "id": "PRJNA1177659",
+  "title": "PRJNA1177659",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1177659"
+ },
+ {
+  "slug": "d80ccb9cb94afed51ad788e2",
+  "type": "project",
+  "id": "PRJNA1177642",
+  "title": "PRJNA1177642",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1177642"
  },
  {
   "slug": "789cde0b28c1d67471b1c3e6",
