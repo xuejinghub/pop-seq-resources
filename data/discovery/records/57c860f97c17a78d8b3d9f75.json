@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s42003-019-0488-1",
+  "doi": "10.1038/s42003-019-0488-1",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Systematic discovery of conservation states for single-nucleotide annotation of the human genome",
+  "authors": "Adriana Arneson, Jason Ernst",
+  "journal": "Communications Biology",
+  "published": "2019-07-02",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s42003-019-0488-1",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/262097"
+    }
+  ]
+}

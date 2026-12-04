@@ -13,7 +13,7 @@
   "license": "CC BY 4.0",
   "fulltext": "open full text processed",
   "availability": "public archive cited",
-  "availability_location": "notes[3]",
+  "availability_location": "sec[28]",
   "design_hint": "population",
   "design_field": "title",
   "datasets": [
@@ -26,13 +26,19 @@
       "depth": "9× mean aligned depth"
     }
   ],
-  "sample_fact_rows": 5,
+  "sample_fact_rows": 12,
   "evidence_documents": [
     {
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10722772.1/PMC10722772.1.xml",
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "a3cbcf4519bbf261d048875143c72cfcf5d3f0fd26c13ace3d02913617250144"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10722772/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "f94714226d01c2d04ef23140313c81aa33ce9b4fc4e54ceb8a3b8a5cc3b75af7"
     }
   ],
   "projects": [
@@ -44,9 +50,33 @@
     },
     {
       "project": "PRJNA924019",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10722772/fullTextXML",
+      "locator": "body/p[53]"
+    },
+    {
+      "project": "PRJNA924019",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10722772/fullTextXML",
+      "locator": "body/p[64]"
+    },
+    {
+      "project": "PRJNA924019",
       "relation": "data availability statement",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10722772.1/PMC10722772.1.xml",
       "locator": "notes[3]"
+    },
+    {
+      "project": "PRJNA924019",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10722772/fullTextXML",
+      "locator": "sec[28]"
+    },
+    {
+      "project": "PRJNA924019",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10722772/fullTextXML",
+      "locator": "sec[38]"
     }
   ],
   "versions": [],

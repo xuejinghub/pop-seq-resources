@@ -13,7 +13,7 @@
   "license": "CC BY 4.0",
   "fulltext": "open full text processed",
   "availability": "public archive cited",
-  "availability_location": "notes[4]",
+  "availability_location": "sec[28]",
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [
@@ -26,13 +26,19 @@
       "depth": ""
     }
   ],
-  "sample_fact_rows": 8,
+  "sample_fact_rows": 16,
   "evidence_documents": [
     {
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10048488.1/PMC10048488.1.xml",
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "0b87ae24f86f3a25388a3c43758011abb4cc85ac9c969f98e0d959205909ee1a"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10048488/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ab4d25e09b809d9c0344e7ddfd2cb6e0b22610b2134d511fff167c31411e0ee7"
     }
   ],
   "projects": [
@@ -44,9 +50,33 @@
     },
     {
       "project": "PRJEB60463",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10048488/fullTextXML",
+      "locator": "body/p[56]"
+    },
+    {
+      "project": "PRJEB60463",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10048488/fullTextXML",
+      "locator": "body/p[61]"
+    },
+    {
+      "project": "PRJEB60463",
       "relation": "data availability statement",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10048488.1/PMC10048488.1.xml",
       "locator": "notes[4]"
+    },
+    {
+      "project": "PRJEB60463",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10048488/fullTextXML",
+      "locator": "sec[28]"
+    },
+    {
+      "project": "PRJEB60463",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10048488/fullTextXML",
+      "locator": "sec[36]"
     }
   ],
   "versions": [],

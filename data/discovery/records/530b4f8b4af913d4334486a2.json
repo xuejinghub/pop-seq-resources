@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s42003-021-02331-7",
+  "doi": "10.1038/s42003-021-02331-7",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Insights into rumen microbial biosynthetic gene cluster diversity through genome-resolved metagenomics",
+  "authors": "Christopher L. Anderson, Samodha C. Fernando",
+  "journal": "Communications Biology",
+  "published": "2021-06-29",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s42003-021-02331-7",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/2020.05.19.105130"
+    }
+  ]
+}

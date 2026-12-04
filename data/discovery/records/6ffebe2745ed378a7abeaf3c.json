@@ -17,13 +17,19 @@
   "design_hint": null,
   "design_field": null,
   "datasets": [],
-  "sample_fact_rows": 0,
+  "sample_fact_rows": 17,
   "evidence_documents": [
     {
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4812630.1/PMC4812630.1.xml",
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "16a5ce09910cd522cb8b96e53a3f414f3f3e48498c4da2e983b90a91f7fd75df"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4812630/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "2b6789b4af6c6c7275ced6d40bdacbd42f01b873476859e80fc0f18ec253e6ca"
     }
   ],
   "projects": [
@@ -130,5 +136,6 @@
       "locator": "body/p[1]"
     }
   ],
-  "versions": []
+  "versions": [],
+  "manifest": "6ffebe2745ed378a7abeaf3c-samples.tsv"
 }

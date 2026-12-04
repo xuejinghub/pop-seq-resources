@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41597-026-08069-3",
+  "doi": "10.1038/s41597-026-08069-3",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Chromosome-level genome assembly of the dung beetle Synapsis davidis (Coleoptera: Scarabaeidae)",
+  "authors": "Xiaobo Xu, Lin Zhang, Ming Bai, Bo Xu",
+  "journal": "Scientific Data",
+  "published": "2026-08-14",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41597-026-08069-3",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "references",
+      "target": "10.6084/m9.figshare.32251701"
+    }
+  ]
+}

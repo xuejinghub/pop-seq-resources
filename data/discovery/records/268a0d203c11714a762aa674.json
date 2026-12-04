@@ -13,7 +13,7 @@
   "license": "CC BY 4.0",
   "fulltext": "open full text processed",
   "availability": "public archive cited",
-  "availability_location": "notes[3]",
+  "availability_location": "sec[25]",
   "design_hint": null,
   "design_field": null,
   "datasets": [
@@ -26,7 +26,7 @@
       "depth": "25.7× mean for 20 newly sequenced Korean native ducks"
     }
   ],
-  "sample_fact_rows": 5,
+  "sample_fact_rows": 10,
   "evidence_documents": [
     {
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7430827.1/12864_2020_6933_MOESM1_ESM.xlsx",
@@ -69,6 +69,12 @@
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "ceebd7ee070c450a00c0271a5b6537a2843873c6d0aae9518a4f33de9245eb51"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7430827/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ed8bc3ab4fd22a9ca4a3ae4c6c1776958f97dbbc02b2570b7906ac947cafd371"
     }
   ],
   "projects": [
@@ -80,9 +86,33 @@
     },
     {
       "project": "PRJEB34846",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7430827/fullTextXML",
+      "locator": "body/p[46]"
+    },
+    {
+      "project": "PRJEB34846",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7430827/fullTextXML",
+      "locator": "body/p[63]"
+    },
+    {
+      "project": "PRJEB34846",
       "relation": "data availability statement",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7430827.1/PMC7430827.1.xml",
       "locator": "notes[3]"
+    },
+    {
+      "project": "PRJEB34846",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7430827/fullTextXML",
+      "locator": "sec[25]"
+    },
+    {
+      "project": "PRJEB34846",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7430827/fullTextXML",
+      "locator": "sec[35]"
     },
     {
       "project": "PRJEB34846",

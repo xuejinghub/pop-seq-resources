@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12711-023-00809-y",
+  "doi": "10.1186/s12711-023-00809-y",
+  "pmid": null,
+  "pmcid": null,
+  "title": "The size and composition of haplotype reference panels impact the accuracy of imputation from low-pass sequencing in cattle",
+  "authors": "Audald Lloret-Villas, Hubert Pausch, Alexander S. Leonard",
+  "journal": "Genetics Selection Evolution",
+  "published": "2023-05-11",
+  "kind": "publication",
+  "url": "https://doi.org/10.1186/s12711-023-00809-y",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/2023.01.13.523894"
+    }
+  ]
+}

@@ -33,6 +33,12 @@
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "483341cc79491a29ef7a25804bc28dbcf1e25a009cea6a5f3b77c523ca04c791"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6805234/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "02b2bb03762a5d263db1247819fd7e275b44af6a2a461f4f4ca489ab8d66c98d"
     }
   ],
   "projects": [
@@ -46,6 +52,12 @@
       "project": "SRP044399",
       "relation": "mentioned in full text",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6805234.1/PMC6805234.1.xml",
+      "locator": "body/p[37]"
+    },
+    {
+      "project": "SRP044399",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6805234/fullTextXML",
       "locator": "body/p[37]"
     }
   ],

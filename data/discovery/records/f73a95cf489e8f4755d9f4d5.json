@@ -4,21 +4,54 @@
   "doi": "10.1128/spectrum.00204-26",
   "pmid": "42975045",
   "pmcid": "PMC13822463",
-  "title": "Phylogenomics of \"Candidatus Rickettsia mendelii\" reveals a distinct early-diverging lineage with small genomes within the genus Rickettsia.",
-  "authors": "Yasuhiro Gotoh, Kentaro Kasama, Seigo Yamamoto, Shuji Yoshino, Hiroki Kawabata, Shuji Ando, Tetsuya Hayashi",
+  "title": "Phylogenomics of \"&lt;i&gt;Candidatus&lt;/i&gt; Rickettsia mendelii\" reveals a distinct early-diverging lineage with small genomes within the genus &lt;i&gt;Rickettsia&lt;/i&gt;.",
+  "authors": "Gotoh Y, Kasama K, Yamamoto S, Yoshino S, Kawabata H, Ando S, Hayashi T.",
   "journal": "Microbiology spectrum",
   "published": "2026-11-03",
   "kind": "publication",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42975045/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "url": "https://europepmc.org/article/MED/42975045",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "access conditions reported",
+  "availability_location": "sec[24]",
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 4,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13822463/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "26499f1f06912647387c3b8e8465e1045dc6520f1a3c16782c2ac4df73d34749"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJDB16081",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13822463/fullTextXML",
+      "locator": "body/p[37]"
+    },
+    {
+      "project": "PRJDB16081",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13822463/fullTextXML",
+      "locator": "body/p[44]"
+    },
+    {
+      "project": "PRJDB16081",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13822463/fullTextXML",
+      "locator": "sec[18]"
+    },
+    {
+      "project": "PRJDB16081",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13822463/fullTextXML",
+      "locator": "sec[24]"
+    }
+  ],
+  "versions": [],
+  "manifest": "f73a95cf489e8f4755d9f4d5-samples.tsv"
 }

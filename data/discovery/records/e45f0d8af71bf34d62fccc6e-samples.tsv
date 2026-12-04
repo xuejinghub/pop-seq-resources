@@ -1,13 +1,13 @@
 ﻿subject	attribute	value	source	locator	license
-SRR2744682	accession mentioned	SRR2744682	https://pmc-oa-opendata.s3.amazonaws.com/PMC7691461.1/PMC7691461.1.xml	body/p[9]	CC BY 4.0
 SRR2744682	accession mentioned	SRR2744682	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7691461/fullTextXML	body/p[9]	CC BY 4.0
-SRR2745906	accession mentioned	SRR2745906	https://pmc-oa-opendata.s3.amazonaws.com/PMC7691461.1/PMC7691461.1.xml	body/p[9]	CC BY 4.0
+SRR2744682	accession mentioned	SRR2744682	https://pmc-oa-opendata.s3.amazonaws.com/PMC7691461.1/PMC7691461.1.xml	body/p[9]	CC BY 4.0
 SRR2745906	accession mentioned	SRR2745906	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7691461/fullTextXML	body/p[9]	CC BY 4.0
-SRR2745908	accession mentioned	SRR2745908	https://pmc-oa-opendata.s3.amazonaws.com/PMC7691461.1/PMC7691461.1.xml	body/p[9]	CC BY 4.0
+SRR2745906	accession mentioned	SRR2745906	https://pmc-oa-opendata.s3.amazonaws.com/PMC7691461.1/PMC7691461.1.xml	body/p[9]	CC BY 4.0
 SRR2745908	accession mentioned	SRR2745908	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7691461/fullTextXML	body/p[9]	CC BY 4.0
-SRR2745909	accession mentioned	SRR2745909	https://pmc-oa-opendata.s3.amazonaws.com/PMC7691461.1/PMC7691461.1.xml	body/p[9]	CC BY 4.0
+SRR2745908	accession mentioned	SRR2745908	https://pmc-oa-opendata.s3.amazonaws.com/PMC7691461.1/PMC7691461.1.xml	body/p[9]	CC BY 4.0
 SRR2745909	accession mentioned	SRR2745909	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7691461/fullTextXML	body/p[9]	CC BY 4.0
-cohort mention	reported samples	75	https://pmc-oa-opendata.s3.amazonaws.com/PMC7691461.1/PMC7691461.1.xml	body/p[10]	CC BY 4.0
+SRR2745909	accession mentioned	SRR2745909	https://pmc-oa-opendata.s3.amazonaws.com/PMC7691461.1/PMC7691461.1.xml	body/p[9]	CC BY 4.0
 cohort mention	reported samples	75	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7691461/fullTextXML	body/p[10]	CC BY 4.0
-cohort mention	reported depth (x)	30	https://pmc-oa-opendata.s3.amazonaws.com/PMC7691461.1/PMC7691461.1.xml	body/p[7]	CC BY 4.0
+cohort mention	reported samples	75	https://pmc-oa-opendata.s3.amazonaws.com/PMC7691461.1/PMC7691461.1.xml	body/p[10]	CC BY 4.0
 cohort mention	reported depth (x)	30	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7691461/fullTextXML	body/p[7]	CC BY 4.0
+cohort mention	reported depth (x)	30	https://pmc-oa-opendata.s3.amazonaws.com/PMC7691461.1/PMC7691461.1.xml	body/p[7]	CC BY 4.0

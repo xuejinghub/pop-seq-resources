@@ -1,6 +1,11 @@
 ﻿subject	attribute	value	source	locator	license
 assembly mention	assembly accession	GCF_003850225.1	https://pmc-oa-opendata.s3.amazonaws.com/PMC7430827.1/PMC7430827.1.xml	body/p[23]	CC BY 4.0
+assembly mention	assembly accession	GCF_003850225.1	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7430827/fullTextXML	body/p[23]	CC BY 4.0
 cohort mention	reported individuals	123	https://pmc-oa-opendata.s3.amazonaws.com/PMC7430827.1/PMC7430827.1.xml	body/p[12]	CC BY 4.0
+cohort mention	reported individuals	123	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7430827/fullTextXML	body/p[12]	CC BY 4.0
 cohort mention	reported individuals	89	https://pmc-oa-opendata.s3.amazonaws.com/PMC7430827.1/PMC7430827.1.xml	body/p[1]	CC BY 4.0
+cohort mention	reported individuals	89	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7430827/fullTextXML	body/p[1]	CC BY 4.0
 cohort mention	reported depth (x)	25.7	https://pmc-oa-opendata.s3.amazonaws.com/PMC7430827.1/PMC7430827.1.xml	body/p[6]	CC BY 4.0
+cohort mention	reported depth (x)	25.7	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7430827/fullTextXML	body/p[6]	CC BY 4.0
 cohort mention	reported individuals	123	https://pmc-oa-opendata.s3.amazonaws.com/PMC7430827.1/PMC7430827.1.xml	body/p[6]	CC BY 4.0
+cohort mention	reported individuals	123	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7430827/fullTextXML	body/p[6]	CC BY 4.0

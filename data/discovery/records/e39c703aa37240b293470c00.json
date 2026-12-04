@@ -1,0 +1,14 @@
+{
+  "type": "project",
+  "id": "PRJEB128050",
+  "title": "Whole-genome resequencing of a Tenebrio molitor F1 family for linkage mapping and chromosome-scale genome assembly",
+  "taxon": "Tenebrio molitor",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB128050",
+  "origin": "NCBI SRA",
+  "runs": 49,
+  "biosamples": 49,
+  "biosamples_tsv": "e39c703aa37240b293470c00-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [],
+  "manifest": "e39c703aa37240b293470c00-runs.tsv"
+}

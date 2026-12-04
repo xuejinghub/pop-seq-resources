@@ -1,6 +1,13 @@
 ﻿subject	attribute	value	source	locator	license
 cohort mention	reported populations	32	https://pmc-oa-opendata.s3.amazonaws.com/PMC10722772.1/PMC10722772.1.xml	body/p[11]	CC BY 4.0
+cohort mention	reported populations	32	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10722772/fullTextXML	body/p[11]	CC BY 4.0
 cohort mention	reported individuals	223	https://pmc-oa-opendata.s3.amazonaws.com/PMC10722772.1/PMC10722772.1.xml	body/p[33]	CC BY 4.0
+cohort mention	reported individuals	223	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10722772/fullTextXML	body/p[33]	CC BY 4.0
 cohort mention	reported populations	32	https://pmc-oa-opendata.s3.amazonaws.com/PMC10722772.1/PMC10722772.1.xml	body/p[45]	CC BY 4.0
+cohort mention	reported populations	32	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10722772/fullTextXML	body/p[47]	CC BY 4.0
 cohort mention	reported populations	32	https://pmc-oa-opendata.s3.amazonaws.com/PMC10722772.1/PMC10722772.1.xml	body/p[48]	CC BY 4.0
+cohort mention	reported samples	223	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10722772/fullTextXML	body/p[53]	CC BY 4.0
+cohort mention	reported populations	32	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10722772/fullTextXML	body/p[61]	CC BY 4.0
+cohort mention	reported samples	223	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10722772/fullTextXML	body/p[64]	CC BY 4.0
 cohort mention	reported individuals	109	https://pmc-oa-opendata.s3.amazonaws.com/PMC10722772.1/PMC10722772.1.xml	body/p[6]	CC BY 4.0
+cohort mention	reported individuals	109	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10722772/fullTextXML	body/p[6]	CC BY 4.0

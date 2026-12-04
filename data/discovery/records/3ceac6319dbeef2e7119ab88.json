@@ -10,15 +10,36 @@
   "published": "2026-09-02",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/43079244",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
   "design_hint": null,
   "design_field": null,
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 3,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13798746/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ce1d7167c53411550fa03122202fcd3dd1ae8f45a15fa73def894c84881246f6"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1120566",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13798746/fullTextXML",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "SRP428602",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13798746/fullTextXML",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "3ceac6319dbeef2e7119ab88-samples.tsv"
 }

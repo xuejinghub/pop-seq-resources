@@ -51,13 +51,13 @@
     {
       "project": "CRA001324",
       "relation": "data availability statement",
-      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7057629.1/PMC7057629.1.xml",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7057629/fullTextXML",
       "locator": "notes[3]"
     },
     {
       "project": "CRA001324",
       "relation": "data availability statement",
-      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7057629/fullTextXML",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7057629.1/PMC7057629.1.xml",
       "locator": "notes[3]"
     }
   ],

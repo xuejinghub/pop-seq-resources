@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1101/gr.227116.117",
+  "doi": "10.1101/gr.227116.117",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Epigenetic activation of meiotic recombination near\n                    <i>Arabidopsis thaliana</i>\n                    centromeres via loss of H3K9me2 and non-CG DNA methylation",
+  "authors": "Charles J. Underwood, Kyuha Choi, Christophe Lambing, Xiaohui Zhao, Heïdi Serra, Filipe Borges, Joe Simorowski, Evan Ernst, Yannick Jacob, Ian R. Henderson, Robert A. Martienssen",
+  "journal": "Genome Research",
+  "published": "2018-03-12",
+  "kind": "publication",
+  "url": "https://doi.org/10.1101/gr.227116.117",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/160929"
+    }
+  ]
+}

@@ -13,7 +13,7 @@
   "license": "CC BY 4.0",
   "fulltext": "open full text processed",
   "availability": "public archive cited",
-  "availability_location": "sec[26]",
+  "availability_location": "sec[29]",
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [
@@ -26,13 +26,19 @@
       "depth": ""
     }
   ],
-  "sample_fact_rows": 2,
+  "sample_fact_rows": 4,
   "evidence_documents": [
     {
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10577069.1/PMC10577069.1.xml",
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "d41d074b8ac47948421f81097ae24488e47bcde8b06261395ac6be4ea165fa39"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10577069/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "e13c01465d4cf2823e8e5da814be06a765cb3f102b07065b6c1afcb1738c64a5"
     }
   ],
   "projects": [
@@ -44,9 +50,33 @@
     },
     {
       "project": "PRJNA976321",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10577069/fullTextXML",
+      "locator": "body/p[70]"
+    },
+    {
+      "project": "PRJNA976321",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10577069/fullTextXML",
+      "locator": "body/p[83]"
+    },
+    {
+      "project": "PRJNA976321",
       "relation": "data availability statement",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10577069.1/PMC10577069.1.xml",
       "locator": "sec[26]"
+    },
+    {
+      "project": "PRJNA976321",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10577069/fullTextXML",
+      "locator": "sec[29]"
+    },
+    {
+      "project": "PRJNA976321",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10577069/fullTextXML",
+      "locator": "sec[34]"
     }
   ],
   "versions": [],

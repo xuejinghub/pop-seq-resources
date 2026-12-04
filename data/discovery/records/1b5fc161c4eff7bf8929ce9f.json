@@ -5,20 +5,27 @@
   "pmid": "42986095",
   "pmcid": "PMC13817121",
   "title": "Genomic best linear unbiased prediction-based genomic prediction of body measurements and weight traits using high-density single nucleotide polymorphism data in Awassi sheep.",
-  "authors": "Mervan Bayraktar, Omer Shoshin, Hussein F Hasan, Zeynel Cebeci, Tahreer M Al-Thuwaini",
+  "authors": "Bayraktar M, Shoshin O, Hasan HF, Cebeci Z, Al-Thuwaini TM.",
   "journal": "Journal of animal science",
-  "published": "2026-Jan-08",
+  "published": "2026-01-01",
   "kind": "publication",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42986095/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "url": "https://europepmc.org/article/MED/42986095",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "access conditions reported",
+  "availability_location": "sec[36]",
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [],
   "sample_fact_rows": 0,
-  "evidence_documents": [],
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13817121/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "a3ee18ea50f4a0e392c96f67cca17574576fd94a098c7c24f222f5faa999c710"
+    }
+  ],
   "projects": [],
   "versions": []
 }

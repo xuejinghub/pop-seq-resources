@@ -4,6 +4,7 @@
   "title": "Bos taurus DATASET",
   "repository": "Zenodo",
   "url": "https://doi.org/10.5281/zenodo.14705878",
-  "related": "[{\"id\":\"10.1017/S1751731119003318\",\"relation\":\"IsDescribedBy\"},{\"id\":\"10.1111/jbg.12659\",\"relation\":\"IsDescribedBy\"},{\"id\":\"10.1111/age.13109\",\"relation\":\"IsDescribedBy\"},{\"id\":\"10.1016/j.livsci.2024.105574\",\"relation\":\"IsDescribedBy\"},{\"id\":\"10.3168/jds.2022-23035\",\"relation\":\"IsDescribedBy\"},{\"id\":\"10.3168/jds.2021-20915\",\"relation\":\"IsDescribedBy\"},{\"id\":\"10.5281/zenodo.14705879\",\"relation\":\"HasVersion\"}]",
-  "updated": "2026-11-28T10:37:09Z"
+  "related": "[{\"relatedIdentifier\":\"10.1017/S1751731119003318\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsDescribedBy\",\"resourceTypeGeneral\":\"Text\"},{\"relatedIdentifier\":\"10.1111/jbg.12659\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsDescribedBy\",\"resourceTypeGeneral\":\"Text\"},{\"relatedIdentifier\":\"10.1111/age.13109\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsDescribedBy\",\"resourceTypeGeneral\":\"Text\"},{\"relatedIdentifier\":\"10.1016/j.livsci.2024.105574\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsDescribedBy\",\"resourceTypeGeneral\":\"Text\"},{\"relatedIdentifier\":\"10.3168/jds.2022-23035\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsDescribedBy\",\"resourceTypeGeneral\":\"Text\"},{\"relatedIdentifier\":\"10.3168/jds.2021-20915\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsDescribedBy\",\"resourceTypeGeneral\":\"Text\"},{\"relatedIdentifier\":\"10.5281/zenodo.14705879\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"HasVersion\"}]",
+  "updated": "2026-11-28T10:37:09.000Z",
+  "manifest": "9bf3b592e511e30aa9f41afa-files.tsv"
 }
