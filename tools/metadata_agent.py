@@ -450,6 +450,10 @@ def main():
         if mode != "init":
             print(report(db, ROOT, day, metrics, tasks).relative_to(ROOT))
         print(json.dumps(db.counts(), sort_keys=True))
+        due = [s for s in metrics if s["mode"] == "daily" and (s["pages"] or s["error"])]
+        if due and all(s["error"] and not s["pages"] for s in due):
+            print("All due daily discovery sources failed. See the report.", file=sys.stderr)
+            return 3
         if any(s["error"] for s in metrics) or any(e for _, e in tasks):
             print("Some sources require retry. See the report.", file=sys.stderr)
             return 2

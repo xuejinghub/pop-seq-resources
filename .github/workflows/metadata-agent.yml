@@ -44,11 +44,14 @@ jobs:
       pages: write
     outputs:
       state: ${{ steps.scan.outputs.state }}
-      commit: ${{ steps.publish.outputs.commit }}
+      commit: ${{ steps.scan.outputs.commit }}
       pages_mode: ${{ steps.publish.outputs.pages_mode }}
       day: ${{ steps.scan.outputs.day }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -66,37 +69,14 @@ jobs:
           POPSEQ_EXTRACTOR_TOKEN: ${{ secrets.POPSEQ_EXTRACTOR_TOKEN }}
         shell: bash
         run: |
-          day=$(date -u +%F)
-          echo "day=$day" >> "$GITHUB_OUTPUT"
-          args=("$MODE" --jobs "$JOBS")
-          case "$MODE" in
-            history|daily)
-              args+=(--pages "$PAGES")
-              if [[ -n "$END" ]]; then args+=(--end "$END"); fi
-              if [[ "$MODE" = history ]]; then args+=(--start "$START"); fi ;;
-            article) args+=(--doi "$DOI") ;;
-            enrich) ;;
-            *) exit 1 ;;
-          esac
-          code=0
-          python tools/metadata_agent.py "${args[@]}" || code=$?
-          echo "state=$code" >> "$GITHUB_OUTPUT"
-          if [[ "$code" != 0 && "$code" != 2 ]]; then exit "$code"; fi
-          if [[ "$code" = 2 ]]; then echo "::warning::Some sources require retry. See the daily report."; fi
-          cat "data/reports/$day.md" >> "$GITHUB_STEP_SUMMARY"
-      - name: Commit completed pages and retry state
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          bash tools/harvest/collect_and_push.sh
+      - name: Publish website
         id: publish
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- data/registry data/discovery data/datasets data/reports data/catalog*.tsv *.html zh/*.html records zh/records studies zh/studies
-          if ! git diff --cached --quiet; then
-            git commit -m "Update PopSeq metadata and daily report"
-            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
-          fi
-          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           mode=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type)
           echo "pages_mode=$mode" >> "$GITHUB_OUTPUT"
           if [[ "$mode" = legacy ]]; then gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" >/dev/null; fi
@@ -111,6 +91,11 @@ jobs:
             data/reports/*.json
             tmp/popseq.sqlite
           retention-days: 14
+      - name: Confirm daily source availability
+        if: steps.scan.outputs.state == '3'
+        run: |
+          echo "::error::No due daily source returned a page. The report and retry checkpoints have been saved."
+          exit 1
   deploy:
     needs: collect
     if: needs.collect.outputs.pages_mode == 'workflow'
@@ -155,9 +140,20 @@ jobs:
           DAY: ${{ needs.collect.outputs.day }}
           COLLECT_RESULT: ${{ needs.collect.result }}
           DEPLOY_RESULT: ${{ needs.deploy.result }}
-          SCAN_CODE: ${{ needs.collect.outputs.state }}
+          EXPLICIT_EMAIL: ${{ github.event_name == 'workflow_dispatch' && inputs.email_report }}
         shell: bash
         run: |
+          missing=()
+          for key in SMTP_HOST SMTP_USER SMTP_PASSWORD MAIL_FROM ADMIN_EMAIL; do
+            if [[ -z "${!key:-}" ]]; then missing+=("$key"); fi
+          done
+          if (( ${#missing[@]} )); then
+            message="Email was not sent. Configure Actions secrets: ${missing[*]}. Daily reports are available in data/reports/."
+            echo "::warning::$message"
+            echo "$message" >> "$GITHUB_STEP_SUMMARY"
+            if [[ "$EXPLICIT_EMAIL" == true ]]; then exit 1; fi
+            exit 0
+          fi
           day=${DAY:-$(date -u +%F)}
           if [[ "$COLLECT_RESULT" != success || "$DEPLOY_RESULT" == failure ]]; then
             mkdir -p data/reports
@@ -171,9 +167,12 @@ jobs:
             git add -- "data/reports/$day.delivered.json"
             if ! git diff --cached --quiet; then
               git commit -m "Record SMTP acceptance for $day"
-              git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+              if ! git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"; then
+                git fetch origin "refs/heads/$GITHUB_REF_NAME"
+                git rebase FETCH_HEAD
+                git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+              fi
             fi
           else
             python tools/metadata_agent.py email --date "$day"
           fi
-          if [[ "$COLLECT_RESULT" != success || "$DEPLOY_RESULT" == failure || "$SCAN_CODE" != 0 ]]; then exit 1; fi
