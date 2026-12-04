@@ -25,8 +25,10 @@ from .sources import (
     RUN_FIELDS,
     VAR_FIELDS,
     eligible,
+    family_candidate,
     paper_epmc,
     DESIGN,
+    PEDIGREE,
     taxon_pattern,
 )
 from .store import doi, key, link, accession_url, dump
@@ -126,7 +128,7 @@ def paper(db, item, cfg, force=False):
     for design, pattern in [
         (
             "pedigree",
-            r"parent.{0,3}(offspring|progeny)|pedigree|\btrios?\b|segregating (?:family|population)|recombinant inbred",
+            PEDIGREE.pattern,
         ),
         (
             "population",
@@ -147,8 +149,14 @@ def paper(db, item, cfg, force=False):
                 design_field="abstract" if hit == "summary" else "title",
             )
             break
-    if old and item["source"] != "Europe PMC":
-        vals = {k: v for k, v in vals.items() if not old[k]}
+    if old:
+        upgrade = vals.get("design_hint") == "pedigree" and old["design_hint"] != "pedigree"
+        if old["design_hint"] == "pedigree" and vals.get("design_hint") == "population":
+            vals.pop("design_hint")
+            vals.pop("design_field")
+        if item["source"] != "Europe PMC":
+            vals = {k: v for k, v in vals.items()
+                    if not old[k] or (upgrade and k in ("design_hint", "design_field"))}
     if not old:
         vals["fulltext"] = "pending metadata"
     if vals:
@@ -211,6 +219,8 @@ def paper(db, item, cfg, force=False):
 def ingest(db, x, cfg, force=False):
     typ = x["type"]
     if typ == "paper":
+        if x.get("family_mapping_screen") and not family_candidate(x, cfg):
+            return
         return paper(db, x, cfg, force)
     if typ == "deposit":
         if not (force or eligible(x["title"] + "\n" + x.get("summary", ""), cfg)):

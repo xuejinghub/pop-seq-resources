@@ -132,7 +132,7 @@ def enrich(db, client, cfg, n, day, preferred=None):
     result = []
     # New child tasks can run in the same invocation. Avoid running a broken task
     # more than once before its retry date.
-    for _ in range(n):
+    for slot in range(n):
         sql = "SELECT * FROM tasks WHERE next_try<=?"
         params = [day]
         if preferred:
@@ -144,7 +144,22 @@ def enrich(db, client, cfg, n, day, preferred=None):
                 preferred,
                 preferred,
             ]
-        sql += " ORDER BY attempts, CASE kind WHEN 'screen_snapshot' THEN 0 WHEN 'lookup' THEN 2 WHEN 'archive' THEN 3 ELSE 1 END, rowid LIMIT 1"
+        # Reserve a quarter of the budget for pedigree documents and their linked
+        # archives. Keep the other slots and the single-article path unchanged.
+        if not preferred and slot % 4 == 0:
+            if slot % 8 == 0:
+                priority = """kind IN ('fulltext','lookup','pdf') AND EXISTS
+                    (SELECT 1 FROM papers p WHERE p.id=tasks.target AND p.design_hint='pedigree')"""
+            else:
+                priority = """kind='archive' AND EXISTS
+                    (SELECT 1 FROM links l JOIN papers p ON p.id=l.paper
+                     WHERE l.project=json_extract(tasks.payload,'$.accession')
+                     AND l.relation IN ('data availability statement','reviewed cohort','archive literature cross-reference','curated')
+                     AND p.design_hint='pedigree')"""
+            sql += " ORDER BY CASE WHEN " + priority + " THEN 0 ELSE 1 END, "
+        else:
+            sql += " ORDER BY "
+        sql += "attempts, CASE kind WHEN 'screen_snapshot' THEN 0 WHEN 'lookup' THEN 2 WHEN 'archive' THEN 3 ELSE 1 END, rowid LIMIT 1"
         task = db.db.execute(sql, params).fetchone()
         if task is None:
             break

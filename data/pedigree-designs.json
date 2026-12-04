@@ -410,5 +410,47 @@
     "note_zh": "作者发布了亲本和子代两个 VCF，目录样本数对应亲本面板。",
     "source": "https://doi.org/10.5061/dryad.qz612jmx7",
     "locator": "Methods and released-data descriptions"
+  },
+  "PRJNA1062151": {
+    "nodes_en": [
+      "18 parental pairs (36 parents)",
+      "86–94 sequenced offspring per family"
+    ],
+    "nodes_zh": [
+      "18 对亲本（36 个亲本）",
+      "每家系 86–94 个已测序子代"
+    ],
+    "note_en": "Six freshwater, six marine and six hybrid families; Table 1 lists 1669 offspring in total.",
+    "note_zh": "淡水、海水和杂交家系各 6 个。补充表 1 的子代数合计为 1669。",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11239493.1/41559_2024_2434_MOESM1_ESM.pdf",
+    "locator": "Supplementary Table 1, p. 17; Fig. 1a"
+  },
+  "PRJNA742065": {
+    "nodes_en": [
+      "15 sires and 4 dams",
+      "15 crosses, one son and one daughter per cross"
+    ],
+    "nodes_zh": [
+      "15 个父本和 4 个母本",
+      "15 个家系，每个家系测序一雄一雌两个子代"
+    ],
+    "note_en": "",
+    "note_zh": "",
+    "source": "https://doi.org/10.1093/molbev/msab179",
+    "locator": "Sampling and Sequencing"
+  },
+  "PRJNA350593": {
+    "nodes_en": [
+      "One sire (semen DNA)",
+      "An affected calf and an unaffected offspring"
+    ],
+    "nodes_zh": [
+      "1 个父本（精液 DNA）",
+      "1 个患病子代和 1 个未患病子代"
+    ],
+    "note_en": "",
+    "note_zh": "",
+    "source": "https://doi.org/10.1186/s12864-017-4153-0",
+    "locator": "Abstract and Results"
   }
 }

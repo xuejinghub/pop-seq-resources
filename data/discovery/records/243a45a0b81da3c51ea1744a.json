@@ -1,0 +1,54 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/molbev/msab179",
+  "doi": "10.1093/molbev/msab179",
+  "pmid": "34117766",
+  "pmcid": "PMC8476171",
+  "title": "Heterogeneous Histories of Recombination Suppression on Stickleback Sex Chromosomes.",
+  "authors": "Jason M Sardell, Matthew P Josephson, Anne C Dalziel, Catherine L Peichel, Mark Kirkpatrick",
+  "journal": "Molecular biology and evolution",
+  "published": "2021-Sep-27",
+  "kind": "publication",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34117766/",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[22]",
+  "design_hint": "pedigree",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA742065",
+      "taxon": "Gasterosteus aculeatus · Gasterosteus wheatlandi",
+      "count": 49,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA742065",
+      "unit": "individuals",
+      "depth": "35× mean autosomal coverage"
+    }
+  ],
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8476171.1/PMC8476171.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "5de3431e7eb56dcf00708e786c68369e50b36bb6bc89ec675b1026fa90b89597"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA742065",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1093/molbev/msab179",
+      "locator": "Sampling and Sequencing: 15 sires, four distinct dams, one son and one daughter per cross; ENA confirms 49 WGS samples. Dryad VCFs are for chromosomes XII and XIX only."
+    },
+    {
+      "project": "PRJNA742065",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8476171.1/PMC8476171.1.xml",
+      "locator": "sec[22]"
+    }
+  ],
+  "versions": [],
+  "manifest": "243a45a0b81da3c51ea1744a-samples.tsv"
+}

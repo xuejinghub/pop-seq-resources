@@ -10,15 +10,87 @@
   "published": "2024-06-05",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/38839849",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
-  "design_hint": "population",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[40]",
+  "design_hint": "pedigree",
   "design_field": "abstract",
-  "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "datasets": [
+    {
+      "id": "PRJNA1062151",
+      "taxon": "Gasterosteus aculeatus",
+      "count": 1705,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1062151",
+      "unit": "individuals",
+      "depth": "Methods targets: parents ~60×, offspring ~10×; family-specific observed depths in Supplementary Table 1"
+    }
+  ],
+  "sample_fact_rows": 58,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11239493/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "79bb3db13228b3dc69ddb0eafec6da26eea9e91f91c2199d29e095729bc54541"
+    }
+  ],
+  "projects": [
+    {
+      "project": "GSE254557",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11239493/fullTextXML",
+      "locator": "body/p[77]"
+    },
+    {
+      "project": "GSE254557",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11239493/fullTextXML",
+      "locator": "body/p[87]"
+    },
+    {
+      "project": "GSE254557",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11239493/fullTextXML",
+      "locator": "sec[40]"
+    },
+    {
+      "project": "GSE254557",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11239493/fullTextXML",
+      "locator": "sec[51]"
+    },
+    {
+      "project": "PRJNA1062151",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1038/s41559-024-02434-4",
+      "locator": "Methods, Fig. 1a and Supplementary Table 1: 18 unique parental pairs; 1669 offspring summed over 18 rows. ENA WGS counts are archive units. GSE254557 is the accompanying functional-genomics series. Source: https://pmc-oa-opendata.s3.amazonaws.com/PMC11239493.1/41559_2024_2434_MOESM1_ESM.pdf"
+    },
+    {
+      "project": "PRJNA1062151",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11239493/fullTextXML",
+      "locator": "body/p[77]"
+    },
+    {
+      "project": "PRJNA1062151",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11239493/fullTextXML",
+      "locator": "body/p[87]"
+    },
+    {
+      "project": "PRJNA1062151",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11239493/fullTextXML",
+      "locator": "sec[40]"
+    },
+    {
+      "project": "PRJNA1062151",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11239493/fullTextXML",
+      "locator": "sec[51]"
+    }
+  ],
+  "versions": [],
+  "manifest": "6c5c8887648dc663d4939a1a-samples.tsv"
 }

@@ -55,6 +55,14 @@ FAMILY = [
     "offspring",
     "recombinant inbred",
     "controlled cross*",
+    "nuclear famil*",
+    "full sib*",
+    "half sib*",
+    "mapping famil*",
+    "mapping cross*",
+    "F2 cross*",
+    "intercross*",
+    "three generation pedigree*",
 ]
 INHERITANCE = [
     "de novo mutation*",
@@ -63,6 +71,8 @@ INHERITANCE = [
     "genome sequenc*",
     "mutation rate*",
     "crossover*",
+    "linkage map*",
+    "meiotic cross*",
 ]
 GROUPS = {
     "mammals": (

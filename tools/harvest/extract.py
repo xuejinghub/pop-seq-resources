@@ -551,7 +551,7 @@ def _parse_jats(db, paper, data, url):
                 ]
             ).replace("-", " ")
             if not re.search(
-                r"data availability|availability of data|data access|data records|accessibility of data|data accessibility",
+                r"data(?: and code)? availability|availability of (?:data|supporting data)|data access|data records|accessibility of data|data accessibility|data deposition|sequence accession",
                 heading,
                 re.I,
             ):

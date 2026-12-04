@@ -1,0 +1,48 @@
+{
+  "type": "paper",
+  "id": "doi:10.1007/s44307-025-00083-7",
+  "doi": "10.1007/s44307-025-00083-7",
+  "pmid": "41051579",
+  "pmcid": "PMC12500494",
+  "title": "Direct detection of meiotic recombination events in the highly heterozygous amphioxus genome.",
+  "authors": "Lei Tao, Jing Xue, Junwei Cao, Guang Li, Cai Li",
+  "journal": "Advanced biotechnology",
+  "published": "2025-10-06",
+  "kind": "publication",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41051579/",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "design_hint": "pedigree",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "CRA027444",
+      "taxon": "Branchiostoma floridae",
+      "count": 106,
+      "archive_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA027444",
+      "unit": "individuals",
+      "depth": "Approximately 50× or higher for each individual"
+    }
+  ],
+  "sample_fact_rows": 10,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12500494.1/PMC12500494.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "b33b824f68835a7b317369f20154a741d3b61ee4e8906adf5d323bf0a4cb9c8e"
+    }
+  ],
+  "projects": [
+    {
+      "project": "CRA027444",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12500494.1/PMC12500494.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "904bb10e44c3342088167ae9-samples.tsv"
+}

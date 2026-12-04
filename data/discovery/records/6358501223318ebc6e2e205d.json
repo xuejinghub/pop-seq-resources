@@ -1,0 +1,32 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12711-026-01085-2",
+  "doi": "10.1186/s12711-026-01085-2",
+  "pmid": "42768316",
+  "pmcid": "PMC13591848",
+  "title": "The rate and spectrum of germline mutations in chicken from a commercial pedigree line.",
+  "authors": "Eugenio López-Cortegano, Bolívar Samuel Sosa-Madrid, Andreas Kranis",
+  "journal": "Genetics, selection, evolution : GSE",
+  "published": "2026-09-21",
+  "kind": "publication",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42768316/",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "access conditions reported",
+  "availability_location": "notes[3]",
+  "design_hint": "pedigree",
+  "design_field": "title",
+  "datasets": [],
+  "sample_fact_rows": 8,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13591848/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "b3b6d4d5fe160ecef6f8334b3783b996de47014148385a537342b3b0e7542ba8"
+    }
+  ],
+  "projects": [],
+  "versions": [],
+  "manifest": "6358501223318ebc6e2e205d-samples.tsv"
+}

@@ -20,6 +20,26 @@ DESIGN = re.compile(
 )
 
 
+# Strong study-design language shared by daily discovery and historical screening.
+PEDIGREE = re.compile(
+    r"\b(?:pedigrees?|trios?|nuclear famil(?:y|ies)|(?:full|half)[ -]sib(?:s|lings?)?"
+    r"|(?:controlled|mapping|reciprocal|F[12])[ -]cross(?:es)?|intercross(?:es)?"
+    r"|mapping famil(?:y|ies)|recombinant inbred|segregating (?:famil(?:y|ies)|population)"
+    r"|parent(?:al)?[–— /-]{1,4}(?:offspring|progeny))\b", re.I
+)
+INHERITANCE = re.compile(
+    r"\b(?:meiotic recombination|recombination (?:maps?|rates?|landscapes?)"
+    r"|cross[ -]?overs?|linkage map(?:s|ping)?|de novo mutations?|germline mutations?)\b", re.I
+)
+WHOLE_GENOME = re.compile(
+    r"whole[ -]genome[ -](?:re)?sequenc\w*|genome[ -]resequenc\w*|whole genomes\b|\bWGS\b", re.I
+)
+
+
+def family_mapping_signal(text):
+    return bool(PEDIGREE.search(text) and (INHERITANCE.search(text) or WHOLE_GENOME.search(text)))
+
+
 @lru_cache(maxsize=32)
 def taxon_pattern(terms):
     words = sorted({x for x in terms if x}, key=len, reverse=True)
@@ -40,10 +60,26 @@ def eligible(s, cfg):
     ):
         return False
     return bool(
-        GENOMICS.search(s)
-        and DESIGN.search(s)
+        (GENOMICS.search(s) or INHERITANCE.search(s))
+        and (DESIGN.search(s) or family_mapping_signal(s))
         and taxon_pattern(tuple(cfg["taxon_terms"])).search(s)
     )
+
+
+def family_candidate(item, cfg):
+    """A taxon in the title or experimental context supports the family-design hit."""
+    title, abstract = item.get("title") or "", item.get("summary") or ""
+    combined = title + "\n" + abstract
+    if not family_mapping_signal(combined) or not eligible(combined, cfg):
+        return False
+    taxa = taxon_pattern(tuple(cfg["taxon_terms"]))
+    if taxa.search(title):
+        return True
+    for sentence in re.split(r"(?<=[.!?])\s+", abstract):
+        subject_text = re.sub(r"\b[\w-]+\s+(?:ortholog(?:ue)?s?|homolog(?:ue)?s?)\b", "", sentence, flags=re.I)
+        if taxa.search(subject_text) and (PEDIGREE.search(subject_text) or WHOLE_GENOME.search(subject_text)):
+            return True
+    return False
 
 
 def paper_epmc(x):
@@ -79,28 +115,33 @@ def paper_epmc(x):
     )
 
 
-def epmc(client, start, end, cursor, mode, cfg):
+def epmc(client, start, end, cursor, mode, cfg, query_key="literature_query"):
     dates = (
         f"FIRST_PDATE:[{start} TO {end}]"
         if mode == "history"
         else f"(FIRST_IDATE:[{start} TO {end}] OR UPDATE_DATE:[{start} TO {end}])"
     )
-    query = f"({cfg['literature_query']}) AND {dates}"
+    query = f"({cfg[query_key]}) AND {dates}"
+    page_size = 25 if query_key == "family_mapping_query" else PAGESIZE
     page = client.json(
         address(
             EPMC + "/search",
             query=query,
             resultType="core",
             format="json",
-            pageSize=PAGESIZE,
+            pageSize=page_size,
             cursorMark=cursor or "*",
         )
     )
     raw = page["resultList"]["result"]
     nxt = page.get("nextCursorMark", "")
-    return [paper_epmc(x) for x in raw], nxt if len(
+    papers = [paper_epmc(x) for x in raw]
+    if query_key == "family_mapping_query":
+        for item in papers:
+            item["family_mapping_screen"] = True
+    return papers, nxt if len(
         raw
-    ) == PAGESIZE and nxt and nxt != cursor else ""
+    ) == page_size and nxt and nxt != cursor else ""
 
 
 def crossref(client, start, end, cursor, mode, cfg):
@@ -444,6 +485,7 @@ SOURCES = {
     "pubmed": pubmed,
     "medrxiv": lambda *args: biorxiv(*args, server="medrxiv"),
     "europepmc": epmc,
+    "epmc_family_maps": lambda *args: epmc(*args, query_key="family_mapping_query"),
     "crossref": crossref,
     "biorxiv": biorxiv,
     "datacite": datacite,

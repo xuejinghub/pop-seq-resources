@@ -1,0 +1,60 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12864-017-4153-0",
+  "doi": "10.1186/s12864-017-4153-0",
+  "pmid": "29017490",
+  "pmcid": "PMC5633883",
+  "title": "Germline mutation within COL2A1 associated with lethal chondrodysplasia in a polled Holstein family.",
+  "authors": "Sina Reinartz, Hartmut Mohwinkel, Christian Sürie, Maren Hellige, Karsten Feige, Deborah Eikelberg, Andreas Beineke, Julia Metzger, Ottmar Distl",
+  "journal": "BMC genomics",
+  "published": "2017-10-10",
+  "kind": "publication",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29017490/",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[25]",
+  "design_hint": "pedigree",
+  "design_field": "abstract",
+  "datasets": [
+    {
+      "id": "PRJNA350593",
+      "taxon": "Bos taurus",
+      "count": 3,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA350593",
+      "unit": "individuals",
+      "depth": "Sire (sperm) 13.2×; affected calf 12.4×; unaffected progeny 8.6×"
+    }
+  ],
+  "sample_fact_rows": 3,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5633883/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "fb8078678096afa35d4dd1f45526e28bbf6aa8eb8a493e62829262163392e202"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA350593",
+      "relation": "reviewed cohort",
+      "source": "https://doi.org/10.1186/s12864-017-4153-0",
+      "locator": "Results and Availability of data and materials. Three sequenced family members in ENA; the 19 external controls are outside this deposited family. The sire and two offspring form a paternal family, not a parent-parent-child trio."
+    },
+    {
+      "project": "PRJNA350593",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5633883/fullTextXML",
+      "locator": "body/p[33]"
+    },
+    {
+      "project": "PRJNA350593",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5633883/fullTextXML",
+      "locator": "sec[25]"
+    }
+  ],
+  "versions": [],
+  "manifest": "1104c052048ef5b39312a727-samples.tsv"
+}

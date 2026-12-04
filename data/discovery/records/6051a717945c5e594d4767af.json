@@ -1,0 +1,27 @@
+{
+  "type": "project",
+  "id": "PRJNA350593",
+  "title": "Whole-genome sequencing of a Holstein sire and two offspring",
+  "taxon": "Bos taurus",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA350593",
+  "origin": "reviewed cohort",
+  "runs": 3,
+  "biosamples": 3,
+  "biosamples_tsv": "6051a717945c5e594d4767af-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s12864-017-4153-0",
+      "relation": "data availability statement"
+    },
+    {
+      "paper": "doi:10.1186/s12864-017-4153-0",
+      "relation": "reviewed cohort"
+    },
+    {
+      "paper": "doi:10.1186/s12864-017-4153-0",
+      "relation": "mentioned in full text"
+    }
+  ],
+  "manifest": "6051a717945c5e594d4767af-runs.tsv"
+}

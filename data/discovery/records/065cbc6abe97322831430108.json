@@ -14,8 +14,8 @@
   "fulltext": "open full text processed",
   "availability": "access conditions reported",
   "availability_location": "sec[21]",
-  "design_hint": "population",
-  "design_field": "title",
+  "design_hint": "pedigree",
+  "design_field": "abstract",
   "datasets": [
     {
       "id": "PRJNA272379",

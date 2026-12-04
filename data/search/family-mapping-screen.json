@@ -1,0 +1,15 @@
+{
+  "source": "PubMed ESearch and EFetch",
+  "through": "2026-12-03",
+  "processed_utc": "2026-12-04",
+  "enumerated_pmids": 16269,
+  "returned_records": 16268,
+  "with_abstract": 16244,
+  "family_candidates": 1245,
+  "unique_registry_papers": 1245,
+  "explicit_wgs_language": 351,
+  "not_returned_as_pubmed_articles": [
+    "32809547"
+  ],
+  "publication_from": "2005-01-01"
+}

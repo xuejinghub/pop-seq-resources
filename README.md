@@ -54,3 +54,5 @@ python3 -m unittest discover -s tests
 ```
 
 Maintainers edit the [curated catalogue](data/catalog.json) and [cohort review table](data/cohort-reviews.tsv). Keep sample counts, their units and source links together. The [collector guide](tools/harvest/README.md) documents source coverage, full-text licensing, queue retries, SQLite export and the optional extraction API. See the [photography credits](https://xuejinghub.github.io/pop-seq-resources/credits.html) for homepage image licences.
+
+For the historical family and recombination search, see the [screening results and worked example](data/search/family-mapping-audit.md) and the [candidate list with PubMed IDs](data/search/family-mapping-hits.tsv).

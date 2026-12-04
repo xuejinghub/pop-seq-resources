@@ -1,0 +1,81 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41467-019-12023-w",
+  "doi": "10.1038/s41467-019-12023-w",
+  "pmid": "31492841",
+  "pmcid": "PMC6731245",
+  "title": "Similarities and differences in patterns of germline mutation between mice and humans.",
+  "authors": "Sarah J Lindsay, Raheleh Rahbari, Joanna Kaplanis, Thomas Keane, Matthew E Hurles",
+  "journal": "Nature communications",
+  "published": "2019-09-06",
+  "kind": "publication",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31492841/",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[47]",
+  "design_hint": "pedigree",
+  "design_field": "abstract",
+  "datasets": [],
+  "sample_fact_rows": 11,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6731245/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "b7a225a48d771982beb0fa2e6e15de4725c527d98e02ff170a5d202f5b5db7ae"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB1407",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6731245/fullTextXML",
+      "locator": "body/p[84]"
+    },
+    {
+      "project": "PRJEB1407",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6731245/fullTextXML",
+      "locator": "body/p[94]"
+    },
+    {
+      "project": "PRJEB1407",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6731245/fullTextXML",
+      "locator": "sec[47]"
+    },
+    {
+      "project": "PRJEB1407",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6731245/fullTextXML",
+      "locator": "sec[55]"
+    },
+    {
+      "project": "PRJEB14877",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6731245/fullTextXML",
+      "locator": "body/p[84]"
+    },
+    {
+      "project": "PRJEB14877",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6731245/fullTextXML",
+      "locator": "body/p[94]"
+    },
+    {
+      "project": "PRJEB14877",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6731245/fullTextXML",
+      "locator": "sec[47]"
+    },
+    {
+      "project": "PRJEB14877",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6731245/fullTextXML",
+      "locator": "sec[55]"
+    }
+  ],
+  "versions": [],
+  "manifest": "6842d122a21bef4394045066-samples.tsv"
+}

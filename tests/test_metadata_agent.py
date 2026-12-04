@@ -16,7 +16,7 @@ from harvest.store import Store
 from harvest.extract import parse_jats, spreadsheet
 from harvest.ingest import paper, ingest
 from harvest.publish import render
-from harvest.sources import ena_page, eligible
+from harvest.sources import ena_page, eligible, epmc, family_candidate
 from harvest.runner import schedule, crawl, events, enrich
 from metadata_agent import mail, report
 
@@ -43,6 +43,58 @@ class DBTests(unittest.TestCase):
         self.store = Store(self.base / "data/registry")
         self.addCleanup(self.store.db.close)
         self.store.put("papers", id=PAPER, doi=DOI, title="Test paper")
+
+    def test_family_map_discovery_and_promotion_of_prior_design_hint(self):
+        db = self.store
+        db.put("papers", id=PAPER, design_hint="population", design_field="abstract")
+        entry = dict(type="paper", source="PubMed", source_id="1", doi=DOI,
+                     title="Recombination variation in stickleback fish",
+                     summary="Whole-genome sequencing of nuclear families mapped crossovers.",
+                     family_mapping_screen=True)
+        self.assertTrue(family_candidate(entry, CFG))
+        self.assertEqual(ingest(db, entry, CFG), PAPER)
+        self.assertEqual(db.get("papers", PAPER)["design_hint"], "pedigree")
+        self.assertEqual(db.get("papers", PAPER)["design_field"], "abstract")
+        ingest(db, dict(entry, source="Europe PMC", family_mapping_screen=False,
+                        summary="Population genomics of stickleback."), CFG)
+        self.assertEqual(db.get("papers", PAPER)["design_hint"], "pedigree")
+        clinical = dict(entry, doi="10.1234/control", source_id="2",
+                        title="De novo mutations and preterm birth",
+                        summary="We sequenced whole genomes of human trios. Mouse orthologs supported the findings.")
+        self.assertFalse(family_candidate(clinical, CFG))
+        self.assertIsNone(ingest(db, clinical, CFG))
+
+    def test_focused_source_keeps_full_page_cursor(self):
+        class Page:
+            def json(self, url):
+                query = parse_qs(urlsplit(url).query)["query"][0]
+                self.date_query = "FIRST_IDATE" in query and "UPDATE_DATE" in query
+                return {"resultList": {"result": [{"id": str(i)} for i in range(25)]},
+                        "nextCursorMark": "next"}
+        client = Page()
+        records, cursor = epmc(client, "2024-06-05", "2024-06-05", "", "daily",
+                               CFG, "family_mapping_query")
+        self.assertTrue(client.date_query)
+        self.assertEqual((len(records), cursor), (25, "next"))
+        self.assertTrue(all(row["family_mapping_screen"] for row in records))
+
+    def test_pedigree_documents_and_archives_get_bounded_queue_slots(self):
+        from harvest.store import link
+        db = self.store
+        db.put("papers", id=PAPER, design_hint="pedigree")
+        accession = "PRJNA100001"
+        link(db, PAPER, accession, "data availability statement", "https://example.org", "sec[2]")
+        for i in range(8):
+            db.queue("lookup", "regular" + str(i), {})
+        db.queue("fulltext", PAPER, {"paper": PAPER})
+        db.queue("archive", accession + "/read_run", {"accession": accession})
+        reached = []
+        def record(_db, task, client, cfg):
+            reached.append(task["kind"])
+            return True
+        with patch("harvest.runner.process", side_effect=record):
+            enrich(db, None, CFG, 5, "2026-12-04")
+        self.assertEqual(reached, ["fulltext", "lookup", "lookup", "lookup", "archive"])
 
     def test_facts_and_revisions(self):
         s = self.store

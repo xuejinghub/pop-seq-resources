@@ -93,3 +93,16 @@ SQLite 导出同时包含已发布快照的 `dataset_directory` 和 `dataset_art
 从仓库根目录运行 `python tools/search_deposits.py --end-year 2026 --cache tmp/repository-search --output data/search`。查询分别覆盖哺乳类、鸟类、鱼类与两栖爬行类、无脊椎和植物。DataCite 同时检索数据集题名及描述，按游标读完各组，并对照总数核实完整性。按数据 DOI 去重。平台返回的引用、补充或描述关系是反查论文的线索，仍需核对论文及仓储文件目录才能收录。PubMed 统计的单位是文献 PMID，DataCite 统计的单位是数据 DOI。
 
 网页提供本轮查询与去重计数（`data/search/deposit-search.json`），及按队列列出的新增结果（`data/search/expanded-cohorts.tsv`）。后者记录 DOI、物种、样本口径、原始入口、首要发现途径与证据定位。工作目录的缓存保留完整候选索引，方便更换类群或继续评审。常规采集还会沿 DOI 的补充材料、论文描述和正式发表关系排队回查。新核实队列的科学属名会用于后续文献摘要识别和已确认测序项目的分类。
+
+## 家系重组研究的追踪和历史复筛
+
+`epmc_family_maps` 是独立的 Europe PMC 检索通道，沿用每日首次索引和修订日期窗口及逐页检查点。它查询核心家系、全同胞、杂交、作图家系与重组、遗传图谱或测序的组合。摘要中的家系措辞可纠正原有的群体设计提示。队列每八个补全名额优先为家系文献和直接关联的归档各分配一个；无匹配任务时名额由普通队列使用。专题检索和摘要提示均进入待核查文献，目录沿用论文关联、物种、规模和公开归档等证据要求。
+
+历史阶段先分五个动植物类群枚举 PubMed 标识，再按 PMID 分批读取题录摘要，使用与每日专题相同的本地识别规则。保留完整旧日期作为起点，例如在仓库根目录执行以下命令。第二条命令会更新本地注册库、历史复筛表和网站页面；文献原始响应缓存在本地临时目录。
+
+```sh
+python tools/search_cohorts.py --start 2005-01-01 --end 2026-12-03 --output data/search --cache tmp/pubmed-search
+python tools/rescreen_families.py --cache tmp/pubmed-abstracts
+```
+
+[历史检索结果与实例](../../data/search/family-mapping-audit.md) · [家系候选清单](../../data/search/family-mapping-hits.tsv)

@@ -12,6 +12,7 @@
     "depth": "Approximately 50× or higher for each individual",
     "reference": "Study-specific allele-aware parental assemblies (Platanus-allee)",
     "articles": [
+      "10.1007/s44307-025-00083-7",
       "10.1093/molbev/msag017"
     ],
     "evidence": "",
@@ -7694,6 +7695,77 @@
     "geography": false,
     "sampling_metadata": false,
     "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA1062151",
+    "species": "Gasterosteus aculeatus",
+    "title": "Whole-genome sequencing of 18 River Tyne stickleback families",
+    "count": 1705,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1062151",
+    "design": [
+      "家系"
+    ],
+    "depth": "Methods targets: parents ~60×, offspring ~10×; family-specific observed depths in Supplementary Table 1",
+    "reference": "gasAcu1 (Broad S1)",
+    "articles": [
+      "10.1038/s41559-024-02434-4"
+    ],
+    "evidence": "Methods, Fig. 1a and Supplementary Table 1: 18 unique parental pairs; 1669 offspring summed over 18 rows. ENA WGS counts are archive units. GSE254557 is the accompanying functional-genomics series. Source: https://pmc-oa-opendata.s3.amazonaws.com/PMC11239493.1/41559_2024_2434_MOESM1_ESM.pdf",
+    "archive_species_counts": {
+      "Gasterosteus aculeatus": 1721
+    },
+    "geography": false,
+    "sampling_metadata": true,
+    "pedigree_view": "study design"
+  },
+  {
+    "id": "PRJNA742065",
+    "species": "Gasterosteus aculeatus · Gasterosteus wheatlandi",
+    "title": "Sex chromosome recombination in 15 interspecific stickleback crosses",
+    "count": 49,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA742065",
+    "design": [
+      "家系"
+    ],
+    "depth": "35× mean autosomal coverage",
+    "reference": "Masked threespine stickleback assembly (Glazer et al. 2015)",
+    "articles": [
+      "10.1093/molbev/msab179"
+    ],
+    "evidence": "Sampling and Sequencing: 15 sires, four distinct dams, one son and one daughter per cross; ENA confirms 49 WGS samples. Dryad VCFs are for chromosomes XII and XIX only.",
+    "archive_species_counts": {
+      "Gasterosteus aculeatus": 4,
+      "Gasterosteus aculeatus x Gasterosteus wheatlandi": 30,
+      "Gasterosteus wheatlandi": 15
+    },
+    "geography": false,
+    "sampling_metadata": false,
+    "pedigree_view": "study design"
+  },
+  {
+    "id": "PRJNA350593",
+    "species": "Bos taurus",
+    "title": "Whole-genome sequencing of a Holstein sire and two offspring",
+    "count": 3,
+    "unit": "individuals",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA350593",
+    "design": [
+      "家系"
+    ],
+    "depth": "Sire (sperm) 13.2×; affected calf 12.4×; unaffected progeny 8.6×",
+    "reference": "UMD3.1",
+    "articles": [
+      "10.1186/s12864-017-4153-0"
+    ],
+    "evidence": "Results and Availability of data and materials. Three sequenced family members in ENA; the 19 external controls are outside this deposited family. The sire and two offspring form a paternal family, not a parent-parent-child trio.",
+    "archive_species_counts": {
+      "Bos taurus": 3
+    },
+    "geography": false,
+    "sampling_metadata": false,
+    "pedigree_view": "study design"
   },
   {
     "id": "PRJEB14167",

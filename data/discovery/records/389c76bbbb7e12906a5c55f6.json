@@ -1,0 +1,39 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12864-022-08415-w",
+  "doi": "10.1186/s12864-022-08415-w",
+  "pmid": "35247961",
+  "pmcid": "PMC8898482",
+  "title": "Genome-wide recombination map construction from single sperm sequencing in cattle.",
+  "authors": "Liu Yang, Yahui Gao, Mingxun Li, Ki-Eun Park, Shuli Liu, Xiaolong Kang, Mei Liu, Adam Oswalt, Lingzhao Fang, Bhanu P Telugu, Charles G Sattler, Cong-Jun Li, John B Cole, Eyal Seroussi, Lingyang Xu, Lv Yang, Yang Zhou, Li Li, Hongping Zhang, Benjamin D Rosen, Curtis P Van Tassell, Li Ma, George E Liu",
+  "journal": "BMC genomics",
+  "published": "2022-03-05",
+  "kind": "publication",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35247961/",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
+  "design_hint": "pedigree",
+  "design_field": "abstract",
+  "datasets": [],
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8898482/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "91a14b9f55757dc8ee36d9bbd0605e3cb011874d03c49a3a61febe4e21fe4dfb"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA691741",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8898482/fullTextXML",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "389c76bbbb7e12906a5c55f6-samples.tsv"
+}
