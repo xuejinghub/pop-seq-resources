@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/genetics/iyab083",
+  "doi": "10.1093/genetics/iyab083",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Population dynamics of GC-changing mutations in humans and great apes",
+  "authors": "Juraj Bergman, Mikkel Heide Schierup",
+  "journal": "Genetics",
+  "published": "2021-06-03",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/genetics/iyab083",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/2020.09.25.313411"
+    }
+  ]
+}

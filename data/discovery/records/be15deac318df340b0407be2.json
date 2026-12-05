@@ -10,15 +10,134 @@
   "published": "2023-06-01",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/37372391/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[4]",
   "design_hint": "pedigree",
   "design_field": "abstract",
-  "datasets": [],
+  "datasets": [
+    {
+      "id": "PRJNA291776",
+      "taxon": "Equus caballus",
+      "count": 4,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA291776",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
   "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10298080.1/PMC10298080.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "7e35a0c52d1e4b0212e148214a3e59480f37bd51907472c791d5ab2086a8feb5"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB10098",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10298080.1/PMC10298080.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJEB10098",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10298080.1/PMC10298080.1.xml",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "PRJEB10854",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10298080.1/PMC10298080.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJEB10854",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10298080.1/PMC10298080.1.xml",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "PRJNA168142",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10298080.1/PMC10298080.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJNA168142",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10298080.1/PMC10298080.1.xml",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "PRJNA205517",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10298080.1/PMC10298080.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJNA205517",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10298080.1/PMC10298080.1.xml",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "PRJNA230019",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10298080.1/PMC10298080.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJNA230019",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10298080.1/PMC10298080.1.xml",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "PRJNA233529",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10298080.1/PMC10298080.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJNA233529",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10298080.1/PMC10298080.1.xml",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "PRJNA288817",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10298080.1/PMC10298080.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJNA288817",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10298080.1/PMC10298080.1.xml",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "PRJNA291776",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10298080.1/PMC10298080.1.xml",
+      "locator": "body/p[6]"
+    },
+    {
+      "project": "PRJNA291776",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10298080.1/PMC10298080.1.xml",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "PRJNA416233",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10298080.1/PMC10298080.1.xml",
+      "locator": "notes[4]"
+    }
+  ],
   "versions": []
 }

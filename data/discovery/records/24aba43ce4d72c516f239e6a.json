@@ -1,0 +1,33 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fmars.2023.1168417",
+  "doi": "10.3389/fmars.2023.1168417",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Stronger selective constraints on the mitochondrial genome in flying fishes",
+  "authors": "Zufa Ding, Youwei Xu, Wenjun Chen, Yang Liu, Cheng Wang, Yuhan Niu, Kui Zhang, Ying Wang, Liandong Yang",
+  "journal": "Frontiers in Marine Science",
+  "published": "2023-05-01",
+  "kind": "publication",
+  "url": "https://doi.org/10.3389/fmars.2023.1168417",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-part",
+      "target": "10.3389/fmars.2023.1168417.s001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fmars.2023.1168417.s002"
+    }
+  ]
+}

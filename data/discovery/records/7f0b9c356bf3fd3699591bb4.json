@@ -1,0 +1,97 @@
+{
+  "type": "paper",
+  "id": "doi:10.1371/journal.pgen.1011165",
+  "doi": "10.1371/journal.pgen.1011165",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Genome evolution and divergence in cis-regulatory architecture is associated with condition-responsive development in horned dung beetles",
+  "authors": "Phillip L. Davidson, Armin P. Moczek",
+  "journal": "PLOS Genetics",
+  "published": "2024-03-05",
+  "kind": "publication",
+  "url": "https://doi.org/10.1371/journal.pgen.1011165",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1011165.g001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1011165.g002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1011165.g003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1011165.g004"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1011165.s001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1011165.s002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1011165.s003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1011165.s004"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1011165.s005"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1011165.s006"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1011165.s007"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1011165.s008"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1011165.s009"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1011165.s010"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1011165.r001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1011165.r002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1011165.r003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1011165.r004"
+    }
+  ]
+}

@@ -26,7 +26,7 @@
       "depth": "25× mean across 74 birds"
     }
   ],
-  "sample_fact_rows": 188,
+  "sample_fact_rows": 198,
   "evidence_documents": [
     {
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12047795.1/PMC12047795.1.xml",
@@ -81,6 +81,12 @@
       "kind": "supplement: pgen.1011661.s034.xlsx",
       "license": "CC BY 4.0",
       "sha256": "ee0f3a28ecbc47cca8dc942a6af37250796d5417ff966e3dcc32e25ddd17e295"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12047795/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "08e535c3dce756e72e420ec4aa0a39a01cd7d28473689164b98fdd8ff7c457c3"
     }
   ],
   "projects": [
@@ -99,7 +105,19 @@
     {
       "project": "PRJNA1152924",
       "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12047795/fullTextXML",
+      "locator": "custom-meta[18]"
+    },
+    {
+      "project": "PRJNA1152924",
+      "relation": "data availability statement",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12047795.1/PMC12047795.1.xml",
+      "locator": "notes[1]"
+    },
+    {
+      "project": "PRJNA1152924",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12047795/fullTextXML",
       "locator": "notes[1]"
     },
     {
@@ -111,7 +129,19 @@
     {
       "project": "PRJNA1152957",
       "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12047795/fullTextXML",
+      "locator": "custom-meta[18]"
+    },
+    {
+      "project": "PRJNA1152957",
+      "relation": "data availability statement",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12047795.1/PMC12047795.1.xml",
+      "locator": "notes[1]"
+    },
+    {
+      "project": "PRJNA1152957",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12047795/fullTextXML",
       "locator": "notes[1]"
     }
   ],

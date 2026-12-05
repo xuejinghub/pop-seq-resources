@@ -1,0 +1,33 @@
+{
+  "type": "paper",
+  "id": "doi:10.7554/elife.49658",
+  "doi": "10.7554/elife.49658",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Nanopore direct RNA sequencing maps the complexity of Arabidopsis mRNA processing and m6A modification",
+  "authors": "Matthew T Parker, Katarzyna Knop, Anna V Sherwood, Nicholas J Schurch, Katarzyna Mackinnon, Peter D Gould, Anthony JW Hall, Geoffrey J Barton, Gordon G Simpson",
+  "journal": "eLife",
+  "published": "2020-01-14",
+  "kind": "publication",
+  "url": "https://doi.org/10.7554/elife.49658",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-review",
+      "target": "10.7554/elife.49658.sa1"
+    },
+    {
+      "relation": "has-review",
+      "target": "10.7554/elife.49658.sa2"
+    }
+  ]
+}

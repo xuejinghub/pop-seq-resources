@@ -1,0 +1,33 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fpls.2021.713216",
+  "doi": "10.3389/fpls.2021.713216",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Reassessing Banana Phylogeny and Organelle Inheritance Modes Using Genome Skimming Data",
+  "authors": "Chung-Shien Wu, Edi Sudianto, Hui-Lung Chiu, Chih-Ping Chao, Shu-Miaw Chaw",
+  "journal": "Frontiers in Plant Science",
+  "published": "2021-08-11",
+  "kind": "publication",
+  "url": "https://doi.org/10.3389/fpls.2021.713216",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "corrigendum",
+      "target": "10.3389/fpls.2021.771777"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fpls.2021.713216.s001"
+    }
+  ]
+}

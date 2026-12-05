@@ -1,0 +1,77 @@
+{
+  "type": "paper",
+  "id": "doi:10.1371/journal.pone.0224672",
+  "doi": "10.1371/journal.pone.0224672",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Genome-wide identification and gene expression analysis of SOS family genes in tuber mustard (Brassica juncea var. tumida)",
+  "authors": "Chunhong Cheng, Yuanmei Zhong, Qing Wang, Zhaoming Cai, Diandong Wang, Changman Li",
+  "journal": "PLOS ONE",
+  "published": "2019-11-11",
+  "kind": "publication",
+  "url": "https://doi.org/10.1371/journal.pone.0224672",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0224672.g001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0224672.g002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0224672.g003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0224672.g004"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0224672.g005"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0224672.g006"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0224672.g007"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0224672.g008"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0224672.g009"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0224672.g010"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0224672.t001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0224672.s001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0224672.s002"
+    }
+  ]
+}

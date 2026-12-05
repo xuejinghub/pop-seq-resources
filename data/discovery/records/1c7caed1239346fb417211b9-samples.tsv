@@ -1,0 +1,5 @@
+﻿subject	attribute	value	source	locator	license
+assembly mention	assembly accession	GCA_000151625.1	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4777131/fullTextXML	body/p[34]	CC BY 4.0
+cohort mention	reported individuals	24	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4777131/fullTextXML	body/p[12]	CC BY 4.0
+cohort mention	reported offspring	69	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4777131/fullTextXML	body/p[38]	CC BY 4.0
+cohort mention	reported offspring	43	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4777131/fullTextXML	body/p[7]	CC BY 4.0

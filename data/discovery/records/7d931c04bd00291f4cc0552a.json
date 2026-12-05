@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/gigascience/giac059",
+  "doi": "10.1093/gigascience/giac059",
+  "pmid": null,
+  "pmcid": null,
+  "title": "A chromosome-level genome assembly and intestinal transcriptome of\n                    <i>Trypoxylus dichotomus</i>\n                    (Coleoptera: Scarabaeidae) to understand its lignocellulose digestion ability",
+  "authors": "Qingyun Wang, Liwei Liu, Sujiong Zhang, Hong Wu, Junhao Huang",
+  "journal": "GigaScience",
+  "published": "2022",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/gigascience/giac059",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.22541/au.170669843.30965886/v1"
+    }
+  ]
+}

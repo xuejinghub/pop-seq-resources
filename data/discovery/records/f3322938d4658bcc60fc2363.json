@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/gbe/evab064",
+  "doi": "10.1093/gbe/evab064",
+  "pmid": null,
+  "pmcid": null,
+  "title": "The Effects of GC-Biased Gene Conversion on Patterns of Genetic Diversity among and across Butterfly Genomes",
+  "authors": "Jesper Boman, Carina F Mugal, Niclas Backström",
+  "journal": "Genome Biology and Evolution",
+  "published": "2021-03-24",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/gbe/evab064",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/2020.11.10.376566"
+    }
+  ]
+}

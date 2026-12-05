@@ -1,0 +1,37 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12284-020-00433-0",
+  "doi": "10.1186/s12284-020-00433-0",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Genome-Wide Association Study (GWAS) to Identify Salt-Tolerance QTLs Carrying Novel Candidate Genes in Rice During Early Vegetative Stage",
+  "authors": "Leila Nayyeripasand, Ghasem Ali Garoosi, Asadollah Ahmadikhah",
+  "journal": "Rice",
+  "published": "2021-01-09",
+  "kind": "publication",
+  "url": "https://doi.org/10.1186/s12284-020-00433-0",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.21203/rs.3.rs-25200/v3"
+    },
+    {
+      "relation": "has-preprint",
+      "target": "10.21203/rs.3.rs-25200/v2"
+    },
+    {
+      "relation": "has-preprint",
+      "target": "10.21203/rs.3.rs-25200/v1"
+    }
+  ]
+}
