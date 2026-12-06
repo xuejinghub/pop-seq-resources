@@ -23,15 +23,7 @@
   "versions": [
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pone.0299588.g001"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0299588.g002"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0299588.g003"
+      "target": "10.1371/journal.pone.0299588.s005"
     },
     {
       "relation": "has-part",
@@ -39,67 +31,7 @@
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pone.0299588.g005"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0299588.g006"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0299588.g007"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0299588.g008"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0299588.g009"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0299588.g010"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0299588.g011"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0299588.g012"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0299588.t001"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0299588.t002"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0299588.t003"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0299588.t004"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0299588.t005"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0299588.t006"
-    },
-    {
-      "relation": "has-part",
       "target": "10.1371/journal.pone.0299588.t007"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0299588.s001"
     },
     {
       "relation": "has-part",
@@ -107,7 +39,35 @@
     },
     {
       "relation": "has-part",
+      "target": "10.1371/journal.pone.0299588.t001"
+    },
+    {
+      "relation": "has-part",
       "target": "10.1371/journal.pone.0299588.s003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0299588.g006"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0299588.t002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0299588.t005"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0299588.g005"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0299588.g003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0299588.g011"
     },
     {
       "relation": "has-part",
@@ -115,7 +75,47 @@
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pone.0299588.s005"
+      "target": "10.1371/journal.pone.0299588.g010"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0299588.t003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0299588.g002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0299588.g007"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0299588.g012"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0299588.g008"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0299588.t004"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0299588.s001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0299588.t006"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0299588.g001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0299588.g009"
     }
   ]
 }

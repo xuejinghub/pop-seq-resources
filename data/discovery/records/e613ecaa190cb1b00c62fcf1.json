@@ -1,0 +1,14 @@
+{
+  "type": "project",
+  "id": "PRJEB129279",
+  "title": "Pooled whole-genome sequencing of high- and low-seed-yield Brassica carinata accessions",
+  "taxon": "Brassica carinata",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB129279",
+  "origin": "NCBI SRA",
+  "runs": 2,
+  "biosamples": 1,
+  "biosamples_tsv": "e613ecaa190cb1b00c62fcf1-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [],
+  "manifest": "e613ecaa190cb1b00c62fcf1-runs.tsv"
+}

@@ -1,0 +1,33 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12864-020-6558-4",
+  "doi": "10.1186/s12864-020-6558-4",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Genome-wide association study (GWAS) reveals genetic loci of lead (Pb) tolerance during seedling establishment in rapeseed (Brassica napus L.)",
+  "authors": "Fugui Zhang, Xin Xiao, Kun Xu, Xi Cheng, Ting Xie, Jihong Hu, Xiaoming Wu",
+  "journal": "BMC Genomics",
+  "published": "2020-02-10",
+  "kind": "publication",
+  "url": "https://doi.org/10.1186/s12864-020-6558-4",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.21203/rs.2.19333/v2"
+    },
+    {
+      "relation": "has-preprint",
+      "target": "10.21203/rs.2.19333/v1"
+    }
+  ]
+}

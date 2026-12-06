@@ -22,12 +22,12 @@
   "projects": [],
   "versions": [
     {
-      "relation": "corrigendum",
-      "target": "10.3389/fpls.2021.771777"
-    },
-    {
       "relation": "has-part",
       "target": "10.3389/fpls.2021.713216.s001"
+    },
+    {
+      "relation": "corrigendum",
+      "target": "10.3389/fpls.2021.771777"
     }
   ]
 }

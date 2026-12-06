@@ -5,20 +5,101 @@
   "pmid": "43135761",
   "pmcid": "PMC13832508",
   "title": "Whole-genome sequencing data of a diverse grapevine germplasm collection maintained in Bordeaux, France.",
-  "authors": "Marina de Miguel, Maria Lafargue, Enrique Sáez-Laguna, Joseph Tran, Nabil Girollet, Pierre-François Bert, Yi Wang, Wei Chen, Zhenchang Liang, Sabine Guillaumie, Zhanwu Dai, Nathalie Ollat",
+  "authors": "de Miguel M, Lafargue M, Sáez-Laguna E, Tran J, Girollet N, Bert PF, Wang Y, Chen W, Liang Z, Guillaumie S, Dai Z, Ollat N.",
   "journal": "Data in brief",
-  "published": "2026-11-12",
+  "published": "2026-08-01",
   "kind": "publication",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43135761/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "url": "https://europepmc.org/article/MED/43135761",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "",
+  "availability_location": "",
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 10,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13832508/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "c71073cbf1d5c408a5658986a4d516e560172ecb1977d6053912b6fe075edbe0"
+    }
+  ],
+  "projects": [
+    {
+      "project": "CRA006917",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13832508/fullTextXML",
+      "locator": "body/p[16]"
+    },
+    {
+      "project": "ERP201401",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13832508/fullTextXML",
+      "locator": "body/p[16]"
+    },
+    {
+      "project": "ERP201401",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13832508/fullTextXML",
+      "locator": "body/p[1]"
+    },
+    {
+      "project": "PRJCA009314",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13832508/fullTextXML",
+      "locator": "body/p[16]"
+    },
+    {
+      "project": "PRJEB121346",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13832508/fullTextXML",
+      "locator": "body/p[15]"
+    },
+    {
+      "project": "PRJEB121346",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13832508/fullTextXML",
+      "locator": "body/p[16]"
+    },
+    {
+      "project": "PRJEB121346",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13832508/fullTextXML",
+      "locator": "body/p[1]"
+    },
+    {
+      "project": "PRJEB123002",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13832508/fullTextXML",
+      "locator": "body/p[15]"
+    },
+    {
+      "project": "PRJEB123002",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13832508/fullTextXML",
+      "locator": "body/p[17]"
+    },
+    {
+      "project": "PRJEB123002",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13832508/fullTextXML",
+      "locator": "body/p[1]"
+    },
+    {
+      "project": "PRJEB123033",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13832508/fullTextXML",
+      "locator": "body/p[15]"
+    },
+    {
+      "project": "PRJEB123033",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13832508/fullTextXML",
+      "locator": "body/p[1]"
+    }
+  ],
+  "versions": [],
+  "manifest": "5ddb73bb7d076016f8776c04-samples.tsv"
 }

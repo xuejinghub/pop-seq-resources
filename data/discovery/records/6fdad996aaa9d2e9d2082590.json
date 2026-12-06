@@ -1,0 +1,81 @@
+{
+  "type": "paper",
+  "id": "doi:10.1371/journal.pone.0016404",
+  "doi": "10.1371/journal.pone.0016404",
+  "pmid": null,
+  "pmcid": null,
+  "title": "The Mitochondrial Genome of the Legume Vigna radiata and the Analysis of Recombination across Short Mitochondrial Repeats",
+  "authors": "Andrew J. Alverson, Shi Zhuo, Danny W. Rice, Daniel B. Sloan, Jeffrey D. Palmer",
+  "journal": "PLoS ONE",
+  "published": "2011-01-20",
+  "kind": "publication",
+  "url": "https://doi.org/10.1371/journal.pone.0016404",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0016404.g001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0016404.g002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0016404.g003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0016404.g004"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0016404.t001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0016404.t002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0016404.s001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0016404.s002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0016404.s003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0016404.s004"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0016404.s005"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0016404.s006"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0016404.s007"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0016404.s008"
+    }
+  ]
+}

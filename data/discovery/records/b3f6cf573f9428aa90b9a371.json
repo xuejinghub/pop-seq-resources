@@ -1,0 +1,41 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fgene.2022.816379",
+  "doi": "10.3389/fgene.2022.816379",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Whole-Genome Resequencing of Xiangxi Cattle Identifies Genomic Diversity and Selection Signatures",
+  "authors": "Xiaoyu Luo, Jianbo Li, Chentong Xiao, Luyang Sun, Weixuan Xiang, Ningbo Chen, Chuzhao Lei, Hong Lei, Yun Long, Ting Long, Quji Suolang, Kangle Yi",
+  "journal": "Frontiers in Genetics",
+  "published": "2022-05-27",
+  "kind": "publication",
+  "url": "https://doi.org/10.3389/fgene.2022.816379",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.816379.s001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.816379.s002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.816379.s003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.816379.s004"
+    }
+  ]
+}

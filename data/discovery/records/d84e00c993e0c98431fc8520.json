@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "SRP015830",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ebi.ac.uk/ena/browser/view/SRP015830",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1534/g3.113.009589",
+      "relation": "mentioned in full text"
+    }
+  ]
+}

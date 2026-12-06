@@ -10,15 +10,60 @@
   "published": "2026-03-18",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/41907450/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "",
+  "availability_location": "",
   "design_hint": "pedigree",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 4,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13019982/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "a433438da818043cc804070cbc7094bd571268db98549ea5857f68eb2736f026"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB37122",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13019982/fullTextXML",
+      "locator": "body/p[12]"
+    },
+    {
+      "project": "PRJEB37122",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13019982/fullTextXML",
+      "locator": "body/p[42]"
+    },
+    {
+      "project": "PRJEB70782",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13019982/fullTextXML",
+      "locator": "body/p[12]"
+    },
+    {
+      "project": "PRJEB70782",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13019982/fullTextXML",
+      "locator": "body/p[42]"
+    },
+    {
+      "project": "PRJNA310684",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13019982/fullTextXML",
+      "locator": "body/p[12]"
+    },
+    {
+      "project": "PRJNA310684",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13019982/fullTextXML",
+      "locator": "body/p[42]"
+    }
+  ],
+  "versions": [],
+  "manifest": "922ee597f5f0d3916b232ba9-samples.tsv"
 }

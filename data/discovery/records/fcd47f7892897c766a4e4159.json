@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1111/1755-0998.13759",
+  "doi": "10.1111/1755-0998.13759",
+  "pmid": null,
+  "pmcid": null,
+  "title": "<i>RNA‐Seq‐Pop</i>\n                    : Exploiting the sequence in\n                    <scp>RNA</scp>\n                    sequencing—A Snakemake workflow reveals patterns of insecticide resistance in the malaria vector\n                    <i>Anopheles gambiae</i>",
+  "authors": "Sanjay C. Nagi, Ambrose Oruni, David Weetman, Martin J. Donnelly",
+  "journal": "Molecular Ecology Resources",
+  "published": "2023-02-10",
+  "kind": "publication",
+  "url": "https://doi.org/10.1111/1755-0998.13759",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/2022.06.17.493894"
+    }
+  ]
+}

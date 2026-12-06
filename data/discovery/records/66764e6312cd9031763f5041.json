@@ -23,19 +23,7 @@
   "versions": [
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pone.0261293.g001"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0261293.g002"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0261293.g003"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0261293.g004"
+      "target": "10.1371/journal.pone.0261293.s004"
     },
     {
       "relation": "has-part",
@@ -43,11 +31,7 @@
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pone.0261293.g006"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0261293.g007"
+      "target": "10.1371/journal.pone.0261293.g001"
     },
     {
       "relation": "has-part",
@@ -55,15 +39,7 @@
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pone.0261293.g009"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0261293.g010"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0261293.t001"
+      "target": "10.1371/journal.pone.0261293.s003"
     },
     {
       "relation": "has-part",
@@ -71,27 +47,11 @@
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pone.0261293.s001"
+      "target": "10.1371/journal.pone.0261293.g002"
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pone.0261293.s002"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0261293.s003"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0261293.s004"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0261293.s005"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0261293.s006"
+      "target": "10.1371/journal.pone.0261293.g006"
     },
     {
       "relation": "has-part",
@@ -99,19 +59,19 @@
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pone.0261293.s008"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0261293.s009"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0261293.s010"
+      "target": "10.1371/journal.pone.0261293.s001"
     },
     {
       "relation": "has-part",
       "target": "10.1371/journal.pone.0261293.s011"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0261293.s002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0261293.s005"
     },
     {
       "relation": "has-part",
@@ -120,6 +80,46 @@
     {
       "relation": "has-part",
       "target": "10.1371/journal.pone.0261293.s013"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0261293.g009"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0261293.s006"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0261293.g007"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0261293.s009"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0261293.t001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0261293.g004"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0261293.s010"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0261293.s008"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0261293.g010"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0261293.g003"
     }
   ]
 }

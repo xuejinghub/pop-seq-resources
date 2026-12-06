@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12711-020-00536-8",
+  "doi": "10.1186/s12711-020-00536-8",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Accuracy of whole-genome sequence imputation using hybrid peeling in large pedigreed livestock populations",
+  "authors": "Roger Ros-Freixedes, Andrew Whalen, Ching-Yi Chen, Gregor Gorjanc, William O. Herring, Alan J. Mileham, John M. Hickey",
+  "journal": "Genetics Selection Evolution",
+  "published": "2020-04-06",
+  "kind": "publication",
+  "url": "https://doi.org/10.1186/s12711-020-00536-8",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/771576"
+    }
+  ]
+}

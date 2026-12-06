@@ -7769,6 +7769,52 @@
     "pedigree_view": "study design"
   },
   {
+    "id": "PRJEB10299",
+    "species": "Mus musculus",
+    "title": "Heritable L1 retrotransposition in the mouse primordial germline and early embryo.",
+    "count": 9,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB10299",
+    "design": [
+      "家系"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1101/gr.219022.116"
+    ],
+    "evidence": "",
+    "archive_species_counts": {
+      "Mus musculus": 9
+    },
+    "geography": false,
+    "sampling_metadata": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJEB10854",
+    "species": "Equus caballus",
+    "title": "Genome-Wide Assessment of Runs of Homozygosity by Whole-Genome Sequencing in Diverse Horse Breeds Worldwide.",
+    "count": 11,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB10854",
+    "design": [
+      "家系"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.3390/genes14061211"
+    ],
+    "evidence": "",
+    "archive_species_counts": {
+      "Equus caballus": 11
+    },
+    "geography": false,
+    "sampling_metadata": false,
+    "pedigree_view": ""
+  },
+  {
     "id": "PRJEB14167",
     "species": "Mus musculus musculus",
     "title": "Genomic resources for wild populations of the house mouse, Mus musculus and its close relative Mus spretus.",
@@ -7786,6 +7832,29 @@
     "evidence": "",
     "archive_species_counts": {
       "Mus musculus musculus": 6
+    },
+    "geography": false,
+    "sampling_metadata": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA416233",
+    "species": "Equus caballus",
+    "title": "Genome-Wide Assessment of Runs of Homozygosity by Whole-Genome Sequencing in Diverse Horse Breeds Worldwide.",
+    "count": 37,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA416233",
+    "design": [
+      "家系"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.3390/genes14061211"
+    ],
+    "evidence": "",
+    "archive_species_counts": {
+      "Equus caballus": 37
     },
     "geography": false,
     "sampling_metadata": false,
