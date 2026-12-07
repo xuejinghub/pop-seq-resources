@@ -10,15 +10,48 @@
   "published": "2024-01-12",
   "kind": "publication",
   "url": "https://doi.org/10.1186/s12711-024-00875-w",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[24]",
   "design_hint": "pedigree",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 6,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10785484/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "9cff64b7c7922cd25b78b9c25dce55c7edbf981fe926cd57a61b42a754db65fd"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB59274",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10785484/fullTextXML",
+      "locator": "body/p[53]"
+    },
+    {
+      "project": "PRJEB59274",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10785484/fullTextXML",
+      "locator": "body/p[74]"
+    },
+    {
+      "project": "PRJEB59274",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10785484/fullTextXML",
+      "locator": "sec[24]"
+    },
+    {
+      "project": "PRJEB59274",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10785484/fullTextXML",
+      "locator": "sec[35]"
+    }
+  ],
+  "versions": [],
+  "manifest": "19fbc34802684a2ee1630b05-samples.tsv"
 }

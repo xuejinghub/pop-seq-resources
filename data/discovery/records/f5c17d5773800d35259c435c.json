@@ -4,6 +4,7 @@
   "title": "Experimental validation of sequence-based fitness predictions for single-nucleotide variants in a Brachypodium distachyon mutant population",
   "repository": "Zenodo",
   "url": "https://doi.org/10.5281/zenodo.24632585",
-  "related": "[{\"id\":\"10.5281/zenodo.19145363\",\"relation\":\"IsVersionOf\"}]",
-  "updated": "2026-12-05T13:45:23Z"
+  "related": "[{\"relatedIdentifier\":\"10.5281/zenodo.19145363\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsVersionOf\"}]",
+  "updated": "2026-12-05T13:45:23.000Z",
+  "manifest": "f5c17d5773800d35259c435c-files.tsv"
 }

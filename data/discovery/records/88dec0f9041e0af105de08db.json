@@ -23,11 +23,11 @@
   "versions": [
     {
       "relation": "has-preprint",
-      "target": "10.21203/rs.2.19333/v2"
+      "target": "10.21203/rs.2.19333/v1"
     },
     {
       "relation": "has-preprint",
-      "target": "10.21203/rs.2.19333/v1"
+      "target": "10.21203/rs.2.19333/v2"
     }
   ]
 }

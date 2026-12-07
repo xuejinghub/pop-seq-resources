@@ -1,0 +1,45 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fimmu.2021.737332",
+  "doi": "10.3389/fimmu.2021.737332",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Full-Length Transcriptome: A Reliable Alternative for Single-Cell RNA-Seq Analysis in the Spleen of Teleost Without Reference Genome",
+  "authors": "Lixing Huang, Ying Qiao, Wei Xu, Linfeng Gong, Rongchao He, Weilu Qi, Qiancheng Gao, Hongyan Cai, Hans-Peter Grossart, Qingpi Yan",
+  "journal": "Frontiers in Immunology",
+  "published": "2021-09-27",
+  "kind": "publication",
+  "url": "https://doi.org/10.3389/fimmu.2021.737332",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-part",
+      "target": "10.3389/fimmu.2021.737332.s001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fimmu.2021.737332.s002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fimmu.2021.737332.s003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fimmu.2021.737332.s004"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fimmu.2021.737332.s005"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fmicb.2023.1202141",
+  "doi": "10.3389/fmicb.2023.1202141",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Coraliomargarita parva sp. nov., isolated from mangrove sediment and genome-based analysis of the class Opitutae revealed five novel families: Coraliomargaritaceae fam. nov., Pelagicoccaceae fam. nov., Cerasicoccaeae fam. nov., Oceanipulchritudinaceae fam. nov., and Alterococcaeae fam. nov.",
+  "authors": "Lingli Min, Wenzhuo Wang, Aharon Oren, Qiliang Lai, Zhaobin Huang",
+  "journal": "Frontiers in Microbiology",
+  "published": "2023-06-09",
+  "kind": "publication",
+  "url": "https://doi.org/10.3389/fmicb.2023.1202141",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-part",
+      "target": "10.3389/fmicb.2023.1202141.s001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fmicb.2023.1202141.s002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fmicb.2023.1202141.s003"
+    }
+  ]
+}

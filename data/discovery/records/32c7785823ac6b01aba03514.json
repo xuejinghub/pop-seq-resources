@@ -1,12 +1,13 @@
 {
   "type": "project",
   "id": "PRJEB14877",
-  "title": null,
-  "taxon": null,
+  "title": "Validation_of_higher_mutation_rates_in_early_embryonic_mutations_in_the_paternal_germlime_in_laboratory_mice",
+  "taxon": "Mus musculus",
   "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB14877",
-  "origin": "article mention",
-  "runs": 0,
-  "biosamples": 0,
+  "origin": "ENA",
+  "runs": 11,
+  "biosamples": 11,
+  "biosamples_tsv": "32c7785823ac6b01aba03514-biosamples.tsv",
   "biosample_relationships": [],
   "articles": [
     {
@@ -17,5 +18,6 @@
       "paper": "doi:10.1038/s41467-019-12023-w",
       "relation": "mentioned in full text"
     }
-  ]
+  ],
+  "manifest": "32c7785823ac6b01aba03514-runs.tsv"
 }

@@ -23,15 +23,15 @@
   "versions": [
     {
       "relation": "has-part",
-      "target": "10.3389/fpls.2022.1048939.s001"
-    },
-    {
-      "relation": "has-part",
       "target": "10.3389/fpls.2022.1048939.s002"
     },
     {
       "relation": "has-part",
       "target": "10.3389/fpls.2022.1048939.s003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fpls.2022.1048939.s001"
     }
   ]
 }

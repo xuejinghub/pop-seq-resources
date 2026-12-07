@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41598-025-96743-8",
+  "doi": "10.1038/s41598-025-96743-8",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Museomics of an extinct European flat oyster population",
+  "authors": "Christine Ewers, Dirk Brandis, Nicolas da Silva, Sarah Hayer, Alex Immel, Zoe Moesges, Julian Susat, Montserrat Torres-Oliva, Ben Krause-Kyora",
+  "journal": "Scientific Reports",
+  "published": "2025-04-22",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41598-025-96743-8",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.21203/rs.3.rs-3873137/v1"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/molbev/msaa246",
+  "doi": "10.1093/molbev/msaa246",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Chromosome-Scale Genome Assemblies of Aphids Reveal Extensively Rearranged Autosomes and Long-Term Conservation of the X Chromosome",
+  "authors": "Thomas C Mathers, Roland H M Wouters, Sam T Mugford, David Swarbreck, Cock van Oosterhout, Saskia A Hogenhout",
+  "journal": "Molecular Biology and Evolution",
+  "published": "2020-09-23",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/molbev/msaa246",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/2020.03.24.006411"
+    }
+  ]
+}

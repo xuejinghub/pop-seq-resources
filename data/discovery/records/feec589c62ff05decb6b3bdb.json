@@ -1,0 +1,14 @@
+{
+  "type": "project",
+  "id": "PRJNA1510866",
+  "title": "The raw resequencing data of a maize F2 population",
+  "taxon": "Zea mays",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1510866",
+  "origin": "NCBI SRA",
+  "runs": 277,
+  "biosamples": 275,
+  "biosamples_tsv": "feec589c62ff05decb6b3bdb-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [],
+  "manifest": "feec589c62ff05decb6b3bdb-runs.tsv"
+}
