@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "PRJEB9343",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB9343",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s12864-019-5628-y",
+      "relation": "data availability statement"
+    }
+  ]
+}

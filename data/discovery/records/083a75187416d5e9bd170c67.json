@@ -1,0 +1,14 @@
+{
+  "type": "project",
+  "id": "PRJNA1569008",
+  "title": "Population-level-whole-genome-resequencing of [Anoplopoma fimbria] sablefish across north Pacific",
+  "taxon": "Anoplopoma fimbria",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1569008",
+  "origin": "NCBI SRA",
+  "runs": 63,
+  "biosamples": 63,
+  "biosamples_tsv": "083a75187416d5e9bd170c67-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [],
+  "manifest": "083a75187416d5e9bd170c67-runs.tsv"
+}

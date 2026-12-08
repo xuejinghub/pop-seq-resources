@@ -16,7 +16,16 @@
   "availability_location": "sec[41]",
   "design_hint": "pedigree",
   "design_field": "abstract",
-  "datasets": [],
+  "datasets": [
+    {
+      "id": "PRJNA961225",
+      "taxon": "Gallus gallus",
+      "count": 73,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA961225",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
   "sample_fact_rows": 11,
   "evidence_documents": [
     {

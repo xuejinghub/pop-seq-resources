@@ -10,15 +10,93 @@
   "published": "2019-04-11",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/30975085/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[29]",
   "design_hint": "population",
   "design_field": "abstract",
-  "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "datasets": [
+    {
+      "id": "PRJNA277147",
+      "taxon": "Bos taurus",
+      "count": 8,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA277147",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 5,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6460654/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "c7f689783ea6ac2a0f4c1fe2a20244bf49517d1405dbf180d5843bc77def7a79"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB18113",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6460654/fullTextXML",
+      "locator": "sec[29]"
+    },
+    {
+      "project": "PRJEB29487",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6460654/fullTextXML",
+      "locator": "body/p[41]"
+    },
+    {
+      "project": "PRJEB29487",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6460654/fullTextXML",
+      "locator": "sec[29]"
+    },
+    {
+      "project": "PRJEB5462",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6460654/fullTextXML",
+      "locator": "sec[29]"
+    },
+    {
+      "project": "PRJEB9343",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6460654/fullTextXML",
+      "locator": "sec[29]"
+    },
+    {
+      "project": "PRJNA176557",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6460654/fullTextXML",
+      "locator": "sec[29]"
+    },
+    {
+      "project": "PRJNA238491",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6460654/fullTextXML",
+      "locator": "sec[29]"
+    },
+    {
+      "project": "PRJNA277147",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6460654/fullTextXML",
+      "locator": "sec[29]"
+    },
+    {
+      "project": "PRJNA324270",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6460654/fullTextXML",
+      "locator": "sec[29]"
+    },
+    {
+      "project": "PRJNA324822",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6460654/fullTextXML",
+      "locator": "sec[29]"
+    }
+  ],
+  "versions": [],
+  "manifest": "b71179ad752102034bc36600-samples.tsv"
 }

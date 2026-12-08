@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1016/j.ygeno.2021.04.032",
+  "doi": "10.1016/j.ygeno.2021.04.032",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Genome-wide identification, characterization, and expression analysis of the monovalent cation-proton antiporter superfamily in maize, and functional analysis of its role in salt tolerance",
+  "authors": "Mengsi Kong, Meijie Luo, Jingna Li, Zhen Feng, Yunxia Zhang, Wei Song, Ruyang Zhang, Ronghuan Wang, Yuandong Wang, Jiuran Zhao, Yongsheng Tao, Yanxin Zhao",
+  "journal": "Genomics",
+  "published": "2021-07",
+  "kind": "publication",
+  "url": "https://doi.org/10.1016/j.ygeno.2021.04.032",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/2020.04.15.042580"
+    }
+  ]
+}

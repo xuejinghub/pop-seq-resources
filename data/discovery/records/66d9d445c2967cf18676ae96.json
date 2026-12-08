@@ -1,12 +1,13 @@
 {
   "type": "project",
   "id": "PRJNA555149",
-  "title": null,
-  "taxon": null,
+  "title": "Cytosine but not adenine base editor generates mutations in mice",
+  "taxon": "Mus musculus",
   "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA555149",
-  "origin": "article mention",
-  "runs": 0,
-  "biosamples": 0,
+  "origin": "ENA",
+  "runs": 44,
+  "biosamples": 44,
+  "biosamples_tsv": "66d9d445c2967cf18676ae96-biosamples.tsv",
   "biosample_relationships": [],
   "articles": [
     {
@@ -17,5 +18,6 @@
       "paper": "doi:10.1038/s42003-019-0745-3",
       "relation": "data availability statement"
     }
-  ]
+  ],
+  "manifest": "66d9d445c2967cf18676ae96-runs.tsv"
 }

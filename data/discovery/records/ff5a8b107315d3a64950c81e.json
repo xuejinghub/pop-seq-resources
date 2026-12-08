@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12284-020-00424-1",
+  "doi": "10.1186/s12284-020-00424-1",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Genome Wide Association Study Pinpoints Key Agronomic QTLs in African Rice Oryza glaberrima",
+  "authors": "Philippe Cubry, Hélène Pidon, Kim Nhung Ta, Christine Tranchant-Dubreuil, Anne-Céline Thuillet, Maria Holzinger, Hélène Adam, Honoré Kam, Harold Chrestin, Alain Ghesquière, Olivier François, François Sabot, Yves Vigouroux, Laurence Albar, Stefan Jouannic",
+  "journal": "Rice",
+  "published": "2020-09-16",
+  "kind": "publication",
+  "url": "https://doi.org/10.1186/s12284-020-00424-1",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/2020.01.07.897298"
+    }
+  ]
+}

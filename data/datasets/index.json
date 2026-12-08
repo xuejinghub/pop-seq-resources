@@ -2874,7 +2874,8 @@
     "depth": "",
     "reference": "",
     "articles": [
-      "10.1093/dnares/dsw013"
+      "10.1093/dnares/dsw013",
+      "10.1186/s12864-019-5628-y"
     ],
     "evidence": "Public raw-read subset of a larger 75-genome cattle analysis; array CGH excluded. Count is the archive WGS sample count, not a study-wide individual count.",
     "archive_species_counts": {
@@ -7855,6 +7856,75 @@
     "evidence": "",
     "archive_species_counts": {
       "Equus caballus": 37
+    },
+    "geography": false,
+    "sampling_metadata": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA555149",
+    "species": "Mus musculus",
+    "title": "Cytosine base editor 4 but not adenine base editor generates off-target mutations in mouse embryos.",
+    "count": 44,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA555149",
+    "design": [
+      "家系"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1038/s42003-019-0745-3"
+    ],
+    "evidence": "",
+    "archive_species_counts": {
+      "Mus musculus": 44
+    },
+    "geography": false,
+    "sampling_metadata": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA961225",
+    "species": "Gallus gallus",
+    "title": "Mapping and Functional Dissection of the Rumpless Trait in Piao Chicken Identifies a Causal Loss of Function Mutation in the Novel Gene Rum.",
+    "count": 73,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA961225",
+    "design": [
+      "家系"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1093/molbev/msad273"
+    ],
+    "evidence": "",
+    "archive_species_counts": {
+      "Gallus gallus": 73
+    },
+    "geography": false,
+    "sampling_metadata": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA961733",
+    "species": "Canis lupus familiaris",
+    "title": "Naturally occurring canine laminopathy leading to a dilated and fibrosing cardiomyopathy in the Nova Scotia Duck Tolling Retriever.",
+    "count": 29,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA961733",
+    "design": [
+      "家系"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1038/s41598-023-46601-2"
+    ],
+    "evidence": "",
+    "archive_species_counts": {
+      "Canis lupus familiaris": 29
     },
     "geography": false,
     "sampling_metadata": false,

@@ -10,15 +10,72 @@
   "published": "2014-08-23",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/25150411/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "statement located",
+  "availability_location": "sec[32]",
   "design_hint": "pedigree",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4158123/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "7f547380f83ffb8f9fb81ad1720435f610d4d34791d62e9edd61a40c0d1e5a10"
+    }
+  ],
+  "projects": [
+    {
+      "project": "SRP044316",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4158123/fullTextXML",
+      "locator": "body/p[64]"
+    },
+    {
+      "project": "SRP044316",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4158123/fullTextXML",
+      "locator": "body/p[84]"
+    },
+    {
+      "project": "SRP044316",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4158123/fullTextXML",
+      "locator": "sec[33]"
+    },
+    {
+      "project": "SRP044316",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4158123/fullTextXML",
+      "locator": "sec[43]"
+    },
+    {
+      "project": "SRP044343",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4158123/fullTextXML",
+      "locator": "body/p[64]"
+    },
+    {
+      "project": "SRP044343",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4158123/fullTextXML",
+      "locator": "body/p[84]"
+    },
+    {
+      "project": "SRP044343",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4158123/fullTextXML",
+      "locator": "sec[33]"
+    },
+    {
+      "project": "SRP044343",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4158123/fullTextXML",
+      "locator": "sec[43]"
+    }
+  ],
+  "versions": [],
+  "manifest": "97e05ca65504add3401856c2-samples.tsv"
 }

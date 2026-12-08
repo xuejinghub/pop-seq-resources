@@ -32,18 +32,18 @@ SAMN21971286		Betta splendens
 SAMN21971287		Bubo scandiacus		
 SAMN21971288		Bubo scandiacus		
 SAMN21971289		Bubo scandiacus		
-SAMN21971290		Canis lupus familiaris		
-SAMN21971291		Canis lupus familiaris		
-SAMN21971292		Canis lupus familiaris		
-SAMN21971293		Canis lupus familiaris		
-SAMN21971294		Canis lupus familiaris		
-SAMN21971295		Canis lupus familiaris		
-SAMN21971296		Capra hircus		
-SAMN21971297		Capra hircus		
-SAMN21971298		Capra hircus		
-SAMN21971299		Capra hircus		
-SAMN21971300		Capra hircus		
-SAMN21971301		Capra hircus		
+SAMN21971290	dog_1	Canis lupus familiaris	male	
+SAMN21971291	dog_2	Canis lupus familiaris	female	
+SAMN21971292	dog_3a	Canis lupus familiaris		
+SAMN21971293	dog_3b	Canis lupus familiaris		
+SAMN21971294	dog_3c	Canis lupus familiaris		
+SAMN21971295	dog_3d	Canis lupus familiaris		
+SAMN21971296	goat_1	Capra hircus	male	
+SAMN21971297	goat_2a	Capra hircus	female	
+SAMN21971298	goat_2c	Capra hircus	female	
+SAMN21971299	goat_3a	Capra hircus	female	
+SAMN21971300	goat_3c.1	Capra hircus	female	
+SAMN21971301	goat_3c.2	Capra hircus	female	
 SAMN21971302		Cavia aperea		
 SAMN21971303		Cavia aperea		
 SAMN21971304		Cavia aperea		
@@ -59,12 +59,12 @@ SAMN21971313		Cavia aperea
 SAMN21971314		Ceratotherium simum simum		
 SAMN21971315		Ceratotherium simum simum		
 SAMN21971316		Ceratotherium simum simum		
-SAMN21971317		Cervus hanglu yarkandensis		
-SAMN21971318		Cervus hanglu yarkandensis		
-SAMN21971319		Cervus hanglu yarkandensis		
-SAMN21971320		Cervus nippon		
-SAMN21971321		Cervus nippon		
-SAMN21971322		Cervus nippon		
+SAMN21971317	red.d_1	Cervus hanglu yarkandensis	male	
+SAMN21971318	red.d_2	Cervus hanglu yarkandensis	female	
+SAMN21971319	red.d_3	Cervus hanglu yarkandensis	male	
+SAMN21971320	sika_1	Cervus nippon	male	
+SAMN21971321	sika_2	Cervus nippon	female	
+SAMN21971322	sika_3	Cervus nippon	female	
 SAMN21971323		Chauna torquata		
 SAMN21971324		Chauna torquata		
 SAMN21971325		Chauna torquata		
@@ -120,21 +120,21 @@ SAMN21971374		Cyprinus carpio
 SAMN21971375		Eublepharis macularius		
 SAMN21971376		Eublepharis macularius		
 SAMN21971377		Eublepharis macularius		
-SAMN21971378		Felis catus		
-SAMN21971379		Felis catus		
-SAMN21971380		Felis catus		
+SAMN21971378	cat_1	Felis catus	male	
+SAMN21971379	cat_2	Felis catus	female	
+SAMN21971380	cat_3	Felis catus	male	
 SAMN21971381		Fukomys damarensis		
 SAMN21971382		Fukomys damarensis		
 SAMN21971383		Fukomys damarensis		
 SAMN21971384		Fukomys damarensis		
 SAMN21971385		Fukomys damarensis		
 SAMN21971386		Fukomys damarensis		
-SAMN21971387		Gallus gallus		
-SAMN21971388		Gallus gallus		
-SAMN21971389		Gallus gallus		
-SAMN21971390		Giraffa camelopardalis		
-SAMN21971391		Giraffa camelopardalis		
-SAMN21971392		Giraffa camelopardalis		
+SAMN21971387	chicken_1	Gallus gallus	male	
+SAMN21971388	chicken_2	Gallus gallus	female	
+SAMN21971389	chicken_3	Gallus gallus		
+SAMN21971390	giraf_1	Giraffa camelopardalis	male	
+SAMN21971391	giraf_2	Giraffa camelopardalis	female	
+SAMN21971392	giraf_3	Giraffa camelopardalis	male	
 SAMN21971393		Gyps fulvus		
 SAMN21971394		Gyps fulvus		
 SAMN21971395		Gyps fulvus		
@@ -169,30 +169,30 @@ SAMN21971423		Mandrillus leucophaeus
 SAMN21971424		Mandrillus leucophaeus		
 SAMN21971425		Mandrillus leucophaeus		
 SAMN21971426		Mandrillus leucophaeus		
-SAMN21971427		Monodelphis domestica		
-SAMN21971428		Monodelphis domestica		
-SAMN21971429		Monodelphis domestica		
-SAMN21971430		Moschus berezovskii		
-SAMN21971431		Moschus berezovskii		
-SAMN21971432		Moschus berezovskii		
-SAMN21971433		Mus musculus		
-SAMN21971434		Mus musculus		
-SAMN21971435		Mus musculus		
+SAMN21971427	oppossum_1	Monodelphis domestica		
+SAMN21971428	oppossum_2	Monodelphis domestica		
+SAMN21971429	oppossum_3	Monodelphis domestica		
+SAMN21971430	musk_1	Moschus berezovskii	male	
+SAMN21971431	musk_2	Moschus berezovskii	female	
+SAMN21971432	musk_3	Moschus berezovskii		
+SAMN21971433	mouse_1	Mus musculus	male	
+SAMN21971434	mouse_2	Mus musculus	female	
+SAMN21971435	mouse_3	Mus musculus		
 SAMN21971436		Neogale vison		
 SAMN21971437		Neogale vison		
 SAMN21971438		Neogale vison		
 SAMN21971439		Odobenus rosmarus		
 SAMN21971440		Odobenus rosmarus		
 SAMN21971441		Odobenus rosmarus		
-SAMN21971442		Orcinus orca		
-SAMN21971443		Orcinus orca		
-SAMN21971444		Orcinus orca		
-SAMN21971448		Panthera pardus		
-SAMN21971449		Panthera pardus		
-SAMN21971450		Panthera pardus		
-SAMN21971451		Panthera tigris		
-SAMN21971452		Panthera tigris		
-SAMN21971453		Panthera tigris		
+SAMN21971442	orca_1	Orcinus orca	male	
+SAMN21971443	orca_2	Orcinus orca	female	
+SAMN21971444	orca_3	Orcinus orca		
+SAMN21971448	leopard_1	Panthera pardus	male	
+SAMN21971449	leopard_2	Panthera pardus	female	
+SAMN21971450	leopard_3	Panthera pardus		
+SAMN21971451	tiger_1	Panthera tigris	male	
+SAMN21971452	tiger_2	Panthera tigris	female	
+SAMN21971453	tiger_3	Panthera tigris	male	
 SAMN21971454		Paralichthys olivaceus		
 SAMN21971455		Paralichthys olivaceus		
 SAMN21971456		Paralichthys olivaceus		
@@ -223,14 +223,14 @@ SAMN21971480		Procavia capensis
 SAMN21971481		Procavia capensis		
 SAMN21971482		Procavia capensis		
 SAMN21971483		Procavia capensis		
-SAMN21971484		Pygoscelis adeliae		
-SAMN21971485		Pygoscelis adeliae		
-SAMN21971486		Pygoscelis adeliae		
-SAMN21971487		Rangifer tarandus		
-SAMN21971488		Rangifer tarandus		
-SAMN21971489		Rangifer tarandus		
-SAMN21971490		Rangifer tarandus		
-SAMN21971491		Rangifer tarandus		
+SAMN21971484	ad.peng_1	Pygoscelis adeliae	male	
+SAMN21971485	ad.peng_2	Pygoscelis adeliae	female	
+SAMN21971486	ad.peng_3	Pygoscelis adeliae		
+SAMN21971487	r.deer_1	Rangifer tarandus	male	
+SAMN21971488	r.deer_2a	Rangifer tarandus	female	
+SAMN21971489	r.deer_2b	Rangifer tarandus	female	
+SAMN21971490	r.deer_3a	Rangifer tarandus		
+SAMN21971491	r.deer_3b	Rangifer tarandus		
 SAMN21971492		Rhea pennata		
 SAMN21971493		Rhea pennata		
 SAMN21971494		Rhea pennata		
@@ -245,9 +245,9 @@ SAMN21971502		Saimiri boliviensis boliviensis
 SAMN21971503		Saimiri boliviensis boliviensis		
 SAMN21971504		Saimiri boliviensis boliviensis		
 SAMN21971505		Saimiri boliviensis boliviensis		
-SAMN21971506		Salmo salar		
-SAMN21971507		Salmo salar		
-SAMN21971508		Salmo salar		
+SAMN21971506	salm_1	Salmo salar	male	
+SAMN21971507	salm_2	Salmo salar	female	
+SAMN21971508	salm_3	Salmo salar		
 SAMN21971509		Sarcophilus harrisii		
 SAMN21971510		Sarcophilus harrisii		
 SAMN21971511		Sarcophilus harrisii		
@@ -261,15 +261,15 @@ SAMN21971518		Saxicola maurus
 SAMN21971519		Sphaerodactylus inigoi		
 SAMN21971520		Sphaerodactylus inigoi		
 SAMN21971521		Sphaerodactylus inigoi		
-SAMN21971522		Sus scrofa		
-SAMN21971523		Sus scrofa		
-SAMN21971524		Sus scrofa		
-SAMN21971525		Sus scrofa		
-SAMN21971526		Sus scrofa		
-SAMN21971527		Sus scrofa		
-SAMN21971528		Sus scrofa		
-SAMN21971529		Sus scrofa		
-SAMN21971530		Sus scrofa		
+SAMN21971522	pig_1	Sus scrofa	male	
+SAMN21971523	pig_2	Sus scrofa	female	
+SAMN21971524	pig_3a	Sus scrofa		
+SAMN21971525	pig_3b	Sus scrofa		
+SAMN21971526	pig_3c	Sus scrofa		
+SAMN21971527	pig_3d	Sus scrofa		
+SAMN21971528	pig_3e	Sus scrofa		
+SAMN21971529	pig_3f	Sus scrofa		
+SAMN21971530	pig_3g	Sus scrofa		
 SAMN21971531		Syngnathus scovelli		
 SAMN21971532		Syngnathus scovelli		
 SAMN21971533		Syngnathus scovelli		
@@ -278,11 +278,11 @@ SAMN21971535		Syngnathus scovelli
 SAMN21971536		Syngnathus scovelli		
 SAMN21971537		Syngnathus scovelli		
 SAMN21971538		Syngnathus scovelli		
-SAMN21971539		Taeniopygia guttata		
-SAMN21971540		Taeniopygia guttata		
-SAMN21971541		Taeniopygia guttata		
-SAMN21971542		Taeniopygia guttata		
-SAMN21971543		Taeniopygia guttata		
+SAMN21971539	z.finch_1b	Taeniopygia guttata	male	
+SAMN21971540	z.finch_2c	Taeniopygia guttata	female	
+SAMN21971541	z.finch_2d	Taeniopygia guttata	female	
+SAMN21971542	z.finch_3c	Taeniopygia guttata	female	
+SAMN21971543	z.finch_3d	Taeniopygia guttata	female	
 SAMN21971544		Tapirus indicus		
 SAMN21971545		Tapirus indicus		
 SAMN21971546		Tapirus indicus		
@@ -300,12 +300,12 @@ SAMN21971557		Tupaia belangeri chinensis
 SAMN21971558		Tupaia belangeri chinensis		
 SAMN21971559		Tupaia belangeri chinensis		
 SAMN21971560		Tupaia belangeri chinensis		
-SAMN21971561		Turdus merula		
-SAMN21971562		Turdus merula		
-SAMN21971563		Turdus merula		
-SAMN21971564		Turdus merula		
-SAMN21971565		Turdus merula		
-SAMN21971566		Turdus merula		
+SAMN21971561	blackbird_1	Turdus merula	male	
+SAMN21971562	blackbird_2	Turdus merula	female	
+SAMN21971563	blackbird_3a	Turdus merula		
+SAMN21971564	blackbird_3b	Turdus merula		
+SAMN21971565	blackbird_3c	Turdus merula		
+SAMN21971566	blackbird_3d	Turdus merula		
 SAMN21971567		Tursiops truncatus		
 SAMN21971568		Tursiops truncatus		
 SAMN21971569		Tursiops truncatus		

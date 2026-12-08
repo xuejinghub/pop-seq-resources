@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1093/gbe/evaf142",
+  "doi": "10.1093/gbe/evaf142",
+  "pmid": null,
+  "pmcid": null,
+  "title": "From macro to micro: De novo genomes of Aedes mosquitoes enable comparative genomics among close and distant relatives",
+  "authors": "Gen Morinaga, Darío Balcazar, Athanase Badolo, Diana Iyaloo, Luciano Tantely, Theo Mouillaud, Maria Sharakhova, Scott M Geib, Christophe Paupy, Diego Ayala, Jeffrey R Powell, Andrea Gloria-Soria, John Soghigian",
+  "journal": "Genome Biology and Evolution",
+  "published": "2025-07-12",
+  "kind": "publication",
+  "url": "https://doi.org/10.1093/gbe/evaf142",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": null,
+  "design_field": null,
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/2025.01.13.632753"
+    }
+  ]
+}

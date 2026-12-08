@@ -10,6 +10,10 @@
   "biosample_relationships": [],
   "articles": [
     {
+      "paper": "doi:10.1186/s12864-019-5628-y",
+      "relation": "data availability statement"
+    },
+    {
       "paper": "doi:10.1186/s13028-026-00896-z",
       "relation": "mentioned in full text"
     }

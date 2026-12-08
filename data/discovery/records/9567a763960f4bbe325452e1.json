@@ -23,23 +23,19 @@
   "versions": [
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pone.0276309.g001"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0276309.g002"
-    },
-    {
-      "relation": "has-part",
       "target": "10.1371/journal.pone.0276309.g003"
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pone.0276309.g004"
+      "target": "10.1371/journal.pone.0276309.s009"
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pone.0276309.g005"
+      "target": "10.1371/journal.pone.0276309.s010"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0276309.s001"
     },
     {
       "relation": "has-part",
@@ -51,11 +47,7 @@
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pone.0276309.s001"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0276309.s002"
+      "target": "10.1371/journal.pone.0276309.g004"
     },
     {
       "relation": "has-part",
@@ -63,19 +55,19 @@
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pone.0276309.s004"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pone.0276309.s005"
-    },
-    {
-      "relation": "has-part",
       "target": "10.1371/journal.pone.0276309.s006"
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pone.0276309.s007"
+      "target": "10.1371/journal.pone.0276309.g005"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0276309.g002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0276309.s004"
     },
     {
       "relation": "has-part",
@@ -83,11 +75,19 @@
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pone.0276309.s009"
+      "target": "10.1371/journal.pone.0276309.s005"
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pone.0276309.s010"
+      "target": "10.1371/journal.pone.0276309.g001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0276309.s007"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pone.0276309.s002"
     }
   ]
 }

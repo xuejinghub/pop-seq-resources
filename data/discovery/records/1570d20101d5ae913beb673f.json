@@ -1,0 +1,77 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fgene.2022.825652",
+  "doi": "10.3389/fgene.2022.825652",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Population Genetic Analysis of Aedes aegypti Mosquitoes From Sudan Revealed Recent Independent Colonization Events by the Two Subspecies",
+  "authors": "Mohammed-Ahmed B. Elnour, Andrea Gloria-Soria, Rasha S. Azrag, Abeer M. Alkhaibari, Jeffrey R. Powell, Bashir Salim",
+  "journal": "Frontiers in Genetics",
+  "published": "2022-02-14",
+  "kind": "publication",
+  "url": "https://doi.org/10.3389/fgene.2022.825652",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.825652.s001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.825652.s002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.825652.s003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.825652.s004"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.825652.s005"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.825652.s006"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.825652.s007"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.825652.s008"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.825652.s009"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.825652.s010"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.825652.s011"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.825652.s012"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fgene.2022.825652.s013"
+    }
+  ]
+}

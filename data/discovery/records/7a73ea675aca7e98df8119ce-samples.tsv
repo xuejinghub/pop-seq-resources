@@ -1,0 +1,6 @@
+﻿subject	attribute	value	source	locator	license
+SRR16079857	accession mentioned	SRR16079857	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9327509/fullTextXML	body/p[22]	CC BY 4.0
+assembly mention	assembly accession	GCA_021534815.1	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9327509/fullTextXML	body/p[23]	CC BY 4.0
+cohort mention	reported individuals	221	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9327509/fullTextXML	body/p[7]	CC BY 4.0
+cohort mention	reported individuals	240	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9327509/fullTextXML	body/p[7]	CC BY 4.0
+cohort mention	reported offspring	146	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9327509/fullTextXML	body/p[7]	CC BY 4.0

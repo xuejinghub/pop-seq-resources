@@ -23,11 +23,7 @@
   "versions": [
     {
       "relation": "has-part",
-      "target": "10.3389/fimmu.2021.737332.s001"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.3389/fimmu.2021.737332.s002"
+      "target": "10.3389/fimmu.2021.737332.s005"
     },
     {
       "relation": "has-part",
@@ -35,11 +31,15 @@
     },
     {
       "relation": "has-part",
-      "target": "10.3389/fimmu.2021.737332.s004"
+      "target": "10.3389/fimmu.2021.737332.s002"
     },
     {
       "relation": "has-part",
-      "target": "10.3389/fimmu.2021.737332.s005"
+      "target": "10.3389/fimmu.2021.737332.s001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fimmu.2021.737332.s004"
     }
   ]
 }

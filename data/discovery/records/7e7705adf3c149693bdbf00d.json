@@ -1,0 +1,97 @@
+{
+  "type": "paper",
+  "id": "doi:10.1371/journal.pgen.1001336",
+  "doi": "10.1371/journal.pgen.1001336",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Population-Based Resequencing of Experimentally Evolved Populations Reveals the Genetic Basis of Body Size Variation in Drosophila melanogaster",
+  "authors": "Thomas L. Turner, Andrew D. Stewart, Andrew T. Fields, William R. Rice, Aaron M. Tarone",
+  "journal": "PLoS Genetics",
+  "published": "2011-03-17",
+  "kind": "publication",
+  "url": "https://doi.org/10.1371/journal.pgen.1001336",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.g001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.g002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.g003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.g004"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.g005"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.t001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.s001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.s002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.s003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.s004"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.s005"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.s006"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.s007"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.s008"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.s009"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.s010"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.s011"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.s012"
+    }
+  ]
+}
