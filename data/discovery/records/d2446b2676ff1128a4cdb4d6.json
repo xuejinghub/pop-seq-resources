@@ -26,7 +26,7 @@
       "depth": "17.1× mean coverage across the 1,096 genomes in the study"
     }
   ],
-  "sample_fact_rows": 2619,
+  "sample_fact_rows": 5220,
   "evidence_documents": [
     {
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10447580.1/41467_2023_40434_MOESM4_ESM.xlsx",
@@ -63,6 +63,36 @@
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "d7de05c5616292aab77701dd44811afbe01b852e1219958dd68ca545a9b2138a"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10447580/supplementaryFiles",
+      "kind": "supplement: 41467_2023_40434_MOESM4_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "d1a3a4ea51bc0cfc846cf99552a86bc07fa03c24ef619eb44f5d4cdaa812c3da"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10447580/supplementaryFiles",
+      "kind": "supplement: 41467_2023_40434_MOESM5_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "92c1778b41c5898fbf96a327a67ab1409c49ae50c111e5637567dd3be9be5218"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10447580/supplementaryFiles",
+      "kind": "supplement: 41467_2023_40434_MOESM6_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "9b89a6c8ad32859181f4b3e007f7722b1bcba656da36dd95d67c6e508ecf7c28"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10447580/supplementaryFiles",
+      "kind": "supplement: 41467_2023_40434_MOESM7_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "48ef076c995d48a06d204791ec0ac3df5d2956af42260608ae7947d6c5e3d868"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10447580/supplementaryFiles",
+      "kind": "supplement: 41467_2023_40434_MOESM8_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "d81466e58ce11469444dad4c6319eebe2ea62ec9a5ed543cf77bbd0b7fae81cc"
     }
   ],
   "projects": [

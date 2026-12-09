@@ -10,15 +10,66 @@
   "published": "2022-08-22",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/36426132/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[26]",
   "design_hint": "pedigree",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 7,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9679249/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "8f57de69b0573a1a2a63d63d0f00f09f4ab58b5f07effc9f7ce97a2de53b67b0"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA376014",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9679249/fullTextXML",
+      "locator": "body/p[41]"
+    },
+    {
+      "project": "PRJNA629593",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9679249/fullTextXML",
+      "locator": "body/p[41]"
+    },
+    {
+      "project": "PRJNA772088",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9679249/fullTextXML",
+      "locator": "body/p[17]"
+    },
+    {
+      "project": "PRJNA772111",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9679249/fullTextXML",
+      "locator": "body/p[55]"
+    },
+    {
+      "project": "PRJNA772111",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9679249/fullTextXML",
+      "locator": "body/p[62]"
+    },
+    {
+      "project": "PRJNA772111",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9679249/fullTextXML",
+      "locator": "sec[26]"
+    },
+    {
+      "project": "PRJNA772111",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9679249/fullTextXML",
+      "locator": "sec[31]"
+    }
+  ],
+  "versions": [],
+  "manifest": "dbdf06c8cb31bb5274c1b63d-samples.tsv"
 }

@@ -13,12 +13,24 @@
   "license": "CC BY 4.0",
   "fulltext": "open full text processed",
   "availability": "statement located",
-  "availability_location": "sec[29]",
+  "availability_location": "notes[3]",
   "design_hint": "pedigree",
   "design_field": "abstract",
   "datasets": [],
   "sample_fact_rows": 0,
   "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9190149.1/PMC9190149.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "2c804b165c1829e9d74c29d194c6f3dda83d686bb1d702cb6f40f024e015cd6b"
+    },
+    {
+      "source": "https://static-content.springer.com/esm/art%3A10.1186%2Fs12870-022-03677-8/MediaObjects/12870_2022_3677_MOESM5_ESM.xlsx",
+      "kind": "supplement: 12870_2022_3677_MOESM5_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "6309992a6d524913f04898ff148a4086f9a077b16ca21f56581a07f13d474f2f"
+    },
     {
       "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9190149/fullTextXML",
       "kind": "JATS full text",

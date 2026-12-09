@@ -23,19 +23,19 @@
   "versions": [
     {
       "relation": "has-preprint",
-      "target": "10.21203/rs.3.rs-23848/v1"
-    },
-    {
-      "relation": "has-preprint",
-      "target": "10.21203/rs.3.rs-23848/v2"
-    },
-    {
-      "relation": "has-preprint",
       "target": "10.21203/rs.3.rs-23848/v3"
     },
     {
       "relation": "has-preprint",
       "target": "10.21203/rs.3.rs-23848/v4"
+    },
+    {
+      "relation": "has-preprint",
+      "target": "10.21203/rs.3.rs-23848/v1"
+    },
+    {
+      "relation": "has-preprint",
+      "target": "10.21203/rs.3.rs-23848/v2"
     }
   ]
 }

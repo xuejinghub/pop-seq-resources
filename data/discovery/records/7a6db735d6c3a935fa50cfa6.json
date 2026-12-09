@@ -22,12 +22,16 @@
   "projects": [],
   "versions": [
     {
-      "relation": "is-preprint-of",
-      "target": "10.1371/journal.pbio.3003680"
+      "relation": "has-review",
+      "target": "10.15252/rc.2025780866"
     },
     {
       "relation": "has-review",
-      "target": "10.15252/rc.2025780866"
+      "target": "10.15252/rc.2025401882"
+    },
+    {
+      "relation": "is-preprint-of",
+      "target": "10.1371/journal.pbio.3003680"
     },
     {
       "relation": "has-review",
@@ -36,10 +40,6 @@
     {
       "relation": "has-review",
       "target": "10.15252/rc.2025311394"
-    },
-    {
-      "relation": "has-review",
-      "target": "10.15252/rc.2025401882"
     }
   ]
 }

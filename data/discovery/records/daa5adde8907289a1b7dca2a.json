@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1007/s10592-025-01681-7",
+  "doi": "10.1007/s10592-025-01681-7",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Unveiling population dynamics and diversity in two European brown bear (Ursus arctos) populations through non-invasive SNP genotyping",
+  "authors": "Natalia Sastre, Olga Francino, Anna Mercadé, Marina Cabases, David Cubero, Santiago Palazón, Daniel Pinto, Armand Sanchez, Joaquim Casellas",
+  "journal": "Conservation Genetics",
+  "published": "2025-03-06",
+  "kind": "publication",
+  "url": "https://doi.org/10.1007/s10592-025-01681-7",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.21203/rs.3.rs-4330968/v1"
+    }
+  ]
+}

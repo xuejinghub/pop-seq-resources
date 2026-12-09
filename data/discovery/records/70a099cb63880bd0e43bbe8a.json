@@ -10,15 +10,72 @@
   "published": "2022-Mar-29",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/35348671/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[16]",
   "design_hint": "pedigree",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 23,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8963300/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "73c8efd66ad07a350d8c3fcd9277a24e555868db4a8491bf096efc068b160030"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA512907",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8963300/fullTextXML",
+      "locator": "body/p[106]"
+    },
+    {
+      "project": "PRJNA512907",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8963300/fullTextXML",
+      "locator": "body/p[51]"
+    },
+    {
+      "project": "PRJNA512907",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8963300/fullTextXML",
+      "locator": "sec[16]"
+    },
+    {
+      "project": "PRJNA512907",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8963300/fullTextXML",
+      "locator": "sec[28]"
+    },
+    {
+      "project": "PRJNA554936",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8963300/fullTextXML",
+      "locator": "body/p[106]"
+    },
+    {
+      "project": "PRJNA554936",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8963300/fullTextXML",
+      "locator": "body/p[51]"
+    },
+    {
+      "project": "PRJNA554936",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8963300/fullTextXML",
+      "locator": "sec[16]"
+    },
+    {
+      "project": "PRJNA554936",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8963300/fullTextXML",
+      "locator": "sec[28]"
+    }
+  ],
+  "versions": [],
+  "manifest": "70a099cb63880bd0e43bbe8a-samples.tsv"
 }

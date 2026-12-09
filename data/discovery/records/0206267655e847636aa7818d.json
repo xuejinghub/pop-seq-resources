@@ -20,5 +20,102 @@
   "sample_fact_rows": 0,
   "evidence_documents": [],
   "projects": [],
-  "versions": []
+  "versions": [
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.g001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.g002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.g003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.t001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.t002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.s001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.s002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.s003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.s004"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.s005"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.s006"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.s007"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.s008"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.s009"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.s010"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.s011"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.s012"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.s013"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.s014"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.s015"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.s016"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.s017"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.s018"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1004562.s019"
+    }
+  ]
 }

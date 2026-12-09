@@ -23,31 +23,7 @@
   "versions": [
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pgen.1001336.g001"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pgen.1001336.g002"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pgen.1001336.g003"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pgen.1001336.g004"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pgen.1001336.g005"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pgen.1001336.t001"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pgen.1001336.s001"
+      "target": "10.1371/journal.pgen.1001336.s004"
     },
     {
       "relation": "has-part",
@@ -55,31 +31,23 @@
     },
     {
       "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.t001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.s012"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.g003"
+    },
+    {
+      "relation": "has-part",
       "target": "10.1371/journal.pgen.1001336.s003"
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pgen.1001336.s004"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pgen.1001336.s005"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pgen.1001336.s006"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pgen.1001336.s007"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pgen.1001336.s008"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pgen.1001336.s009"
+      "target": "10.1371/journal.pgen.1001336.s001"
     },
     {
       "relation": "has-part",
@@ -87,11 +55,43 @@
     },
     {
       "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.s005"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.g001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.s008"
+    },
+    {
+      "relation": "has-part",
       "target": "10.1371/journal.pgen.1001336.s011"
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pgen.1001336.s012"
+      "target": "10.1371/journal.pgen.1001336.g004"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.s006"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.g005"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.s009"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.g002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pgen.1001336.s007"
     }
   ]
 }

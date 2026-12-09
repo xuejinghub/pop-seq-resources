@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12864-020-06887-2",
+  "doi": "10.1186/s12864-020-06887-2",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Comparative population genomic analysis uncovers novel genomic footprints and genes associated with small body size in Chinese pony",
+  "authors": "Hojjat Asadollahpour Nanaei, Ali Esmailizadeh, Ahmad Ayatollahi Mehrgardi, Jianlin Han, Dong-Dong Wu, Yan Li, Ya-Ping Zhang",
+  "journal": "BMC Genomics",
+  "published": "2020-07-20",
+  "kind": "publication",
+  "url": "https://doi.org/10.1186/s12864-020-06887-2",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.21203/rs.3.rs-21864/v1"
+    }
+  ]
+}
