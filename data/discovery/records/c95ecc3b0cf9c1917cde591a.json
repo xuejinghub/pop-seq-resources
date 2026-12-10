@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1038/s41467-022-28605-0",
+  "doi": "10.1038/s41467-022-28605-0",
+  "pmid": null,
+  "pmcid": null,
+  "title": "A cattle graph genome incorporating global breed diversity",
+  "authors": "A. Talenti, J. Powell, J. D. Hemmink, E. A. J. Cook, D. Wragg, S. Jayaraman, E. Paxton, C. Ezeasor, E. T. Obishakin, E. R. Agusi, A. Tijjani, W. Amanyire, D. Muhanguzi, K. Marshall, A. Fisch, B. R. Ferreira, A. Qasim, U. Chaudhry, P. Wiener, P. Toye, L. J. Morrison, T. Connelley, J. G. D. Prendergast",
+  "journal": "Nature Communications",
+  "published": "2022-02-17",
+  "kind": "publication",
+  "url": "https://doi.org/10.1038/s41467-022-28605-0",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/2021.06.23.449389"
+    }
+  ]
+}

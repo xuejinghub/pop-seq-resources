@@ -1,0 +1,89 @@
+{
+  "type": "paper",
+  "id": "doi:10.1371/journal.pntd.0010355",
+  "doi": "10.1371/journal.pntd.0010355",
+  "pmid": null,
+  "pmcid": null,
+  "title": "High DDT resistance without apparent association to kdr and Glutathione-S-transferase (GST) gene mutations in Aedes aegypti population at hotel compounds in Zanzibar",
+  "authors": "Ayubo Kampango, Emma F. Hocke, Helle Hansson, Peter Furu, Khamis A. Haji, Jean-Philippe David, Flemming Konradsen, Fatma Saleh, Christopher W. Weldon, Karin L. Schiøler, Michael Alifrangis",
+  "journal": "PLOS Neglected Tropical Diseases",
+  "published": "2022-05-16",
+  "kind": "publication",
+  "url": "https://doi.org/10.1371/journal.pntd.0010355",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.g001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.g002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.g003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.t001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.s001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.s002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.s003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.s004"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.s005"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.s006"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.s007"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.s008"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.r001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.r002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.r003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.r004"
+    }
+  ]
+}

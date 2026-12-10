@@ -1,0 +1,41 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12864-019-6262-4",
+  "doi": "10.1186/s12864-019-6262-4",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Genome sequence of the model rice variety KitaakeX",
+  "authors": "Rashmi Jain, Jerry Jenkins, Shengqiang Shu, Mawsheng Chern, Joel A. Martin, Dario Copetti, Phat Q. Duong, Nikki T. Pham, David A. Kudrna, Jayson Talag, Wendy S. Schackwitz, Anna M. Lipzen, David Dilworth, Diane Bauer, Jane Grimwood, Catherine R. Nelson, Feng Xing, Weibo Xie, Kerrie W. Barry, Rod A. Wing, Jeremy Schmutz, Guotian Li, Pamela C. Ronald",
+  "journal": "BMC Genomics",
+  "published": "2019-11-27",
+  "kind": "publication",
+  "url": "https://doi.org/10.1186/s12864-019-6262-4",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "abstract",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.21203/rs.2.10528/v2"
+    },
+    {
+      "relation": "has-preprint",
+      "target": "10.1101/653089"
+    },
+    {
+      "relation": "has-preprint",
+      "target": "10.21203/rs.2.10528/v1"
+    },
+    {
+      "relation": "has-preprint",
+      "target": "10.21203/rs.2.10528/v3"
+    }
+  ]
+}

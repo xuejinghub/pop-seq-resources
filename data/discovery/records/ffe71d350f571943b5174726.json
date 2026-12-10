@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.3389/fpls.2021.655254",
+  "doi": "10.3389/fpls.2021.655254",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Development of GBTS and KASP Panels for Genetic Diversity, Population Structure, and Fingerprinting of a Large Collection of Broccoli (Brassica oleracea L. var. italica) in China",
+  "authors": "Yusen Shen, Jiansheng Wang, Ranjan K. Shaw, Huifang Yu, Xiaoguang Sheng, Zhenqing Zhao, Sujuan Li, Honghui Gu",
+  "journal": "Frontiers in Plant Science",
+  "published": "2021-06-04",
+  "kind": "publication",
+  "url": "https://doi.org/10.3389/fpls.2021.655254",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-part",
+      "target": "10.3389/fpls.2021.655254.s001"
+    }
+  ]
+}

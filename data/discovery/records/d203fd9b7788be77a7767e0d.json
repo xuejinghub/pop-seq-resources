@@ -23,7 +23,7 @@
   "versions": [
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pntd.0010935.g001"
+      "target": "10.1371/journal.pntd.0010935.s002"
     },
     {
       "relation": "has-part",
@@ -31,15 +31,7 @@
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pntd.0010935.t001"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pntd.0010935.t002"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pntd.0010935.t003"
+      "target": "10.1371/journal.pntd.0010935.s003"
     },
     {
       "relation": "has-part",
@@ -47,19 +39,27 @@
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pntd.0010935.s002"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pntd.0010935.s003"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pntd.0010935.s004"
+      "target": "10.1371/journal.pntd.0010935.t002"
     },
     {
       "relation": "has-part",
       "target": "10.1371/journal.pntd.0010935.s005"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010935.t001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010935.g001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010935.t003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010935.s004"
     }
   ]
 }

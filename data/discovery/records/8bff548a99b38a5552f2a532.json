@@ -1,0 +1,29 @@
+{
+  "type": "paper",
+  "id": "doi:10.1186/s12864-023-09473-4",
+  "doi": "10.1186/s12864-023-09473-4",
+  "pmid": null,
+  "pmcid": null,
+  "title": "Genomic virulence features of Beauveria bassiana as a biocontrol agent for the mountain pine beetle population",
+  "authors": "Janet X. Li, Kleinberg X. Fernandez, Carol Ritland, Sharon Jancsik, Daniel B. Engelhardt, Lauren Coombe, René L. Warren, Marco J. van Belkum, Allan L. Carroll, John C. Vederas, Joerg Bohlmann, Inanc Birol",
+  "journal": "BMC Genomics",
+  "published": "2023-07-10",
+  "kind": "publication",
+  "url": "https://doi.org/10.1186/s12864-023-09473-4",
+  "license": null,
+  "fulltext": "pending metadata",
+  "availability": null,
+  "availability_location": null,
+  "design_hint": "population",
+  "design_field": "title",
+  "datasets": [],
+  "sample_fact_rows": 0,
+  "evidence_documents": [],
+  "projects": [],
+  "versions": [
+    {
+      "relation": "has-preprint",
+      "target": "10.21203/rs.3.rs-2716279/v1"
+    }
+  ]
+}

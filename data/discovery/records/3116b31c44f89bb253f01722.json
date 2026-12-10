@@ -10,15 +10,54 @@
   "published": "2018-07-09",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/29985941/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[20]",
   "design_hint": "pedigree",
   "design_field": "title",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 4,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057650/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "6c7906727ed2757267969c5c5aace3ef7ca12b5b1f656dbb86e0992d5a4469d1"
+    }
+  ],
+  "projects": [
+    {
+      "project": "ERP024425",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057650/fullTextXML",
+      "locator": "body/p[150]"
+    },
+    {
+      "project": "ERP024425",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057650/fullTextXML",
+      "locator": "body/p[252]"
+    },
+    {
+      "project": "ERP024425",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057650/fullTextXML",
+      "locator": "body/p[31]"
+    },
+    {
+      "project": "ERP024425",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057650/fullTextXML",
+      "locator": "sec[20]"
+    },
+    {
+      "project": "ERP024425",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057650/fullTextXML",
+      "locator": "sec[26]"
+    }
+  ],
+  "versions": [],
+  "manifest": "3116b31c44f89bb253f01722-samples.tsv"
 }
