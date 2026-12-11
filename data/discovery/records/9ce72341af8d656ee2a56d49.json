@@ -23,10 +23,6 @@
   "versions": [
     {
       "relation": "has-preprint",
-      "target": "10.21203/rs.2.10528/v2"
-    },
-    {
-      "relation": "has-preprint",
       "target": "10.1101/653089"
     },
     {
@@ -36,6 +32,10 @@
     {
       "relation": "has-preprint",
       "target": "10.21203/rs.2.10528/v3"
+    },
+    {
+      "relation": "has-preprint",
+      "target": "10.21203/rs.2.10528/v2"
     }
   ]
 }

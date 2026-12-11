@@ -1,12 +1,13 @@
 {
   "type": "project",
   "id": "PRJEB53518",
-  "title": null,
-  "taxon": null,
+  "title": "IVF impacts rate of de novo structural variants",
+  "taxon": "Bos taurus",
   "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB53518",
-  "origin": "article mention",
-  "runs": 0,
-  "biosamples": 0,
+  "origin": "ENA",
+  "runs": 1228,
+  "biosamples": 742,
+  "biosamples_tsv": "3ed601fad60fd8cb30e95474-biosamples.tsv",
   "biosample_relationships": [],
   "articles": [
     {
@@ -17,5 +18,6 @@
       "paper": "doi:10.1186/s12864-023-09259-8",
       "relation": "data availability statement"
     }
-  ]
+  ],
+  "manifest": "3ed601fad60fd8cb30e95474-runs.tsv"
 }

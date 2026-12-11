@@ -16,7 +16,16 @@
   "availability_location": "sec[41]",
   "design_hint": "pedigree",
   "design_field": "abstract",
-  "datasets": [],
+  "datasets": [
+    {
+      "id": "PRJEB53518",
+      "taxon": "Bos taurus",
+      "count": 742,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB53518",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
   "sample_fact_rows": 14,
   "evidence_documents": [
     {

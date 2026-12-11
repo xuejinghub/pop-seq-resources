@@ -23,7 +23,7 @@
   "versions": [
     {
       "relation": "has-part",
-      "target": "10.3389/fpls.2024.1268847.s001"
+      "target": "10.3389/fpls.2024.1268847.s007"
     },
     {
       "relation": "has-part",
@@ -31,15 +31,11 @@
     },
     {
       "relation": "has-part",
-      "target": "10.3389/fpls.2024.1268847.s003"
-    },
-    {
-      "relation": "has-part",
       "target": "10.3389/fpls.2024.1268847.s004"
     },
     {
       "relation": "has-part",
-      "target": "10.3389/fpls.2024.1268847.s005"
+      "target": "10.3389/fpls.2024.1268847.s010"
     },
     {
       "relation": "has-part",
@@ -47,7 +43,7 @@
     },
     {
       "relation": "has-part",
-      "target": "10.3389/fpls.2024.1268847.s007"
+      "target": "10.3389/fpls.2024.1268847.s009"
     },
     {
       "relation": "has-part",
@@ -55,11 +51,15 @@
     },
     {
       "relation": "has-part",
-      "target": "10.3389/fpls.2024.1268847.s009"
+      "target": "10.3389/fpls.2024.1268847.s001"
     },
     {
       "relation": "has-part",
-      "target": "10.3389/fpls.2024.1268847.s010"
+      "target": "10.3389/fpls.2024.1268847.s003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.3389/fpls.2024.1268847.s005"
     }
   ]
 }

@@ -7839,6 +7839,52 @@
     "pedigree_view": ""
   },
   {
+    "id": "PRJEB53518",
+    "species": "Bos taurus",
+    "title": "High-resolution structural variants catalogue in a large-scale whole genome sequenced bovine family cohort data.",
+    "count": 742,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB53518",
+    "design": [
+      "家系"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1186/s12864-023-09259-8"
+    ],
+    "evidence": "",
+    "archive_species_counts": {
+      "Bos taurus": 742
+    },
+    "geography": false,
+    "sampling_metadata": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA230019",
+    "species": "Equus caballus",
+    "title": "Genome-Wide Assessment of Runs of Homozygosity by Whole-Genome Sequencing in Diverse Horse Breeds Worldwide.",
+    "count": 5,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA230019",
+    "design": [
+      "家系"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.3390/genes14061211"
+    ],
+    "evidence": "",
+    "archive_species_counts": {
+      "Equus caballus": 5
+    },
+    "geography": false,
+    "sampling_metadata": true,
+    "pedigree_view": ""
+  },
+  {
     "id": "PRJNA416233",
     "species": "Equus caballus",
     "title": "Genome-Wide Assessment of Runs of Homozygosity by Whole-Genome Sequencing in Diverse Horse Breeds Worldwide.",

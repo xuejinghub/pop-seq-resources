@@ -23,23 +23,7 @@
   "versions": [
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pntd.0010355.g001"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pntd.0010355.g002"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pntd.0010355.g003"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pntd.0010355.t001"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pntd.0010355.s001"
+      "target": "10.1371/journal.pntd.0010355.s006"
     },
     {
       "relation": "has-part",
@@ -47,27 +31,23 @@
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pntd.0010355.s003"
+      "target": "10.1371/journal.pntd.0010355.r004"
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pntd.0010355.s004"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pntd.0010355.s005"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pntd.0010355.s006"
-    },
-    {
-      "relation": "has-part",
-      "target": "10.1371/journal.pntd.0010355.s007"
+      "target": "10.1371/journal.pntd.0010355.g001"
     },
     {
       "relation": "has-part",
       "target": "10.1371/journal.pntd.0010355.s008"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.r003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.s004"
     },
     {
       "relation": "has-part",
@@ -79,11 +59,31 @@
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pntd.0010355.r003"
+      "target": "10.1371/journal.pntd.0010355.s003"
     },
     {
       "relation": "has-part",
-      "target": "10.1371/journal.pntd.0010355.r004"
+      "target": "10.1371/journal.pntd.0010355.g002"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.t001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.g003"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.s001"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.s007"
+    },
+    {
+      "relation": "has-part",
+      "target": "10.1371/journal.pntd.0010355.s005"
     }
   ]
 }
