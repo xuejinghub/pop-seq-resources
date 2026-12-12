@@ -1,17 +1,19 @@
 {
   "type": "project",
   "id": "PRJEB16012",
-  "title": null,
-  "taxon": null,
+  "title": "Whole genome sequences of dogs with varied disease phenotypes",
+  "taxon": "Canis lupus familiaris",
   "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB16012",
-  "origin": "article mention",
-  "runs": 0,
-  "biosamples": 0,
+  "origin": "ENA",
+  "runs": 1,
+  "biosamples": 1,
+  "biosamples_tsv": "8f3472eae1d3c8e7e21ae663-biosamples.tsv",
   "biosample_relationships": [],
   "articles": [
     {
       "paper": "doi:10.3390/genes13020334",
       "relation": "mentioned in full text"
     }
-  ]
+  ],
+  "manifest": "8f3472eae1d3c8e7e21ae663-runs.tsv"
 }

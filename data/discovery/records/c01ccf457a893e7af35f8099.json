@@ -20,10 +20,22 @@
   "sample_fact_rows": 1,
   "evidence_documents": [
     {
+      "source": "https://static-content.springer.com/esm/art%3A10.1186%2Fs12284-021-00535-3/MediaObjects/12284_2021_535_MOESM10_ESM.csv",
+      "kind": "supplement: 12284_2021_535_MOESM10_ESM.csv",
+      "license": "CC BY 4.0",
+      "sha256": "9d439411121381746c1735f4c34cfc039a3b6bacd5be1e599304e6e9231fc4a6"
+    },
+    {
       "source": "https://static-content.springer.com/esm/art%3A10.1186%2Fs12284-021-00535-3/MediaObjects/12284_2021_535_MOESM3_ESM.xlsx",
       "kind": "supplement: 12284_2021_535_MOESM3_ESM.xlsx",
       "license": "CC BY 4.0",
       "sha256": "ac43d3564cc386fc22ae6ae84be8beaad95d361d02d24f49619cee3b3acc24bf"
+    },
+    {
+      "source": "https://static-content.springer.com/esm/art%3A10.1186%2Fs12284-021-00535-3/MediaObjects/12284_2021_535_MOESM7_ESM.xlsx",
+      "kind": "supplement: 12284_2021_535_MOESM7_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "301c38fcc22a756b4be3a1ab3404754716f0178286c8a2b9f6dacefdec6e00d9"
     },
     {
       "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8590990/fullTextXML",

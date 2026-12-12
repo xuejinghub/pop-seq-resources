@@ -16,7 +16,16 @@
   "availability_location": "sec[12]",
   "design_hint": "pedigree",
   "design_field": "abstract",
-  "datasets": [],
+  "datasets": [
+    {
+      "id": "PRJNA520791",
+      "taxon": "Oreochromis niloticus",
+      "count": 2,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA520791",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
   "sample_fact_rows": 8,
   "evidence_documents": [
     {
