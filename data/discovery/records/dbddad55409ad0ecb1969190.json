@@ -20,6 +20,12 @@
   "sample_fact_rows": 2,
   "evidence_documents": [
     {
+      "source": "https://static-content.springer.com/esm/art%3A10.1186%2Fs12711-021-00686-3/MediaObjects/12711_2021_686_MOESM6_ESM.xlsx",
+      "kind": "supplement: 12711_2021_686_MOESM6_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "07bf13295f8c178eda960c7b28d3adfe25a09462395893472019872b3f5a8d86"
+    },
+    {
       "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8675516/fullTextXML",
       "kind": "JATS full text",
       "license": "CC BY 4.0",

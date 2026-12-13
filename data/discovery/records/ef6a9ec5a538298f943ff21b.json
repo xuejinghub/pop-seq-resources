@@ -10,15 +10,60 @@
   "published": "2018-12-26",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/30828376/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[32]",
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6383708/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "3eb303ebe71bb4ae9c150358e8d30468d66130f2a0f025609b6bc88903f5697b"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA376014",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6383708/fullTextXML",
+      "locator": "body/p[14]"
+    },
+    {
+      "project": "PRJNA379157",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6383708/fullTextXML",
+      "locator": "body/p[14]"
+    },
+    {
+      "project": "SRP169933",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6383708/fullTextXML",
+      "locator": "body/p[79]"
+    },
+    {
+      "project": "SRP169933",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6383708/fullTextXML",
+      "locator": "body/p[82]"
+    },
+    {
+      "project": "SRP169933",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6383708/fullTextXML",
+      "locator": "sec[32]"
+    },
+    {
+      "project": "SRP169933",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6383708/fullTextXML",
+      "locator": "sec[37]"
+    }
+  ],
+  "versions": [],
+  "manifest": "ef6a9ec5a538298f943ff21b-samples.tsv"
 }

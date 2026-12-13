@@ -1,17 +1,19 @@
 {
   "type": "project",
   "id": "PRJNA842856",
-  "title": null,
-  "taxon": null,
+  "title": "Whole genome Sequences from an Equus Parent-offspring Trio",
+  "taxon": "Equus asinus x Equus caballus",
   "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA842856",
-  "origin": "article mention",
-  "runs": 0,
-  "biosamples": 0,
+  "origin": "ENA",
+  "runs": 2,
+  "biosamples": 2,
+  "biosamples_tsv": "43deb3fe2079acb275648387-biosamples.tsv",
   "biosample_relationships": [],
   "articles": [
     {
       "paper": "doi:10.3390/genes13122188",
       "relation": "data availability statement"
     }
-  ]
+  ],
+  "manifest": "43deb3fe2079acb275648387-runs.tsv"
 }

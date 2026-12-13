@@ -10,15 +10,54 @@
   "published": "2026-12-10",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43166936/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[50]",
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13856176/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "5651c60f0d40b0bb5576a9fd8dc9a622abc4469a0d5c129c404318b85220c5ef"
+    }
+  ],
+  "projects": [
+    {
+      "project": "CRA042806",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13856176/fullTextXML",
+      "locator": "body/p[189]"
+    },
+    {
+      "project": "CRA042806",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13856176/fullTextXML",
+      "locator": "body/p[206]"
+    },
+    {
+      "project": "CRA042806",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13856176/fullTextXML",
+      "locator": "sec[50]"
+    },
+    {
+      "project": "CRA042806",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13856176/fullTextXML",
+      "locator": "sec[55]"
+    },
+    {
+      "project": "PRJNA1078237",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13856176/fullTextXML",
+      "locator": "body/p[105]"
+    }
+  ],
+  "versions": [],
+  "manifest": "97354787584f8064b4e22f3f-samples.tsv"
 }

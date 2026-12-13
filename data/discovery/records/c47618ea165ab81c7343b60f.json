@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "PRJNA1078237",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1078237",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.26508/lsa.202603830",
+      "relation": "mentioned in full text"
+    }
+  ]
+}
