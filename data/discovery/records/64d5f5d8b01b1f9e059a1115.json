@@ -17,13 +17,19 @@
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 2,
+  "sample_fact_rows": 4,
   "evidence_documents": [
     {
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13610522.1/PMC13610522.1.xml",
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "5ff4fe4c06bfac8d2013d457646d3a599e5a7f859214c43fe78bca9d736d4ead"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13610522/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "829396fe846b9975bc3f3057c03afdcba28d7c8bcc9cadecca45b7a9f7c5e46c"
     }
   ],
   "projects": [],

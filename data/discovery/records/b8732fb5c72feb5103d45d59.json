@@ -8,6 +8,11 @@
   "runs": 0,
   "biosamples": 0,
   "biosample_relationships": [],
-  "articles": [],
+  "articles": [
+    {
+      "paper": "doi:10.1007/s00438-020-01742-1",
+      "relation": "data availability statement"
+    }
+  ],
   "files_tsv": "b8732fb5c72feb5103d45d59-files.tsv"
 }

@@ -5,20 +5,77 @@
   "pmid": "43175890",
   "pmcid": "PMC13857927",
   "title": "Genomic Landscape and Selective Sweeps in Huanghuai Sheep: Deciphering the Genetic Basis of Breed Formation Derived from Dorper and Small-Tailed Han Sheep.",
-  "authors": "Huibin Shi, Lanlan Li, Jun Li, Kun Liu, Haoyuan Han, Shanhe Wang, Huihua Wang, Meilin Jin, Caihong Wei, Yuqin Wang, Kai Quan",
+  "authors": "Shi H, Li L, Li J, Liu K, Han H, Wang S, Wang H, Jin M, Wei C, Wang Y, Quan K.",
   "journal": "Animals : an open access journal from MDPI",
   "published": "2026-12-02",
   "kind": "publication",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43175890/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "url": "https://europepmc.org/article/MED/43175890",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[4]",
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 3,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13857927/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "993b53e217efdf5ff7e223bb1762cfb894492aea9dc0c16dd190d973f4d5126f"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJCA072437",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13857927/fullTextXML",
+      "locator": "body/p[7]"
+    },
+    {
+      "project": "PRJCA072437",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13857927/fullTextXML",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "PRJNA521847",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13857927/fullTextXML",
+      "locator": "body/p[7]"
+    },
+    {
+      "project": "PRJNA521847",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13857927/fullTextXML",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "PRJNA624020",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13857927/fullTextXML",
+      "locator": "body/p[7]"
+    },
+    {
+      "project": "PRJNA624020",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13857927/fullTextXML",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "PRJNA814428",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13857927/fullTextXML",
+      "locator": "body/p[7]"
+    },
+    {
+      "project": "PRJNA814428",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13857927/fullTextXML",
+      "locator": "notes[4]"
+    }
+  ],
+  "versions": [],
+  "manifest": "a9e391d8adc1a7c02ed70b03-samples.tsv"
 }

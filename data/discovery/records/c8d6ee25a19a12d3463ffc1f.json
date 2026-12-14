@@ -10,15 +10,45 @@
   "published": "2020-11-06",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/33159255/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
   "design_hint": "pedigree",
   "design_field": "abstract",
-  "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "datasets": [
+    {
+      "id": "PRJEB14685",
+      "taxon": "Ovis aries",
+      "count": 453,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB14685",
+      "unit": "VCF samples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7840627.1/PMC7840627.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "b283aec1cfe564712bb411ef8611dba7bc2693913d82f9cb01b5e91b68c8d67f"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB14685",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7840627.1/PMC7840627.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJEB30931",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7840627.1/PMC7840627.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "c8d6ee25a19a12d3463ffc1f-samples.tsv"
 }

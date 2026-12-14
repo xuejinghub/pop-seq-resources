@@ -1,0 +1,7 @@
+﻿subject	attribute	value	source	locator	license
+assembly mention	assembly accession	GCF_000002285.3	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6052005/fullTextXML	body/p[4]	CC BY 4.0
+assembly mention	assembly accession	GCA_000002285.2	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6052005/fullTextXML	body/p[8]	CC BY 4.0
+cohort mention	reported samples	94	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6052005/fullTextXML	body/p[11]	CC BY 4.0
+cohort mention	reported individuals	8	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6052005/fullTextXML	body/p[34]	CC BY 4.0
+cohort mention	reported individuals	26	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6052005/fullTextXML	body/p[34]	CC BY 4.0
+cohort mention	reported individuals	5	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6052005/fullTextXML	body/p[35]	CC BY 4.0
