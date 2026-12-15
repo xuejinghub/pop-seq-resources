@@ -10,15 +10,36 @@
   "published": "2026-12-02",
   "kind": "preprint",
   "url": "https://doi.org/10.64898/2026.12.01.770596",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[27]",
   "design_hint": "pedigree",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 5,
+  "evidence_documents": [
+    {
+      "source": "https://www.biorxiv.org/content/early/2026/12/02/2026.12.01.770596.source.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "d1c5f57c4054e56b87abc6ef329b665610e6df54d2ec2815a7f36122b1acc8a7"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB86880",
+      "relation": "mentioned in full text",
+      "source": "https://www.biorxiv.org/content/early/2026/12/02/2026.12.01.770596.source.xml",
+      "locator": "body/p[11]"
+    },
+    {
+      "project": "PRJEB86880",
+      "relation": "data availability statement",
+      "source": "https://www.biorxiv.org/content/early/2026/12/02/2026.12.01.770596.source.xml",
+      "locator": "sec[27]"
+    }
+  ],
+  "versions": [],
+  "manifest": "691e5e310ae33502d7eb620e-samples.tsv"
 }

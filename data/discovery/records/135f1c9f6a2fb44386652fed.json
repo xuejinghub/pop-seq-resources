@@ -26,7 +26,7 @@
       "depth": ""
     }
   ],
-  "sample_fact_rows": 11,
+  "sample_fact_rows": 54,
   "evidence_documents": [
     {
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5444601.1/PMC5444601.1.xml",
@@ -39,6 +39,24 @@
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "8616408501841fe0b915ec2f60ae28b1681970f12961f35cca1f728af1393398"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5444601/supplementaryFiles",
+      "kind": "supplement: pgen.1006792.s010.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "d387e5bba8f380ff7d819c307449b4708702ac726a9e2d5cae2baec40a24b5b2"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5444601/supplementaryFiles",
+      "kind": "supplement: pgen.1006792.s011.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "ad7f6e50f2ef2badacec3ad38df457e119c5dbc838aa246c9a4b9c82047b8d08"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5444601/supplementaryFiles",
+      "kind": "supplement: pgen.1006792.s012.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "c665bece5139cc673c696f7d5a90a7c78d22689ad908e093b6afce7f44d64580"
     }
   ],
   "projects": [

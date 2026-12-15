@@ -1,10 +1,10 @@
 {
   "type": "project",
   "id": "PRJEB38548",
-  "title": null,
-  "taxon": null,
+  "title": "Genomic selection to enhance tilapia breeding",
+  "taxon": "Oreochromis niloticus",
   "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB38548",
-  "origin": "article mention",
+  "origin": "ENA",
   "runs": 0,
   "biosamples": 0,
   "biosample_relationships": [],
@@ -17,5 +17,6 @@
       "paper": "doi:10.1534/g3.120.401343",
       "relation": "mentioned in full text"
     }
-  ]
+  ],
+  "files_tsv": "04646aa66a1cec31149b90a7-files.tsv"
 }

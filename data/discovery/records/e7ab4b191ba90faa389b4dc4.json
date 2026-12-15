@@ -17,8 +17,14 @@
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 2,
+  "sample_fact_rows": 4,
   "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13816417.1/PMC13816417.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "f4ccfb9b1375bd5d7fdc50e9006a982d46dce0cdc7e694534ae660c223d1c9bb"
+    },
     {
       "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13816417/fullTextXML",
       "kind": "JATS full text",
@@ -34,7 +40,25 @@
       "locator": "sec[16]"
     },
     {
+      "project": "PRJNA604689",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13816417.1/PMC13816417.1.xml",
+      "locator": "sec[16]"
+    },
+    {
       "project": "PRJNA717238",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13816417/fullTextXML",
+      "locator": "sec[16]"
+    },
+    {
+      "project": "PRJNA717238",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13816417.1/PMC13816417.1.xml",
+      "locator": "sec[16]"
+    },
+    {
+      "project": "PRJNA962302",
       "relation": "data availability statement",
       "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13816417/fullTextXML",
       "locator": "sec[16]"
@@ -42,7 +66,7 @@
     {
       "project": "PRJNA962302",
       "relation": "data availability statement",
-      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13816417/fullTextXML",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13816417.1/PMC13816417.1.xml",
       "locator": "sec[16]"
     }
   ],

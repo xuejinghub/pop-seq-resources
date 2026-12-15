@@ -10,15 +10,35 @@
   "published": "2026-11-18",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/43178872",
-  "license": null,
-  "fulltext": "open JATS unavailable",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "statement located",
+  "availability_location": "sec[24]",
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [],
   "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13856867/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "17be9b30402ffd589afd2ce84d104a7ad627cda87485a6b1a4cfe54bffc18907"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB102304",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13856867/fullTextXML",
+      "locator": "body/p[40]"
+    },
+    {
+      "project": "PRJEB102305",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13856867/fullTextXML",
+      "locator": "body/p[40]"
+    }
+  ],
   "versions": []
 }

@@ -253,15 +253,37 @@
   "sources": "https://pubmed.ncbi.nlm.nih.gov/42638060/"
  },
  {
+  "slug": "5e0f1fdf7b95469de9cf5c5e",
+  "type": "paper",
+  "id": "doi:10.1007/s10142-026-02158-7",
+  "title": "Comparative population genomics of Chinese indigenous goats highlights the candidate regulatory variant of the KIT gene in Beichuan white goats.",
+  "taxon": "",
+  "published": "2026-12-15",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/43187851/"
+ },
+ {
   "slug": "d2af841273a140ee688a864a",
   "type": "paper",
   "id": "doi:10.1080/17460913.2026.2766899",
-  "title": "Genomic insights into multidrug-resistant neonatal Klebsiella pneumoniae from Pakistan: pan-genome diversity, plasmid-mediated resistance, and evolutionary adaptation.",
+  "title": "Genomic insights into multidrug-resistant neonatal &lt;i&gt;Klebsiella pneumoniae&lt;/i&gt; from Pakistan: pan-genome diversity, plasmid-mediated resistance, and evolutionary adaptation.",
   "taxon": "",
   "published": "2026-12-13",
-  "stage": "pending metadata",
+  "stage": "open JATS unavailable",
   "kind": "publication",
-  "sources": "https://pubmed.ncbi.nlm.nih.gov/43180976/"
+  "sources": "https://europepmc.org/article/MED/43180976"
+ },
+ {
+  "slug": "0bf340033f03b7c6a6dbea91",
+  "type": "paper",
+  "id": "doi:10.64898/2026.12.10.772976",
+  "title": "Signatures of genomic diversity loss and inbreeding in a migratory wetland specialist bird following anthropogenic habitat loss",
+  "taxon": "",
+  "published": "2026-12-12",
+  "stage": "open JATS unavailable",
+  "kind": "preprint",
+  "sources": "https://europepmc.org/article/PPR/PPR1391425"
  },
  {
   "slug": "f5fe2d70c42b73f77bbd4aff",
@@ -550,6 +572,17 @@
   "sources": "https://europepmc.org/article/PPR/PPR1385947"
  },
  {
+  "slug": "148790e445bff3feb2b5f0b3",
+  "type": "paper",
+  "id": "doi:10.64898/2026.12.02.770671",
+  "title": "CassavaLLM 1.0: a large language model for cassava biological research and genomic breeding",
+  "taxon": "",
+  "published": "2026-12-04",
+  "stage": "pending metadata",
+  "kind": "preprint",
+  "sources": "https://doi.org/10.64898/2026.12.02.770671"
+ },
+ {
   "slug": "23cc012e7bae37049f6d10a4",
   "type": "paper",
   "id": "doi:10.3390/ani16233883",
@@ -677,7 +710,7 @@
   "title": "Large-effect loci control maturation age through functionally modular and interacting gene regulatory networks in Atlantic salmon",
   "taxon": "",
   "published": "2026-12-02",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "preprint",
   "sources": "https://doi.org/10.64898/2026.12.01.770596"
  },
@@ -1645,7 +1678,7 @@
   "title": "Genetic Diversity and Evidence of Reassortment of Crimean-Congo Hemorrhagic Fever Virus in Ghana.",
   "taxon": "",
   "published": "2026-11-20",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/43093125"
  },
@@ -1733,7 +1766,7 @@
   "title": "Comparative genomics of &lt;i&gt;Xanthomonas euvesicatoria&lt;/i&gt; strains from pepper and rose in the Mekong Delta, Vietnam.",
   "taxon": "",
   "published": "2026-11-18",
-  "stage": "open JATS unavailable",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/43178872"
  },
@@ -2527,7 +2560,7 @@
   "published": "2026-09-24",
   "stage": "pending metadata",
   "kind": "publication",
-  "sources": "https://pubmed.ncbi.nlm.nih.gov/43181737/"
+  "sources": "https://europepmc.org/article/MED/43181737"
  },
  {
   "slug": "d02486d7399c03b4682091f0",
@@ -2624,7 +2657,7 @@
   "title": "Two divergent hemoplasma lineages within the Mycoplasma wenyonii complex in dairy cattle from Thailand revealed by comparative analyses of partial 16S and 23S rRNA gene sequences.",
   "taxon": "",
   "published": "2026-09-17",
-  "stage": "open JATS unavailable",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/43150108"
  },
@@ -2770,6 +2803,17 @@
   "stage": "open JATS unavailable",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/43114149"
+ },
+ {
+  "slug": "bf26f9e9ecbf96727fe15d1e",
+  "type": "paper",
+  "id": "doi:10.1073/pnas.2534336123",
+  "title": "Evolution of maize recombination landscape during domestication.",
+  "taxon": "",
+  "published": "2026-09-08",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/42709783/"
  },
  {
   "slug": "a5a21351e7e137ca08e2690b",
@@ -3135,6 +3179,17 @@
   "sources": "https://europepmc.org/article/PPR/PPR1294315"
  },
  {
+  "slug": "d335e12a9512cb67623e1cf7",
+  "type": "paper",
+  "id": "doi:10.3390/pathogens15080821",
+  "title": "Insights into the Genetic Diversity of Yersinia enterocolitica Isolated from Poultry and Red Meat in South Korea in 2024.",
+  "taxon": "",
+  "published": "2026-08-04",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/42654758/"
+ },
+ {
   "slug": "77604270ef50626291315e01",
   "type": "paper",
   "id": "doi:10.1111/mec.70513",
@@ -3267,6 +3322,17 @@
   "sources": "https://pubmed.ncbi.nlm.nih.gov/42507677/"
  },
  {
+  "slug": "867168dfffb961b847a5749c",
+  "type": "paper",
+  "id": "doi:10.3390/pathogens15080789",
+  "title": "First Isolation, Identification, and Whole-Genome Sequencing of a Multidrug-Resistant Bovine-Derived Providencia stuartii in China.",
+  "taxon": "",
+  "published": "2026-07-24",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/42654727/"
+ },
+ {
   "slug": "546fe8eb9fa634fd77dffa5a",
   "type": "paper",
   "id": "doi:10.1038/s41597-026-07933-6",
@@ -3366,6 +3432,17 @@
   "sources": "https://pubmed.ncbi.nlm.nih.gov/42455223/"
  },
  {
+  "slug": "671f9881c13abcbfa6319d1c",
+  "type": "paper",
+  "id": "doi:10.1007/s12033-026-01596-9",
+  "title": "Haplotype Analysis of the Wx and SSIIa Genes and Their Association with Starch Physicochemical Properties in Diverse Rice Germplasm.",
+  "taxon": "",
+  "published": "2026-07-14",
+  "stage": "open JATS unavailable",
+  "kind": "publication",
+  "sources": "https://europepmc.org/article/MED/42449071"
+ },
+ {
   "slug": "d993ba9fabf575e7d3334c22",
   "type": "paper",
   "id": "doi:10.1002/imo2.70125",
@@ -3408,6 +3485,17 @@
   "stage": "licence outside extraction policy",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/42402553"
+ },
+ {
+  "slug": "cc3e43053d21ca590977c6c1",
+  "type": "paper",
+  "id": "doi:10.64898/2026.07.01.734821",
+  "title": "Multiregional single-cell profiling reveals shared and specialized cellular vulnerability in Alzheimer’s disease",
+  "taxon": "",
+  "published": "2026-07-02",
+  "stage": "open JATS unavailable",
+  "kind": "preprint",
+  "sources": "https://europepmc.org/article/PPR/PPR1272191"
  },
  {
   "slug": "791b144ae6ce246471a3bcf8",
@@ -3672,6 +3760,17 @@
   "stage": "pending metadata",
   "kind": "publication",
   "sources": "https://doi.org/10.28983/asj.y2026i6pp91-97"
+ },
+ {
+  "slug": "e28f935c48656fe8995bc22b",
+  "type": "paper",
+  "id": "doi:10.1186/s12864-026-12955-w",
+  "title": "Whole-genome analyses illuminate demographic history and lineage differentiation of polymorphic swallowtail butterfly Papilio bootes.",
+  "taxon": "",
+  "published": "2026-05-20",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/42157082/"
  },
  {
   "slug": "90f051ec1045d45f0735ef74",
@@ -3982,6 +4081,17 @@
   "sources": "https://europepmc.org/article/MED/41975258"
  },
  {
+  "slug": "ad78b8e2dd1a925fea39d3b6",
+  "type": "paper",
+  "id": "doi:10.1007/s11032-026-01659-4",
+  "title": "A mutation in OsPPDK impairs pyruvate phosphate dikinase activity, leading to floury endosperm in rice.",
+  "taxon": "",
+  "published": "2026-04-14",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/41993922/"
+ },
+ {
   "slug": "95237f719990ae5a4ebc9b54",
   "type": "paper",
   "id": "doi:10.1186/s12870-026-08473-2",
@@ -4046,6 +4156,17 @@
   "stage": "pending metadata",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/41931501"
+ },
+ {
+  "slug": "f91f61c9b375601fd8af1192",
+  "type": "paper",
+  "id": "doi:10.1038/s41598-026-47022-7",
+  "title": "Genomic characterization of clinical Stenotrophomonas strains from Thailand reveals five putative novel genospecies and extensive functional diversity.",
+  "taxon": "",
+  "published": "2026-04-03",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://europepmc.org/article/MED/41933090"
  },
  {
   "slug": "c342199982788eda14fbb0d3",
@@ -4642,6 +4763,17 @@
   "sources": "https://europepmc.org/article/MED/41603123"
  },
  {
+  "slug": "394e0a421da17066baeade39",
+  "type": "paper",
+  "id": "doi:10.1038/s41598-025-33691-3",
+  "title": "Genome wide data recover hierarchical genetic structure and help define conservation units for the threatened Asian Houbara.",
+  "taxon": "",
+  "published": "2026-01-28",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/41605981/"
+ },
+ {
   "slug": "30e402cab91d0f34591a40f9",
   "type": "paper",
   "id": "doi:10.1007/s00335-026-10193-9",
@@ -4805,6 +4937,17 @@
   "stage": "pending metadata",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/40952343/"
+ },
+ {
+  "slug": "027b9fd569288105a13c903b",
+  "type": "paper",
+  "id": "doi:10.1073/pnas.2518358123",
+  "title": "Early life-stage thermal resilience is determined by climate-linked regulatory variation.",
+  "taxon": "",
+  "published": "2026-01-08",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/41505517/"
  },
  {
   "slug": "26b83874b862822871fd937e",
@@ -5036,6 +5179,17 @@
   "stage": "pending metadata",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/39853960/"
+ },
+ {
+  "slug": "d6291f69b44d40fa37e61c0b",
+  "type": "paper",
+  "id": "doi:10.1093/g3journal/jkaf090",
+  "title": "Genome-wide association mapping dissects the selective breeding of determinacy and photoperiod sensitivity in common bean (Phaseolus vulgaris L.).",
+  "taxon": "",
+  "published": "2025-Jun-04",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/40251997/"
  },
  {
   "slug": "49d9e4211cad7fc85e362588",
@@ -5473,7 +5627,7 @@
   "title": "Perinatal citalopram exposure alters the gut composition and microbial metabolic profiles of Sprague-Dawley rat dams and female offspring but not male offspring.",
   "taxon": "",
   "published": "2025-12-03",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/41340151/"
  },
@@ -5498,6 +5652,17 @@
   "stage": "licence outside extraction policy",
   "kind": "publication",
   "sources": "https://doi.org/10.1038/s41597-025-06188-x"
+ },
+ {
+  "slug": "4a5b06ae42600959a1c1ec50",
+  "type": "paper",
+  "id": "doi:10.3390/ani15233466",
+  "title": "Using Whole-Genome Sequencing Data Reveals the Population Structure and Selection Signatures for Reproduction Traits in Duolang Sheep.",
+  "taxon": "",
+  "published": "2025-12-01",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/41375523/"
  },
  {
   "slug": "30f4f06de1e9f26d5f0c2c7e",
@@ -5883,6 +6048,17 @@
   "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/41684645"
+ },
+ {
+  "slug": "a878beac42c150aa25d81fe2",
+  "type": "paper",
+  "id": "doi:10.1038/s41598-025-19795-w",
+  "title": "Genetic isolation drives divergent insecticide resistance between coastal and western Kenya Anopheles funestus populations.",
+  "taxon": "",
+  "published": "2025-10-14",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/41087422/"
  },
  {
   "slug": "fcc568cf9136874d950503e0",
@@ -6358,6 +6534,17 @@
   "sources": "https://europepmc.org/article/PPR/PPR1068502"
  },
  {
+  "slug": "094f14f7216fd164553d16ba",
+  "type": "paper",
+  "id": "doi:10.1111/mec.70081",
+  "title": "Museum Genomics Reveals Temporal Genetic Stasis and Global Genetic Diversity in Arabidopsis thaliana.",
+  "taxon": "",
+  "published": "2025-08-13",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/40801356/"
+ },
+ {
   "slug": "c641ab15aeda6ea264479f32",
   "type": "paper",
   "id": "doi:10.1093/nar/gkaf758",
@@ -6633,6 +6820,17 @@
   "sources": "https://doi.org/10.1038/s41597-025-05429-3"
  },
  {
+  "slug": "5803a0cc043116c09e227b70",
+  "type": "paper",
+  "id": "doi:10.1007/s00335-025-10148-6",
+  "title": "Low-coverage whole-genome sequencing facilitates accurate and cost-effective haplotype reconstruction in complex mouse crosses.",
+  "taxon": "",
+  "published": "2025-07-01",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/40593333/"
+ },
+ {
   "slug": "2d2a7868a818af12d7ada22a",
   "type": "paper",
   "id": "doi:10.31489/2025feb2/62-74",
@@ -6784,7 +6982,7 @@
   "published": "2025-06-03",
   "stage": "pending metadata",
   "kind": "publication",
-  "sources": "https://pubmed.ncbi.nlm.nih.gov/40460371/"
+  "sources": "https://europepmc.org/article/MED/40460371"
  },
  {
   "slug": "fa12847f30d9147bb6bdd401",
@@ -6853,6 +7051,17 @@
   "sources": "https://europepmc.org/article/MED/40843222"
  },
  {
+  "slug": "2d51556f7f738934d49f2e7d",
+  "type": "paper",
+  "id": "doi:10.3390/ijms26104910",
+  "title": "Genetic Structure, Selective Signatures, and Single Nucleotide Polymorphism Fingerprints of Blue Tilapia (Oreochromis aureus), Nile Tilapia Oreochromis niloticus), and Red Tilapia (Oreochromis spp.), as Determined by Whole-Genome Resequencing.",
+  "taxon": "",
+  "published": "2025-05-20",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/40430048/"
+ },
+ {
   "slug": "22212cd1581383f02b51d91d",
   "type": "paper",
   "id": "doi:10.1186/s12711-025-00969-z",
@@ -6862,6 +7071,17 @@
   "stage": "pending metadata",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/40394457/"
+ },
+ {
+  "slug": "b762750c14f8284c38438c37",
+  "type": "paper",
+  "id": "doi:10.1073/pnas.2409302122",
+  "title": "Ancient DNA suggests a historical demographic decline and genetic erosion in the Atlantic bluefin tuna.",
+  "taxon": "",
+  "published": "2025-05-20",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://europepmc.org/article/MED/40392844"
  },
  {
   "slug": "ae459a511fb428040007578f",
@@ -7552,7 +7772,7 @@
   "title": "Isolation, Identification, and Molecular Genetic Characteristics of a Pathogenic Strain of &lt;i&gt;Streptococcus suis&lt;/i&gt; Serotype 3.",
   "taxon": "",
   "published": "2025-02-14",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/40005567"
  },
@@ -7654,6 +7874,17 @@
   "stage": "pending metadata",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/39894897/"
+ },
+ {
+  "slug": "595676cbd36a51439dff873c",
+  "type": "paper",
+  "id": "doi:10.3390/plants14030425",
+  "title": "Characterization of a Topramezone-Resistant Rice Mutant TZR1: Insights into GST-Mediated Detoxification and Antioxidant Responses.",
+  "taxon": "",
+  "published": "2025-02-01",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/39942986/"
  },
  {
   "slug": "fbd917a655a3908c466ed1cf",
@@ -8701,6 +8932,17 @@
   "sources": "https://doi.org/10.1111/pbi.14470"
  },
  {
+  "slug": "16f7fd0204cc6b7855bfa5e1",
+  "type": "paper",
+  "id": "doi:10.46471/gigabyte.134",
+  "title": "High-speed whole-genome sequencing of a Whippet: Rapid chromosome-level assembly and annotation of an extremely fast dog's genome.",
+  "taxon": "",
+  "published": "2024-09-13",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/39314919/"
+ },
+ {
   "slug": "a256ce0ba0dd0055dd4fcd08",
   "type": "paper",
   "id": "doi:10.1186/s12917-024-04260-z",
@@ -8743,6 +8985,17 @@
   "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://doi.org/10.1111/eva.70008"
+ },
+ {
+  "slug": "61faca69912037e0869acd8f",
+  "type": "paper",
+  "id": "doi:10.1038/s42003-024-06809-y",
+  "title": "Population genomic evidence of a putative 'far-west' African cryptic taxon in the Anopheles gambiae complex.",
+  "taxon": "",
+  "published": "2024-09-10",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/39256556/"
  },
  {
   "slug": "333931d414b30b6e86b226f7",
@@ -8853,6 +9106,17 @@
   "stage": "pending metadata",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/39152292/"
+ },
+ {
+  "slug": "f33e73a4703e82a471d4e5f1",
+  "type": "paper",
+  "id": "doi:10.1111/mec.17495",
+  "title": "Recurrent hybridization and gene flow shaped Norway and Siberian spruce evolutionary history over multiple glacial cycles.",
+  "taxon": "",
+  "published": "2024-08-15",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/39148357/"
  },
  {
   "slug": "ff4aed521291e40d3bccc8c1",
@@ -9317,6 +9581,17 @@
   "sources": "https://pubmed.ncbi.nlm.nih.gov/38891676/"
  },
  {
+  "slug": "8636d70325a5d163385e67bd",
+  "type": "paper",
+  "id": "doi:10.3389/fmicb.2024.1418476",
+  "title": "Genomic characterisation of Escherichia coli isolated from poultry at retail through Sink Surveillance in Dhaka, Bangladesh reveals high levels of multi-drug resistance.",
+  "taxon": "",
+  "published": "2024-05-30",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/38873136/"
+ },
+ {
   "slug": "bce6061000d8c1fae17d89ad",
   "type": "paper",
   "id": "doi:10.1038/s42003-024-06337-9",
@@ -9370,6 +9645,17 @@
   "stage": "open JATS unavailable",
   "kind": "preprint",
   "sources": "https://europepmc.org/article/PPR/PPR858164"
+ },
+ {
+  "slug": "72a3769f276041914ac7a682",
+  "type": "paper",
+  "id": "doi:10.1016/j.psj.2024.103899",
+  "title": "Comparative genome-wide association study on body weight in Chinese native ducks using four models.",
+  "taxon": "",
+  "published": "2024-05-23",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/38909509/"
  },
  {
   "slug": "74d4fc21e481bc7bb485d377",
@@ -9689,6 +9975,17 @@
   "stage": "pending metadata",
   "kind": "publication",
   "sources": "https://doi.org/10.3389/fpls.2024.1268847"
+ },
+ {
+  "slug": "0815ce604cdff4283bc9e472",
+  "type": "paper",
+  "id": "doi:10.1186/s12864-024-10185-6",
+  "title": "Elucidation of the genetic determination of body weight and size in Chinese local chicken breeds by large-scale genomic analyses.",
+  "taxon": "",
+  "published": "2024-03-20",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/38509464/"
  },
  {
   "slug": "90ce2a7ccf99bb91af622b1a",
@@ -10296,6 +10593,17 @@
   "sources": "https://pubmed.ncbi.nlm.nih.gov/36617259/"
  },
  {
+  "slug": "c1bea0937433f5ba8cfbfe7f",
+  "type": "paper",
+  "id": "doi:10.1093/jas/skac383",
+  "title": "Design and characterization of a high-resolution multiple-SNP capture array by target sequencing for sheep.",
+  "taxon": "",
+  "published": "2023-Jan-03",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/36402741/"
+ },
+ {
   "slug": "e1e4efc26eb16831c8169744",
   "type": "paper",
   "id": "doi:10.1093/genetics/iyac132",
@@ -10736,6 +11044,17 @@
   "sources": "https://europepmc.org/article/MED/37770615"
  },
  {
+  "slug": "a06e81ada4ed72cd71ce2793",
+  "type": "paper",
+  "id": "doi:10.3390/plants12193355",
+  "title": "Identification of Late Ripening Citrus Mutant, Ara-unshiu (Citrus unshiu), and Its Selectable Marker.",
+  "taxon": "",
+  "published": "2023-09-22",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/37836096/"
+ },
+ {
   "slug": "e4881b5591714dffeb30c61e",
   "type": "paper",
   "id": "doi:10.1080/10495398.2023.2258166",
@@ -10756,6 +11075,17 @@
   "stage": "pending metadata",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/37762591/"
+ },
+ {
+  "slug": "e426e15d7d8caec402d5ee1b",
+  "type": "paper",
+  "id": "doi:10.1186/s13059-023-03052-2",
+  "title": "Structural variation and introgression from wild populations in East Asian cattle genomes confer adaptation to local environment.",
+  "taxon": "",
+  "published": "2023-09-18",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/37723525/"
  },
  {
   "slug": "3ce4cc6928a4a50e3e4af657",
@@ -11097,6 +11427,17 @@
   "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/37569535/"
+ },
+ {
+  "slug": "3634b4f11168510964e31cee",
+  "type": "paper",
+  "id": "doi:10.1016/j.scitotenv.2023.165769",
+  "title": "Uncovering the effects of copper feed supplementation on the selection of copper-tolerant and antibiotic-resistant Enterococcus in poultry production for sustainable environmental practices.",
+  "taxon": "",
+  "published": "2023-07-26",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/37506909/"
  },
  {
   "slug": "14d1a5c1017130cae2297c01",
@@ -12573,13 +12914,24 @@
   "sources": "https://pubmed.ncbi.nlm.nih.gov/36553455/"
  },
  {
+  "slug": "8c5bda02282ff1dace4daff6",
+  "type": "paper",
+  "id": "doi:10.3389/fpls.2022.1065449",
+  "title": "Compared analysis with a high-quality genome of weedy rice reveals the evolutionary game of de-domestication.",
+  "taxon": "",
+  "published": "2022-11-18",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/36466225/"
+ },
+ {
   "slug": "5b814ae9eced746fbd535694",
   "type": "paper",
   "id": "doi:10.1016/j.csbj.2022.11.028",
   "title": "Next generation sequencing technologies to explore the diversity of germplasm resources: Achievements and trends in tomato.",
   "taxon": "",
   "published": "2022-11-13",
-  "stage": "pending metadata",
+  "stage": "licence outside extraction policy",
   "kind": "publication",
   "sources": "https://europepmc.org/article/MED/36420160"
  },
@@ -12967,6 +13319,17 @@
   "stage": "pending metadata",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/36119578/"
+ },
+ {
+  "slug": "a47f0573aa66c137eb4219a8",
+  "type": "paper",
+  "id": "doi:10.1111/mec.16666",
+  "title": "Polygenic adaptation contributes to the invasive success of the Colorado potato beetle.",
+  "taxon": "",
+  "published": "2022-09-02",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/35984732/"
  },
  {
   "slug": "90696ebb7980eba42950d4ed",
@@ -13935,6 +14298,17 @@
   "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/35368668/"
+ },
+ {
+  "slug": "83775969b949fd29cb2e00fe",
+  "type": "paper",
+  "id": "doi:10.1111/eva.13346",
+  "title": "Genomic divergence and a lack of recent introgression between commercial and wild bumblebees (Bombus terrestris).",
+  "taxon": "",
+  "published": "2022-03-14",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/35386397/"
  },
  {
   "slug": "daadd8b7feff46865a81a075",
@@ -15246,6 +15620,28 @@
   "sources": "https://doi.org/10.1186/s12864-021-07787-9"
  },
  {
+  "slug": "d4f7e51c20938b1d0d30b5f0",
+  "type": "paper",
+  "id": "doi:10.3389/fmicb.2021.662144",
+  "title": "Whole Resistome Analysis in Campylobacter jejuni and C. coli Genomes Available in Public Repositories.",
+  "taxon": "",
+  "published": "2021-07-05",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/34290678/"
+ },
+ {
+  "slug": "da4a4ef70b6e95225c84d8bd",
+  "type": "paper",
+  "id": "doi:10.3390/ijms22137128",
+  "title": "Comprehensive Molecular Dissection of Dermatophilus congolensis Genome and First Observation of tet(Z) Tetracycline Resistance.",
+  "taxon": "",
+  "published": "2021-07-01",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/34281179/"
+ },
+ {
   "slug": "e7fe22cd6991e039dc01e5b9",
   "type": "paper",
   "id": "doi:10.1016/j.ygeno.2021.04.032",
@@ -15488,6 +15884,17 @@
   "sources": "https://doi.org/10.1186/s12870-021-03009-2"
  },
  {
+  "slug": "07634d80d1458301f6ac50ea",
+  "type": "paper",
+  "id": "doi:10.1038/s41380-021-01156-4",
+  "title": "Infant inhibited temperament in primates predicts adult behavior, is heritable, and is associated with anxiety-relevant genetic variation.",
+  "taxon": "",
+  "published": "2021-05-25",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/34035480/"
+ },
+ {
   "slug": "d8dfd2438e5861cd5a8e2ccf",
   "type": "paper",
   "id": "doi:10.1111/eva.13240",
@@ -15637,7 +16044,7 @@
   "title": "Characterization of a haplotype-reference panel for genotyping by low-pass sequencing in Swiss Large White pigs.",
   "taxon": "",
   "published": "2021-04-21",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/33882824/"
  },
@@ -16022,7 +16429,7 @@
   "title": "Digging into the Genomic Past of Swiss Honey Bees by Whole-Genome Sequencing Museum Specimens.",
   "taxon": "",
   "published": "2020-Dec-06",
-  "stage": "pending metadata",
+  "stage": "licence outside extraction policy",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/32877519/"
  },
@@ -17171,6 +17578,17 @@
   "sources": "https://europepmc.org/article/MED/32633909"
  },
  {
+  "slug": "d3625fc9c72726fee0cb0866",
+  "type": "paper",
+  "id": "doi:10.1016/j.jns.2020.116869",
+  "title": "Efficacy and safety of 5-Hydroxytryptophan on levodopa-induced motor complications in Parkinson's disease: A preliminary finding.",
+  "taxon": "",
+  "published": "2020-04-29",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/32464351/"
+ },
+ {
   "slug": "b2f8627a2acb62a78d6783b7",
   "type": "paper",
   "id": "doi:10.1186/s12864-020-6700-3",
@@ -17303,6 +17721,17 @@
   "sources": "https://pubmed.ncbi.nlm.nih.gov/32210156/"
  },
  {
+  "slug": "7c36b04d8e3e0506f04bf6ef",
+  "type": "paper",
+  "id": "doi:10.1098/rspb.2019.2999",
+  "title": "Within-island diversification in a passerine bird.",
+  "taxon": "",
+  "published": "2020-03-18",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/32183633/"
+ },
+ {
   "slug": "2f67de064abbf6f482c49d16",
   "type": "paper",
   "id": "doi:10.3389/fmicb.2020.00418",
@@ -17364,7 +17793,7 @@
   "title": "Whole-chromosome hitchhiking driven by a male-killing endosymbiont.",
   "taxon": "",
   "published": "2020-02-27",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/32108180/"
  },
@@ -17507,7 +17936,7 @@
   "title": "Identification of Quantitative Trait Loci Controlling Ethylene Production in Germinating Seeds in Maize (Zea mays L.).",
   "taxon": "",
   "published": "2020-02-03",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/32015470/"
  },
@@ -17864,6 +18293,17 @@
   "sources": "https://doi.org/10.1038/s41467-019-13730-0"
  },
  {
+  "slug": "ba3eed450c594e08ad6a43c1",
+  "type": "paper",
+  "id": "doi:10.1111/tpj.14588",
+  "title": "Mutations in the miR396 binding site of the growth-regulating factor gene VvGRF4 modulate inflorescence architecture in grapevine.",
+  "taxon": "",
+  "published": "2019-12-08",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/31663642/"
+ },
+ {
   "slug": "b70cef9d90b758b6c4a62463",
   "type": "paper",
   "id": "doi:10.1007/s00122-019-03495-x",
@@ -18200,7 +18640,7 @@
   "title": "Deciphering the Genetic Architecture of Plant Height in Soybean Using Two RIL Populations Sharing a Common M8206 Parent.",
   "taxon": "",
   "published": "2019-09-26",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/31561497/"
  },
@@ -18291,6 +18731,17 @@
   "stage": "pending metadata",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/31552060/"
+ },
+ {
+  "slug": "61d0e8ce1fea9d4c43165490",
+  "type": "paper",
+  "id": "doi:10.3389/fmicb.2019.02024",
+  "title": "Pleurotus eryngii Genomes Reveal Evolution and Adaptation to the Gobi Desert Environment.",
+  "taxon": "",
+  "published": "2019-09-03",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/31551962/"
  },
  {
   "slug": "290ab5cd356e442e41d599a0",
@@ -19410,7 +19861,7 @@
   "title": "Heat Stress Tolerance in Rice (Oryza sativa L.): Identification of Quantitative Trait Loci and Candidate Genes for Seedling Growth Under Heat Stress.",
   "taxon": "",
   "published": "2018-11-01",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/30443261/"
  },
@@ -19718,7 +20169,7 @@
   "title": "The genetic architecture of genome-wide recombination rate variation in allopolyploid wheat revealed by nested association mapping.",
   "taxon": "",
   "published": "2018-07-19",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/29952048/"
  },
@@ -19993,7 +20444,7 @@
   "title": "Genetic Analysis of Fusarium Head Blight Resistance in CIMMYT Bread Wheat Line C615 Using Traditional and Conditional QTL Mapping.",
   "taxon": "",
   "published": "2018-05-01",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/29780395/"
  },
@@ -21516,6 +21967,17 @@
   "sources": "https://pubmed.ncbi.nlm.nih.gov/28202802/"
  },
  {
+  "slug": "05b3afc070d8c34d85b9dae1",
+  "type": "paper",
+  "id": "doi:10.1038/nmicrobiol.2016.260",
+  "title": "Comprehensive resistome analysis reveals the prevalence of NDM and MCR-1 in Chinese poultry production.",
+  "taxon": "",
+  "published": "2017-02-06",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/28165472/"
+ },
+ {
   "slug": "c2b63f23441fdac3243fd048",
   "type": "paper",
   "id": "doi:10.1534/genetics.116.197533",
@@ -21885,7 +22347,7 @@
   "title": "How and how much does RAD-seq bias genetic diversity estimates?",
   "taxon": "",
   "published": "2016-11-08",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/27825303/"
  },
@@ -21989,6 +22451,17 @@
   "sources": "https://pubmed.ncbi.nlm.nih.gov/27734097/"
  },
  {
+  "slug": "0cf121d44389cc9dbae4f50d",
+  "type": "paper",
+  "id": "doi:10.1093/aob/mcw187",
+  "title": "Gene conversion events and variable degree of homogenization of rDNA loci in cultivars of Brassica napus.",
+  "taxon": "",
+  "published": "2016-10-05",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/27707747/"
+ },
+ {
   "slug": "fbac0af50eff94b69b616d65",
   "type": "paper",
   "id": "doi:10.1186/s12284-016-0125-2",
@@ -22017,7 +22490,7 @@
   "title": "Mapping QTLs for Fusarium Head Blight Resistance in an Interspecific Wheat Population.",
   "taxon": "",
   "published": "2016-09-29",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/27746787/"
  },
@@ -22209,6 +22682,17 @@
   "sources": "https://pubmed.ncbi.nlm.nih.gov/27531362/"
  },
  {
+  "slug": "f33a7fcb0b9c04216b681126",
+  "type": "paper",
+  "id": "doi:10.1534/genetics.116.192427",
+  "title": "Commonalities in Development of Pure Breeds and Population Isolates Revealed in the Genome of the Sardinian Fonni's Dog.",
+  "taxon": "",
+  "published": "2016-08-12",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/27519604/"
+ },
+ {
   "slug": "3c9c91feeb2f10100e8f8611",
   "type": "paper",
   "id": "doi:10.1101/068189",
@@ -22350,6 +22834,17 @@
   "stage": "pending metadata",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/27296271/"
+ },
+ {
+  "slug": "e8b00c876bc2a0b03500cf9e",
+  "type": "paper",
+  "id": "doi:10.1038/ncomms11855",
+  "title": "Extensive local adaptation within the chemosensory system following Drosophila melanogaster's global expansion.",
+  "taxon": "",
+  "published": "2016-06-13",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/27292132/"
  },
  {
   "slug": "25e2da75deb666f7f6b9abc9",
@@ -22798,7 +23293,7 @@
   "title": "Novel and conserved miRNAs in the halophyte Suaeda maritima identified by deep sequencing and computational predictions using the ESTs of two mangrove plants.",
   "taxon": "",
   "published": "2015-12-29",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/26714456/"
  },
@@ -22834,6 +23329,17 @@
   "stage": "pending metadata",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/26675207/"
+ },
+ {
+  "slug": "8f350ca2160dc1f5af930bcc",
+  "type": "paper",
+  "id": "doi:10.1073/pnas.1512020112",
+  "title": "Evolution of stickleback in 50 years on earthquake-uplifted islands.",
+  "taxon": "",
+  "published": "2015-12-14",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/26668399/"
  },
  {
   "slug": "31ac79cd1cb421841ac3a8df",
@@ -24712,7 +25218,7 @@
   "title": "Epigenome-wide inheritance of cytosine methylation variants in a recombinant inbred population.",
   "taxon": "",
   "published": "2013-06-05",
-  "stage": "pending metadata",
+  "stage": "licence outside extraction policy",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/23739894/"
  },
@@ -25295,7 +25801,7 @@
   "title": "Fine mapping of the Bsr1 barley stripe mosaic virus resistance gene in the model grass Brachypodium distachyon.",
   "taxon": "",
   "published": "2012-06-04",
-  "stage": "pending metadata",
+  "stage": "open full text processed",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/22675544/"
  },
@@ -26565,6 +27071,17 @@
   "sources": "https://pubmed.ncbi.nlm.nih.gov/19397778/"
  },
  {
+  "slug": "6d11bf9f11f504b6e69c8292",
+  "type": "paper",
+  "id": "doi:10.1126/science.1181495",
+  "title": "Prdm9 controls activation of mammalian recombination hotspots.",
+  "taxon": "",
+  "published": "2009-12-31",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/20044538/"
+ },
+ {
   "slug": "1d9328c8ab551b9e78de2e28",
   "type": "paper",
   "id": "doi:10.1016/j.fsi.2009.11.023",
@@ -27511,6 +28028,17 @@
   "sources": "https://pubmed.ncbi.nlm.nih.gov/17898987/"
  },
  {
+  "slug": "eab0dcfd3c92d6611a090d42",
+  "type": "paper",
+  "id": "doi:10.1073/pnas.0707640104",
+  "title": "A quantitative trait locus for variation in dopamine metabolism mapped in a primate model using reference sequences from related species.",
+  "taxon": "",
+  "published": "2007-09-20",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/17884980/"
+ },
+ {
   "slug": "90131db5bd334124c88b0309",
   "type": "paper",
   "id": "doi:10.1007/s00122-007-0630-1",
@@ -27740,6 +28268,17 @@
   "stage": "pending metadata",
   "kind": "publication",
   "sources": "https://pubmed.ncbi.nlm.nih.gov/16868121/"
+ },
+ {
+  "slug": "eb3bfcc333bae07f8e4b31fc",
+  "type": "paper",
+  "id": "doi:10.1016/j.ymeth.2006.04.012",
+  "title": "Methods for reverse genetic screening in zebrafish by resequencing and TILLING.",
+  "taxon": "",
+  "published": "2006-Jul",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/16828311/"
  },
  {
   "slug": "3341b69df5f2245a247918be",
@@ -28468,6 +29007,17 @@
   "sources": "https://pubmed.ncbi.nlm.nih.gov/15520264/"
  },
  {
+  "slug": "00d30a4efbdf5a841accdf52",
+  "type": "paper",
+  "id": "doi:10.1534/genetics.104.034686",
+  "title": "A genetic linkage map of the mimetic butterfly Heliconius melpomene.",
+  "taxon": "",
+  "published": "2004-10-16",
+  "stage": "pending metadata",
+  "kind": "publication",
+  "sources": "https://pubmed.ncbi.nlm.nih.gov/15489522/"
+ },
+ {
   "slug": "de7e8b36914df49379d5b62a",
   "type": "paper",
   "id": "doi:10.1101/gr.2722704",
@@ -29148,6 +29698,17 @@
   "stage": "article mention",
   "kind": "",
   "sources": "https://www.ebi.ac.uk/ena/browser/view/SRP012849"
+ },
+ {
+  "slug": "9d0719723a2a0333e1ee1a5c",
+  "type": "project",
+  "id": "SRP000300",
+  "title": "SRP000300",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/SRP000300"
  },
  {
   "slug": "24bc49cf52ee3f17439a554e",
@@ -31207,6 +31768,17 @@
   "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA470602"
  },
  {
+  "slug": "cb8d714ca71c1a8ad0a6482b",
+  "type": "project",
+  "id": "PRJNA448181",
+  "title": "PRJNA448181",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA448181"
+ },
+ {
   "slug": "7048b170ce3d0c3f75e03e65",
   "type": "project",
   "id": "PRJNA445660",
@@ -31425,6 +31997,17 @@
   "stage": "reviewed cohort",
   "kind": "",
   "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA381668"
+ },
+ {
+  "slug": "b6bf72e6b4b1e5f709df8166",
+  "type": "project",
+  "id": "PRJNA381058",
+  "title": "PRJNA381058",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA381058"
  },
  {
   "slug": "85ba6ac43f6fbd50d7fc99bf",
@@ -31766,6 +32349,17 @@
   "stage": "article mention",
   "kind": "",
   "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA294602"
+ },
+ {
+  "slug": "509799d2cd943837a180cc7e",
+  "type": "project",
+  "id": "PRJNA293256",
+  "title": "PRJNA293256",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA293256"
  },
  {
   "slug": "d8377ef5083641a963703734",
@@ -33033,6 +33627,17 @@
   "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1120371"
  },
  {
+  "slug": "5cdd9328fd0c44831a92e2a2",
+  "type": "project",
+  "id": "PRJNA1110158",
+  "title": "Population genomics and sex differentiation in the leishmaniasis vector Lutzomyia longipalpis",
+  "taxon": "Lutzomyia longipalpis",
+  "published": "",
+  "stage": "NCBI SRA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1110158"
+ },
+ {
   "slug": "9c275666a7e3ca96ffee4886",
   "type": "project",
   "id": "PRJNA1102892",
@@ -33339,6 +33944,17 @@
   "stage": "article mention",
   "kind": "",
   "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB87554"
+ },
+ {
+  "slug": "e4b259ed64689171b9b792c5",
+  "type": "project",
+  "id": "PRJEB86880",
+  "title": "PRJEB86880",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB86880"
  },
  {
   "slug": "93c71baafd6cc3a23449bca8",
@@ -33979,6 +34595,17 @@
   "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB39502"
  },
  {
+  "slug": "9c9b0cfce0e5b054a2015e0c",
+  "type": "project",
+  "id": "PRJEB39374",
+  "title": "PRJEB39374",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB39374"
+ },
+ {
   "slug": "532b4011ea859f375ce8670c",
   "type": "project",
   "id": "PRJEB39369",
@@ -34015,12 +34642,23 @@
   "slug": "04646aa66a1cec31149b90a7",
   "type": "project",
   "id": "PRJEB38548",
-  "title": "PRJEB38548",
+  "title": "Genomic selection to enhance tilapia breeding",
+  "taxon": "Oreochromis niloticus",
+  "published": "",
+  "stage": "ENA",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB38548"
+ },
+ {
+  "slug": "38292d78b7c001cd8a7c74be",
+  "type": "project",
+  "id": "PRJEB38156",
+  "title": "PRJEB38156",
   "taxon": "",
   "published": "",
   "stage": "article mention",
   "kind": "",
-  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB38548"
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB38156"
  },
  {
   "slug": "33f27ce0eae3a229248116a4",
@@ -34087,6 +34725,17 @@
   "stage": "ENA",
   "kind": "",
   "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB37122"
+ },
+ {
+  "slug": "99a45b51d1e429ff4bc2b7af",
+  "type": "project",
+  "id": "PRJEB35880",
+  "title": "PRJEB35880",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB35880"
  },
  {
   "slug": "c2a7afdac4d0660539a1820e",
@@ -34824,6 +35473,28 @@
   "stage": "reviewed cohort",
   "kind": "",
   "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB102393"
+ },
+ {
+  "slug": "988516246a7f0095536b6005",
+  "type": "project",
+  "id": "PRJEB102305",
+  "title": "PRJEB102305",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB102305"
+ },
+ {
+  "slug": "6f6c2ac260d810eb426a2f24",
+  "type": "project",
+  "id": "PRJEB102304",
+  "title": "PRJEB102304",
+  "taxon": "",
+  "published": "",
+  "stage": "article mention",
+  "kind": "",
+  "sources": "https://www.ebi.ac.uk/ena/browser/view/PRJEB102304"
  },
  {
   "slug": "63b9a267138899b2d93fef23",
@@ -36542,6 +37213,17 @@
   "sources": "https://doi.org/10.6084/m9.figshare.35154484"
  },
  {
+  "slug": "d64605f8ec6ac997c70fb4db",
+  "type": "deposit",
+  "id": "10.6084/m9.figshare.35060620.v5",
+  "title": "Runs of homozygosity and cross-breed genome-wide association meta-analysis of growth, loin muscle depth, and feed efficiency in Duroc, Landrace, and Yorkshire pigs",
+  "taxon": "",
+  "published": "",
+  "stage": "figshare",
+  "kind": "",
+  "sources": "https://doi.org/10.6084/m9.figshare.35060620.v5"
+ },
+ {
   "slug": "67ef2ab654a09b0706fd0040",
   "type": "deposit",
   "id": "10.6084/m9.figshare.35060620.v4",
@@ -36650,6 +37332,50 @@
   "stage": "figshare",
   "kind": "",
   "sources": "https://doi.org/10.6084/m9.figshare.33318942"
+ },
+ {
+  "slug": "db239adb4809e74431a2c211",
+  "type": "deposit",
+  "id": "10.6084/m9.figshare.33180305.v5",
+  "title": "Shared missing BUSCOs among Tylenchomorpha nematode genomes: R script and data",
+  "taxon": "",
+  "published": "",
+  "stage": "figshare",
+  "kind": "",
+  "sources": "https://doi.org/10.6084/m9.figshare.33180305.v5"
+ },
+ {
+  "slug": "b13b51153df4029a410d23c9",
+  "type": "deposit",
+  "id": "10.6084/m9.figshare.33180305.v4",
+  "title": "Shared missing BUSCOs among Tylenchomorpha nematode genomes: R script and data",
+  "taxon": "",
+  "published": "",
+  "stage": "figshare",
+  "kind": "",
+  "sources": "https://doi.org/10.6084/m9.figshare.33180305.v4"
+ },
+ {
+  "slug": "4eb4b49114796a138104cf5f",
+  "type": "deposit",
+  "id": "10.6084/m9.figshare.33180305.v3",
+  "title": "Shared missing BUSCOs among Tylenchomorpha nematode genomes: R script and data",
+  "taxon": "",
+  "published": "",
+  "stage": "figshare",
+  "kind": "",
+  "sources": "https://doi.org/10.6084/m9.figshare.33180305.v3"
+ },
+ {
+  "slug": "33d4bfe8ea8d2cd4233b1f02",
+  "type": "deposit",
+  "id": "10.6084/m9.figshare.33180305",
+  "title": "Shared missing BUSCOs among Tylenchomorpha nematode genomes: R script and data",
+  "taxon": "",
+  "published": "",
+  "stage": "figshare",
+  "kind": "",
+  "sources": "https://doi.org/10.6084/m9.figshare.33180305"
  },
  {
   "slug": "7b724c5af4a295e0049c30ea",

@@ -10,15 +10,60 @@
   "published": "2020-02-27",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/32108180/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[24]",
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 6,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7046192/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ee7e1bc55d25947de1661fa067b65935a97b674e6644c7cd8b238b398d6a33cb"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB35880",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7046192/fullTextXML",
+      "locator": "body/p[126]"
+    },
+    {
+      "project": "PRJEB35880",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7046192/fullTextXML",
+      "locator": "sec[24]"
+    },
+    {
+      "project": "PRJEB35880",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7046192/fullTextXML",
+      "locator": "sec[31]"
+    },
+    {
+      "project": "PRJNA448181",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7046192/fullTextXML",
+      "locator": "body/p[126]"
+    },
+    {
+      "project": "PRJNA448181",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7046192/fullTextXML",
+      "locator": "sec[24]"
+    },
+    {
+      "project": "PRJNA448181",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7046192/fullTextXML",
+      "locator": "sec[31]"
+    }
+  ],
+  "versions": [],
+  "manifest": "32fb97e8941d6de07d23ab3d-samples.tsv"
 }
