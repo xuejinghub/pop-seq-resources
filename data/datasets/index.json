@@ -7841,6 +7841,29 @@
     "pedigree_view": ""
   },
   {
+    "id": "PRJEB39374",
+    "species": "Sus scrofa domesticus",
+    "title": "Characterization of a haplotype-reference panel for genotyping by low-pass sequencing in Swiss Large White pigs.",
+    "count": 124,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB39374",
+    "design": [
+      "家系"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1186/s12864-021-07610-5"
+    ],
+    "evidence": "",
+    "archive_species_counts": {
+      "Sus scrofa domesticus": 124
+    },
+    "geography": false,
+    "sampling_metadata": false,
+    "pedigree_view": ""
+  },
+  {
     "id": "PRJEB53518",
     "species": "Bos taurus",
     "title": "High-resolution structural variants catalogue in a large-scale whole genome sequenced bovine family cohort data.",
@@ -7858,6 +7881,29 @@
     "evidence": "",
     "archive_species_counts": {
       "Bos taurus": 742
+    },
+    "geography": false,
+    "sampling_metadata": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA168142",
+    "species": "Equus caballus",
+    "title": "Genome-Wide Assessment of Runs of Homozygosity by Whole-Genome Sequencing in Diverse Horse Breeds Worldwide.",
+    "count": 16,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA168142",
+    "design": [
+      "家系"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.3390/genes14061211"
+    ],
+    "evidence": "",
+    "archive_species_counts": {
+      "Equus caballus": 16
     },
     "geography": false,
     "sampling_metadata": false,

@@ -60,13 +60,13 @@
     {
       "project": "PRJNA962302",
       "relation": "data availability statement",
-      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13816417/fullTextXML",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13816417.1/PMC13816417.1.xml",
       "locator": "sec[16]"
     },
     {
       "project": "PRJNA962302",
       "relation": "data availability statement",
-      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13816417.1/PMC13816417.1.xml",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13816417/fullTextXML",
       "locator": "sec[16]"
     }
   ],

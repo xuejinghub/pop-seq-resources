@@ -16,7 +16,16 @@
   "availability_location": "notes[3]",
   "design_hint": "pedigree",
   "design_field": "abstract",
-  "datasets": [],
+  "datasets": [
+    {
+      "id": "PRJEB39374",
+      "taxon": "Sus scrofa domesticus",
+      "count": 124,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB39374",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
   "sample_fact_rows": 3,
   "evidence_documents": [
     {

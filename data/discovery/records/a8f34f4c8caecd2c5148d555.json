@@ -1,12 +1,13 @@
 {
   "type": "project",
   "id": "PRJNA168142",
-  "title": null,
-  "taxon": null,
+  "title": "Equus caballus strain:thoroughbred Variation",
+  "taxon": "Equus caballus",
   "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA168142",
-  "origin": "article mention",
-  "runs": 0,
-  "biosamples": 0,
+  "origin": "ENA",
+  "runs": 16,
+  "biosamples": 16,
+  "biosamples_tsv": "a8f34f4c8caecd2c5148d555-biosamples.tsv",
   "biosample_relationships": [],
   "articles": [
     {
@@ -17,5 +18,6 @@
       "paper": "doi:10.3390/genes14061211",
       "relation": "mentioned in full text"
     }
-  ]
+  ],
+  "manifest": "a8f34f4c8caecd2c5148d555-runs.tsv"
 }

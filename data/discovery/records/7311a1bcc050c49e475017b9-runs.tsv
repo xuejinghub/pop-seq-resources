@@ -1,3 +1,3 @@
 ﻿run	biosample	taxon	strategy	platform	model	layout	experiment	bases	fastq	bytes	md5
-SRR42049644	SAMN50447930	Gallus gallus murghi	WGS	PACBIO_SMRT	Sequel II	SINGLE	SRX36405346	0			
-SRR42049645	SAMN50447930	Gallus gallus murghi	WGS	ILLUMINA	Illumina NovaSeq 6000	PAIRED	SRX36405345	0			
+SRR42049644	SAMN50447930	Gallus gallus murghi	WGS	PACBIO_SMRT	Sequel II	SINGLE	SRX36405346	68531088724	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR420/044/SRR42049644/SRR42049644_subreads.fastq.gz	54898450899	33bbb4525de148c7fcc17fb4f0ce337f
+SRR42049645	SAMN50447930	Gallus gallus murghi	WGS	ILLUMINA	Illumina NovaSeq 6000	PAIRED	SRX36405345	29032787713	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR420/045/SRR42049645/SRR42049645_1.fastq.gz;https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR420/045/SRR42049645/SRR42049645_2.fastq.gz	6863264547;7088363541	7ff08ca7703a9f6b781fa8714bd01760;2ab46c6b967725c1c6f4fbe56dc4a860

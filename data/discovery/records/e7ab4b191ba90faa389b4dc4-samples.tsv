@@ -1,5 +1,5 @@
 ﻿subject	attribute	value	source	locator	license
-assembly mention	assembly accession	GCA_000091905.1	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13816417/fullTextXML	body/p[10]	CC BY 4.0
 assembly mention	assembly accession	GCA_000091905.1	https://pmc-oa-opendata.s3.amazonaws.com/PMC13816417.1/PMC13816417.1.xml	body/p[10]	CC BY 4.0
-cohort mention	reported populations	9	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13816417/fullTextXML	body/p[12]	CC BY 4.0
+assembly mention	assembly accession	GCA_000091905.1	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13816417/fullTextXML	body/p[10]	CC BY 4.0
 cohort mention	reported populations	9	https://pmc-oa-opendata.s3.amazonaws.com/PMC13816417.1/PMC13816417.1.xml	body/p[12]	CC BY 4.0
+cohort mention	reported populations	9	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13816417/fullTextXML	body/p[12]	CC BY 4.0
