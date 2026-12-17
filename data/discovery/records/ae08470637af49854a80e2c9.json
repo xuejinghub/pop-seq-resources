@@ -1,12 +1,13 @@
 {
   "type": "project",
   "id": "PRJEB59274",
-  "title": null,
-  "taxon": null,
+  "title": "Imputation Accuracy of DogsLife Labrador Retrievers Sequenced at Varying Read Depth",
+  "taxon": "Canis lupus familiaris",
   "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB59274",
-  "origin": "article mention",
-  "runs": 0,
-  "biosamples": 0,
+  "origin": "ENA",
+  "runs": 100,
+  "biosamples": 30,
+  "biosamples_tsv": "ae08470637af49854a80e2c9-biosamples.tsv",
   "biosample_relationships": [],
   "articles": [
     {
@@ -17,5 +18,6 @@
       "paper": "doi:10.1186/s12711-024-00875-w",
       "relation": "data availability statement"
     }
-  ]
+  ],
+  "manifest": "ae08470637af49854a80e2c9-runs.tsv"
 }

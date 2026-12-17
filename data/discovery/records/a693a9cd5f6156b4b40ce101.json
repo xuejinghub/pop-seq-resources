@@ -1,17 +1,19 @@
 {
   "type": "project",
   "id": "PRJNA602496",
-  "title": null,
-  "taxon": null,
+  "title": "Genome sequencing and assembly of three amphioxuses",
+  "taxon": "Branchiostoma belcheri",
   "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA602496",
-  "origin": "article mention",
-  "runs": 0,
-  "biosamples": 0,
+  "origin": "ENA",
+  "runs": 171,
+  "biosamples": 170,
+  "biosamples_tsv": "a693a9cd5f6156b4b40ce101-biosamples.tsv",
   "biosample_relationships": [],
   "articles": [
     {
       "paper": "doi:10.1093/molbev/msag017",
       "relation": "data availability statement"
     }
-  ]
+  ],
+  "manifest": "a693a9cd5f6156b4b40ce101-runs.tsv"
 }

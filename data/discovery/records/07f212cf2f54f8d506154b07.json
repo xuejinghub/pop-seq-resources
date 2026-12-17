@@ -13,7 +13,7 @@
   "license": "CC BY 4.0",
   "fulltext": "open full text processed",
   "availability": "public archive cited",
-  "availability_location": "sec[27]",
+  "availability_location": "sec[31]",
   "design_hint": "population",
   "design_field": "title",
   "datasets": [
@@ -26,13 +26,19 @@
       "depth": ""
     }
   ],
-  "sample_fact_rows": 12,
+  "sample_fact_rows": 24,
   "evidence_documents": [
     {
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13121172.1/PMC13121172.1.xml",
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "4c77595e9a6404dcf42bbcf552faac437321da7a9bc9279f02f421683123e8a6"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13121172/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "5ec921b06096da7770d8d3a40c476c061fdb3986d30a4d71a8e28998bbcbd229"
     }
   ],
   "projects": [
@@ -44,9 +50,33 @@
     },
     {
       "project": "PRJNA1268741",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13121172/fullTextXML",
+      "locator": "body/p[70]"
+    },
+    {
+      "project": "PRJNA1268741",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13121172/fullTextXML",
+      "locator": "body/p[71]"
+    },
+    {
+      "project": "PRJNA1268741",
       "relation": "data availability statement",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13121172.1/PMC13121172.1.xml",
       "locator": "sec[27]"
+    },
+    {
+      "project": "PRJNA1268741",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13121172/fullTextXML",
+      "locator": "sec[31]"
+    },
+    {
+      "project": "PRJNA1268741",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13121172/fullTextXML",
+      "locator": "sec[36]"
     }
   ],
   "versions": [],

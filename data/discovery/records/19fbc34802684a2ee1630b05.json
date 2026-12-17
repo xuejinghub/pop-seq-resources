@@ -16,7 +16,16 @@
   "availability_location": "sec[24]",
   "design_hint": "pedigree",
   "design_field": "abstract",
-  "datasets": [],
+  "datasets": [
+    {
+      "id": "PRJEB59274",
+      "taxon": "Canis lupus familiaris",
+      "count": 30,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB59274",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
   "sample_fact_rows": 6,
   "evidence_documents": [
     {

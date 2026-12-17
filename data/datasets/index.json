@@ -7887,6 +7887,29 @@
     "pedigree_view": ""
   },
   {
+    "id": "PRJEB59274",
+    "species": "Canis lupus familiaris",
+    "title": "A cautionary tale of low-pass sequencing and imputation with respect to haplotype accuracy",
+    "count": 30,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB59274",
+    "design": [
+      "家系"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1186/s12711-024-00875-w"
+    ],
+    "evidence": "",
+    "archive_species_counts": {
+      "Canis lupus familiaris": 30
+    },
+    "geography": false,
+    "sampling_metadata": false,
+    "pedigree_view": ""
+  },
+  {
     "id": "PRJNA168142",
     "species": "Equus caballus",
     "title": "Genome-Wide Assessment of Runs of Homozygosity by Whole-Genome Sequencing in Diverse Horse Breeds Worldwide.",

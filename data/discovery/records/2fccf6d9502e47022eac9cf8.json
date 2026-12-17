@@ -20,6 +20,48 @@
   "sample_fact_rows": 7,
   "evidence_documents": [
     {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6174997.1/TPJ-95-1039-s003.xlsx",
+      "kind": "supplement: TPJ-95-1039-s003.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "6d4ac5d2b79ad32880736f8289bc3796121f0b976016c57505606fc13d015d90"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6174997.1/TPJ-95-1039-s004.xlsx",
+      "kind": "supplement: TPJ-95-1039-s004.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "1afcb12e2b342e0c764006c0198df008db7b454c88bd0184a504d557fdf7e766"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6174997.1/TPJ-95-1039-s005.xlsx",
+      "kind": "supplement: TPJ-95-1039-s005.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "93f163b3d4de81642e49d66a4f785abfb2f0ef5addc58c5a35d132e2ca531979"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6174997.1/TPJ-95-1039-s007.xlsx",
+      "kind": "supplement: TPJ-95-1039-s007.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "44ffa60c990c287e43abfff96cdc84df743f195dab8712696776dc806dda207f"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6174997.1/TPJ-95-1039-s013.xlsx",
+      "kind": "supplement: TPJ-95-1039-s013.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "a1a5678227fedb01c8e82cd67100b7fa9bde062d78ad2f2e9f29f398f0d8cc61"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6174997.1/TPJ-95-1039-s014.xlsx",
+      "kind": "supplement: TPJ-95-1039-s014.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "0fb05879f433ae686efde132bdb095604e077423c7161509cd56bb4b6a692329"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6174997.1/TPJ-95-1039-s018.xlsx",
+      "kind": "supplement: TPJ-95-1039-s018.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "77ba34b1093d7300993eab00a219e16b42638915c21131956f5cdf2f600341f6"
+    },
+    {
       "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6174997/fullTextXML",
       "kind": "JATS full text",
       "license": "CC BY 4.0",
