@@ -711,7 +711,9 @@
     ],
     "depth": "Approximately 30× per sample (project estimate)",
     "reference": "",
-    "articles": [],
+    "articles": [
+      "10.1093/g3journal/jkae291"
+    ],
     "evidence": "",
     "archive_species_counts": {
       "Rattus norvegicus": 8
@@ -1632,7 +1634,8 @@
     "depth": "Study-reported mean: 13.8×",
     "reference": "ARS-UI_Ramb_v3.0",
     "articles": [
-      "10.1038/s41597-025-05650-0"
+      "10.1038/s41597-025-05650-0",
+      "10.5713/ab.260295"
     ],
     "evidence": "Public study abstract; archived data identifiers.",
     "archive_species_counts": {},
@@ -7818,6 +7821,29 @@
     "pedigree_view": ""
   },
   {
+    "id": "PRJEB1407",
+    "species": "Mus musculus",
+    "title": "Similarities and differences in patterns of germline mutation between mice and humans.",
+    "count": 24,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB1407",
+    "design": [
+      "家系"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1038/s41467-019-12023-w"
+    ],
+    "evidence": "",
+    "archive_species_counts": {
+      "Mus musculus": 24
+    },
+    "geography": false,
+    "sampling_metadata": false,
+    "pedigree_view": ""
+  },
+  {
     "id": "PRJEB14167",
     "species": "Mus musculus musculus",
     "title": "Genomic resources for wild populations of the house mouse, Mus musculus and its close relative Mus spretus.",
@@ -8019,6 +8045,29 @@
     "evidence": "",
     "archive_species_counts": {
       "Mus musculus": 44
+    },
+    "geography": false,
+    "sampling_metadata": false,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA733604",
+    "species": "Mus musculus",
+    "title": "Genomic stability of mouse spermatogonial stem cells in vitro.",
+    "count": 19,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA733604",
+    "design": [
+      "家系"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1038/s41598-021-03658-1"
+    ],
+    "evidence": "",
+    "archive_species_counts": {
+      "Mus musculus": 19
     },
     "geography": false,
     "sampling_metadata": false,

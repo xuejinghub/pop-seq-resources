@@ -10,15 +10,75 @@
   "published": "2025-Feb-05",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/39670731/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[20]",
   "design_hint": "population",
   "design_field": "title",
-  "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "datasets": [
+    {
+      "id": "PRJNA487943",
+      "taxon": "Rattus norvegicus",
+      "count": 8,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA487943",
+      "unit": "individuals",
+      "depth": "Approximately 30× per sample (project estimate)"
+    }
+  ],
+  "sample_fact_rows": 16,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11797033.1/PMC11797033.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "af8a52c6e4b215fb5754da3688116698d6a86660b3c2533b4191569f7fd791e3"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1022514",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11797033.1/PMC11797033.1.xml",
+      "locator": "sec[20]"
+    },
+    {
+      "project": "PRJNA1048943",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11797033.1/PMC11797033.1.xml",
+      "locator": "body/p[7]"
+    },
+    {
+      "project": "PRJNA1048943",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11797033.1/PMC11797033.1.xml",
+      "locator": "sec[20]"
+    },
+    {
+      "project": "PRJNA1076141",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11797033.1/PMC11797033.1.xml",
+      "locator": "body/p[8]"
+    },
+    {
+      "project": "PRJNA1076141",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11797033.1/PMC11797033.1.xml",
+      "locator": "sec[20]"
+    },
+    {
+      "project": "PRJNA487943",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11797033.1/PMC11797033.1.xml",
+      "locator": "body/p[7]"
+    },
+    {
+      "project": "PRJNA487943",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11797033.1/PMC11797033.1.xml",
+      "locator": "sec[20]"
+    }
+  ],
+  "versions": [],
+  "manifest": "e61f6824bb6f044d9f48f0e8-samples.tsv"
 }

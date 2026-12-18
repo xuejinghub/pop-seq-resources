@@ -10,15 +10,41 @@
   "published": "2026-04-03",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/41931501",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[1]",
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [],
   "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13048381.1/PMC13048381.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "d4c0c89f563ad984c945880ca9b8784f0b073bf610796ade9ad247018b5747f7"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1283999",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13048381.1/PMC13048381.1.xml",
+      "locator": "body/p[11]"
+    },
+    {
+      "project": "PRJNA1283999",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13048381.1/PMC13048381.1.xml",
+      "locator": "custom-meta[18]"
+    },
+    {
+      "project": "PRJNA1283999",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13048381.1/PMC13048381.1.xml",
+      "locator": "notes[1]"
+    }
+  ],
   "versions": []
 }

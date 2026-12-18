@@ -1,0 +1,14 @@
+{
+  "type": "project",
+  "id": "PRJNA1518391",
+  "title": "Candidate-region whole-genome resequencing of apricot accessions for Plum pox virus resistance analysis",
+  "taxon": "Prunus armeniaca",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1518391",
+  "origin": "NCBI SRA",
+  "runs": 18,
+  "biosamples": 18,
+  "biosamples_tsv": "3c00d6dc94fc532343ea45aa-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [],
+  "manifest": "3c00d6dc94fc532343ea45aa-runs.tsv"
+}

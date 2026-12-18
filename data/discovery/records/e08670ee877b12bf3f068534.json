@@ -10,15 +10,125 @@
   "published": "2026-07-17",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42511095/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "access conditions reported",
+  "availability_location": "notes[4]",
   "design_hint": "population",
   "design_field": "title",
   "datasets": [],
   "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13406021.1/PMC13406021.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "9a3e81adb1620192346a5a6b3d17590d31b7943fa28992213ec62467eccf4939"
+    }
+  ],
+  "projects": [
+    {
+      "project": "GSE174494",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13406021.1/PMC13406021.1.xml",
+      "locator": "body/p[21]"
+    },
+    {
+      "project": "GSE174494",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13406021.1/PMC13406021.1.xml",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "GSE277761",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13406021.1/PMC13406021.1.xml",
+      "locator": "body/p[21]"
+    },
+    {
+      "project": "GSE277761",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13406021.1/PMC13406021.1.xml",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "GSE296917",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13406021.1/PMC13406021.1.xml",
+      "locator": "body/p[21]"
+    },
+    {
+      "project": "GSE296917",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13406021.1/PMC13406021.1.xml",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "GSE304527",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13406021.1/PMC13406021.1.xml",
+      "locator": "body/p[21]"
+    },
+    {
+      "project": "GSE304527",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13406021.1/PMC13406021.1.xml",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "GSE75304",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13406021.1/PMC13406021.1.xml",
+      "locator": "body/p[21]"
+    },
+    {
+      "project": "GSE75304",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13406021.1/PMC13406021.1.xml",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "GSE78762",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13406021.1/PMC13406021.1.xml",
+      "locator": "body/p[21]"
+    },
+    {
+      "project": "GSE78762",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13406021.1/PMC13406021.1.xml",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "GSE84347",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13406021.1/PMC13406021.1.xml",
+      "locator": "body/p[21]"
+    },
+    {
+      "project": "GSE84347",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13406021.1/PMC13406021.1.xml",
+      "locator": "body/p[36]"
+    },
+    {
+      "project": "GSE84347",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13406021.1/PMC13406021.1.xml",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "GSE89331",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13406021.1/PMC13406021.1.xml",
+      "locator": "body/p[21]"
+    },
+    {
+      "project": "GSE89331",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13406021.1/PMC13406021.1.xml",
+      "locator": "notes[4]"
+    }
+  ],
   "versions": []
 }

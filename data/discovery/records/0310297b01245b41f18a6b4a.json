@@ -1,17 +1,19 @@
 {
   "type": "project",
   "id": "PRJEB28191",
-  "title": null,
-  "taxon": null,
+  "title": "Short read sequencing of cattle",
+  "taxon": "Bos taurus",
   "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB28191",
-  "origin": "article mention",
-  "runs": 0,
-  "biosamples": 0,
+  "origin": "ENA",
+  "runs": 474,
+  "biosamples": 474,
+  "biosamples_tsv": "0310297b01245b41f18a6b4a-biosamples.tsv",
   "biosample_relationships": [],
   "articles": [
     {
       "paper": "doi:10.1186/s13028-024-00752-y",
       "relation": "data availability statement"
     }
-  ]
+  ],
+  "manifest": "0310297b01245b41f18a6b4a-runs.tsv"
 }

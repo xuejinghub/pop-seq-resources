@@ -16,7 +16,16 @@
   "availability_location": "sec[47]",
   "design_hint": "pedigree",
   "design_field": "abstract",
-  "datasets": [],
+  "datasets": [
+    {
+      "id": "PRJEB1407",
+      "taxon": "Mus musculus",
+      "count": 24,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB1407",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
   "sample_fact_rows": 11,
   "evidence_documents": [
     {

@@ -1,17 +1,19 @@
 {
   "type": "project",
   "id": "PRJNA733604",
-  "title": null,
-  "taxon": null,
+  "title": "Genomic stability of mouse spermatogonial stem cells in vitro",
+  "taxon": "Mus musculus",
   "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA733604",
-  "origin": "article mention",
-  "runs": 0,
-  "biosamples": 0,
+  "origin": "ENA",
+  "runs": 19,
+  "biosamples": 19,
+  "biosamples_tsv": "095654f3908d5605a0ddc393-biosamples.tsv",
   "biosample_relationships": [],
   "articles": [
     {
       "paper": "doi:10.1038/s41598-021-03658-1",
       "relation": "data availability statement"
     }
-  ]
+  ],
+  "manifest": "095654f3908d5605a0ddc393-runs.tsv"
 }

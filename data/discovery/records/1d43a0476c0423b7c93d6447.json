@@ -109,5 +109,10 @@
       "locator": "sec[34]"
     }
   ],
-  "versions": []
+  "versions": [
+    {
+      "relation": "mentions dataset",
+      "target": "10.5281/zenodo.17464103"
+    }
+  ]
 }

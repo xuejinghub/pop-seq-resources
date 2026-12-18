@@ -10,15 +10,60 @@
   "published": "2025-10-24",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/41136527/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
   "design_hint": "pedigree",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 4,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12552744.1/PMC12552744.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "68f616302a4f56ad91b1f8ed6e312ce5e6473faad6250f00a83d657260fdbc23"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB30871",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12552744.1/PMC12552744.1.xml",
+      "locator": "body/p[11]"
+    },
+    {
+      "project": "PRJEB36380",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12552744.1/PMC12552744.1.xml",
+      "locator": "body/p[11]"
+    },
+    {
+      "project": "PRJEB36381",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12552744.1/PMC12552744.1.xml",
+      "locator": "body/p[11]"
+    },
+    {
+      "project": "PRJEB47918",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12552744.1/PMC12552744.1.xml",
+      "locator": "body/p[12]"
+    },
+    {
+      "project": "PRJEB47918",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12552744.1/PMC12552744.1.xml",
+      "locator": "body/p[25]"
+    },
+    {
+      "project": "PRJEB75138",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12552744.1/PMC12552744.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "4a10059e53dc0f14ff4394a1-samples.tsv"
 }

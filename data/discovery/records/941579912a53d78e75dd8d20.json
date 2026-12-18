@@ -1,0 +1,21 @@
+{
+  "type": "project",
+  "id": "GSE277761",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE277761",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3390/ani16142218",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.3390/ani16142218",
+      "relation": "data availability statement"
+    }
+  ]
+}

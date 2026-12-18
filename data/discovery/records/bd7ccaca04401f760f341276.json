@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "GVM001013",
+  "title": null,
+  "taxon": null,
+  "url": "https://ngdc.cncb.ac.cn/gvm/getProjectDetail?project=GVM001013",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.5713/ab.260295",
+      "relation": "data availability statement"
+    }
+  ]
+}

@@ -1,12 +1,13 @@
 {
   "type": "project",
   "id": "PRJEB1407",
-  "title": null,
-  "taxon": null,
+  "title": "Whole_Genome_Sequencing_of_Mouse_trios_to_detect_paternal_Age_Effect_on_the_Mutation_Rate",
+  "taxon": "Mus musculus",
   "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB1407",
-  "origin": "article mention",
-  "runs": 0,
-  "biosamples": 0,
+  "origin": "ENA",
+  "runs": 479,
+  "biosamples": 24,
+  "biosamples_tsv": "6200cbd8baa30e35f636088a-biosamples.tsv",
   "biosample_relationships": [],
   "articles": [
     {
@@ -17,5 +18,6 @@
       "paper": "doi:10.1038/s41467-019-12023-w",
       "relation": "data availability statement"
     }
-  ]
+  ],
+  "manifest": "6200cbd8baa30e35f636088a-runs.tsv"
 }

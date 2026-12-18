@@ -1,0 +1,21 @@
+﻿filename	url	bytes	license
+00_quality_control_FastQC_MultiQC.sh	https://zenodo.org/api/records/17464103/files/00_quality_control_FastQC_MultiQC.sh/content	294	CC BY 4.0
+01_mapping_PALEOMIX.sh	https://zenodo.org/api/records/17464103/files/01_mapping_PALEOMIX.sh/content	601	CC BY 4.0
+02_remove_non-primary_align_reads_SAMtools.sh	https://zenodo.org/api/records/17464103/files/02_remove_non-primary_align_reads_SAMtools.sh/content	542	CC BY 4.0
+03_genotyping_GATK.sh	https://zenodo.org/api/records/17464103/files/03_genotyping_GATK.sh/content	5966	CC BY 4.0
+04_downstream_filtering.sh	https://zenodo.org/api/records/17464103/files/04_downstream_filtering.sh/content	1975	CC BY 4.0
+05_relatedness_ngsRelate.sh	https://zenodo.org/api/records/17464103/files/05_relatedness_ngsRelate.sh/content	806	CC BY 4.0
+06_PCA_ADMIXTURE.sh	https://zenodo.org/api/records/17464103/files/06_PCA_ADMIXTURE.sh/content	7831	CC BY 4.0
+07_admixture_pedigree_NGSremix_apoh.sh	https://zenodo.org/api/records/17464103/files/07_admixture_pedigree_NGSremix_apoh.sh/content	1413	CC BY 4.0
+08_D-statistics.R	https://zenodo.org/api/records/17464103/files/08_D-statistics.R/content	9553	CC BY 4.0
+09a_LAI_admixfrog.sh	https://zenodo.org/api/records/17464103/files/09a_LAI_admixfrog.sh/content	25653	CC BY 4.0
+09b_LAI_shared_regions.sh	https://zenodo.org/api/records/17464103/files/09b_LAI_shared_regions.sh/content	3056	CC BY 4.0
+10_behavioral_genes_shuffling.sh	https://zenodo.org/api/records/17464103/files/10_behavioral_genes_shuffling.sh/content	12158	CC BY 4.0
+11_phasing_SHAPEIT.sh	https://zenodo.org/api/records/17464103/files/11_phasing_SHAPEIT.sh/content	1457	CC BY 4.0
+12_introgression_validation_Dsuite_Fst.sh	https://zenodo.org/api/records/17464103/files/12_introgression_validation_Dsuite_Fst.sh/content	4829	CC BY 4.0
+13a_selection_signs_TajimaD.sh	https://zenodo.org/api/records/17464103/files/13a_selection_signs_TajimaD.sh/content	2470	CC BY 4.0
+13b_haplotype_visualization.sh	https://zenodo.org/api/records/17464103/files/13b_haplotype_visualization.sh/content	1700	CC BY 4.0
+13c_selection_signs_iHS.R	https://zenodo.org/api/records/17464103/files/13c_selection_signs_iHS.R/content	3701	CC BY 4.0
+13d_selection_signs_single_locus_EHH.sh	https://zenodo.org/api/records/17464103/files/13d_selection_signs_single_locus_EHH.sh/content	4351	CC BY 4.0
+13e_selection_signs_NCD_stats.R	https://zenodo.org/api/records/17464103/files/13e_selection_signs_NCD_stats.R/content	2777	CC BY 4.0
+14_dating_introgression.sh	https://zenodo.org/api/records/17464103/files/14_dating_introgression.sh/content	9145	CC BY 4.0

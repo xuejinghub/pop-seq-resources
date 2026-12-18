@@ -20,6 +20,12 @@
   "sample_fact_rows": 1,
   "evidence_documents": [
     {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5866945.2/PBI-16-890-s001.xlsx",
+      "kind": "supplement: PBI-16-890-s001.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "5692870c5ad75074007094ff9bdfa84490d6080e44023571f9b41fdae4adedd8"
+    },
+    {
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5866945.2/PMC5866945.2.xml",
       "kind": "JATS full text",
       "license": "CC BY 4.0",
