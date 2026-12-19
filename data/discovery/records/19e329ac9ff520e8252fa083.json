@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "PRJEB528",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB528",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1371/journal.pntd.0007396",
+      "relation": "mentioned in full text"
+    }
+  ]
+}

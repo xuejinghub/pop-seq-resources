@@ -18,6 +18,14 @@
   "design_field": "abstract",
   "datasets": [
     {
+      "id": "PRJEB38156",
+      "taxon": "Sus scrofa domesticus",
+      "count": 5,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB38156",
+      "unit": "BioSamples",
+      "depth": ""
+    },
+    {
       "id": "PRJEB39374",
       "taxon": "Sus scrofa domesticus",
       "count": 124,

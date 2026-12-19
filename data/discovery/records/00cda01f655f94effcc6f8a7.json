@@ -1,0 +1,10 @@
+{
+  "type": "deposit",
+  "id": "10.5281/zenodo.10002191",
+  "title": "Palmer Lab Heterogeneous Stock Rats Genotyping Pipeline",
+  "repository": "Zenodo",
+  "url": "https://doi.org/10.5281/zenodo.10002191",
+  "related": "[{\"relatedIdentifier\":\"https://github.com/Palmer-Lab-UCSD/HS-Rats-Genotyping-Pipeline/tree/v3.0.0\",\"relatedIdentifierType\":\"URL\",\"relationType\":\"IsSupplementTo\",\"resourceTypeGeneral\":\"Software\"},{\"relatedIdentifier\":\"10.5281/zenodo.5703420\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsVersionOf\"}]",
+  "updated": "2023-10-20T14:44:37.000Z",
+  "manifest": "00cda01f655f94effcc6f8a7-files.tsv"
+}

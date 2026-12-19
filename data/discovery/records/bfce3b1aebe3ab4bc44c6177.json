@@ -10,15 +10,23 @@
   "published": "2017-04-05",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/28218981/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "",
+  "availability_location": "",
   "design_hint": "pedigree",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5595712/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "54ba558ccefd979b24dd45effe8ffd0de12c05642cf9a7cc6d26743c7554dda3"
+    }
+  ],
   "projects": [],
-  "versions": []
+  "versions": [],
+  "manifest": "bfce3b1aebe3ab4bc44c6177-samples.tsv"
 }

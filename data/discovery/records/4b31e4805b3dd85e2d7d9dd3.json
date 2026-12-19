@@ -1,21 +1,21 @@
 {
   "type": "project",
   "id": "GSE296917",
-  "title": null,
+  "title": "Hydrolysis of 2-Arachidonoglycerol by Pig Liver Esterase Enhances Inflammation Induced by Porcine Reproductive and Respiratory Syndrome Virus Infection",
   "taxon": null,
   "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296917",
-  "origin": "article mention",
+  "origin": "NCBI GEO",
   "runs": 0,
   "biosamples": 0,
   "biosample_relationships": [],
   "articles": [
     {
       "paper": "doi:10.3390/ani16142218",
-      "relation": "mentioned in full text"
+      "relation": "data availability statement"
     },
     {
       "paper": "doi:10.3390/ani16142218",
-      "relation": "data availability statement"
+      "relation": "mentioned in full text"
     }
   ]
 }

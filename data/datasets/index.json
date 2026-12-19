@@ -7867,6 +7867,29 @@
     "pedigree_view": ""
   },
   {
+    "id": "PRJEB38156",
+    "species": "Sus scrofa domesticus",
+    "title": "Characterization of a haplotype-reference panel for genotyping by low-pass sequencing in Swiss Large White pigs.",
+    "count": 5,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB38156",
+    "design": [
+      "家系"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1186/s12864-021-07610-5"
+    ],
+    "evidence": "",
+    "archive_species_counts": {
+      "Sus scrofa domesticus": 5
+    },
+    "geography": false,
+    "sampling_metadata": false,
+    "pedigree_view": ""
+  },
+  {
     "id": "PRJEB39374",
     "species": "Sus scrofa domesticus",
     "title": "Characterization of a haplotype-reference panel for genotyping by low-pass sequencing in Swiss Large White pigs.",

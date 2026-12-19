@@ -79,6 +79,11 @@
       "locator": "sec[20]"
     }
   ],
-  "versions": [],
+  "versions": [
+    {
+      "relation": "mentions dataset",
+      "target": "10.5281/zenodo.10002191"
+    }
+  ],
   "manifest": "e61f6824bb6f044d9f48f0e8-samples.tsv"
 }

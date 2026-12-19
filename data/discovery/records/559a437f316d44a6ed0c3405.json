@@ -1,21 +1,21 @@
 {
   "type": "project",
   "id": "GSE174494",
-  "title": null,
+  "title": "Transcriptional profiling reveals differential effect of in vivo porcine reproductive and respiratory syndrome virus infection on infected and bystander pulmonary alveolar macrophage cells",
   "taxon": null,
   "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE174494",
-  "origin": "article mention",
+  "origin": "NCBI GEO",
   "runs": 0,
   "biosamples": 0,
   "biosample_relationships": [],
   "articles": [
     {
       "paper": "doi:10.3390/ani16142218",
-      "relation": "mentioned in full text"
+      "relation": "data availability statement"
     },
     {
       "paper": "doi:10.3390/ani16142218",
-      "relation": "data availability statement"
+      "relation": "mentioned in full text"
     }
   ]
 }

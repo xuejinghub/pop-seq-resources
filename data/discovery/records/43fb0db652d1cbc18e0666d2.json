@@ -1,17 +1,19 @@
 {
   "type": "project",
   "id": "PRJEB75138",
-  "title": null,
-  "taxon": null,
+  "title": "Evidence of a de novo variant in FBN1:p.(Ala882Val) as the cause of congenital bilateral ectopia lentis in a crossbred horse",
+  "taxon": "Equus caballus",
   "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB75138",
-  "origin": "article mention",
-  "runs": 0,
-  "biosamples": 0,
+  "origin": "ENA",
+  "runs": 1,
+  "biosamples": 1,
+  "biosamples_tsv": "43fb0db652d1cbc18e0666d2-biosamples.tsv",
   "biosample_relationships": [],
   "articles": [
     {
       "paper": "doi:10.1038/s41598-025-21139-7",
       "relation": "data availability statement"
     }
-  ]
+  ],
+  "manifest": "43fb0db652d1cbc18e0666d2-runs.tsv"
 }
