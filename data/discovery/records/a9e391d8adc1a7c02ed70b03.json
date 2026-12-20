@@ -108,25 +108,25 @@
     {
       "project": "PRJNA814428",
       "relation": "mentioned in full text",
-      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13857927/fullTextXML",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13857927.1/PMC13857927.1.xml",
       "locator": "body/p[7]"
     },
     {
       "project": "PRJNA814428",
       "relation": "mentioned in full text",
-      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13857927.1/PMC13857927.1.xml",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13857927/fullTextXML",
       "locator": "body/p[7]"
     },
     {
       "project": "PRJNA814428",
       "relation": "data availability statement",
-      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13857927/fullTextXML",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13857927.1/PMC13857927.1.xml",
       "locator": "notes[4]"
     },
     {
       "project": "PRJNA814428",
       "relation": "data availability statement",
-      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13857927.1/PMC13857927.1.xml",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13857927/fullTextXML",
       "locator": "notes[4]"
     }
   ],

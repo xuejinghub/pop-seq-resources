@@ -1,0 +1,14 @@
+{
+  "type": "project",
+  "id": "PRJEB112886",
+  "title": "Reads and assemblies of 3 Arabidopsis thaliana accessions",
+  "taxon": "Arabidopsis thaliana",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB112886",
+  "origin": "NCBI SRA",
+  "runs": 2,
+  "biosamples": 2,
+  "biosamples_tsv": "44f1a72534bad6fbe9dc7adb-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [],
+  "manifest": "44f1a72534bad6fbe9dc7adb-runs.tsv"
+}

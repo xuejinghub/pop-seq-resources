@@ -1,17 +1,19 @@
 {
   "type": "project",
   "id": "PRJNA343262",
-  "title": null,
-  "taxon": null,
+  "title": "University of Missouri Animal Genomics: bos genome sequencing",
+  "taxon": "Bos taurus",
   "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA343262",
-  "origin": "article mention",
-  "runs": 0,
-  "biosamples": 0,
+  "origin": "ENA",
+  "runs": 895,
+  "biosamples": 484,
+  "biosamples_tsv": "01939111954d72c40d512754-biosamples.tsv",
   "biosample_relationships": [],
   "articles": [
     {
       "paper": "doi:10.1186/s12864-017-4196-2",
       "relation": "data availability statement"
     }
-  ]
+  ],
+  "manifest": "01939111954d72c40d512754-runs.tsv"
 }

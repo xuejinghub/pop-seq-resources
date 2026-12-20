@@ -1,0 +1,11 @@
+﻿subject	attribute	value	source	locator	license
+40Gy-144h	depth	139.55×	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8469171/fullTextXML	genes-12-01391-t001:row 5:col 7	CC BY 4.0
+40Gy-48h	depth	175.20×	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8469171/fullTextXML	genes-12-01391-t001:row 3:col 7	CC BY 4.0
+40Gy-96h	depth	146.69×	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8469171/fullTextXML	genes-12-01391-t001:row 4:col 7	CC BY 4.0
+80Gy144h	depth	128.79×	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8469171/fullTextXML	genes-12-01391-t001:row 9:col 7	CC BY 4.0
+80Gy48h	depth	108.33×	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8469171/fullTextXML	genes-12-01391-t001:row 7:col 7	CC BY 4.0
+80Gy96h	depth	109.34×	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8469171/fullTextXML	genes-12-01391-t001:row 8:col 7	CC BY 4.0
+CK-40Gy	depth	32.16×	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8469171/fullTextXML	genes-12-01391-t001:row 2:col 7	CC BY 4.0
+CK80Gy	depth	34.32×	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8469171/fullTextXML	genes-12-01391-t001:row 6:col 7	CC BY 4.0
+cohort mention	reported samples	18	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8469171/fullTextXML	body/p[22]	CC BY 4.0
+cohort mention	reported depth (x)	109	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8469171/fullTextXML	body/p[9]	CC BY 4.0

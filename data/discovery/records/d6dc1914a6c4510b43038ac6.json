@@ -13,7 +13,7 @@
   "license": "CC BY 4.0",
   "fulltext": "open full text processed",
   "availability": "public archive cited",
-  "availability_location": "notes[3]",
+  "availability_location": "sec[41]",
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [
@@ -26,13 +26,19 @@
       "depth": "7.5–100× for nine wolves; 24–53× for eleven dogs"
     }
   ],
-  "sample_fact_rows": 18,
+  "sample_fact_rows": 35,
   "evidence_documents": [
     {
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10891106.1/PMC10891106.1.xml",
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "f3ff11711d811bdc67928acef4e05cef041d716b9e4680df2a0ac432df986911"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10891106/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "f254ee5dc0c7cb71dcd792107429a723b454f30c02d175e1a1be9a69635304a0"
     }
   ],
   "projects": [
@@ -44,9 +50,33 @@
     },
     {
       "project": "PRJDB12777",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10891106/fullTextXML",
+      "locator": "body/p[80]"
+    },
+    {
+      "project": "PRJDB12777",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10891106/fullTextXML",
+      "locator": "body/p[97]"
+    },
+    {
+      "project": "PRJDB12777",
       "relation": "data availability statement",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10891106.1/PMC10891106.1.xml",
       "locator": "notes[3]"
+    },
+    {
+      "project": "PRJDB12777",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10891106/fullTextXML",
+      "locator": "sec[41]"
+    },
+    {
+      "project": "PRJDB12777",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10891106/fullTextXML",
+      "locator": "sec[51]"
     }
   ],
   "versions": [],

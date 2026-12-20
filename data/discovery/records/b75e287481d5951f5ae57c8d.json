@@ -10,15 +10,22 @@
   "published": "2026-01-02",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/41481559",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "statement located",
+  "availability_location": "sec[11]",
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [],
   "sample_fact_rows": 0,
-  "evidence_documents": [],
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12758694.1/PMC12758694.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "73c7c8828b16fec421bda4a516c84fd0e0ced40565eb3ef54ac69d6c0120dd47"
+    }
+  ],
   "projects": [],
   "versions": []
 }
