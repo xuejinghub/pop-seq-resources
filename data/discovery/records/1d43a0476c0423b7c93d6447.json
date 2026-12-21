@@ -26,8 +26,14 @@
       "depth": ""
     }
   ],
-  "sample_fact_rows": 0,
+  "sample_fact_rows": 933,
   "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12658625.1/ECE3-15-e72508-s012.xlsx",
+      "kind": "supplement: ECE3-15-e72508-s012.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "c817a60e94c3753bc336e1712979c747e48e7dabf952e9f5b35095660f61ecd8"
+    },
     {
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12658625.1/PMC12658625.1.xml",
       "kind": "JATS full text",
@@ -114,5 +120,6 @@
       "relation": "mentions dataset",
       "target": "10.5281/zenodo.17464103"
     }
-  ]
+  ],
+  "manifest": "1d43a0476c0423b7c93d6447-samples.tsv"
 }

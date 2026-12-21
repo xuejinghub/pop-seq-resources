@@ -10,15 +10,35 @@
   "published": "2026-12-07",
   "kind": "preprint",
   "url": "https://europepmc.org/article/PPR/PPR1388134",
-  "license": null,
-  "fulltext": "open JATS unavailable",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[32]",
   "design_hint": null,
   "design_field": null,
   "datasets": [],
   "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
+  "evidence_documents": [
+    {
+      "source": "https://www.biorxiv.org/content/early/2026/12/07/2026.12.03.771186.source.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "1e333d6be9098155a9219daea9b98b0fdbc918fa554be29cb44a1d42762d8eca"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1393759",
+      "relation": "mentioned in full text",
+      "source": "https://www.biorxiv.org/content/early/2026/12/07/2026.12.03.771186.source.xml",
+      "locator": "body/p[7]"
+    },
+    {
+      "project": "PRJNA1393759",
+      "relation": "data availability statement",
+      "source": "https://www.biorxiv.org/content/early/2026/12/07/2026.12.03.771186.source.xml",
+      "locator": "sec[32]"
+    }
+  ],
   "versions": []
 }

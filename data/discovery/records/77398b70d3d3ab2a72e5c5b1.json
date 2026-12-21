@@ -5,20 +5,35 @@
   "pmid": "43052342",
   "pmcid": "PMC13882083",
   "title": "Population genomic evidence of northern and southern subspecies of western Pacific abalones around Japanese archipelago.",
-  "authors": "Shotaro Hirase, Toyonobu Fujii, Masashi Sekino, Motoyuki Hara, Kiyoshi Kikuchi",
+  "authors": "Hirase S, Fujii T, Sekino M, Hara M, Kikuchi K.",
   "journal": "Heredity",
   "published": "2026-11-18",
   "kind": "publication",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43052342/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "url": "https://europepmc.org/article/MED/43052342",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
   "design_hint": "population",
   "design_field": "title",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 4,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882083.1/PMC13882083.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "d6b562058445a07193157d09cf4fa3b8c5d799b12b144b395526d985c4f1ae12"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJDB18638",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882083.1/PMC13882083.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
+  "versions": [],
+  "manifest": "77398b70d3d3ab2a72e5c5b1-samples.tsv"
 }

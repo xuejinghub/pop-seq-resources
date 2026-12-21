@@ -20,6 +20,18 @@
   "sample_fact_rows": 2,
   "evidence_documents": [
     {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13494332.1/76_180_s3.xlsx",
+      "kind": "supplement: 76_180_s3.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "5f299e2c21e5e3d89ecf7e0ae6ef55a6816b155f937b9e1d4985b728b4288793"
+    },
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13494332.1/76_180_s5.xlsx",
+      "kind": "supplement: 76_180_s5.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "c8e37540877ca2315fc32e7c98d2ad2371d881145f6758508507664f6d3b8f96"
+    },
+    {
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13494332.1/PMC13494332.1.xml",
       "kind": "JATS full text",
       "license": "CC BY 4.0",

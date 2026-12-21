@@ -4,6 +4,7 @@
   "title": "Hatchery population genomics of North African catfish (Clarias gariepinus) broodstock and comparative genomics of the fClaHyb haplotypes",
   "repository": "Zenodo",
   "url": "https://doi.org/10.5281/zenodo.24970119",
-  "related": "[{\"id\":\"10.5281/zenodo.24249284\",\"relation\":\"IsSupplementTo\"},{\"id\":\"10.5281/zenodo.23884535\",\"relation\":\"IsSupplementTo\"},{\"id\":\"10.5281/zenodo.14864260\",\"relation\":\"IsDerivedFrom\"},{\"id\":\"10.5281/zenodo.24249044\",\"relation\":\"References\"},{\"id\":\"10.5281/zenodo.21639188\",\"relation\":\"IsVersionOf\"}]",
-  "updated": "2026-12-19T10:51:49Z"
+  "related": "[{\"relatedIdentifier\":\"10.5281/zenodo.24249284\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsSupplementTo\",\"resourceTypeGeneral\":\"Preprint\"},{\"relatedIdentifier\":\"10.5281/zenodo.23884535\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsSupplementTo\",\"resourceTypeGeneral\":\"Text\"},{\"relatedIdentifier\":\"10.5281/zenodo.14864260\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsDerivedFrom\",\"resourceTypeGeneral\":\"Dataset\"},{\"relatedIdentifier\":\"https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1520033\",\"relatedIdentifierType\":\"URL\",\"relationType\":\"IsDerivedFrom\",\"resourceTypeGeneral\":\"Dataset\"},{\"relatedIdentifier\":\"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_048129225.1/\",\"relatedIdentifierType\":\"URL\",\"relationType\":\"References\",\"resourceTypeGeneral\":\"Dataset\"},{\"relatedIdentifier\":\"10.5281/zenodo.24249044\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"References\",\"resourceTypeGeneral\":\"Software\"},{\"relatedIdentifier\":\"10.5281/zenodo.21639188\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsVersionOf\"}]",
+  "updated": "2026-12-19T10:51:49.000Z",
+  "manifest": "bdd0d1c3590f1f9ef827c6c3-files.tsv"
 }

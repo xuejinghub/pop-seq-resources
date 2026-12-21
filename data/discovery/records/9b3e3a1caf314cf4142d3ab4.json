@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "PRJNA1135707",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1135707",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3390/antibiotics14090955",
+      "relation": "mentioned in full text"
+    }
+  ]
+}
