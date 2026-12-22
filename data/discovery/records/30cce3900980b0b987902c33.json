@@ -5,11 +5,11 @@
   "pmid": "43214665",
   "pmcid": "PMC13884119",
   "title": "High-density SNP dataset for improving genome-wide association studies of a Vietnamese rice landrace core collection.",
-  "authors": "Kim Nhung Ta, Nguyet Thi Minh Dang, Francois Sabot, Dinh Ngoc Hoang, Trung Huu Khuat, Thao Duc Le, Phuong Nhung Thi Phung, Tran Dang Khoa, Pascal Gantet, Stefan Jouannic, Giang Thi Hoang",
+  "authors": "Ta KN, Dang NTM, Sabot F, Hoang DN, Khuat TH, Le TD, Phung PNT, Khoa TD, Gantet P, Jouannic S, Hoang GT.",
   "journal": "Data in brief",
-  "published": "2026-12-03",
+  "published": "2026-08-01",
   "kind": "publication",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/43214665/",
+  "url": "https://europepmc.org/article/MED/43214665",
   "license": "CC BY 4.0",
   "fulltext": "open full text processed",
   "availability": "statement located",
@@ -17,13 +17,19 @@
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 11,
+  "sample_fact_rows": 175,
   "evidence_documents": [
     {
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13884119.1/PMC13884119.1.xml",
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "d74b5a7452b74fce7737c804fc14550b805ae0db7cdd2157408490a05f1df535"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13884119/supplementaryFiles",
+      "kind": "supplement: mmc1.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "9bff525c41b686592c9ae166cd6fa897d4c4afb54a7e373a7d425698b06a28ec"
     }
   ],
   "projects": [

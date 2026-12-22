@@ -17,13 +17,85 @@
   "design_hint": "pedigree",
   "design_field": "title",
   "datasets": [],
-  "sample_fact_rows": 4,
+  "sample_fact_rows": 31,
   "evidence_documents": [
     {
       "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057650/fullTextXML",
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "6c7906727ed2757267969c5c5aace3ef7ca12b5b1f656dbb86e0992d5a4469d1"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057650/supplementaryFiles",
+      "kind": "supplement: pgen.1007503.s002.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "9f5511d63dae425fd3ada1463b9d721887cc0838289ae4301227489f879aa617"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057650/supplementaryFiles",
+      "kind": "supplement: pgen.1007503.s003.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "d39d146351f324b81fae1a4437ee4accbc6539faa3504768a0d7ea0a93bba6e7"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057650/supplementaryFiles",
+      "kind": "supplement: pgen.1007503.s004.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "3ed617806c39ce5d48f0db2899e395c08cf412c0925829c743f77aa0db2a20ae"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057650/supplementaryFiles",
+      "kind": "supplement: pgen.1007503.s005.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "ccdc51300fe234f174db2b4e0e856b3fe3578574ea08bc8adbc7ce29dea36701"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057650/supplementaryFiles",
+      "kind": "supplement: pgen.1007503.s006.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "e22558dda0600c56ace98a4c359ef92f46657aa87cef21e13f97e807b9b103e0"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057650/supplementaryFiles",
+      "kind": "supplement: pgen.1007503.s007.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "c69ef46f916487cc67e47c74a556cc236fec90f7572d0570f5b78ab36aa7bf33"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057650/supplementaryFiles",
+      "kind": "supplement: pgen.1007503.s008.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "2626b7420885c4a091f7cdebe017f4d886f0598da062e2f67fb256a4bbf58c8a"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057650/supplementaryFiles",
+      "kind": "supplement: pgen.1007503.s009.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "5897b08c0025e894760d60a5c464399df29a706aa269dcb212709377cb86d4fd"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057650/supplementaryFiles",
+      "kind": "supplement: pgen.1007503.s010.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "a7124f0ba3bd9a16140cf0b76635523c1acd6030cabd16477cbe25cb7a19440c"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057650/supplementaryFiles",
+      "kind": "supplement: pgen.1007503.s011.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "d0c9f7b76df9f6ec5677f637582727c9ea64731a6a18cdd7db84c78b244fb307"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057650/supplementaryFiles",
+      "kind": "supplement: pgen.1007503.s012.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "c4392c0bb66c07911b2991733ace9cdd5642007dd18685f6c563af9ef3709125"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6057650/supplementaryFiles",
+      "kind": "supplement: pgen.1007503.s013.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "ccf345c5340b4f2e37efbc760669ea2742049d9b6afac155d93145c83386485d"
     }
   ],
   "projects": [

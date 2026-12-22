@@ -13,12 +13,18 @@
   "license": "CC BY 4.0",
   "fulltext": "open full text processed",
   "availability": "statement located",
-  "availability_location": "sec[16]",
+  "availability_location": "notes[2]",
   "design_hint": "pedigree",
   "design_field": "abstract",
   "datasets": [],
   "sample_fact_rows": 0,
   "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11172916.1/PMC11172916.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "1c4f6fef3786c2a50c23021828f24c9bb1c9b62d1902e8bf32e6a356f3cee877"
+    },
     {
       "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11172916/fullTextXML",
       "kind": "JATS full text",

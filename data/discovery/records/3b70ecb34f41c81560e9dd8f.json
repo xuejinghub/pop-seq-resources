@@ -10,15 +10,29 @@
   "published": "2026-12-04",
   "kind": "preprint",
   "url": "https://doi.org/10.64898/2026.12.02.770630",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[33]",
   "design_hint": null,
   "design_field": null,
   "datasets": [],
   "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
+  "evidence_documents": [
+    {
+      "source": "https://www.biorxiv.org/content/early/2026/12/04/2026.12.02.770630.source.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "cfdbc01c8cd6ca3819a94537113f79706f6a85b25472ad656dacc6435e4a6556"
+    }
+  ],
+  "projects": [
+    {
+      "project": "GSE355873",
+      "relation": "data availability statement",
+      "source": "https://www.biorxiv.org/content/early/2026/12/04/2026.12.02.770630.source.xml",
+      "locator": "sec[33]"
+    }
+  ],
   "versions": []
 }
