@@ -10,15 +10,57 @@
   "published": "2025-09-24",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/40993384/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[4]",
   "design_hint": "population",
   "design_field": "title",
-  "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "datasets": [
+    {
+      "id": "PRJEB53924",
+      "taxon": "Hordeum vulgare and wild relatives",
+      "count": 1110,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB53924",
+      "unit": "genotypes",
+      "depth": "4.7× mean across 1,110 genotypes (0.5–22.6×)"
+    }
+  ],
+  "sample_fact_rows": 15,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12629985/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "4fa9cd6cae00238c8ddd1c02f0cb853b2f012ceef45102e15d025d3087808e18"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB53924",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12629985/fullTextXML",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "PRJEB56087",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12629985/fullTextXML",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "PRJEB65046",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12629985/fullTextXML",
+      "locator": "notes[4]"
+    },
+    {
+      "project": "PRJEB79752",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12629985/fullTextXML",
+      "locator": "notes[4]"
+    }
+  ],
+  "versions": [],
+  "manifest": "76e6780f0053e6ab61d65085-samples.tsv"
 }

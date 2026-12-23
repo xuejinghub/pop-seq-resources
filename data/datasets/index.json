@@ -4216,6 +4216,7 @@
     "depth": "4.7× mean across 1,110 genotypes (0.5–22.6×)",
     "reference": "MorexV3",
     "articles": [
+      "10.1038/s41586-025-09533-7",
       "10.1093/gigascience/giae121"
     ],
     "evidence": "Data availability identifies the FASTQ collection and EVA accession for VCFs; study reprocesses previously released sequence data. Article: https://doi.org/10.1093/gigascience/giae121 The current ENA snapshot for this specific project lists 1345 distinct genomic WGS BioSamples; the stated sample count has the paper's scope.",
