@@ -4,21 +4,35 @@
   "doi": "10.1128/spectrum.00148-26",
   "pmid": "42390088",
   "pmcid": "PMC13435727",
-  "title": "Genomic and phenotypic characterization of non-O157 Shiga toxin-producing Escherichia coli from Bangladeshi cattle reveals diverse virulence and resistance profiles.",
-  "authors": "Tahrima Saiha Huq, Fahad Khan, Aura Rahman, Fariza Shams, Noshin Ibnat Rib, Abdus Sadique, Jahidul Alam, Syeda Naushin Tabassum, Rayhan Imam, Ananya Saha, Md Aminul Islam, Arman Hossain, Saiful Islam, Kamruzzaman Rumman, Sudhakar Bhandare, Lovleen Tina Joshi, Md Tanvir Rahman, Munirul Alam, Md Bashir Uddin, Maqsud Hossain",
+  "title": "Genomic and phenotypic characterization of non-O157 Shiga toxin-producing &lt;i&gt;Escherichia coli&lt;/i&gt; from Bangladeshi cattle reveals diverse virulence and resistance profiles.",
+  "authors": "Huq TS, Khan F, Rahman A, Shams F, Rib NI, Sadique A, Alam J, Tabassum SN, Imam R, Saha A, Islam MA, Hossain A, Islam S, Rumman K, Bhandare S, Joshi LT, Rahman MT, Alam M, Uddin MB, Hossain M.",
   "journal": "Microbiology spectrum",
   "published": "2026-06-22",
   "kind": "publication",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42390088/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "url": "https://europepmc.org/article/MED/42390088",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[25]",
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [],
   "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13435727/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "e3341c383ba8cd07f51ccef9424b621016ce212b280c39998449dc32f61bbd0f"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1182077",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13435727/fullTextXML",
+      "locator": "sec[25]"
+    }
+  ],
   "versions": []
 }

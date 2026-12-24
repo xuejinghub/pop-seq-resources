@@ -26,13 +26,19 @@
       "depth": "4.7× mean across 1,110 genotypes (0.5–22.6×)"
     }
   ],
-  "sample_fact_rows": 15,
+  "sample_fact_rows": 2508,
   "evidence_documents": [
     {
       "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12629985/fullTextXML",
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "4fa9cd6cae00238c8ddd1c02f0cb853b2f012ceef45102e15d025d3087808e18"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12629985/supplementaryFiles",
+      "kind": "supplement: 41586_2025_9533_MOESM4_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "d7deab920f8b5aece49ce962f8b91dd1a4c5923911310e9df351e33dbd562fff"
     }
   ],
   "projects": [

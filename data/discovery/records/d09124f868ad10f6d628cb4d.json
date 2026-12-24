@@ -10,20 +10,120 @@
   "published": "2020-07-20",
   "kind": "publication",
   "url": "https://doi.org/10.1186/s12864-020-06887-2",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
   "design_hint": "population",
   "design_field": "title",
-  "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
+  "datasets": [
+    {
+      "id": "PRJNA291776",
+      "taxon": "Equus caballus",
+      "count": 4,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA291776",
+      "unit": "BioSamples",
+      "depth": ""
+    },
+    {
+      "id": "PRJEB10854",
+      "taxon": "Equus caballus",
+      "count": 11,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB10854",
+      "unit": "BioSamples",
+      "depth": ""
+    },
+    {
+      "id": "PRJNA168142",
+      "taxon": "Equus caballus",
+      "count": 16,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA168142",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7370493.1/PMC7370493.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "183897e46d4632e28f12ade19b36add67d5292e401fff7349a532551dcce007d"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB10854",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7370493.1/PMC7370493.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJEB14779",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7370493.1/PMC7370493.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJNA168142",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7370493.1/PMC7370493.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJNA184688",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7370493.1/PMC7370493.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJNA277030",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7370493.1/PMC7370493.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJNA288817",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7370493.1/PMC7370493.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJNA291776",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7370493.1/PMC7370493.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJNA306677",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7370493.1/PMC7370493.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJNA400560",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7370493.1/PMC7370493.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJNA430351",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7370493.1/PMC7370493.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJNA641243",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7370493.1/PMC7370493.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
   "versions": [
     {
       "relation": "has-preprint",
       "target": "10.21203/rs.3.rs-21864/v1"
     }
-  ]
+  ],
+  "manifest": "d09124f868ad10f6d628cb4d-samples.tsv"
 }

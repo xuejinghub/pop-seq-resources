@@ -4,21 +4,41 @@
   "doi": "10.1128/spectrum.00119-26",
   "pmid": "42379813",
   "pmcid": "PMC13436335",
-  "title": "Genome features and antimicrobial resistance of Trueperella pyogenes isolated from deceased farmed white-tailed deer (Odocoileus virginianus) in Florida.",
-  "authors": "An-Chi Cheng, Ting Liu, Austin C Surphlis, John A Lednicky, Samantha M Wisely, Kuttichantran Subramaniam, Kwangcheol C Jeong, Juan M Campos Krauer",
+  "title": "Genome features and antimicrobial resistance of &lt;i&gt;Trueperella pyogenes&lt;/i&gt; isolated from deceased farmed white-tailed deer (&lt;i&gt;Odocoileus virginianus&lt;/i&gt;) in Florida.",
+  "authors": "Cheng A-C, Liu T, Surphlis AC, Lednicky JA, Wisely SM, Subramaniam K, Jeong KC, Krauer JMC.",
   "journal": "Microbiology spectrum",
   "published": "2026-06-30",
   "kind": "publication",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42379813/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "url": "https://europepmc.org/article/MED/42379813",
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[25]",
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [],
   "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13436335/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "e35561b61927d70ee16080d2365944e7eff359a7c0974f0c5e0aee74baeafa8b"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1338263",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13436335/fullTextXML",
+      "locator": "body/p[29]"
+    },
+    {
+      "project": "PRJNA1338263",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13436335/fullTextXML",
+      "locator": "sec[25]"
+    }
+  ],
   "versions": []
 }

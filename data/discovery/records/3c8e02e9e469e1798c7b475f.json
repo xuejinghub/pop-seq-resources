@@ -10,15 +10,63 @@
   "published": "2026-12-01",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/43200633",
-  "license": null,
-  "fulltext": "open JATS unavailable",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[22]",
   "design_hint": "population",
   "design_field": "abstract",
-  "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "datasets": [
+    {
+      "id": "PRJNA381668",
+      "taxon": "Pyrus spp.",
+      "count": 113,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA381668",
+      "unit": "accessions",
+      "depth": "Approximately 11× mean"
+    }
+  ],
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878252.1/PMC13878252.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "1b9ab76045bf244283ec7c6e40e005e8eca9f195f59af80a38909833ee4cbe5d"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1041944",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878252.1/PMC13878252.1.xml",
+      "locator": "sec[22]"
+    },
+    {
+      "project": "PRJNA1538532",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878252.1/PMC13878252.1.xml",
+      "locator": "sec[22]"
+    },
+    {
+      "project": "PRJNA381668",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878252.1/PMC13878252.1.xml",
+      "locator": "sec[22]"
+    },
+    {
+      "project": "PRJNA563813",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878252.1/PMC13878252.1.xml",
+      "locator": "sec[22]"
+    },
+    {
+      "project": "PRJNA989672",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13878252.1/PMC13878252.1.xml",
+      "locator": "sec[22]"
+    }
+  ],
+  "versions": [],
+  "manifest": "3c8e02e9e469e1798c7b475f-samples.tsv"
 }

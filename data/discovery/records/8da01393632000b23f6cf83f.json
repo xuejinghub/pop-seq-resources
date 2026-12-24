@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "PRJNA1182077",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1182077",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1128/spectrum.00148-26",
+      "relation": "data availability statement"
+    }
+  ]
+}
