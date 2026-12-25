@@ -48,12 +48,6 @@
     {
       "project": "PRJEB53906",
       "relation": "mentioned in full text",
-      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12630176/fullTextXML",
-      "locator": "body/p[18]"
-    },
-    {
-      "project": "PRJEB53906",
-      "relation": "mentioned in full text",
       "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630176.1/PMC12630176.1.xml",
       "locator": "body/p[18]"
     },
@@ -61,12 +55,18 @@
       "project": "PRJEB53906",
       "relation": "mentioned in full text",
       "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12630176/fullTextXML",
+      "locator": "body/p[18]"
+    },
+    {
+      "project": "PRJEB53906",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630176.1/PMC12630176.1.xml",
       "locator": "body/p[19]"
     },
     {
       "project": "PRJEB53906",
       "relation": "mentioned in full text",
-      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12630176.1/PMC12630176.1.xml",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12630176/fullTextXML",
       "locator": "body/p[19]"
     }
   ],

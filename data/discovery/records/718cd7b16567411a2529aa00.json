@@ -10,15 +10,54 @@
   "published": "2025-02-03",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/39895489/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[35]",
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 2,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12717967/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "76310175056ec07ad27a8da369fa402984adb04b4e6ed3ff255ccb762beeceff"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB69278",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12717967/fullTextXML",
+      "locator": "body/p[50]"
+    },
+    {
+      "project": "PRJEB69278",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12717967/fullTextXML",
+      "locator": "body/p[52]"
+    },
+    {
+      "project": "PRJEB69278",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12717967/fullTextXML",
+      "locator": "body/p[7]"
+    },
+    {
+      "project": "PRJEB69278",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12717967/fullTextXML",
+      "locator": "sec[35]"
+    },
+    {
+      "project": "PRJEB69278",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12717967/fullTextXML",
+      "locator": "sec[40]"
+    }
+  ],
+  "versions": [],
+  "manifest": "718cd7b16567411a2529aa00-samples.tsv"
 }

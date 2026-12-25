@@ -1,0 +1,879 @@
+{
+  "date_utc": "2026-12-25",
+  "changes": [
+    {
+      "entity": "deposit_files",
+      "action": "added",
+      "n": 3
+    },
+    {
+      "entity": "deposits",
+      "action": "added",
+      "n": 9
+    },
+    {
+      "entity": "deposits",
+      "action": "updated",
+      "n": 1
+    },
+    {
+      "entity": "documents",
+      "action": "added",
+      "n": 14
+    },
+    {
+      "entity": "links",
+      "action": "added",
+      "n": 12
+    },
+    {
+      "entity": "observations",
+      "action": "added",
+      "n": 103
+    },
+    {
+      "entity": "papers",
+      "action": "added",
+      "n": 48
+    },
+    {
+      "entity": "papers",
+      "action": "updated",
+      "n": 18
+    },
+    {
+      "entity": "projects",
+      "action": "added",
+      "n": 5
+    },
+    {
+      "entity": "projects",
+      "action": "updated",
+      "n": 1
+    },
+    {
+      "entity": "runs",
+      "action": "added",
+      "n": 433
+    },
+    {
+      "entity": "samples",
+      "action": "added",
+      "n": 433
+    },
+    {
+      "entity": "samples",
+      "action": "updated",
+      "n": 1
+    }
+  ],
+  "sources": [
+    {
+      "mode": "daily",
+      "source": "europepmc",
+      "pages": 2,
+      "inspected": 144,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "daily",
+      "source": "ena_runs",
+      "pages": 3,
+      "inspected": 219,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "daily",
+      "source": "ena_variants",
+      "pages": 3,
+      "inspected": 0,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "daily",
+      "source": "biorxiv",
+      "pages": 12,
+      "inspected": 360,
+      "pending_windows": 16,
+      "error": ""
+    },
+    {
+      "mode": "daily",
+      "source": "datacite",
+      "pages": 3,
+      "inspected": 278,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "daily",
+      "source": "sra",
+      "pages": 12,
+      "inspected": 480,
+      "pending_windows": 13,
+      "error": ""
+    },
+    {
+      "mode": "daily",
+      "source": "crossref",
+      "pages": 0,
+      "inspected": 0,
+      "pending_windows": 26,
+      "error": "HTTP 400"
+    },
+    {
+      "mode": "daily",
+      "source": "pubmed",
+      "pages": 2,
+      "inspected": 97,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "daily",
+      "source": "medrxiv",
+      "pages": 12,
+      "inspected": 360,
+      "pending_windows": 2,
+      "error": ""
+    },
+    {
+      "mode": "daily",
+      "source": "epmc_family_maps",
+      "pages": 1,
+      "inspected": 2,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "history",
+      "source": "europepmc",
+      "pages": 0,
+      "inspected": 0,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "history",
+      "source": "ena_runs",
+      "pages": 0,
+      "inspected": 0,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "history",
+      "source": "ena_variants",
+      "pages": 0,
+      "inspected": 0,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "history",
+      "source": "biorxiv",
+      "pages": 0,
+      "inspected": 0,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "history",
+      "source": "datacite",
+      "pages": 0,
+      "inspected": 0,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "history",
+      "source": "sra",
+      "pages": 0,
+      "inspected": 0,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "history",
+      "source": "crossref",
+      "pages": 0,
+      "inspected": 0,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "history",
+      "source": "pubmed",
+      "pages": 0,
+      "inspected": 0,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "history",
+      "source": "medrxiv",
+      "pages": 0,
+      "inspected": 0,
+      "pending_windows": 0,
+      "error": ""
+    },
+    {
+      "mode": "history",
+      "source": "epmc_family_maps",
+      "pages": 0,
+      "inspected": 0,
+      "pending_windows": 0,
+      "error": ""
+    }
+  ],
+  "papers": [
+    {
+      "id": "doi:10.1007/s11250-023-03557-9",
+      "title": "Identification of breed-specific genomic variants in Colombian Creole pig breeds by whole-genome sequencing.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37041265/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1016/j.foodres.2026.121401",
+      "title": "Comparative genomics reveals core genome conservation and accessory genome variation among outbreak-associated Salmonella Enteritidis ST11 isolates in China.",
+      "url": "https://europepmc.org/article/MED/43234512",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1016/j.gene.2026.150548",
+      "title": "Phenotypic and comparative genomic characterization of multidrug-resistant Acinetobacter pittii from Surgical-Site infections in Bangladesh.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240674/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1016/j.ijfoodmicro.2017.05.006",
+      "title": "Determination of regional relationships among Salmonella spp. isolated from retail pork circulating in the Chiang Mai municipality area using a WGS data approach.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28511110/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1016/j.soh.2026.100162",
+      "title": "Population genetic structure of zoonotic Toxoplasma gondii in China revealed using multilocus sequence typing.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42325813/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1038/s41467-025-66100-4",
+      "title": "Population-scale gene expression analysis reveals the contribution of expression diversity to the modern wheat improvement.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41398157/",
+      "fulltext": "licence outside extraction policy"
+    },
+    {
+      "id": "doi:10.1038/s41598-017-11523-3",
+      "title": "Rapid Discovery of De Novo Deleterious Mutations in Cattle Enhances the Value of Livestock as Model Species.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28904385/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1038/s41598-022-27147-1",
+      "title": "Development of InDel markers for interspecific hybridization between hill pigeons and feral pigeons based on whole-genome re-sequencing.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36585442/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1038/s42003-023-04974-0",
+      "title": "Whole genome analysis for 163 gRNAs in Cas9-edited mice reveals minimal off-target activity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37301944/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1073/pnas.1721749115",
+      "title": "Genomic adaptation to drought in wild barley is driven by edaphic natural selection at the Tabigha Evolution Slope.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29712833/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1073/pnas.2018142117",
+      "title": "Radiation with reticulation marks the origin of a major malaria vector.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33262284/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1091/mbc.e21-03-0115",
+      "title": "PLK1 depletion alters homologous recombination and synaptonemal complex disassembly events during mammalian spermatogenesis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35274968/",
+      "fulltext": "rights unconfirmed"
+    },
+    {
+      "id": "doi:10.1093/g3journal/jkab330",
+      "title": "Chromosome-scale reference genome assembly of a diploid potato clone derived from an elite variety.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34534288/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1093/g3journal/jkad001",
+      "title": "The gyrfalcon (Falco rusticolus) genome.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36611193/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1093/genetics/iyab190",
+      "title": "Diet effects on mouse meiotic recombination: a warning for recombination studies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34791205/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1093/gigascience/giw005",
+      "title": "Updated foxtail millet genome assembly and gene mapping of nine key agronomic traits by resequencing a RIL population.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28369461/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1093/jambio/lxag314",
+      "title": "Unravelling antibiotic-resistant extended-spectrum β-lactamase producing E. coli from aquatic environments through whole-genome sequencing.",
+      "url": "https://europepmc.org/article/MED/43231182",
+      "fulltext": "open JATS unavailable"
+    },
+    {
+      "id": "doi:10.1093/nar/gky610",
+      "title": "Germline DNA replication timing shapes mammalian genome composition.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29986092/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1111/eva.13286",
+      "title": "Genomic signatures of artificial selection in the Pacific oyster, Crassostrea gigas.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35505882/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1111/jeb.12250",
+      "title": "Lack of parallel genetic patterns underlying the repeated ecological divergence of beach and stream-spawning kokanee salmon.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24118176/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1111/mec.16940",
+      "title": "Partial reuse of circadian clock genes along parallel clines of diapause in two moth species.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37000155/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1111/mec.17117",
+      "title": "Global genomic signature reveals the evolution of fall armyworm in the Eastern hemisphere.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37638537/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1111/mec.17627",
+      "title": "Genomic Islands of Divergence Between Drosophila yakuba Subspecies are Predominantly Driven by Chromosomal Inversions and the Recombination Landscape.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39690859/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1111/mec.17672",
+      "title": "Evolution of Hybrid Inviability Associated With Chromosome Fusions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39895489/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/pbi.12889",
+      "title": "Beyond pathways: genetic dissection of tocopherol content in maize kernels by combining linkage and association analyses.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29356296/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1111/vde.13341",
+      "title": "Intragenic PNPLA1 duplication in Labrador retrievers with nonepidermolytic ichthyosis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40150930/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1139/g04-126",
+      "title": "A comparison of genetic maps constructed from haploid and BC1 mapping populations from the same crossing between Gossypium hirsutum L. and Gossypium barbadense L.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16121235/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1167/iovs.18-24328",
+      "title": "A Novel Achromatopsia Mouse Model Resulting From a Naturally Occurring Missense Change in Cngb3.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30592498/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1186/1471-2164-14-791",
+      "title": "Whole genome resequencing in tomato reveals variation associated with introgression and breeding events.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24228636/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1186/1471-2164-14-95",
+      "title": "Insights into the evolution of Darwin's finches from comparative analysis of the Geospiza magnirostris genome sequence.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23402223/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1186/s12863-016-0433-y",
+      "title": "Genome sequencing reveals a splice donor site mutation in the SNX14 gene associated with a novel cerebellar cortical degeneration in the Hungarian Vizsla dog breed.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27566131/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1186/s12864-014-1196-3",
+      "title": "Use of targeted SNP selection for an improved anchoring of the melon (Cucumis melo L.) scaffold genome assembly.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25612459/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1186/s12870-024-05411-y",
+      "title": "Phenotypic and genetic characterization of a near-isogenic line pair: insights into flowering time in chickpea.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39054447/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1186/s13567-026-01744-8",
+      "title": "The flexible cotransfer of plasmids drives the dissemination of tet(X4) in swine Escherichia coli.",
+      "url": "https://europepmc.org/article/MED/42032760",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1186/s40246-026-01051-5",
+      "title": "Human genomics in Europe: from national and pan-European initiatives to genomic medicine.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229336/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1371/journal.pone.0011349",
+      "title": "Environmental exposure of the mouse germ line: DNA adducts in spermatozoa and formation of de novo mutations during spermatogenesis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20596530/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1371/journal.pone.0062113",
+      "title": "Analysis of tumor heterogeneity and cancer gene networks using deep sequencing of MMTV-induced mouse mammary tumors.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23690930/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1371/journal.pone.0173954",
+      "title": "Single nucleotide variants and InDels identified from whole-genome re-sequencing of Guzerat, Gyr, Girolando and Holstein cattle breeds.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28323836/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1371/journal.pone.0204553",
+      "title": "Pharmacokinetics of intramuscular alfaxalone and its echocardiographic, cardiopulmonary and sedative effects in healthy dogs.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30248146/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1371/journal.pone.0218127",
+      "title": "Assessing SNP-markers to study population mixing and ecological adaptation in Baltic cod.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31220098/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1371/journal.pone.0230930",
+      "title": "Comprehensive histochemical profiles of histone modification in male germline cells during meiosis and spermiogenesis: Comparison of young and aged testes in mice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32267870/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1371/journal.pone.0351023",
+      "title": "Detection and genetic characterization of Tembusu virus and other flaviviruses from mosquitoes in Lao PDR.",
+      "url": "https://europepmc.org/article/MED/42258549",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.1534/g3.112.002303",
+      "title": "Multienvironment quantitative trait Loci analysis for photosynthate acquisition, accumulation, and remobilization traits in common bean under drought stress.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22670228/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.1534/g3.118.200084",
+      "title": "A Nonsense Variant in the ACADVL Gene in German Hunting Terriers with Exercise Induced Metabolic Myopathy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29491033/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.3168/jds.2015-10487",
+      "title": "Associated effects of copy number variants on economically important traits in Spanish Holstein dairy cattle.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27209136/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.3389/fgene.2021.705337",
+      "title": "Genetic Differentiation of Reintroduced Père David's Deer (Elaphurus davidianus) Based on Population Genomics Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34557217/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.3389/fgene.2022.860669",
+      "title": "Population Genetic Structure and Selection Signature Analysis of Beijing Black Pig.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35401688/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.3389/fgene.2023.1239979",
+      "title": "Genetic diversity, tissue-specific expression, and functional analysis of the ATP7A gene in sheep.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37799137/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.3389/fpls.2017.00222",
+      "title": "MLPA-Based Analysis of Copy Number Variation in Plant Populations.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28270823/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.3389/fpls.2022.850330",
+      "title": "Fine Mapping and Candidate Gene Analysis of BnC08.cds, a Recessive Gene Responsible for Sepal-Specific Chlorophyll-Deficiency in Brassica napus L.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35360306/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.3390/ani9110905",
+      "title": "Variants in BMP7 and BMP15 3'-UTRs Associated with Reproductive Traits in a Large White Pig Population.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31683967/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.3390/biology14111526",
+      "title": "Programmed Genome Elimination Is Evolutionarily Conserved Across Pelophylax Hybrids-As Evidenced by P. grafi Hybridogenetic Reproduction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41300316/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3390/cimb48050480",
+      "title": "Comparative Whole Genome Analysis and Targeted Validation of Variants in Three Greek Indigenous Sheep Breeds.",
+      "url": "https://europepmc.org/article/MED/42193084",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.3390/genes10020162",
+      "title": "Whole-Genome Analysis of Domestic Chicken Selection Lines Suggests Segregating Variation in ERV Makeups.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30791656/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.3390/genes17010008",
+      "title": "Development of a Liquid-Phased Probe Array for Upland Cotton and Its Application in Cultivar Identification.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41595428/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3390/ijms241612759",
+      "title": "Expression Levels of the Tnni3k Gene in the Heart Are Highly Associated with Cardiac and Glucose Metabolism-Related Phenotypes and Functional Pathways.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37628941/",
+      "fulltext": "open full text processed"
+    },
+    {
+      "id": "doi:10.3390/life11080820",
+      "title": "Update on the Phylodynamics of SADS-CoV.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34440564/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.3760/cma.j.cn112152-20210223-00161",
+      "title": "[Tyro3 and CDK9 as biomarkers for drug resistance to breast cancer anti-PD-1 therapies].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37580269/",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.64898/2026.12.05.769174",
+      "title": "Altitude-associated genetic variation is highly repeatable in 11 species of tropical butterflies",
+      "url": "https://doi.org/10.64898/2026.12.05.769174",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.64898/2026.12.05.771630",
+      "title": "Genomic insights into population structure and migratory connectivity in a Palearctic passerine,Blyth's reed warbler (Acrocephalus dumetorum)",
+      "url": "https://doi.org/10.64898/2026.12.05.771630",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.64898/2026.12.05.771637",
+      "title": "Complete MHC Haplotypes Expand the Genomic Resource for Sooty Mangabey Immunogenetics",
+      "url": "https://doi.org/10.64898/2026.12.05.771637",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.64898/2026.12.06.771649",
+      "title": "Genome-wide Association Studies for Categorical Traits",
+      "url": "https://doi.org/10.64898/2026.12.06.771649",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.64898/2026.12.06.771704",
+      "title": "Measuring Spatially Resolved Metabolic Enzyme Activity in Reproductive Tissues",
+      "url": "https://doi.org/10.64898/2026.12.06.771704",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.64898/2026.12.06.771812",
+      "title": "Activation of endogenous retroviruses characterized the placental diversification across mammals",
+      "url": "https://doi.org/10.64898/2026.12.06.771812",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.64898/2026.12.07.771386",
+      "title": "Maternal sulp-7 promotes molybdenum cofactor homeostasis and embryonic viability in Caenorhabditis elegans",
+      "url": "https://doi.org/10.64898/2026.12.07.771386",
+      "fulltext": "pending metadata"
+    },
+    {
+      "id": "doi:10.7554/elife.73577",
+      "title": "The Mutationathon highlights the importance of reaching standardization in estimates of pedigree-based germline mutation rates.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35018888/",
+      "fulltext": "open full text processed"
+    }
+  ],
+  "queue": [
+    {
+      "kind": "archive",
+      "n": 957
+    },
+    {
+      "kind": "biosample",
+      "n": 57
+    },
+    {
+      "kind": "fulltext",
+      "n": 1326
+    },
+    {
+      "kind": "geo",
+      "n": 7
+    },
+    {
+      "kind": "lookup",
+      "n": 1479
+    },
+    {
+      "kind": "lookup_id",
+      "n": 2
+    },
+    {
+      "kind": "ngdc",
+      "n": 35
+    },
+    {
+      "kind": "pdf",
+      "n": 8
+    },
+    {
+      "kind": "repository",
+      "n": 156
+    },
+    {
+      "kind": "samplefile",
+      "n": 103
+    },
+    {
+      "kind": "study_refs",
+      "n": 50
+    },
+    {
+      "kind": "supplements",
+      "n": 91
+    }
+  ],
+  "retry_examples": [
+    {
+      "kind": "fulltext",
+      "target": "doi:10.1093/genetics/iyac132",
+      "attempts": 1,
+      "next_try": "2026-12-22",
+      "error": "HTTP 503"
+    },
+    {
+      "kind": "repository",
+      "target": "10.6084/m9.figshare.35352237",
+      "attempts": 1,
+      "next_try": "2026-12-20",
+      "error": "'downloadUrl'"
+    },
+    {
+      "kind": "fulltext",
+      "target": "doi:10.1093/aob/mcq097",
+      "attempts": 1,
+      "next_try": "2026-12-22",
+      "error": "HTTP 503"
+    },
+    {
+      "kind": "fulltext",
+      "target": "doi:10.1104/pp.111.185033",
+      "attempts": 1,
+      "next_try": "2026-12-06",
+      "error": "HTTP 500"
+    },
+    {
+      "kind": "fulltext",
+      "target": "doi:10.1007/s11032-022-01318-4",
+      "attempts": 1,
+      "next_try": "2026-12-11",
+      "error": "The read operation timed out"
+    },
+    {
+      "kind": "biosample",
+      "target": "PRJNA742065/SAMN19925220",
+      "attempts": 1,
+      "next_try": "2026-12-08",
+      "error": "HTTP 500"
+    },
+    {
+      "kind": "biosample",
+      "target": "PRJEB1407/SAMEA2053305",
+      "attempts": 1,
+      "next_try": "2026-12-20",
+      "error": "HTTP 500"
+    },
+    {
+      "kind": "fulltext",
+      "target": "doi:10.1534/genetics.104.040204",
+      "attempts": 1,
+      "next_try": "2026-12-23",
+      "error": "The read operation timed out"
+    },
+    {
+      "kind": "biosample",
+      "target": "PRJNA742065/SAMN19925224",
+      "attempts": 1,
+      "next_try": "2026-12-08",
+      "error": "HTTP 500"
+    },
+    {
+      "kind": "ngdc",
+      "target": "CRA004356",
+      "attempts": 1,
+      "next_try": "2026-12-01",
+      "error": "Public file links unavailable at NGDC landing page"
+    },
+    {
+      "kind": "fulltext",
+      "target": "doi:10.1073/pnas.0707640104",
+      "attempts": 1,
+      "next_try": "2026-12-17",
+      "error": "HTTP 500"
+    },
+    {
+      "kind": "repository",
+      "target": "10.6084/m9.figshare.35352249.v1",
+      "attempts": 1,
+      "next_try": "2026-12-20",
+      "error": "'downloadUrl'"
+    },
+    {
+      "kind": "fulltext",
+      "target": "doi:10.1101/gr.090241.108",
+      "attempts": 1,
+      "next_try": "2026-12-11",
+      "error": "The read operation timed out"
+    },
+    {
+      "kind": "fulltext",
+      "target": "doi:10.64898/2026.12.03.771186",
+      "attempts": 1,
+      "next_try": "2026-12-25",
+      "error": "HTTP 429"
+    },
+    {
+      "kind": "fulltext",
+      "target": "doi:10.1073/pnas.1512020112",
+      "attempts": 1,
+      "next_try": "2026-12-17",
+      "error": "HTTP 500"
+    },
+    {
+      "kind": "fulltext",
+      "target": "doi:10.64898/2026.11.27.769689",
+      "attempts": 1,
+      "next_try": "2026-12-08",
+      "error": "HTTP 403"
+    },
+    {
+      "kind": "study_refs",
+      "target": "PRJNA1575896",
+      "attempts": 1,
+      "next_try": "2026-12-19",
+      "error": "HTTP 404"
+    },
+    {
+      "kind": "repository",
+      "target": "10.6084/m9.figshare.32837068",
+      "attempts": 1,
+      "next_try": "2026-12-15",
+      "error": "'downloadUrl'"
+    },
+    {
+      "kind": "fulltext",
+      "target": "doi:10.1093/jhered/esq105",
+      "attempts": 1,
+      "next_try": "2026-12-24",
+      "error": "HTTP 500"
+    },
+    {
+      "kind": "repository",
+      "target": "10.6084/m9.figshare.21065456",
+      "attempts": 1,
+      "next_try": "2026-12-08",
+      "error": "'downloadUrl'"
+    },
+    {
+      "kind": "fulltext",
+      "target": "doi:10.1007/s11032-023-01427-8",
+      "attempts": 1,
+      "next_try": "2026-12-11",
+      "error": "The read operation timed out"
+    },
+    {
+      "kind": "samplefile",
+      "target": "9455c2a49a011cdc658c4a255405683f9e18bf8028cd19946863267e3bcd8901",
+      "attempts": 1,
+      "next_try": "2026-12-26",
+      "error": "HTTP 503"
+    },
+    {
+      "kind": "fulltext",
+      "target": "doi:10.64898/2026.12.02.770919",
+      "attempts": 1,
+      "next_try": "2026-12-17",
+      "error": "HTTP 429"
+    },
+    {
+      "kind": "fulltext",
+      "target": "doi:10.1093/aob/mcaf320",
+      "attempts": 1,
+      "next_try": "2026-12-15",
+      "error": "HTTP 500"
+    },
+    {
+      "kind": "fulltext",
+      "target": "doi:10.64898/2026.01.13.699302",
+      "attempts": 1,
+      "next_try": "2026-12-16",
+      "error": "HTTP 503"
+    }
+  ],
+  "totals": {
+    "sampling_places": 31250,
+    "archive_census": 267,
+    "papers": 3148,
+    "identifiers": 3609,
+    "versions": 496,
+    "projects": 813,
+    "samples": 54299,
+    "documents": 755,
+    "sample_relations": 0,
+    "runs": 89099,
+    "links": 1530,
+    "files": 523,
+    "observations": 39735,
+    "deposits": 191,
+    "deposit_files": 491,
+    "events": 188030,
+    "completed": 781,
+    "tasks": 4271,
+    "windows": 263,
+    "settings": 60
+  }
+}
