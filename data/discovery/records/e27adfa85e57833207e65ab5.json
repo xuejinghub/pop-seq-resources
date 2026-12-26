@@ -1,0 +1,21 @@
+{
+  "type": "project",
+  "id": "GSE94633",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE94633",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1371/journal.pone.0174007",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1371/journal.pone.0174007",
+      "relation": "data availability statement"
+    }
+  ]
+}

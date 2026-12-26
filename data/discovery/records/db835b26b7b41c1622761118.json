@@ -13,12 +13,18 @@
   "license": "CC BY 4.0",
   "fulltext": "open full text processed",
   "availability": "public archive cited",
-  "availability_location": "sec[24]",
+  "availability_location": "sec[21]",
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 4,
+  "sample_fact_rows": 8,
   "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13175055.1/PMC13175055.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "036fbe1b3efa9eff675f0cca1228f5a73e22e58683408b6217bef6d42ff2e771"
+    },
     {
       "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13175055/fullTextXML",
       "kind": "JATS full text",
@@ -38,6 +44,12 @@
       "relation": "mentioned in full text",
       "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13175055/fullTextXML",
       "locator": "body/p[61]"
+    },
+    {
+      "project": "PRJCA043108",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13175055.1/PMC13175055.1.xml",
+      "locator": "sec[21]"
     },
     {
       "project": "PRJCA043108",

@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "GSE71553",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE71553",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.64898/2026.12.06.771649",
+      "relation": "data availability statement"
+    }
+  ]
+}
