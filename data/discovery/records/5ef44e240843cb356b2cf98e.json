@@ -17,8 +17,14 @@
   "design_hint": "pedigree",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 1,
+  "sample_fact_rows": 2,
   "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7073018.1/PMC7073018.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ae58be19dac0ae0fa41d7d05f34478ca7efbb177a03186fd8a634786d8fcb2de"
+    },
     {
       "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7073018/fullTextXML",
       "kind": "JATS full text",

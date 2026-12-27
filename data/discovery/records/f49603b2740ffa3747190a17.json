@@ -79,6 +79,11 @@
       "locator": "sec[33]"
     }
   ],
-  "versions": [],
+  "versions": [
+    {
+      "relation": "mentions dataset",
+      "target": "10.5061/dryad.g1jwstqz3"
+    }
+  ],
   "manifest": "f49603b2740ffa3747190a17-samples.tsv"
 }

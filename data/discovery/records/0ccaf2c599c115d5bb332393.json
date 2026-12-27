@@ -24,6 +24,18 @@
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "a69dee2c2e2e1fb2bf035bbb15225ddb3341fe29f2d530eebe63c17b7f8adbc4"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5318451/supplementaryFiles",
+      "kind": "supplement: Data_Sheet_1.XLSX",
+      "license": "CC BY 4.0",
+      "sha256": "699c03b9d24e5d2c4bead69b036201123a01bbd606dc7a7f5bfcc62abfdcb56c"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5318451/supplementaryFiles",
+      "kind": "supplement: Table_1.XLSX",
+      "license": "CC BY 4.0",
+      "sha256": "00fc6febc28ee7868488a5d7c525d2baa31f4182387bc74d9b1535c4e13c8ee8"
     }
   ],
   "projects": [],
