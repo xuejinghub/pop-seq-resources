@@ -5124,9 +5124,11 @@
       "10.3389/fpls.2024.1510487"
     ],
     "evidence": "Study abstract and population description name 200 RILs genotyped by WGS; data availability specifies the NCBI project. Article: https://doi.org/10.3389/fpls.2024.1510487",
-    "archive_species_counts": {},
+    "archive_species_counts": {
+      "Vigna radiata": 202
+    },
     "geography": false,
-    "sampling_metadata": false,
+    "sampling_metadata": true,
     "pedigree_view": "study design"
   },
   {
@@ -8007,6 +8009,29 @@
     },
     "geography": false,
     "sampling_metadata": true,
+    "pedigree_view": ""
+  },
+  {
+    "id": "PRJNA233529",
+    "species": "Equus caballus",
+    "title": "Genome-Wide Assessment of Runs of Homozygosity by Whole-Genome Sequencing in Diverse Horse Breeds Worldwide.",
+    "count": 4,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA233529",
+    "design": [
+      "家系"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.3390/genes14061211"
+    ],
+    "evidence": "",
+    "archive_species_counts": {
+      "Equus caballus": 4
+    },
+    "geography": false,
+    "sampling_metadata": false,
     "pedigree_view": ""
   },
   {

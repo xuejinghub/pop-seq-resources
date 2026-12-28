@@ -4,6 +4,7 @@
   "title": "Population-genomic reassessment of monogenic male infertility genes and the ancestry bias of frequency filters: gene-level audit, analysis pipeline and supplementary tables",
   "repository": "Zenodo",
   "url": "https://doi.org/10.5281/zenodo.25598886",
-  "related": "[{\"id\":\"10.1038/s41586-023-06045-0\",\"relation\":\"IsDerivedFrom\"},{\"id\":\"10.1038/s41586-020-2308-7\",\"relation\":\"IsDerivedFrom\"},{\"id\":\"10.5281/zenodo.25598885\",\"relation\":\"IsVersionOf\"}]",
-  "updated": "2026-12-24T11:57:45Z"
+  "related": "[{\"relatedIdentifier\":\"10.1038/s41586-023-06045-0\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsDerivedFrom\",\"resourceTypeGeneral\":\"JournalArticle\"},{\"relatedIdentifier\":\"10.1038/s41586-020-2308-7\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsDerivedFrom\",\"resourceTypeGeneral\":\"JournalArticle\"},{\"relatedIdentifier\":\"10.5281/zenodo.25598885\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsVersionOf\"}]",
+  "updated": "2026-12-24T11:57:45.000Z",
+  "manifest": "942d4d04ef59d7fd1ee2ef86-files.tsv"
 }

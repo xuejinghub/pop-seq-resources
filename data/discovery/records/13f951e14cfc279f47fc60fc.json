@@ -1,12 +1,13 @@
 {
   "type": "project",
   "id": "PRJNA233529",
-  "title": null,
-  "taxon": null,
+  "title": "Equus caballus Genome sequencing",
+  "taxon": "Equus caballus",
   "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA233529",
-  "origin": "article mention",
-  "runs": 0,
-  "biosamples": 0,
+  "origin": "ENA",
+  "runs": 13,
+  "biosamples": 4,
+  "biosamples_tsv": "13f951e14cfc279f47fc60fc-biosamples.tsv",
   "biosample_relationships": [],
   "articles": [
     {
@@ -17,5 +18,6 @@
       "paper": "doi:10.3390/genes14061211",
       "relation": "mentioned in full text"
     }
-  ]
+  ],
+  "manifest": "13f951e14cfc279f47fc60fc-runs.tsv"
 }

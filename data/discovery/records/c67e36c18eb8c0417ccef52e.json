@@ -10,15 +10,35 @@
   "published": "2021-Dec-08",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/34534288/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[18]",
   "design_hint": "pedigree",
   "design_field": "abstract",
   "datasets": [],
   "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8664475.1/PMC8664475.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "a5a5e24592fe1e29250b14cab8cc77eee3dea4c55a4bb9a5e7c6f2f21365f152"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA729250",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8664475.1/PMC8664475.1.xml",
+      "locator": "body/p[51]"
+    },
+    {
+      "project": "PRJNA729250",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8664475.1/PMC8664475.1.xml",
+      "locator": "sec[18]"
+    }
+  ],
   "versions": []
 }

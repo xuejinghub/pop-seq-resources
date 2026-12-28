@@ -4,6 +4,7 @@
   "title": "Data and Analysis Code for: Limits of DNA-Only Plant MicroRNA Discovery Across Four Genomes Revealed by Temporal Benchmarking and Small-RNA Sequencing",
   "repository": "Zenodo",
   "url": "https://doi.org/10.5281/zenodo.25591027",
-  "related": "[{\"id\":\"10.5281/zenodo.23050338\",\"relation\":\"IsDerivedFrom\"},{\"id\":\"10.5281/zenodo.25591026\",\"relation\":\"IsVersionOf\"}]",
-  "updated": "2026-12-24T06:46:16Z"
+  "related": "[{\"relatedIdentifier\":\"10.5281/zenodo.23050338\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsDerivedFrom\",\"resourceTypeGeneral\":\"Dataset\"},{\"relatedIdentifier\":\"10.5281/zenodo.25591026\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsVersionOf\"}]",
+  "updated": "2026-12-24T06:46:16.000Z",
+  "manifest": "e87d68e7c3aa55cad55e70b8-files.tsv"
 }

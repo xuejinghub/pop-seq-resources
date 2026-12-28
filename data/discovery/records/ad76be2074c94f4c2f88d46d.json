@@ -4,6 +4,7 @@
   "title": "Simulation data and economic evaluation workflows for Scots pine breeding in northeastern Germany",
   "repository": "Zenodo",
   "url": "https://doi.org/10.5281/zenodo.25602063",
-  "related": "[{\"id\":\"10.5281/zenodo.22733532\",\"relation\":\"IsDerivedFrom\"},{\"id\":\"10.5281/zenodo.22733481\",\"relation\":\"References\"},{\"id\":\"10.1093/g3journal/jkag310\",\"relation\":\"References\"},{\"id\":\"10.5281/zenodo.25602064\",\"relation\":\"HasVersion\"}]",
-  "updated": "2026-12-24T14:33:13Z"
+  "related": "[{\"relatedIdentifier\":\"10.5281/zenodo.22733532\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsDerivedFrom\",\"resourceTypeGeneral\":\"Dataset\"},{\"relatedIdentifier\":\"10.5281/zenodo.22733481\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"References\",\"resourceTypeGeneral\":\"Dataset\"},{\"relatedIdentifier\":\"10.1093/g3journal/jkag310\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"References\",\"resourceTypeGeneral\":\"JournalArticle\"},{\"relatedIdentifier\":\"10.5281/zenodo.25602064\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"HasVersion\"}]",
+  "updated": "2026-12-24T14:33:13.000Z",
+  "manifest": "ad76be2074c94f4c2f88d46d-files.tsv"
 }
