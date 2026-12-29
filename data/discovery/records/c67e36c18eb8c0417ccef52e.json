@@ -16,7 +16,16 @@
   "availability_location": "sec[18]",
   "design_hint": "pedigree",
   "design_field": "abstract",
-  "datasets": [],
+  "datasets": [
+    {
+      "id": "PRJNA729250",
+      "taxon": "Solanum tuberosum",
+      "count": 9,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA729250",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
   "sample_fact_rows": 0,
   "evidence_documents": [
     {

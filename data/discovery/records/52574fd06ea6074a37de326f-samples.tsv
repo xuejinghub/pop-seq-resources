@@ -1,0 +1,4 @@
+﻿subject	attribute	value	source	locator	license
+assembly mention	assembly accession	GCF_018294505.1	https://pmc-oa-opendata.s3.amazonaws.com/PMC13373106.1/PMC13373106.1.xml	body/p[18]	CC BY 4.0
+cohort mention	reported samples	24	https://pmc-oa-opendata.s3.amazonaws.com/PMC13373106.1/PMC13373106.1.xml	body/p[15]	CC BY 4.0
+cohort mention	reported depth (x)	10	https://pmc-oa-opendata.s3.amazonaws.com/PMC13373106.1/PMC13373106.1.xml	body/p[18]	CC BY 4.0

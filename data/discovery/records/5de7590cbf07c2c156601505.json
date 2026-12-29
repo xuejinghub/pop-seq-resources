@@ -1,0 +1,21 @@
+{
+  "type": "project",
+  "id": "PRJNA322364",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA322364",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/srep38096",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1038/srep38096",
+      "relation": "data availability statement"
+    }
+  ]
+}

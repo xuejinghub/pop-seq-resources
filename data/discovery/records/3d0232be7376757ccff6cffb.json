@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "CNP0008138",
+  "title": null,
+  "taxon": null,
+  "url": "https://db.cngb.org/search/project/CNP0008138/",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3389/fpls.2026.1847734",
+      "relation": "data availability statement"
+    }
+  ]
+}
