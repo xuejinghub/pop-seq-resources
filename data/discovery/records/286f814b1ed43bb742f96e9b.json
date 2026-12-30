@@ -10,15 +10,36 @@
   "published": "2026-12-10",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/43170121",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[22]",
   "design_hint": "population",
   "design_field": "title",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 1,
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855342.1/PMC13855342.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "6c877538a51344336b91d548c776972736110aea8abb3429e672feba67032b68"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1511611",
+      "relation": "mentioned in full text",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855342.1/PMC13855342.1.xml",
+      "locator": "body/p[9]"
+    },
+    {
+      "project": "PRJNA1511611",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855342.1/PMC13855342.1.xml",
+      "locator": "sec[22]"
+    }
+  ],
+  "versions": [],
+  "manifest": "286f814b1ed43bb742f96e9b-samples.tsv"
 }

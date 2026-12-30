@@ -5,8 +5,8 @@
   "taxon": "Canis lupus familiaris",
   "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB16012",
   "origin": "ENA",
-  "runs": 1,
-  "biosamples": 1,
+  "runs": 971,
+  "biosamples": 971,
   "biosamples_tsv": "8f3472eae1d3c8e7e21ae663-biosamples.tsv",
   "biosample_relationships": [],
   "articles": [
@@ -17,6 +17,10 @@
     {
       "paper": "doi:10.1038/s41598-018-23938-7",
       "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1186/s12711-020-00581-3",
+      "relation": "data availability statement"
     },
     {
       "paper": "doi:10.1534/g3.118.200084",

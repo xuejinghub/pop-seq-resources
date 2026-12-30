@@ -20,6 +20,12 @@
   "sample_fact_rows": 10,
   "evidence_documents": [
     {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3653777.1/1471-2164-14-308-S6.txt",
+      "kind": "supplement: 1471-2164-14-308-S6.txt",
+      "license": "CC BY 2.0",
+      "sha256": "739501bd7f6ab0dcf5967eda95216a56b916776a0434e0f4bd0c421ac18d7ac8"
+    },
+    {
       "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3653777/fullTextXML",
       "kind": "JATS full text",
       "license": "CC BY 2.0",

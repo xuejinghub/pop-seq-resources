@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "GSE80580",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE80580",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1038/srep36433",
+      "relation": "mentioned in full text"
+    }
+  ]
+}

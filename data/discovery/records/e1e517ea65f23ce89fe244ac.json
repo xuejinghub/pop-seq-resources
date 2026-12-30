@@ -1,0 +1,17 @@
+{
+  "type": "project",
+  "id": "PRJEB75721",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB75721",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.3390/genes15070952",
+      "relation": "data availability statement"
+    }
+  ]
+}

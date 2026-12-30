@@ -10,15 +10,95 @@
   "published": "2026-12-25",
   "kind": "publication",
   "url": "https://europepmc.org/article/MED/43241980",
-  "license": null,
-  "fulltext": "open JATS unavailable",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[25]",
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [],
   "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13913802.1/PMC13913802.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "43ebd0c267533b107055c45e4b4e9a3d650a0e46bec8275d2f0e32e6b48b4761"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJCA002215",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13913802.1/PMC13913802.1.xml",
+      "locator": "sec[25]"
+    },
+    {
+      "project": "PRJCA004228",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13913802.1/PMC13913802.1.xml",
+      "locator": "sec[25]"
+    },
+    {
+      "project": "PRJCA021345",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13913802.1/PMC13913802.1.xml",
+      "locator": "sec[25]"
+    },
+    {
+      "project": "PRJEB44721",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13913802.1/PMC13913802.1.xml",
+      "locator": "sec[25]"
+    },
+    {
+      "project": "PRJEB45541",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13913802.1/PMC13913802.1.xml",
+      "locator": "sec[25]"
+    },
+    {
+      "project": "PRJEB46515",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13913802.1/PMC13913802.1.xml",
+      "locator": "sec[25]"
+    },
+    {
+      "project": "PRJEB48529",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13913802.1/PMC13913802.1.xml",
+      "locator": "sec[25]"
+    },
+    {
+      "project": "PRJEB48738",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13913802.1/PMC13913802.1.xml",
+      "locator": "sec[25]"
+    },
+    {
+      "project": "PRJNA1062539",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13913802.1/PMC13913802.1.xml",
+      "locator": "sec[25]"
+    },
+    {
+      "project": "PRJNA1365683",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13913802.1/PMC13913802.1.xml",
+      "locator": "sec[25]"
+    },
+    {
+      "project": "PRJNA1435230",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13913802.1/PMC13913802.1.xml",
+      "locator": "sec[25]"
+    },
+    {
+      "project": "PRJNA597250",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13913802.1/PMC13913802.1.xml",
+      "locator": "sec[25]"
+    }
+  ],
   "versions": []
 }
