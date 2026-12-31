@@ -10,15 +10,54 @@
   "published": "2017-11-15",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/29141579/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[24]",
   "design_hint": "pedigree",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 8,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5686958/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "ec6117129445c982a4c415e67a1b97066d7dca3cd298488adfe7c579bfd82f2c"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJEB19479",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5686958/fullTextXML",
+      "locator": "body/p[11]"
+    },
+    {
+      "project": "PRJEB19479",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5686958/fullTextXML",
+      "locator": "body/p[37]"
+    },
+    {
+      "project": "PRJEB19479",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5686958/fullTextXML",
+      "locator": "body/p[55]"
+    },
+    {
+      "project": "PRJEB19479",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5686958/fullTextXML",
+      "locator": "sec[24]"
+    },
+    {
+      "project": "PRJEB19479",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5686958/fullTextXML",
+      "locator": "sec[35]"
+    }
+  ],
+  "versions": [],
+  "manifest": "ffcd9bdf1f3946a642f1bc9a-samples.tsv"
 }

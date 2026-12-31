@@ -4,7 +4,7 @@
   "title": "Data from: Population genomics and speciation of a Baja California disjunct species, the longjaw mudsucker (<em>Gillichthys mirabilis)</em>",
   "repository": "Dryad",
   "url": "https://doi.org/10.5061/dryad.573n5tbq2",
-  "related": "[{\"relatedIdentifier\":\"10.1111/mec.70073\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsCitedBy\"},{\"relatedIdentifier\":\"10.22541/authorea.15003180/v1\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsCitedBy\"}]",
-  "updated": "2026-12-28T23:17:22.000Z",
+  "related": "[{\"id\":\"10.1111/mec.70073\",\"relation\":\"IsCitedBy\"},{\"id\":\"10.22541/authorea.15003180/v1\",\"relation\":\"IsCitedBy\"}]",
+  "updated": "2026-12-28T23:17:22Z",
   "manifest": "02db33c6502b639503509f73-files.tsv"
 }

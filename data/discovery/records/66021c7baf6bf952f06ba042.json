@@ -1,0 +1,14 @@
+{
+  "type": "project",
+  "id": "PRJNA1571033",
+  "title": "Genotyping-by-sequencing of a Muscadinia and Vitis diversity panel for SNP discovery and amplicon panel design in grapevine",
+  "taxon": "Vitis rotundifolia",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1571033",
+  "origin": "NCBI SRA",
+  "runs": 270,
+  "biosamples": 270,
+  "biosamples_tsv": "66021c7baf6bf952f06ba042-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [],
+  "manifest": "66021c7baf6bf952f06ba042-runs.tsv"
+}

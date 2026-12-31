@@ -10,15 +10,45 @@
   "published": "2026-Jul-01",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/42427107/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[20]",
   "design_hint": "pedigree",
   "design_field": "abstract",
-  "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "datasets": [
+    {
+      "id": "PRJNA1172395",
+      "taxon": "Tyto alba",
+      "count": 326,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1172395",
+      "unit": "BioSamples",
+      "depth": "12× mean (8–37×) for the 285 birds sequenced in 2020–21"
+    }
+  ],
+  "sample_fact_rows": 9,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13399160/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "54b6fa2953fb6e55051ff1315f041bd8842153252ffcd13d512364c49b624f71"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1172395",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13399160/fullTextXML",
+      "locator": "sec[20]"
+    },
+    {
+      "project": "PRJNA1475960",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13399160/fullTextXML",
+      "locator": "sec[20]"
+    }
+  ],
+  "versions": [],
+  "manifest": "7c09c64775b7374684e43b90-samples.tsv"
 }
