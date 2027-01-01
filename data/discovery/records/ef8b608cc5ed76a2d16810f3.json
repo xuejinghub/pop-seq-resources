@@ -16,7 +16,16 @@
   "availability_location": "sec[18]",
   "design_hint": "pedigree",
   "design_field": "abstract",
-  "datasets": [],
+  "datasets": [
+    {
+      "id": "PRJNA415348",
+      "taxon": "Zea mays",
+      "count": 2,
+      "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA415348",
+      "unit": "BioSamples",
+      "depth": ""
+    }
+  ],
   "sample_fact_rows": 4,
   "evidence_documents": [
     {

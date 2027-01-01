@@ -1,0 +1,4 @@
+﻿subject	attribute	value	source	locator	license
+cohort mention	reported depth (x)	4.2	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8022935/fullTextXML	body/p[10]	CC BY 4.0
+cohort mention	reported samples	200,000	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8022935/fullTextXML	body/p[23]	CC BY 4.0
+cohort mention	reported populations	50	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8022935/fullTextXML	body/p[32]	CC BY 4.0

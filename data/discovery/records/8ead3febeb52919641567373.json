@@ -1,0 +1,21 @@
+{
+  "type": "project",
+  "id": "DRP000497",
+  "title": null,
+  "taxon": null,
+  "url": "https://www.ebi.ac.uk/ena/browser/view/DRP000497",
+  "origin": "article mention",
+  "runs": 0,
+  "biosamples": 0,
+  "biosample_relationships": [],
+  "articles": [
+    {
+      "paper": "doi:10.1186/s40851-016-0039-2",
+      "relation": "mentioned in full text"
+    },
+    {
+      "paper": "doi:10.1186/s40851-016-0039-2",
+      "relation": "data availability statement"
+    }
+  ]
+}

@@ -13,7 +13,7 @@
   "license": "CC BY 4.0",
   "fulltext": "open full text processed",
   "availability": "statement located",
-  "availability_location": "sec[50]",
+  "availability_location": "sec[55]",
   "design_hint": "pedigree",
   "design_field": "abstract",
   "datasets": [],
@@ -24,6 +24,12 @@
       "kind": "JATS full text",
       "license": "CC BY 4.0",
       "sha256": "bc7789fdeac198148d17a5c3100931adb92a63e90b31234e87162f648df82c09"
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13912180/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "66c17c8568d61c5a03f1dfbf3bb8a575457f3cd8017148445fe4673e31585f98"
     }
   ],
   "projects": [],

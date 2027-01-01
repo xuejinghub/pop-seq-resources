@@ -1,12 +1,13 @@
 {
   "type": "project",
   "id": "PRJEB19479",
-  "title": null,
-  "taxon": null,
+  "title": "A missense mutation in the coil1A domain of the keratin 25 is associated with the dominant curly hair coat trait (Crd) in horse",
+  "taxon": "Equus caballus",
   "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB19479",
-  "origin": "article mention",
-  "runs": 0,
-  "biosamples": 0,
+  "origin": "ENA",
+  "runs": 2,
+  "biosamples": 2,
+  "biosamples_tsv": "61cde950115cf15063035238-biosamples.tsv",
   "biosample_relationships": [],
   "articles": [
     {
@@ -17,5 +18,6 @@
       "paper": "doi:10.1186/s12711-017-0359-5",
       "relation": "data availability statement"
     }
-  ]
+  ],
+  "manifest": "61cde950115cf15063035238-runs.tsv"
 }

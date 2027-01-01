@@ -1,12 +1,13 @@
 {
   "type": "project",
   "id": "PRJNA415348",
-  "title": null,
-  "taxon": null,
+  "title": "Resequence for DH1M and T877",
+  "taxon": "Zea mays",
   "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA415348",
-  "origin": "article mention",
-  "runs": 0,
-  "biosamples": 0,
+  "origin": "ENA",
+  "runs": 2,
+  "biosamples": 2,
+  "biosamples_tsv": "f391e88d3cf701c285ac1831-biosamples.tsv",
   "biosample_relationships": [],
   "articles": [
     {
@@ -17,5 +18,6 @@
       "paper": "doi:10.1371/journal.pone.0190670",
       "relation": "data availability statement"
     }
-  ]
+  ],
+  "manifest": "f391e88d3cf701c285ac1831-runs.tsv"
 }

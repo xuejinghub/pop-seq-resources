@@ -1,17 +1,19 @@
 {
   "type": "project",
   "id": "PRJNA1475960",
-  "title": null,
-  "taxon": null,
+  "title": "The effect of age and sex on the rate of de novo mutations in barn owls",
+  "taxon": "Tyto alba",
   "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA1475960",
-  "origin": "article mention",
-  "runs": 0,
-  "biosamples": 0,
+  "origin": "ENA",
+  "runs": 52,
+  "biosamples": 52,
+  "biosamples_tsv": "1dd5d907890114ecc07df510-biosamples.tsv",
   "biosample_relationships": [],
   "articles": [
     {
       "paper": "doi:10.1093/gbe/evag175",
       "relation": "data availability statement"
     }
-  ]
+  ],
+  "manifest": "1dd5d907890114ecc07df510-runs.tsv"
 }
