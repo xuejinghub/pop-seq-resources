@@ -10,15 +10,35 @@
   "published": "2022-03-07",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/35255946/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "notes[3]",
   "design_hint": "population",
   "design_field": "title",
   "datasets": [],
   "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
+  "evidence_documents": [
+    {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8902716.1/PMC8902716.1.xml",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "018df67cd859d281920eeb77d6cb0f23174ac7b8690472819677e33853fa89c8"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJCA004899",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8902716.1/PMC8902716.1.xml",
+      "locator": "notes[3]"
+    },
+    {
+      "project": "PRJNA724923",
+      "relation": "data availability statement",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8902716.1/PMC8902716.1.xml",
+      "locator": "notes[3]"
+    }
+  ],
   "versions": []
 }

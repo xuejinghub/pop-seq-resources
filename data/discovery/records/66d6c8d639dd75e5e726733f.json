@@ -10,15 +10,48 @@
   "published": "2025-10-22",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/41132695/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[13]",
   "design_hint": "population",
   "design_field": "abstract",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 11,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12542306/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "3e745b2cc22f75be39fb1e0fd993e27e7c8cfad0db9d48a4113017701afa31cd"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA1245615",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12542306/fullTextXML",
+      "locator": "body/p[35]"
+    },
+    {
+      "project": "PRJNA1245615",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12542306/fullTextXML",
+      "locator": "body/p[37]"
+    },
+    {
+      "project": "PRJNA1245615",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12542306/fullTextXML",
+      "locator": "sec[13]"
+    },
+    {
+      "project": "PRJNA1245615",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12542306/fullTextXML",
+      "locator": "sec[18]"
+    }
+  ],
+  "versions": [],
+  "manifest": "66d6c8d639dd75e5e726733f-samples.tsv"
 }

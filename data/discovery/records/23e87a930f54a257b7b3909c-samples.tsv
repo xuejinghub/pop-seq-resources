@@ -1,0 +1,7 @@
+﻿subject	attribute	value	source	locator	license
+SAMN10787895	accession mentioned	SAMN10787895	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6469407/fullTextXML	body/p[11]	CC BY 4.0
+SRR8480632	accession mentioned	SRR8480632	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6469407/fullTextXML	body/p[11]	CC BY 4.0
+SRR8480641	accession mentioned	SRR8480641	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6469407/fullTextXML	body/p[11]	CC BY 4.0
+assembly mention	assembly accession	GCA_000002315.3	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6469407/fullTextXML	body/p[9]	CC BY 4.0
+cohort mention	reported individuals	30	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6469407/fullTextXML	body/p[9]	CC BY 4.0
+cohort mention	reported individuals	9	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6469407/fullTextXML	body/p[9]	CC BY 4.0

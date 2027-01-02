@@ -1,0 +1,14 @@
+{
+  "type": "project",
+  "id": "PRJEB128117",
+  "title": "Identifying crossover locations in an Arabidopsis thaliana HEI10-mRFP1 Col x Ler/Ler backcross F1 population using genotyping by sequencing for female-specific crossover map",
+  "taxon": "Arabidopsis thaliana",
+  "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB128117",
+  "origin": "ENA",
+  "runs": 96,
+  "biosamples": 96,
+  "biosamples_tsv": "1e963ead2a4e71be96bb8958-biosamples.tsv",
+  "biosample_relationships": [],
+  "articles": [],
+  "manifest": "1e963ead2a4e71be96bb8958-runs.tsv"
+}

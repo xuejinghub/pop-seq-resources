@@ -8174,6 +8174,29 @@
     "pedigree_view": ""
   },
   {
+    "id": "PRJNA557613",
+    "species": "Caenorhabditis elegans",
+    "title": "Gene-level quantitative trait mapping in Caenorhabditis elegans.",
+    "count": 765,
+    "unit": "BioSamples",
+    "archive_url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA557613",
+    "design": [
+      "家系"
+    ],
+    "depth": "",
+    "reference": "",
+    "articles": [
+      "10.1093/g3journal/jkaa061"
+    ],
+    "evidence": "",
+    "archive_species_counts": {
+      "Caenorhabditis elegans": 765
+    },
+    "geography": false,
+    "sampling_metadata": false,
+    "pedigree_view": ""
+  },
+  {
     "id": "PRJNA729250",
     "species": "Solanum tuberosum",
     "title": "Chromosome-scale reference genome assembly of a diploid potato clone derived from an elite variety.",

@@ -1,12 +1,13 @@
 {
   "type": "project",
   "id": "PRJNA557613",
-  "title": null,
-  "taxon": null,
+  "title": "Caenorhabditis elegans Raw sequence reads",
+  "taxon": "Caenorhabditis elegans",
   "url": "https://www.ebi.ac.uk/ena/browser/view/PRJNA557613",
-  "origin": "article mention",
-  "runs": 0,
-  "biosamples": 0,
+  "origin": "ENA",
+  "runs": 765,
+  "biosamples": 765,
+  "biosamples_tsv": "a5e7d407f898b02fb834cdfc-biosamples.tsv",
   "biosample_relationships": [],
   "articles": [
     {
@@ -17,5 +18,6 @@
       "paper": "doi:10.1093/g3journal/jkaa061",
       "relation": "data availability statement"
     }
-  ]
+  ],
+  "manifest": "a5e7d407f898b02fb834cdfc-runs.tsv"
 }

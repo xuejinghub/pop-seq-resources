@@ -27,6 +27,11 @@
     }
   ],
   "projects": [],
-  "versions": [],
+  "versions": [
+    {
+      "relation": "mentions dataset",
+      "target": "10.5281/zenodo.14887337"
+    }
+  ],
   "manifest": "318c03b744397b10d58c1632-samples.tsv"
 }

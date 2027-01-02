@@ -10,15 +10,54 @@
   "published": "2024-09-12",
   "kind": "publication",
   "url": "https://pubmed.ncbi.nlm.nih.gov/39279793/",
-  "license": null,
-  "fulltext": "pending metadata",
-  "availability": null,
-  "availability_location": null,
+  "license": "CC BY 4.0",
+  "fulltext": "open full text processed",
+  "availability": "public archive cited",
+  "availability_location": "sec[26]",
   "design_hint": "population",
   "design_field": "title",
   "datasets": [],
-  "sample_fact_rows": 0,
-  "evidence_documents": [],
-  "projects": [],
-  "versions": []
+  "sample_fact_rows": 5,
+  "evidence_documents": [
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11392825/fullTextXML",
+      "kind": "JATS full text",
+      "license": "CC BY 4.0",
+      "sha256": "3f46c87388569f9878c51d17b623818004514ce1a04a7d9db395056045bebdf4"
+    }
+  ],
+  "projects": [
+    {
+      "project": "PRJNA995790",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11392825/fullTextXML",
+      "locator": "body/p[59]"
+    },
+    {
+      "project": "PRJNA995790",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11392825/fullTextXML",
+      "locator": "body/p[74]"
+    },
+    {
+      "project": "PRJNA995790",
+      "relation": "mentioned in full text",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11392825/fullTextXML",
+      "locator": "body/p[7]"
+    },
+    {
+      "project": "PRJNA995790",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11392825/fullTextXML",
+      "locator": "sec[26]"
+    },
+    {
+      "project": "PRJNA995790",
+      "relation": "data availability statement",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11392825/fullTextXML",
+      "locator": "sec[31]"
+    }
+  ],
+  "versions": [],
+  "manifest": "e737c4ed9540aa0311b6c819-samples.tsv"
 }

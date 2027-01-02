@@ -20,6 +20,18 @@
   "sample_fact_rows": 3,
   "evidence_documents": [
     {
+      "source": "https://static-content.springer.com/esm/art%3A10.1186%2Fs12711-021-00690-7/MediaObjects/12711_2021_690_MOESM4_ESM.xlsx",
+      "kind": "supplement: 12711_2021_690_MOESM4_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "0336e2233a52374be1c77cf6b08feea2ac40e05a027e24a368582be0a4797f64"
+    },
+    {
+      "source": "https://static-content.springer.com/esm/art%3A10.1186%2Fs12711-021-00690-7/MediaObjects/12711_2021_690_MOESM5_ESM.xlsx",
+      "kind": "supplement: 12711_2021_690_MOESM5_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "161a81b808ca76c8bab224b6c5bc03b9375647a1aada9956a0c4a642f38bf970"
+    },
+    {
       "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8722200/fullTextXML",
       "kind": "JATS full text",
       "license": "CC BY 4.0",

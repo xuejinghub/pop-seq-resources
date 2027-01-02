@@ -20,6 +20,42 @@
   "sample_fact_rows": 3,
   "evidence_documents": [
     {
+      "source": "https://static-content.springer.com/esm/art%3A10.1186%2Fs12864-024-10464-2/MediaObjects/12864_2024_10464_MOESM11_ESM.xlsx",
+      "kind": "supplement: 12864_2024_10464_MOESM11_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "7cf646e776cdaee7af3aa72a59ac429d16c8e02c75169b1ea40d96f9811a1901"
+    },
+    {
+      "source": "https://static-content.springer.com/esm/art%3A10.1186%2Fs12864-024-10464-2/MediaObjects/12864_2024_10464_MOESM2_ESM.xlsx",
+      "kind": "supplement: 12864_2024_10464_MOESM2_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "68ad23d08fef7c919eed4d65dedae9620d5a95680a87727e1a1a2a3793ee33e0"
+    },
+    {
+      "source": "https://static-content.springer.com/esm/art%3A10.1186%2Fs12864-024-10464-2/MediaObjects/12864_2024_10464_MOESM3_ESM.xlsx",
+      "kind": "supplement: 12864_2024_10464_MOESM3_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "fdf60f7b625985a3c557e0a06c5e87a025706c8f62d1af31375bd4a6351c3631"
+    },
+    {
+      "source": "https://static-content.springer.com/esm/art%3A10.1186%2Fs12864-024-10464-2/MediaObjects/12864_2024_10464_MOESM5_ESM.xlsx",
+      "kind": "supplement: 12864_2024_10464_MOESM5_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "bc55dc03f1713670cf1e45c5904cc4cd1bd6bed306b72a774d12c57cb3071d76"
+    },
+    {
+      "source": "https://static-content.springer.com/esm/art%3A10.1186%2Fs12864-024-10464-2/MediaObjects/12864_2024_10464_MOESM6_ESM.xlsx",
+      "kind": "supplement: 12864_2024_10464_MOESM6_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "79cbf2e7c9279f7de494d5c1d8c83fe838e2c7377d0d71d2d6c6988430b7a735"
+    },
+    {
+      "source": "https://static-content.springer.com/esm/art%3A10.1186%2Fs12864-024-10464-2/MediaObjects/12864_2024_10464_MOESM7_ESM.xlsx",
+      "kind": "supplement: 12864_2024_10464_MOESM7_ESM.xlsx",
+      "license": "CC BY 4.0",
+      "sha256": "e44bea8b2b5762b48561f251f9987de23c0ac80e90f7ac41aba672f0ecfc8e9a"
+    },
+    {
       "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11181613/fullTextXML",
       "kind": "JATS full text",
       "license": "CC BY 4.0",
